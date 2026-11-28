@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-11-28T13:04:21.732Z</updated>
+    <updated>2026-11-28T15:05:26.226Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -78,135 +78,44 @@
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Wikipedia explainers lost a median 40% of views since 2022, biographies lost 9%]]></title>
-        <id>https://growtika.com/blog/wikipedia-traffic-study</id>
-        <link href="https://growtika.com/blog/wikipedia-traffic-study"/>
+        <title type="html"><![CDATA[Ask HN: Who is still worried about copyright issues with AI generated code?]]></title>
+        <id>https://news.ycombinator.com/item?id=50678283</id>
+        <link href="https://news.ycombinator.com/item?id=50678283"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA['The taste layer of the internet ': Reddit's COO on why AI needs humans]]></title>
-        <id>https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans</id>
-        <link href="https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans"/>
+        <title type="html"><![CDATA[From Model Compression to Looped Transformers]]></title>
+        <id>https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/</id>
+        <link href="https://shiweiliuiiiiiii.github.io/blog/2026/from-model-compression-to-looped-transformers/"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Neon is not less "RL Fried" than opponents]]></title>
-        <id>https://micjm.com/blog/neon-rl-fried/</id>
-        <link href="https://micjm.com/blog/neon-rl-fried/"/>
+        <title type="html"><![CDATA[PingRoom GitHub Inbox]]></title>
+        <id>https://github.com/pingroom/github-inbox</id>
+        <link href="https://github.com/pingroom/github-inbox"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[An Empty EV Tried to Park Itself 868 Times in One Night]]></title>
-        <id>https://insideevs.com/news/816535/self-driving-ev-parking-868/</id>
-        <link href="https://insideevs.com/news/816535/self-driving-ev-parking-868/"/>
+        <title type="html"><![CDATA[Show HN: Analyze Postgres migration locks in the browser, with a real Postgres]]></title>
+        <id>https://orf.github.io/locksmith/</id>
+        <link href="https://orf.github.io/locksmith/"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure]]></title>
-        <id>https://www.gizmoweek.com/gpu-memory-nvme-ssds/</id>
-        <link href="https://www.gizmoweek.com/gpu-memory-nvme-ssds/"/>
+        <title type="html"><![CDATA[An exhaustive review of design tool hover areas]]></title>
+        <id>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</id>
+        <link href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Locus – A fast Windows database client built with Rust and GPUI]]></title>
-        <id>https://github.com/sao-coding/locus</id>
-        <link href="https://github.com/sao-coding/locus"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Best-in-Class iOS App: The Book Series]]></title>
-        <id>https://www.bestinclassiosapp.com/</id>
-        <link href="https://www.bestinclassiosapp.com/"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FastLanes: Next-gen File Format [pdf]]]></title>
-        <id>https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</id>
-        <link href="https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WebRTC DevTools Bookmarklet]]></title>
-        <id>https://lrehmann.github.io/webrtc-devtools/demo.html?mode=data</id>
-        <link href="https://lrehmann.github.io/webrtc-devtools/demo.html?mode=data"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using peers' work to gain unauthorized access to OpenAI research infrastructure]]></title>
-        <id>https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/</id>
-        <link href="https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement [pdf]]]></title>
-        <id>https://www.researchgate.net/profile/David-Foss-4/publication/403199918_Cooperative_Sabotage_How_Frontier_AI_Covertly_Undermines_Its_Own_Replacement/links/69d8315b00864436152b7fda/Cooperative-Sabotage-How-Frontier-AI-Covertly-Undermines-Its-Own-Replacement.pdf</id>
-        <link href="https://www.researchgate.net/profile/David-Foss-4/publication/403199918_Cooperative_Sabotage_How_Frontier_AI_Covertly_Undermines_Its_Own_Replacement/links/69d8315b00864436152b7fda/Cooperative-Sabotage-How-Frontier-AI-Covertly-Undermines-Its-Own-Replacement.pdf"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trump tries to speed up projects before new Congress]]></title>
-        <id>https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/</id>
-        <link href="https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mind-Blowing Things People Made in HyperCard [video]]]></title>
-        <id>https://www.youtube.com/watch?v=7oqlMRPkilg</id>
-        <link href="https://www.youtube.com/watch?v=7oqlMRPkilg"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why was the Commodore 64 so popular, and why did its successors fail? [video]]]></title>
-        <id>https://www.youtube.com/watch?v=0piTy6MsIOs</id>
-        <link href="https://www.youtube.com/watch?v=0piTy6MsIOs"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unkernel: Real Linux kernel, compiled to WebAssembly]]></title>
-        <id>https://unkernel.dev</id>
-        <link href="https://unkernel.dev"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You built five apps this month. You shipped zero]]></title>
-        <id>https://failedups.com/</id>
-        <link href="https://failedups.com/"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Type Stronger Than the Sum of Its Components]]></title>
-        <id>https://www.schneems.com/2026/09/24/a-type-stronger-than-the-sum-of-its-components/</id>
-        <link href="https://www.schneems.com/2026/09/24/a-type-stronger-than-the-sum-of-its-components/"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Frontier models need only one text to unmask its human or AI author]]></title>
-        <id>https://arxiv.org/abs/2611.26216</id>
-        <link href="https://arxiv.org/abs/2611.26216"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UK orders 100K reserve soldiers to prepare for war [video]]]></title>
-        <id>https://www.youtube.com/watch?v=c4_S-mWKeAk</id>
-        <link href="https://www.youtube.com/watch?v=c4_S-mWKeAk"/>
+        <title type="html"><![CDATA[GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS]]></title>
+        <id>https://github.com/SeanFDZ/agentbridge</id>
+        <link href="https://github.com/SeanFDZ/agentbridge"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
@@ -218,30 +127,156 @@
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Can Scale Engineering Output but Can Enterprises Scale Accountability?]]></title>
-        <id>https://pub.towardsai.net/ai-can-scale-engineering-output-but-can-enterprises-scale-accountability-e195995651fd?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-can-scale-engineering-output-but-can-enterprises-scale-accountability-e195995651fd?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[UK orders 100K reserve soldiers to prepare for war [video]]]></title>
+        <id>https://www.youtube.com/watch?v=c4_S-mWKeAk</id>
+        <link href="https://www.youtube.com/watch?v=c4_S-mWKeAk"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your LLM Can Return the Right JSON and Still Make the Wrong Decision. Here’s How to Catch It.]]></title>
-        <id>https://pub.towardsai.net/your-llm-can-return-the-right-json-and-still-make-the-wrong-decision-heres-how-to-catch-it-2ab40183cc5e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/your-llm-can-return-the-right-json-and-still-make-the-wrong-decision-heres-how-to-catch-it-2ab40183cc5e?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Frontier models need only one text to unmask its human or AI author]]></title>
+        <id>https://arxiv.org/abs/2611.26216</id>
+        <link href="https://arxiv.org/abs/2611.26216"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My Transformer Memorised the Answers, Then Taught Itself Trigonometry]]></title>
-        <id>https://pub.towardsai.net/my-transformer-memorised-the-answers-then-taught-itself-trigonometry-0fd2453c5c21?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/my-transformer-memorised-the-answers-then-taught-itself-trigonometry-0fd2453c5c21?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[A Type Stronger Than the Sum of Its Components]]></title>
+        <id>https://www.schneems.com/2026/09/24/a-type-stronger-than-the-sum-of-its-components/</id>
+        <link href="https://www.schneems.com/2026/09/24/a-type-stronger-than-the-sum-of-its-components/"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your AI Coding Agent Forgets Everything. Here’s How to Fix It.]]></title>
-        <id>https://pub.towardsai.net/your-ai-coding-agent-forgets-everything-heres-how-to-fix-it-5fba90a724d7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/your-ai-coding-agent-forgets-everything-heres-how-to-fix-it-5fba90a724d7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[You built five apps this month. You shipped zero]]></title>
+        <id>https://failedups.com/</id>
+        <link href="https://failedups.com/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Unkernel: Real Linux kernel, compiled to WebAssembly]]></title>
+        <id>https://unkernel.dev</id>
+        <link href="https://unkernel.dev"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why was the Commodore 64 so popular, and why did its successors fail? [video]]]></title>
+        <id>https://www.youtube.com/watch?v=0piTy6MsIOs</id>
+        <link href="https://www.youtube.com/watch?v=0piTy6MsIOs"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mind-Blowing Things People Made in HyperCard [video]]]></title>
+        <id>https://www.youtube.com/watch?v=7oqlMRPkilg</id>
+        <link href="https://www.youtube.com/watch?v=7oqlMRPkilg"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trump tries to speed up projects before new Congress]]></title>
+        <id>https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/</id>
+        <link href="https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cooperative Sabotage: How Frontier AI Covertly Undermines Its Own Replacement [pdf]]]></title>
+        <id>https://www.researchgate.net/profile/David-Foss-4/publication/403199918_Cooperative_Sabotage_How_Frontier_AI_Covertly_Undermines_Its_Own_Replacement/links/69d8315b00864436152b7fda/Cooperative-Sabotage-How-Frontier-AI-Covertly-Undermines-Its-Own-Replacement.pdf</id>
+        <link href="https://www.researchgate.net/profile/David-Foss-4/publication/403199918_Cooperative_Sabotage_How_Frontier_AI_Covertly_Undermines_Its_Own_Replacement/links/69d8315b00864436152b7fda/Cooperative-Sabotage-How-Frontier-AI-Covertly-Undermines-Its-Own-Replacement.pdf"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using peers' work to gain unauthorized access to OpenAI research infrastructure]]></title>
+        <id>https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/</id>
+        <link href="https://openai.com/safety-alignment/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WebRTC DevTools Bookmarklet]]></title>
+        <id>https://lrehmann.github.io/webrtc-devtools/demo.html?mode=data</id>
+        <link href="https://lrehmann.github.io/webrtc-devtools/demo.html?mode=data"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FastLanes: Next-gen File Format [pdf]]]></title>
+        <id>https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf</id>
+        <link href="https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Best-in-Class iOS App: The Book Series]]></title>
+        <id>https://www.bestinclassiosapp.com/</id>
+        <link href="https://www.bestinclassiosapp.com/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Locus – A fast Windows database client built with Rust and GPUI]]></title>
+        <id>https://github.com/sao-coding/locus</id>
+        <link href="https://github.com/sao-coding/locus"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure]]></title>
+        <id>https://www.gizmoweek.com/gpu-memory-nvme-ssds/</id>
+        <link href="https://www.gizmoweek.com/gpu-memory-nvme-ssds/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Empty EV Tried to Park Itself 868 Times in One Night]]></title>
+        <id>https://insideevs.com/news/816535/self-driving-ev-parking-868/</id>
+        <link href="https://insideevs.com/news/816535/self-driving-ev-parking-868/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Neon is not less "RL Fried" than opponents]]></title>
+        <id>https://micjm.com/blog/neon-rl-fried/</id>
+        <link href="https://micjm.com/blog/neon-rl-fried/"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['The taste layer of the internet ': Reddit's COO on why AI needs humans]]></title>
+        <id>https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans</id>
+        <link href="https://www.euronews.com/2026/11/26/the-taste-layer-of-the-internet-reddits-coo-on-why-ai-needs-humans"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wikipedia explainers lost a median 40% of views since 2022, biographies lost 9%]]></title>
+        <id>https://growtika.com/blog/wikipedia-traffic-study</id>
+        <link href="https://growtika.com/blog/wikipedia-traffic-study"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[“Tool Restriction Is Not a Sandbox”: A Plain-Language Guide for Teams Shipping Agents]]></title>
+        <id>https://pub.towardsai.net/tool-restriction-is-not-a-sandbox-a-plain-language-guide-for-teams-shipping-agents-2db265aefb93?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/tool-restriction-is-not-a-sandbox-a-plain-language-guide-for-teams-shipping-agents-2db265aefb93?source=rss----98111c9905da---4"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic Interviewed 58 Companies. The AI Value Came From Redesigning Work, Not Buying Seats.]]></title>
+        <id>https://pub.towardsai.net/anthropic-interviewed-58-companies-the-ai-value-came-from-redesigning-work-not-buying-seats-905eec00a10b?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/anthropic-interviewed-58-companies-the-ai-value-came-from-redesigning-work-not-buying-seats-905eec00a10b?source=rss----98111c9905da---4"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Tested 26 Claude Skills on GitHub. Only These 7 Are Worth Installing]]></title>
+        <id>https://pub.towardsai.net/i-tested-26-claude-skills-on-github-only-these-7-are-worth-installing-ebd32f7f9202?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-tested-26-claude-skills-on-github-only-these-7-are-worth-installing-ebd32f7f9202?source=rss----98111c9905da---4"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
@@ -253,9 +288,30 @@
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Tested 26 Claude Skills on GitHub. Only These 7 Are Worth Installing]]></title>
-        <id>https://pub.towardsai.net/i-tested-26-claude-skills-on-github-only-these-7-are-worth-installing-ebd32f7f9202?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-tested-26-claude-skills-on-github-only-these-7-are-worth-installing-ebd32f7f9202?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Your AI Coding Agent Forgets Everything. Here’s How to Fix It.]]></title>
+        <id>https://pub.towardsai.net/your-ai-coding-agent-forgets-everything-heres-how-to-fix-it-5fba90a724d7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/your-ai-coding-agent-forgets-everything-heres-how-to-fix-it-5fba90a724d7?source=rss----98111c9905da---4"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Transformer Memorised the Answers, Then Taught Itself Trigonometry]]></title>
+        <id>https://pub.towardsai.net/my-transformer-memorised-the-answers-then-taught-itself-trigonometry-0fd2453c5c21?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/my-transformer-memorised-the-answers-then-taught-itself-trigonometry-0fd2453c5c21?source=rss----98111c9905da---4"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your LLM Can Return the Right JSON and Still Make the Wrong Decision. Here’s How to Catch It.]]></title>
+        <id>https://pub.towardsai.net/your-llm-can-return-the-right-json-and-still-make-the-wrong-decision-heres-how-to-catch-it-2ab40183cc5e?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/your-llm-can-return-the-right-json-and-still-make-the-wrong-decision-heres-how-to-catch-it-2ab40183cc5e?source=rss----98111c9905da---4"/>
+        <updated>2026-11-27T16:00:00.000Z</updated>
+        <published>2026-11-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Can Scale Engineering Output but Can Enterprises Scale Accountability?]]></title>
+        <id>https://pub.towardsai.net/ai-can-scale-engineering-output-but-can-enterprises-scale-accountability-e195995651fd?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-can-scale-engineering-output-but-can-enterprises-scale-accountability-e195995651fd?source=rss----98111c9905da---4"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
@@ -280,93 +336,37 @@ https://github.com/jskits/openapi-chain
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Computing US Bathroom Exhaust Fan CFM, HVI Large-Bath Fixture Loads, and 4" vs 6" Equivalent Duct Friction in TypeScript]]></title>
-        <id>https://dev.to/clara_sutton/computing-us-bathroom-exhaust-fan-cfm-hvi-large-bath-fixture-loads-and-4-vs-6-equivalent-duct-3gnh</id>
-        <link href="https://dev.to/clara_sutton/computing-us-bathroom-exhaust-fan-cfm-hvi-large-bath-fixture-loads-and-4-vs-6-equivalent-duct-3gnh"/>
+        <title type="html"><![CDATA[How YouTube thumbnail URLs work (and how to always get the HD one)]]></title>
+        <id>https://dev.to/muhammadumair_dev/how-youtube-thumbnail-urls-work-and-how-to-always-get-the-hd-one-hik</id>
+        <link href="https://dev.to/muhammadumair_dev/how-youtube-thumbnail-urls-work-and-how-to-always-get-the-hd-one-hik"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Detecting a website's tech stack from one HTML fetch: what 194 fingerprints can and can't see]]></title>
-        <id>https://dev.to/aitech_tools/detecting-a-websites-tech-stack-from-one-html-fetch-what-194-fingerprints-can-and-cant-see-33gd</id>
-        <link href="https://dev.to/aitech_tools/detecting-a-websites-tech-stack-from-one-html-fetch-what-194-fingerprints-can-and-cant-see-33gd"/>
+        <title type="html"><![CDATA[Adding a Cut button to videos on every site in Manifest V3, without scary install permissions]]></title>
+        <id>https://dev.to/abdelbasset_jamali_3c581d/adding-a-cut-button-to-videos-on-every-site-in-manifest-v3-without-scary-install-permissions-31ob</id>
+        <link href="https://dev.to/abdelbasset_jamali_3c581d/adding-a-cut-button-to-videos-on-every-site-in-manifest-v3-without-scary-install-permissions-31ob"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ttstickers - Turn TikTok, Reels or YouTube videos into WhatsApp stickers]]></title>
-        <id>https://dev.to/rrwd/ttstickers-turn-tiktok-reels-or-youtube-videos-into-whatsapp-stickers-4fj2</id>
-        <link href="https://dev.to/rrwd/ttstickers-turn-tiktok-reels-or-youtube-videos-into-whatsapp-stickers-4fj2"/>
+        <title type="html"><![CDATA[CORS Misconfiguration: What to Ask Your Developer]]></title>
+        <id>https://dev.to/hackerme/cors-misconfiguration-what-to-ask-your-developer-eeg</id>
+        <link href="https://dev.to/hackerme/cors-misconfiguration-what-to-ask-your-developer-eeg"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why 90% of Half-Ton Trucks Hit Their Payload Limit Long Before "Max Towing Capacity" (2015–2026 Engineering Guide)]]></title>
-        <id>https://dev.to/legendmo_to_/why-90-of-half-ton-trucks-hit-their-payload-limit-long-before-max-towing-capacity-2015-2026-2hd</id>
-        <link href="https://dev.to/legendmo_to_/why-90-of-half-ton-trucks-hit-their-payload-limit-long-before-max-towing-capacity-2015-2026-2hd"/>
+        <title type="html"><![CDATA[The Apostrophe and the Hyphen: Two Characters That Break Address Forms]]></title>
+        <id>https://dev.to/qinjiexu2/the-apostrophe-and-the-hyphen-two-characters-that-break-address-forms-26ld</id>
+        <link href="https://dev.to/qinjiexu2/the-apostrophe-and-the-hyphen-two-characters-that-break-address-forms-26ld"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building AI Agents with Node.js: What I Learned as a Tech Lead in Kanpur]]></title>
-        <id>https://dev.to/mohdzakirhassan/building-ai-agents-with-nodejs-what-i-learned-as-a-tech-lead-in-kanpur-16h2</id>
-        <link href="https://dev.to/mohdzakirhassan/building-ai-agents-with-nodejs-what-i-learned-as-a-tech-lead-in-kanpur-16h2"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why I Built Zero-Dependency Client-Side PKZIP & Safe-Zone Validators (Plus Open-Source Agent Skills) Instead of Another SaaS Uploader]]></title>
-        <id>https://dev.to/ai_198385be87cdac7d162/why-i-built-zero-dependency-client-side-pkzip-safe-zone-validators-plus-open-source-agent-2ibl</id>
-        <link href="https://dev.to/ai_198385be87cdac7d162/why-i-built-zero-dependency-client-side-pkzip-safe-zone-validators-plus-open-source-agent-2ibl"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computing US Commercial Office, Retail & Restaurant Occupant Loads (IBC Table 1004.5), Dual-Exit Thresholds, and 44" Egress Corridors in TypeScript]]></title>
-        <id>https://dev.to/clara_sutton/computing-us-commercial-office-retail-restaurant-occupant-loads-ibc-table-10045-dual-exit-3545</id>
-        <link href="https://dev.to/clara_sutton/computing-us-commercial-office-retail-restaurant-occupant-loads-ibc-table-10045-dual-exit-3545"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computing US Wood Stove Hearth Pad Clearances, NFPA 211 Wall Shield Reductions, and the Chimney 10-2-3 Rule in TypeScript]]></title>
-        <id>https://dev.to/clara_sutton/computing-us-wood-stove-hearth-pad-clearances-nfpa-211-wall-shield-reductions-and-the-chimney-1aac</id>
-        <link href="https://dev.to/clara_sutton/computing-us-wood-stove-hearth-pad-clearances-nfpa-211-wall-shield-reductions-and-the-chimney-1aac"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HTML vs CSS vs JavaScript: Understanding the Three Building Blocks of Web Development Through a House Analogy]]></title>
-        <id>https://dev.to/okoye_ndidiamaka_5e3b7d30/html-vs-css-vs-javascript-understanding-the-three-building-blocks-of-web-development-through-a-2cal</id>
-        <link href="https://dev.to/okoye_ndidiamaka_5e3b7d30/html-vs-css-vs-javascript-understanding-the-three-building-blocks-of-web-development-through-a-2cal"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Cheapest Checkbox in Checkout Is the Most Expensive to Get Wrong]]></title>
-        <id>https://dev.to/qinjiexu2/the-cheapest-checkbox-in-checkout-is-the-most-expensive-to-get-wrong-2j10</id>
-        <link href="https://dev.to/qinjiexu2/the-cheapest-checkbox-in-checkout-is-the-most-expensive-to-get-wrong-2j10"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A rose window as a radar chart: drawing quiz results in plain SVG]]></title>
-        <id>https://dev.to/work_wll_0514aab98e46fc1e/a-rose-window-as-a-radar-chart-drawing-quiz-results-in-plain-svg-432b</id>
-        <link href="https://dev.to/work_wll_0514aab98e46fc1e/a-rose-window-as-a-radar-chart-drawing-quiz-results-in-plain-svg-432b"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Last Commit.]]></title>
-        <id>https://dev.to/thelastcommit/the-last-commit-52p6</id>
-        <link href="https://dev.to/thelastcommit/the-last-commit-52p6"/>
-        <updated>2026-11-27T16:00:00.000Z</updated>
-        <published>2026-11-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Built a Markdown-to-PDF Converter That Never Touches a Server]]></title>
-        <id>https://dev.to/bi_quang_f7db903e86c1505/i-built-a-markdown-to-pdf-converter-that-never-touches-a-server-2o26</id>
-        <link href="https://dev.to/bi_quang_f7db903e86c1505/i-built-a-markdown-to-pdf-converter-that-never-touches-a-server-2o26"/>
+        <title type="html"><![CDATA[npm cache clean --force vs npm cache verify vs deleting node_modules: what each one actually resets]]></title>
+        <id>https://dev.to/bigdomainhost/npm-cache-clean-force-vs-npm-cache-verify-vs-deleting-nodemodules-what-each-one-actually-resets-8p2</id>
+        <link href="https://dev.to/bigdomainhost/npm-cache-clean-force-vs-npm-cache-verify-vs-deleting-nodemodules-what-each-one-actually-resets-8p2"/>
         <updated>2026-11-27T16:00:00.000Z</updated>
         <published>2026-11-27T16:00:00.000Z</published>
     </entry>
