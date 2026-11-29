@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-11-29T10:04:05.374Z</updated>
+    <updated>2026-11-29T13:03:21.023Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[A tech girlie’s Black Friday guide to fabulous nails]]></title>
-        <id>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</id>
-        <link href="https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Almost every great Black Friday deal is still happening this weekend]]></title>
-        <id>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</id>
-        <link href="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"/>
+        <title type="html"><![CDATA[Police reportedly turn water cannons on protesters outside Meta offices in India]]></title>
+        <id>https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices</id>
+        <link href="https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
@@ -36,9 +29,16 @@
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Police reportedly turn water cannons on protesters outside Meta offices in India]]></title>
-        <id>https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices</id>
-        <link href="https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"/>
+        <title type="html"><![CDATA[Almost every great Black Friday deal is still happening this weekend]]></title>
+        <id>https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas</id>
+        <link href="https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A tech girlie’s Black Friday guide to fabulous nails]]></title>
+        <id>https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday</id>
+        <link href="https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
@@ -78,275 +78,86 @@
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Welcome to Soviet Union 2.0, comrade]]></title>
-        <id>https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html</id>
-        <link href="https://nibblestew.blogspot.com/2026/11/welcome-to-soviet-union-20-comrade.html"/>
+        <title type="html"><![CDATA[Borland's DOS compilers, rebuilt from their own binaries]]></title>
+        <id>https://github.com/abedegno/borland-reborn</id>
+        <link href="https://github.com/abedegno/borland-reborn"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Satmux: 3.6x faster inflight Wi-Fi via BBR TCP multiplexing]]></title>
-        <id>https://github.com/Th0rgal/satmux</id>
-        <link href="https://github.com/Th0rgal/satmux"/>
+        <title type="html"><![CDATA[The Cabinet of Keyboard Curiosities]]></title>
+        <id>https://www.datagubbe.se/keycurcab/</id>
+        <link href="https://www.datagubbe.se/keycurcab/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Schneier: Tracking incidents of hacking using AI tools]]></title>
-        <id>https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html</id>
-        <link href="https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html"/>
+        <title type="html"><![CDATA[Doom on an E-Paper price tag with 24KB RAM [video]]]></title>
+        <id>https://www.youtube.com/watch?v=WtvfnRPapb0</id>
+        <link href="https://www.youtube.com/watch?v=WtvfnRPapb0"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Can I use QEMU untrusted?]]></title>
-        <id>https://news.ycombinator.com/item?id=50686393</id>
-        <link href="https://news.ycombinator.com/item?id=50686393"/>
+        <title type="html"><![CDATA[Fable 5.2 made this 2 min animation film in 6 hours (I've never animated before)]]></title>
+        <id>https://www.youtube.com/watch?v=omgTa_LL36s</id>
+        <link href="https://www.youtube.com/watch?v=omgTa_LL36s"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AgentTrust KYE – 6 days of probing remote MCP servers (41% > 500ms)]]></title>
-        <id>https://github.com/heroson86462-hsnu/agenttrust-kye</id>
-        <link href="https://github.com/heroson86462-hsnu/agenttrust-kye"/>
+        <title type="html"><![CDATA[Show HN: SonoHush – Zero-ad, no-login browser focus player (Web Audio)]]></title>
+        <id>https://sonohush.com/</id>
+        <link href="https://sonohush.com/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile]]></title>
-        <id>https://github.com/userisaziz/google-maps-leads-scraper</id>
-        <link href="https://github.com/userisaziz/google-maps-leads-scraper"/>
+        <title type="html"><![CDATA[Show HN: VimCommander – A two-pane file manager you drive with Vim keys]]></title>
+        <id>https://github.com/vim4all/VimCommander</id>
+        <link href="https://github.com/vim4all/VimCommander"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Death of TTPs – Autonomous Cyber Attacks in the Wild [video]]]></title>
-        <id>https://www.youtube.com/watch?v=7q7CSxntccw</id>
-        <link href="https://www.youtube.com/watch?v=7q7CSxntccw"/>
+        <title type="html"><![CDATA[Radome]]></title>
+        <id>https://en.wikipedia.org/wiki/Radome</id>
+        <link href="https://en.wikipedia.org/wiki/Radome"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Wwwet – web based webauthn and SSH and et client]]></title>
-        <id>https://github.com/blmarket/wwwet</id>
-        <link href="https://github.com/blmarket/wwwet"/>
+        <title type="html"><![CDATA[Software Engineering Metamorphosis]]></title>
+        <id>https://twitter.com/katelyn_lesse/status/2114542280535318557</id>
+        <link href="https://twitter.com/katelyn_lesse/status/2114542280535318557"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The US trade gap more than doubled in the last 12 months]]></title>
-        <id>https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html</id>
-        <link href="https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html"/>
+        <title type="html"><![CDATA[Ask HN: IO Domain Registrar?]]></title>
+        <id>https://news.ycombinator.com/item?id=50687175</id>
+        <link href="https://news.ycombinator.com/item?id=50687175"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SoCal has over 80 aftershocks after a 5.0 earthquake earlier today]]></title>
-        <id>https://l.facebook.com/l.php?u=https%3A%2F%2Fabc7.la%2FwEBPYM%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETExUnZFZml1b0xaY2g3b05nc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5L-xWNlsLScEzKD1Y56mHGS3HzBPyBXNTEyeWGWcNtYlBN1Wj9RrD4iS-Ox_aem_2u-kXsuDTxzdZheYKVnJ7w&amp;h=AUBxIdld0iEpmEk8mI44VtMHQIjiJUnN5-iKm68oGs0gqum72-J64fvfQX0kbyNVQVNVK4tT1CkEpuOmEzzkMypMqtYE42WuoGPv22KXPm9shYfzs5GtXiNvVpAyHEzF7IBAnqnPEXmAfVII&amp;__tn__=-UK-R&amp;c[0]=AUCkchg3i9WUiPEJBY-DVD6f0VGgPKfJEPkd3FinmF16USUC-i-rkGeBftTGhlbLQxyjSoPJKBbCwR2KpqSN9V9xVJRYJz7E_sNWtBydUPnVc3p-iWSZ0qHmdzx3l_aDG9favNtLlOW2eO7ZDfBNVlZ_OlKe8_N4EuWP7TZroauBCAFdKd4rkHPGlTi7C1OOFc5_wSHkkSLYsfBr91o5dQx4Nv1DZQ</id>
-        <link href="https://l.facebook.com/l.php?u=https%3A%2F%2Fabc7.la%2FwEBPYM%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETExUnZFZml1b0xaY2g3b05nc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5L-xWNlsLScEzKD1Y56mHGS3HzBPyBXNTEyeWGWcNtYlBN1Wj9RrD4iS-Ox_aem_2u-kXsuDTxzdZheYKVnJ7w&amp;h=AUBxIdld0iEpmEk8mI44VtMHQIjiJUnN5-iKm68oGs0gqum72-J64fvfQX0kbyNVQVNVK4tT1CkEpuOmEzzkMypMqtYE42WuoGPv22KXPm9shYfzs5GtXiNvVpAyHEzF7IBAnqnPEXmAfVII&amp;__tn__=-UK-R&amp;c[0]=AUCkchg3i9WUiPEJBY-DVD6f0VGgPKfJEPkd3FinmF16USUC-i-rkGeBftTGhlbLQxyjSoPJKBbCwR2KpqSN9V9xVJRYJz7E_sNWtBydUPnVc3p-iWSZ0qHmdzx3l_aDG9favNtLlOW2eO7ZDfBNVlZ_OlKe8_N4EuWP7TZroauBCAFdKd4rkHPGlTi7C1OOFc5_wSHkkSLYsfBr91o5dQx4Nv1DZQ"/>
+        <title type="html"><![CDATA[Building a URL shortener designed for 1.2M requests per second]]></title>
+        <id>https://learnitmyway.com/url-shortener/</id>
+        <link href="https://learnitmyway.com/url-shortener/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Unconventional resistivity reduction in NbP semimetal nanoribbons]]></title>
-        <id>https://www.nature.com/articles/s41586-026-11288-8</id>
-        <link href="https://www.nature.com/articles/s41586-026-11288-8"/>
+        <title type="html"><![CDATA[Show HN: laiaric-open – Fast, open-weight text-to-JSON model]]></title>
+        <id>https://github.com/raycollabs/laiaric</id>
+        <link href="https://github.com/raycollabs/laiaric"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built a Library for Car Parts Nobody Makes Anymore [video]]]></title>
-        <id>https://www.youtube.com/watch?v=2RGvYjgwxGs</id>
-        <link href="https://www.youtube.com/watch?v=2RGvYjgwxGs"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms]]></title>
-        <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</id>
-        <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Memory Tagging Extension (MTE) Exploit Mitigation for Mastodon]]></title>
-        <id>https://yawn.net/blog/mte-for-mastodon/</id>
-        <link href="https://yawn.net/blog/mte-for-mastodon/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ChatGPT plugin: Podcast Search and Transcription]]></title>
-        <id>https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b</id>
-        <link href="https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Spyware posing as an Italian Interior Ministry app targeted asylum seekers]]></title>
-        <id>https://www.irpimedia.eu/en/spyware-posing-as-an-italian-interior-ministry-app-targeted-asylum-seekers/</id>
-        <link href="https://www.irpimedia.eu/en/spyware-posing-as-an-italian-interior-ministry-app-targeted-asylum-seekers/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Patients sue surgeons over 'smart' knees implanted without consent]]></title>
-        <id>https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/</id>
-        <link href="https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Knight's Tour Chess Poster]]></title>
-        <id>https://chessposter.com</id>
-        <link href="https://chessposter.com"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA["Self driving" Lidar domes now a status symbol in China, fakes for sale]]></title>
-        <id>https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/</id>
-        <link href="https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prefill awareness: can LLMs tell when "their" message history has been modified?]]></title>
-        <id>https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history</id>
-        <link href="https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: If you're not on Meta services, How do you share photos and updates?]]></title>
-        <id>https://news.ycombinator.com/item?id=50683437</id>
-        <link href="https://news.ycombinator.com/item?id=50683437"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS]]></title>
-        <id>https://game-found.com/</id>
-        <link href="https://game-found.com/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam]]></title>
-        <id>https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer</id>
-        <link href="https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TSMC's A14 1.4nm-class node is ready for chip design]]></title>
-        <id>https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p</id>
-        <link href="https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA['Smart' Implants Are Driving Up Costs – Even When Patients Don't Ask for Them]]></title>
-        <id>https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/</id>
-        <link href="https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Receiving End Game that tries to simulate what singularity feels like]]></title>
-        <id>https://reg.dendroids.com</id>
-        <link href="https://reg.dendroids.com"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Anyone else in the UK get cyber attacked today?]]></title>
-        <id>https://news.ycombinator.com/item?id=50682158</id>
-        <link href="https://news.ycombinator.com/item?id=50682158"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Daily open job postings for 925 US stocks, from their own career sites]]></title>
-        <id>https://glitchbound-jobs.pages.dev/hiring-trends/</id>
-        <link href="https://glitchbound-jobs.pages.dev/hiring-trends/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vectorized SVE2 Optimization of the Post-Quantum Signature ML-DSA on ARMv9-A]]></title>
-        <id>https://dl.acm.org/doi/10.1145/3839362</id>
-        <link href="https://dl.acm.org/doi/10.1145/3839362"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Get lost with friends in an infinite 3D Library of Babel]]></title>
-        <id>https://github.com/skorotkiewicz/library-of-babel</id>
-        <link href="https://github.com/skorotkiewicz/library-of-babel"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The importance of understanding what the fuck is going on]]></title>
-        <id>https://blog.jsbarretto.com/post/understanding</id>
-        <link href="https://blog.jsbarretto.com/post/understanding"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A grammatical view of logic programming [pdf]]]></title>
-        <id>https://www.researchgate.net/profile/Pierre-Deransart/publication/221266845_A_grammatical_view_of_logic_programming/links/09e4151487cba56c17000000/A-grammatical-view-of-logic-programming.pdf</id>
-        <link href="https://www.researchgate.net/profile/Pierre-Deransart/publication/221266845_A_grammatical_view_of_logic_programming/links/09e4151487cba56c17000000/A-grammatical-view-of-logic-programming.pdf"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan]]></title>
-        <id>https://adamgreenough.net/blog/wordpress-php-versions/</id>
-        <link href="https://adamgreenough.net/blog/wordpress-php-versions/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Noam Chomsky: The False Promise of ChatGPT]]></title>
-        <id>https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html</id>
-        <link href="https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Data centers paid only 38% of the infrastructure costs linked to their growth]]></title>
-        <id>https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US</id>
-        <link href="https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware]]></title>
-        <id>https://github.com/robertothais/softfpu</id>
-        <link href="https://github.com/robertothais/softfpu"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI bots wreak havoc with UK restaurant bookings]]></title>
-        <id>https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse</id>
-        <link href="https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Guitar Hero but for Piano]]></title>
-        <id>https://musictokeys.com/</id>
-        <link href="https://musictokeys.com/"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Training Data to Training Experiences]]></title>
-        <id>https://github.com/AMallur/WorldFoundry</id>
-        <link href="https://github.com/AMallur/WorldFoundry"/>
+        <title type="html"><![CDATA[Fast State-Machine Replication for Byzantine Systems and Blockchain]]></title>
+        <id>https://escholarship.org/uc/item/1mr7w8rs</id>
+        <link href="https://escholarship.org/uc/item/1mr7w8rs"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
@@ -358,9 +169,198 @@
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fast State-Machine Replication for Byzantine Systems and Blockchain]]></title>
-        <id>https://escholarship.org/uc/item/1mr7w8rs</id>
-        <link href="https://escholarship.org/uc/item/1mr7w8rs"/>
+        <title type="html"><![CDATA[Training Data to Training Experiences]]></title>
+        <id>https://github.com/AMallur/WorldFoundry</id>
+        <link href="https://github.com/AMallur/WorldFoundry"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Guitar Hero but for Piano]]></title>
+        <id>https://musictokeys.com/</id>
+        <link href="https://musictokeys.com/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI bots wreak havoc with UK restaurant bookings]]></title>
+        <id>https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse</id>
+        <link href="https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Softfpu – a software x87 FPU in Rust, verified against Intel hardware]]></title>
+        <id>https://github.com/robertothais/softfpu</id>
+        <link href="https://github.com/robertothais/softfpu"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Data centers paid only 38% of the infrastructure costs linked to their growth]]></title>
+        <id>https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US</id>
+        <link href="https://www.planetizen.com/news/2026/11/138950-data-centers-need-power-lower-income-rural-residents-pay-price?hl=en-US"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Noam Chomsky: The False Promise of ChatGPT]]></title>
+        <id>https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html</id>
+        <link href="https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan]]></title>
+        <id>https://adamgreenough.net/blog/wordpress-php-versions/</id>
+        <link href="https://adamgreenough.net/blog/wordpress-php-versions/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A grammatical view of logic programming [pdf]]]></title>
+        <id>https://www.researchgate.net/profile/Pierre-Deransart/publication/221266845_A_grammatical_view_of_logic_programming/links/09e4151487cba56c17000000/A-grammatical-view-of-logic-programming.pdf</id>
+        <link href="https://www.researchgate.net/profile/Pierre-Deransart/publication/221266845_A_grammatical_view_of_logic_programming/links/09e4151487cba56c17000000/A-grammatical-view-of-logic-programming.pdf"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The importance of understanding what the fuck is going on]]></title>
+        <id>https://blog.jsbarretto.com/post/understanding</id>
+        <link href="https://blog.jsbarretto.com/post/understanding"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Get lost with friends in an infinite 3D Library of Babel]]></title>
+        <id>https://github.com/skorotkiewicz/library-of-babel</id>
+        <link href="https://github.com/skorotkiewicz/library-of-babel"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vectorized SVE2 Optimization of the Post-Quantum Signature ML-DSA on ARMv9-A]]></title>
+        <id>https://dl.acm.org/doi/10.1145/3839362</id>
+        <link href="https://dl.acm.org/doi/10.1145/3839362"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Daily open job postings for 925 US stocks, from their own career sites]]></title>
+        <id>https://glitchbound-jobs.pages.dev/hiring-trends/</id>
+        <link href="https://glitchbound-jobs.pages.dev/hiring-trends/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Anyone else in the UK get cyber attacked today?]]></title>
+        <id>https://news.ycombinator.com/item?id=50682158</id>
+        <link href="https://news.ycombinator.com/item?id=50682158"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Receiving End Game that tries to simulate what singularity feels like]]></title>
+        <id>https://reg.dendroids.com</id>
+        <link href="https://reg.dendroids.com"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['Smart' Implants Are Driving Up Costs – Even When Patients Don't Ask for Them]]></title>
+        <id>https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/</id>
+        <link href="https://kffhealthnews.org/health-industry/smart-joint-implants-knees-health-costs-patients-surprised/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TSMC's A14 1.4nm-class node is ready for chip design]]></title>
+        <id>https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p</id>
+        <link href="https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Florida Man Gets 47 Months for AI Streamer Impersonation Crypto Scam]]></title>
+        <id>https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer</id>
+        <link href="https://www.justice.gov/usao-sdfl/pr/port-st-lucie-man-sentenced-47-months-prison-using-ai-impersonate-popular-streamer"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: GameFound – a catalogue of 375k games on Blazor Server and one VPS]]></title>
+        <id>https://game-found.com/</id>
+        <link href="https://game-found.com/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: If you're not on Meta services, How do you share photos and updates?]]></title>
+        <id>https://news.ycombinator.com/item?id=50683437</id>
+        <link href="https://news.ycombinator.com/item?id=50683437"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prefill awareness: can LLMs tell when "their" message history has been modified?]]></title>
+        <id>https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history</id>
+        <link href="https://www.alignmentforum.org/posts/jsFGuXDMxy5NZg9T2/prefill-awareness-can-llms-tell-when-their-message-history"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["Self driving" Lidar domes now a status symbol in China, fakes for sale]]></title>
+        <id>https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/</id>
+        <link href="https://carnewschina.com/2026/11/27/self-driving-lidar-domes-now-a-status-symbol-in-china-as-1-usd-fake-plastic-covers-spark-confusion/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Knight's Tour Chess Poster]]></title>
+        <id>https://chessposter.com</id>
+        <link href="https://chessposter.com"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Patients sue surgeons over 'smart' knees implanted without consent]]></title>
+        <id>https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/</id>
+        <link href="https://www.beckersspine.com/orthopedic/2-patients-sue-surgeons-over-smart-knees-implanted-without-consent/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spyware posing as an Italian Interior Ministry app targeted asylum seekers]]></title>
+        <id>https://www.irpimedia.eu/en/spyware-posing-as-an-italian-interior-ministry-app-targeted-asylum-seekers/</id>
+        <link href="https://www.irpimedia.eu/en/spyware-posing-as-an-italian-interior-ministry-app-targeted-asylum-seekers/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ChatGPT plugin: Podcast Search and Transcription]]></title>
+        <id>https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b</id>
+        <link href="https://chatgpt.com/plugins/plugin_asdk_app_6aecd9304b88819193ae95e7f9bcd92b"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Memory Tagging Extension (MTE) Exploit Mitigation for Mastodon]]></title>
+        <id>https://yawn.net/blog/mte-for-mastodon/</id>
+        <link href="https://yawn.net/blog/mte-for-mastodon/"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms]]></title>
+        <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</id>
+        <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"/>
+        <updated>2026-11-28T16:00:00.000Z</updated>
+        <published>2026-11-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built a Library for Car Parts Nobody Makes Anymore [video]]]></title>
+        <id>https://www.youtube.com/watch?v=2RGvYjgwxGs</id>
+        <link href="https://www.youtube.com/watch?v=2RGvYjgwxGs"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
