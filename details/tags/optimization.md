@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-11-29 23:02:56。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-11-30 06:02:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -17,7 +17,6 @@
 - [2026-11-13-A/B-Testing-a-Law-Firm-Site-Without-Flicker-or-SEO-Trouble](https://dev.to/sbdmarketing/ab-testing-a-law-firm-site-without-flicker-or-seo-trouble-4nhp) 
 - [2026-11-10-INP-explained:-why-Lighthouse-cannot-measure-it,-and-how-to-find-the-pages-that-fail-it](https://dev.to/josh99smith/inp-explained-why-lighthouse-cannot-measure-it-and-how-to-find-the-pages-that-fail-it-29n4) 
 - [2026-11-03-Pagination-SEO-in-2026:-rel=next-is-dead,-and-these-5-checks-matter-instead](https://dev.to/seotto/pagination-seo-in-2026-relnext-is-dead-and-these-5-checks-matter-instead-16e0) 
-- [2026-10-31-Architecting-for-Zero-Trust:-How-We-Built-a-30-Tool-Suite-with-Zero-Backend-&amp;-100/100-Lighthouse](https://dev.to/urbanmixo/architecting-for-zero-trust-how-we-built-a-30-tool-suite-with-zero-backend-100100-lighthouse-17ef) 
 - [2026-11-14-GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) 
 - [2026-11-17-《Agent评测白皮书》系列02：商家-AI-助手的评测与优化闭环实践](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html) 
 - [2026-11-14-SLM-生成式高并发推理引擎：延迟约束下的有效吞吐优化](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html) 
