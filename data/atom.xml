@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-11-30T04:01:34.274Z</updated>
+    <updated>2026-11-30T07:01:52.670Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -78,30 +78,58 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero']]></title>
-        <id>https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246</id>
-        <link href="https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"/>
+        <title type="html"><![CDATA[A practical guide to shipping with Claude Code]]></title>
+        <id>https://claude.dev/blog/the-work-after-you-open-a-pr/</id>
+        <link href="https://claude.dev/blog/the-work-after-you-open-a-pr/"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Mastermind]]></title>
-        <id>https://www.vanityfair.com/story/the-mastermind</id>
-        <link href="https://www.vanityfair.com/story/the-mastermind"/>
+        <title type="html"><![CDATA[3dcarparts.org May Have STLs for Your Next Auto Repair]]></title>
+        <id>https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/</id>
+        <link href="https://hackaday.com/2026/11/29/3dcarparts-org-may-have-stls-for-your-next-auto-repair/"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post-quantum cryptography is breaking government censors]]></title>
-        <id>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</id>
-        <link href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"/>
+        <title type="html"><![CDATA[Nations Must Die]]></title>
+        <id>https://marvindanig.com/</id>
+        <link href="https://marvindanig.com/"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A `fork(2)` in the road: Regimented stability versus relentless progress]]></title>
-        <id>https://brandur.org/fragments/fork-in-the-road</id>
-        <link href="https://brandur.org/fragments/fork-in-the-road"/>
+        <title type="html"><![CDATA[Epistemic Guard: out-of-process MCP receipts and post-turn claim checks]]></title>
+        <id>https://arxiv.org/abs/2611.27095</id>
+        <link href="https://arxiv.org/abs/2611.27095"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostgreSQL REST API Benchmarks]]></title>
+        <id>https://npgsqlrest.github.io/blog/benchmarks-2026-11/</id>
+        <link href="https://npgsqlrest.github.io/blog/benchmarks-2026-11/"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Social Experiment with Digital Artwork]]></title>
+        <id>https://wisetree.ventvox.app/</id>
+        <link href="https://wisetree.ventvox.app/"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasetvet – check a Hugging Face dataset before you train on it]]></title>
+        <id>https://github.com/moelsaka01/datasetvet</id>
+        <link href="https://github.com/moelsaka01/datasetvet"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Yu Deng: Will You Be the Last "Purely Human" Fields Medalist? "I'm Afraid So."]]></title>
+        <id>https://www.youtube.com/watch?v=WYq7e40YvRQ</id>
+        <link href="https://www.youtube.com/watch?v=WYq7e40YvRQ"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -113,9 +141,30 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Yu Deng: Will You Be the Last "Purely Human" Fields Medalist? "I'm Afraid So."]]></title>
-        <id>https://www.youtube.com/watch?v=WYq7e40YvRQ</id>
-        <link href="https://www.youtube.com/watch?v=WYq7e40YvRQ"/>
+        <title type="html"><![CDATA[A `fork(2)` in the road: Regimented stability versus relentless progress]]></title>
+        <id>https://brandur.org/fragments/fork-in-the-road</id>
+        <link href="https://brandur.org/fragments/fork-in-the-road"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum cryptography is breaking government censors]]></title>
+        <id>https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors</id>
+        <link href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Mastermind]]></title>
+        <id>https://www.vanityfair.com/story/the-mastermind</id>
+        <link href="https://www.vanityfair.com/story/the-mastermind"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2 petaflops down, 50 to go as Square Kilometre Array preps for 'Cycle Zero']]></title>
+        <id>https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246</id>
+        <link href="https://www.theregister.com/hpc/2026/11/30/2-petaflops-down-50-to-go-as-square-kilometre-array-preps-for-cycle-zero/5313246"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -162,191 +211,72 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Mathematically Verified 500 Pure-Logic Nonogram Stages So Players Never Have to Guess]]></title>
-        <id>https://dev.to/jeon_pilgoo_e3b2c5df94af8/how-i-mathematically-verified-500-pure-logic-nonogram-stages-so-players-never-have-to-guess-4fd5</id>
-        <link href="https://dev.to/jeon_pilgoo_e3b2c5df94af8/how-i-mathematically-verified-500-pure-logic-nonogram-stages-so-players-never-have-to-guess-4fd5"/>
+        <title type="html"><![CDATA[Line shopping across sportsbooks with one API call (Python and JavaScript)]]></title>
+        <id>https://dev.to/dinomarkets/line-shopping-across-sportsbooks-with-one-api-call-python-and-javascript-ec7</id>
+        <link href="https://dev.to/dinomarkets/line-shopping-across-sportsbooks-with-one-api-call-python-and-javascript-ec7"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Get General Administration of Customs of China (GACC) Exchange Rates in Code (Monthly, Official Table)]]></title>
-        <id>https://dev.to/chathuranga_basnayaka_818/how-to-get-general-administration-of-customs-of-china-gacc-exchange-rates-in-code-monthly-78d</id>
-        <link href="https://dev.to/chathuranga_basnayaka_818/how-to-get-general-administration-of-customs-of-china-gacc-exchange-rates-in-code-monthly-78d"/>
+        <title type="html"><![CDATA[How to build a booking system in Node.js with NestJS: preventing double bookings]]></title>
+        <id>https://dev.to/nestjs/how-to-build-a-booking-system-in-nodejs-with-nestjs-preventing-double-bookings-5b27</id>
+        <link href="https://dev.to/nestjs/how-to-build-a-booking-system-in-nodejs-with-nestjs-preventing-double-bookings-5b27"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[EU Customs Exchange Rates: Get the Official Monthly Table via API]]></title>
-        <id>https://dev.to/allratestodaycom/eu-customs-exchange-rates-get-the-official-monthly-table-via-api-3282</id>
-        <link href="https://dev.to/allratestodaycom/eu-customs-exchange-rates-get-the-official-monthly-table-via-api-3282"/>
+        <title type="html"><![CDATA[Building a Zero-Dependency Browser Image Splitter & IEEE CRC-32 PKZIP Builder in Pure JavaScript]]></title>
+        <id>https://dev.to/ali_awanofficial_c867fce/building-a-zero-dependency-browser-image-splitter-ieee-crc-32-pkzip-builder-in-pure-javascript-n9p</id>
+        <link href="https://dev.to/ali_awanofficial_c867fce/building-a-zero-dependency-browser-image-splitter-ieee-crc-32-pkzip-builder-in-pure-javascript-n9p"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Eastern Caribbean Central Bank Exchange Rates: Official XCD Rates via API]]></title>
-        <id>https://dev.to/chathuranga_basnayaka_818/eastern-caribbean-central-bank-exchange-rates-official-xcd-rates-via-api-g3l</id>
-        <link href="https://dev.to/chathuranga_basnayaka_818/eastern-caribbean-central-bank-exchange-rates-official-xcd-rates-via-api-g3l"/>
+        <title type="html"><![CDATA[Stripping GPS, EXIF & AI Prompt Metadata Losslessly From JPEG & PNG in Pure JavaScript]]></title>
+        <id>https://dev.to/ali_awanofficial_c867fce/stripping-gps-exif-ai-prompt-metadata-losslessly-from-jpeg-png-in-pure-javascript-18kc</id>
+        <link href="https://dev.to/ali_awanofficial_c867fce/stripping-gps-exif-ai-prompt-metadata-losslessly-from-jpeg-png-in-pure-javascript-18kc"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Extracting Images from Excel with JavaScript]]></title>
-        <id>https://dev.to/codingco/extracting-images-from-excel-with-javascript-10nb</id>
-        <link href="https://dev.to/codingco/extracting-images-from-excel-with-javascript-10nb"/>
+        <title type="html"><![CDATA[How to Block Third-Party Cookies Before Consent: A Developer's Guide for 2027]]></title>
+        <id>https://dev.to/intelligencexcybersecurity/how-to-block-third-party-cookies-before-consent-a-developers-guide-for-2027-2ejb</id>
+        <link href="https://dev.to/intelligencexcybersecurity/how-to-block-third-party-cookies-before-consent-a-developers-guide-for-2027-2ejb"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Luxembourg Customs and Excise Exchange Rates: Get the Official Monthly Table via API]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/luxembourg-customs-and-excise-exchange-rates-get-the-official-monthly-table-via-api-52ka</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/luxembourg-customs-and-excise-exchange-rates-get-the-official-monthly-table-via-api-52ka"/>
+        <title type="html"><![CDATA[GEX Charts Compared: GammaPlot vs FlashAlpha]]></title>
+        <id>https://dev.to/tomasz_dobrowolski_35d32c/gex-charts-compared-gammaplot-vs-flashalpha-1lbi</id>
+        <link href="https://dev.to/tomasz_dobrowolski_35d32c/gex-charts-compared-gammaplot-vs-flashalpha-1lbi"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Douane Exchange Rates for the Netherlands Tax and Customs: Official Monthly Rates as JSON]]></title>
-        <id>https://dev.to/chathuranga_basnayaka_818/douane-exchange-rates-for-the-netherlands-tax-and-customs-official-monthly-rates-as-json-420o</id>
-        <link href="https://dev.to/chathuranga_basnayaka_818/douane-exchange-rates-for-the-netherlands-tax-and-customs-official-monthly-rates-as-json-420o"/>
+        <title type="html"><![CDATA[Restart a CSS animation]]></title>
+        <id>https://dev.to/websgeek_dev/restart-a-css-animation-4347</id>
+        <link href="https://dev.to/websgeek_dev/restart-a-css-animation-4347"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Get DNIT Exchange Rates in Code (Daily, Official Table)]]></title>
-        <id>https://dev.to/chathuranga_basnayaka_818/how-to-get-dnit-exchange-rates-in-code-daily-official-table-1759</id>
-        <link href="https://dev.to/chathuranga_basnayaka_818/how-to-get-dnit-exchange-rates-in-code-daily-official-table-1759"/>
+        <title type="html"><![CDATA[TypeScript `OptionalChain` Narrowing in 2026: Why `?.` Does Not Always Narrow the Way You Think It Does]]></title>
+        <id>https://dev.to/jsmanifest/typescript-optionalchain-narrowing-in-2026-why-does-not-always-narrow-the-way-you-think-it-k7m</id>
+        <link href="https://dev.to/jsmanifest/typescript-optionalchain-narrowing-in-2026-why-does-not-always-narrow-the-way-you-think-it-k7m"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Get Denmark Customs Exchange Rates in Code (Monthly, Official Table)]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/how-to-get-denmark-customs-exchange-rates-in-code-monthly-official-table-10gk</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/how-to-get-denmark-customs-exchange-rates-in-code-monthly-official-table-10gk"/>
+        <title type="html"><![CDATA[SVG a PES sin subir tu archivo: qué pasa dentro del navegador]]></title>
+        <id>https://dev.to/gpszxtzys_07fba0736e6ecac/svg-a-pes-sin-subir-tu-archivo-que-pasa-dentro-del-navegador-42pb</id>
+        <link href="https://dev.to/gpszxtzys_07fba0736e6ecac/svg-a-pes-sin-subir-tu-archivo-que-pasa-dentro-del-navegador-42pb"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Get North Macedonia Customs Administration Exchange Rates in Code (Monthly, Official Table)]]></title>
-        <id>https://dev.to/allratestodaycom/how-to-get-north-macedonia-customs-administration-exchange-rates-in-code-monthly-official-table-21o2</id>
-        <link href="https://dev.to/allratestodaycom/how-to-get-north-macedonia-customs-administration-exchange-rates-in-code-monthly-official-table-21o2"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Full-page screenshots and PDFs of a list of URLs with one API call]]></title>
-        <id>https://dev.to/adcens/full-page-screenshots-and-pdfs-of-a-list-of-urls-with-one-api-call-3l2j</id>
-        <link href="https://dev.to/adcens/full-page-screenshots-and-pdfs-of-a-list-of-urls-with-one-api-call-3l2j"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Store Passwords in Node.js the Right Way (with bcrypt)]]></title>
-        <id>https://dev.to/hasnain_alam/how-to-store-passwords-in-nodejs-the-right-way-with-bcrypt-5doi</id>
-        <link href="https://dev.to/hasnain_alam/how-to-store-passwords-in-nodejs-the-right-way-with-bcrypt-5doi"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Free 20-Page Guide That Turns Claude Code Into a Working Project]]></title>
-        <id>https://dev.to/bishal_paul_ai/a-free-20-page-guide-that-turns-claude-code-into-a-working-project-3cpi</id>
-        <link href="https://dev.to/bishal_paul_ai/a-free-20-page-guide-that-turns-claude-code-into-a-working-project-3cpi"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Do Different Sources Give Me Different Bra Sizes? Build the Sizing Rules in JavaScript and Watch Them Disagree]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mid/side stereo width in the browser: encode, scale, and export a WAV in plain JavaScript]]></title>
-        <id>https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6</id>
-        <link href="https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Voice-Over Tool for YouTube Videos]]></title>
-        <id>https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-49dd</id>
-        <link href="https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-49dd"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[250+ Free React Charts with Built-in RTL Support 📊]]></title>
-        <id>https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16</id>
-        <link href="https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Object.freeze Is Shallow: Check the Rows Inside a Frozen Batch]]></title>
-        <id>https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi</id>
-        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Analyst price targets, rating gauges and EPS charts in 11 KB of plain SVG (zero dependencies)]]></title>
-        <id>https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1</id>
-        <link href="https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Keep a local business's name, address and phone in sync across your site (and its JSON-LD)]]></title>
-        <id>https://dev.to/gurbir_singh/keep-a-local-businesss-name-address-and-phone-in-sync-across-your-site-and-its-json-ld-4pp4</id>
-        <link href="https://dev.to/gurbir_singh/keep-a-local-businesss-name-address-and-phone-in-sync-across-your-site-and-its-json-ld-4pp4"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Replacing Metered Property Measurement SaaS with USDA NAIP, Turf.js, and Browser PDF Takeoffs]]></title>
-        <id>https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5</id>
-        <link href="https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An AI Agent Wrote a URL Shortener in 17 Lines. I Tested It With Real Requests.]]></title>
-        <id>https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee</id>
-        <link href="https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My fastest Webpack build shipped 2.9 as much JavaScript]]></title>
-        <id>https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9</id>
-        <link href="https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader]]></title>
-        <id>https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh</id>
-        <link href="https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Swiss Federal Office for Customs and Border Security Exchange Rates: Get the Official Daily Table via API]]></title>
-        <id>https://dev.to/allratestodaycom/swiss-federal-office-for-customs-and-border-security-exchange-rates-get-the-official-daily-table-4jbj</id>
-        <link href="https://dev.to/allratestodaycom/swiss-federal-office-for-customs-and-border-security-exchange-rates-get-the-official-daily-table-4jbj"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fetching the Official Banque Centrale de Mauritanie Exchange Rate (USD/MRU) with One API Call]]></title>
-        <id>https://dev.to/allratestodaycom/fetching-the-official-banque-centrale-de-mauritanie-exchange-rate-usdmru-with-one-api-call-45m2</id>
-        <link href="https://dev.to/allratestodaycom/fetching-the-official-banque-centrale-de-mauritanie-exchange-rate-usdmru-with-one-api-call-45m2"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Get Banco Central del Paraguay Exchange Rates in Code (Official PYG Table)]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/how-to-get-banco-central-del-paraguay-exchange-rates-in-code-official-pyg-table-b45</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/how-to-get-banco-central-del-paraguay-exchange-rates-in-code-official-pyg-table-b45"/>
+        <title type="html"><![CDATA[Banque Centrale de la République de Guinée Exchange Rates: Official GNF Rates via API]]></title>
+        <id>https://dev.to/exchange_rateapi_ee936ad/banque-centrale-de-la-republique-de-guinee-exchange-rates-official-gnf-rates-via-api-h1g</id>
+        <link href="https://dev.to/exchange_rateapi_ee936ad/banque-centrale-de-la-republique-de-guinee-exchange-rates-official-gnf-rates-via-api-h1g"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -358,9 +288,79 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Banque Centrale de la République de Guinée Exchange Rates: Official GNF Rates via API]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/banque-centrale-de-la-republique-de-guinee-exchange-rates-official-gnf-rates-via-api-h1g</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/banque-centrale-de-la-republique-de-guinee-exchange-rates-official-gnf-rates-via-api-h1g"/>
+        <title type="html"><![CDATA[How to Get Banco Central del Paraguay Exchange Rates in Code (Official PYG Table)]]></title>
+        <id>https://dev.to/exchange_rateapi_ee936ad/how-to-get-banco-central-del-paraguay-exchange-rates-in-code-official-pyg-table-b45</id>
+        <link href="https://dev.to/exchange_rateapi_ee936ad/how-to-get-banco-central-del-paraguay-exchange-rates-in-code-official-pyg-table-b45"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fetching the Official Banque Centrale de Mauritanie Exchange Rate (USD/MRU) with One API Call]]></title>
+        <id>https://dev.to/allratestodaycom/fetching-the-official-banque-centrale-de-mauritanie-exchange-rate-usdmru-with-one-api-call-45m2</id>
+        <link href="https://dev.to/allratestodaycom/fetching-the-official-banque-centrale-de-mauritanie-exchange-rate-usdmru-with-one-api-call-45m2"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Swiss Federal Office for Customs and Border Security Exchange Rates: Get the Official Daily Table via API]]></title>
+        <id>https://dev.to/allratestodaycom/swiss-federal-office-for-customs-and-border-security-exchange-rates-get-the-official-daily-table-4jbj</id>
+        <link href="https://dev.to/allratestodaycom/swiss-federal-office-for-customs-and-border-security-exchange-rates-get-the-official-daily-table-4jbj"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader]]></title>
+        <id>https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh</id>
+        <link href="https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My fastest Webpack build shipped 2.9 as much JavaScript]]></title>
+        <id>https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9</id>
+        <link href="https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An AI Agent Wrote a URL Shortener in 17 Lines. I Tested It With Real Requests.]]></title>
+        <id>https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee</id>
+        <link href="https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Replacing Metered Property Measurement SaaS with USDA NAIP, Turf.js, and Browser PDF Takeoffs]]></title>
+        <id>https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5</id>
+        <link href="https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Keep a local business's name, address and phone in sync across your site (and its JSON-LD)]]></title>
+        <id>https://dev.to/gurbir_singh/keep-a-local-businesss-name-address-and-phone-in-sync-across-your-site-and-its-json-ld-4pp4</id>
+        <link href="https://dev.to/gurbir_singh/keep-a-local-businesss-name-address-and-phone-in-sync-across-your-site-and-its-json-ld-4pp4"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Analyst price targets, rating gauges and EPS charts in 11 KB of plain SVG (zero dependencies)]]></title>
+        <id>https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1</id>
+        <link href="https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Object.freeze Is Shallow: Check the Rows Inside a Frozen Batch]]></title>
+        <id>https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi</id>
+        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[250+ Free React Charts with Built-in RTL Support 📊]]></title>
+        <id>https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16</id>
+        <link href="https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
