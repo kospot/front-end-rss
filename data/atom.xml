@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-11-29T22:02:20.828Z</updated>
+    <updated>2026-11-30T00:00:56.698Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -50,16 +50,9 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[From smart contact lenses to smart bandages, tech is getting closer to the human body]]></title>
-        <id>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</id>
-        <link href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"/>
-        <updated>2026-11-29T16:00:00.000Z</updated>
-        <published>2026-11-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SpaceX denies that Starlink was used by Iranian military against U.S.]]></title>
-        <id>https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/</id>
-        <link href="https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"/>
+        <title type="html"><![CDATA[India’s Astrobase raises $75M to build SpaceX-style reusable rockets]]></title>
+        <id>https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/</id>
+        <link href="https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -71,9 +64,23 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anthropic Set Over 1,700 Traps for Its Own AI Agents.]]></title>
-        <id>https://pub.towardsai.net/anthropic-set-over-1-700-traps-for-its-own-ai-agents-e65ee107d8ea?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/anthropic-set-over-1-700-traps-for-its-own-ai-agents-e65ee107d8ea?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[SpaceX denies that Starlink was used by Iranian military against U.S.]]></title>
+        <id>https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/</id>
+        <link href="https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From smart contact lenses to smart bandages, tech is getting closer to the human body]]></title>
+        <id>https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/</id>
+        <link href="https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Vanilla Transformers to Modern LLMs: The Evolution of Transformer Architecture — Part 4: Model…]]></title>
+        <id>https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-4-model-dda8dc75081f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-4-model-dda8dc75081f?source=rss----98111c9905da---4"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -85,30 +92,65 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader]]></title>
-        <id>https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh</id>
-        <link href="https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh"/>
+        <title type="html"><![CDATA[Anthropic Set Over 1,700 Traps for Its Own AI Agents.]]></title>
+        <id>https://pub.towardsai.net/anthropic-set-over-1-700-traps-for-its-own-ai-agents-e65ee107d8ea?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/anthropic-set-over-1-700-traps-for-its-own-ai-agents-e65ee107d8ea?source=rss----98111c9905da---4"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My fastest Webpack build shipped 2.9 as much JavaScript]]></title>
-        <id>https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9</id>
-        <link href="https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9"/>
+        <title type="html"><![CDATA[How to Store Passwords in Node.js the Right Way (with bcrypt)]]></title>
+        <id>https://dev.to/hasnain_alam/how-to-store-passwords-in-nodejs-the-right-way-with-bcrypt-5doi</id>
+        <link href="https://dev.to/hasnain_alam/how-to-store-passwords-in-nodejs-the-right-way-with-bcrypt-5doi"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[An AI Agent Wrote a URL Shortener in 17 Lines. I Tested It With Real Requests.]]></title>
-        <id>https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee</id>
-        <link href="https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee"/>
+        <title type="html"><![CDATA[A Free 20-Page Guide That Turns Claude Code Into a Working Project]]></title>
+        <id>https://dev.to/bishal_paul_ai/a-free-20-page-guide-that-turns-claude-code-into-a-working-project-3cpi</id>
+        <link href="https://dev.to/bishal_paul_ai/a-free-20-page-guide-that-turns-claude-code-into-a-working-project-3cpi"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Replacing Metered Property Measurement SaaS with USDA NAIP, Turf.js, and Browser PDF Takeoffs]]></title>
-        <id>https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5</id>
-        <link href="https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5"/>
+        <title type="html"><![CDATA[Why Do Different Sources Give Me Different Bra Sizes? Build the Sizing Rules in JavaScript and Watch Them Disagree]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mid/side stereo width in the browser: encode, scale, and export a WAV in plain JavaScript]]></title>
+        <id>https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6</id>
+        <link href="https://dev.to/dolphin_studio_ddd7da97a2/midside-stereo-width-in-the-browser-encode-scale-and-export-a-wav-in-plain-javascript-30j6"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Voice-Over Tool for YouTube Videos]]></title>
+        <id>https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-49dd</id>
+        <link href="https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-49dd"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[250+ Free React Charts with Built-in RTL Support 📊]]></title>
+        <id>https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16</id>
+        <link href="https://dev.to/joodi/250-free-react-charts-with-built-in-rtl-support-3b16"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Object.freeze Is Shallow: Check the Rows Inside a Frozen Batch]]></title>
+        <id>https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi</id>
+        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/objectfreeze-is-shallow-check-the-rows-inside-a-frozen-batch-14fi"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Analyst price targets, rating gauges and EPS charts in 11 KB of plain SVG (zero dependencies)]]></title>
+        <id>https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1</id>
+        <link href="https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -120,9 +162,30 @@
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Analyst price targets, rating gauges and EPS charts in 11 KB of plain SVG (zero dependencies)]]></title>
-        <id>https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1</id>
-        <link href="https://dev.to/quotelinks/analyst-price-targets-rating-gauges-and-eps-charts-in-11-kb-of-plain-svg-zero-dependencies-gg1"/>
+        <title type="html"><![CDATA[Replacing Metered Property Measurement SaaS with USDA NAIP, Turf.js, and Browser PDF Takeoffs]]></title>
+        <id>https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5</id>
+        <link href="https://dev.to/ehmad_fromqluedental_a1/replacing-metered-property-measurement-saas-with-usda-naip-turfjs-and-browser-pdf-takeoffs-dh5"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An AI Agent Wrote a URL Shortener in 17 Lines. I Tested It With Real Requests.]]></title>
+        <id>https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee</id>
+        <link href="https://dev.to/shipstackai/an-ai-agent-wrote-a-url-shortener-in-17-lines-i-tested-it-with-real-requests-51ee"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My fastest Webpack build shipped 2.9 as much JavaScript]]></title>
+        <id>https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9</id>
+        <link href="https://dev.to/akhininja/my-fastest-webpack-build-shipped-29x-as-much-javascript-55d9"/>
+        <updated>2026-11-29T16:00:00.000Z</updated>
+        <published>2026-11-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A daily Sudoku with no server: seeded RNG, uniqueness checks and a human-style difficulty grader]]></title>
+        <id>https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh</id>
+        <link href="https://dev.to/cx858888prog/a-daily-sudoku-with-no-server-seeded-rng-uniqueness-checks-and-a-human-style-difficulty-grader-1ljh"/>
         <updated>2026-11-29T16:00:00.000Z</updated>
         <published>2026-11-29T16:00:00.000Z</published>
     </entry>
@@ -204,9 +267,9 @@
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The best gadgets to gift the readers in your life this holiday season]]></title>
-        <id>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</id>
-        <link href="https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"/>
+        <title type="html"><![CDATA[This new sports app is designed specifically for women’s sports]]></title>
+        <id>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/</id>
+        <link href="https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
@@ -218,9 +281,9 @@
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This new sports app is designed specifically for women’s sports]]></title>
-        <id>https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/</id>
-        <link href="https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/"/>
+        <title type="html"><![CDATA[The best gadgets to gift the readers in your life this holiday season]]></title>
+        <id>https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/</id>
+        <link href="https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
@@ -298,69 +361,6 @@
         <title type="html"><![CDATA[AgentTrust KYE – 6 days of probing remote MCP servers (41% > 500ms)]]></title>
         <id>https://github.com/heroson86462-hsnu/agenttrust-kye</id>
         <link href="https://github.com/heroson86462-hsnu/agenttrust-kye"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Google Maps Leads Scraper – open-source, searches an area tile by tile]]></title>
-        <id>https://github.com/userisaziz/google-maps-leads-scraper</id>
-        <link href="https://github.com/userisaziz/google-maps-leads-scraper"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Death of TTPs – Autonomous Cyber Attacks in the Wild [video]]]></title>
-        <id>https://www.youtube.com/watch?v=7q7CSxntccw</id>
-        <link href="https://www.youtube.com/watch?v=7q7CSxntccw"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Wwwet – web based webauthn and SSH and et client]]></title>
-        <id>https://github.com/blmarket/wwwet</id>
-        <link href="https://github.com/blmarket/wwwet"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The US trade gap more than doubled in the last 12 months]]></title>
-        <id>https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html</id>
-        <link href="https://www.independent.co.uk/news/world/americas/us-politics/trump-economy-loser-trade-tariffs-peter-schiff-b3093030.html"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SoCal has over 80 aftershocks after a 5.0 earthquake earlier today]]></title>
-        <id>https://l.facebook.com/l.php?u=https%3A%2F%2Fabc7.la%2FwEBPYM%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETExUnZFZml1b0xaY2g3b05nc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5L-xWNlsLScEzKD1Y56mHGS3HzBPyBXNTEyeWGWcNtYlBN1Wj9RrD4iS-Ox_aem_2u-kXsuDTxzdZheYKVnJ7w&amp;h=AUBxIdld0iEpmEk8mI44VtMHQIjiJUnN5-iKm68oGs0gqum72-J64fvfQX0kbyNVQVNVK4tT1CkEpuOmEzzkMypMqtYE42WuoGPv22KXPm9shYfzs5GtXiNvVpAyHEzF7IBAnqnPEXmAfVII&amp;__tn__=-UK-R&amp;c[0]=AUCkchg3i9WUiPEJBY-DVD6f0VGgPKfJEPkd3FinmF16USUC-i-rkGeBftTGhlbLQxyjSoPJKBbCwR2KpqSN9V9xVJRYJz7E_sNWtBydUPnVc3p-iWSZ0qHmdzx3l_aDG9favNtLlOW2eO7ZDfBNVlZ_OlKe8_N4EuWP7TZroauBCAFdKd4rkHPGlTi7C1OOFc5_wSHkkSLYsfBr91o5dQx4Nv1DZQ</id>
-        <link href="https://l.facebook.com/l.php?u=https%3A%2F%2Fabc7.la%2FwEBPYM%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETExUnZFZml1b0xaY2g3b05nc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH5L-xWNlsLScEzKD1Y56mHGS3HzBPyBXNTEyeWGWcNtYlBN1Wj9RrD4iS-Ox_aem_2u-kXsuDTxzdZheYKVnJ7w&amp;h=AUBxIdld0iEpmEk8mI44VtMHQIjiJUnN5-iKm68oGs0gqum72-J64fvfQX0kbyNVQVNVK4tT1CkEpuOmEzzkMypMqtYE42WuoGPv22KXPm9shYfzs5GtXiNvVpAyHEzF7IBAnqnPEXmAfVII&amp;__tn__=-UK-R&amp;c[0]=AUCkchg3i9WUiPEJBY-DVD6f0VGgPKfJEPkd3FinmF16USUC-i-rkGeBftTGhlbLQxyjSoPJKBbCwR2KpqSN9V9xVJRYJz7E_sNWtBydUPnVc3p-iWSZ0qHmdzx3l_aDG9favNtLlOW2eO7ZDfBNVlZ_OlKe8_N4EuWP7TZroauBCAFdKd4rkHPGlTi7C1OOFc5_wSHkkSLYsfBr91o5dQx4Nv1DZQ"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unconventional resistivity reduction in NbP semimetal nanoribbons]]></title>
-        <id>https://www.nature.com/articles/s41586-026-11288-8</id>
-        <link href="https://www.nature.com/articles/s41586-026-11288-8"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Built a Library for Car Parts Nobody Makes Anymore [video]]]></title>
-        <id>https://www.youtube.com/watch?v=2RGvYjgwxGs</id>
-        <link href="https://www.youtube.com/watch?v=2RGvYjgwxGs"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms]]></title>
-        <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster</id>
-        <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster"/>
-        <updated>2026-11-28T16:00:00.000Z</updated>
-        <published>2026-11-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Memory Tagging Extension (MTE) Exploit Mitigation for Mastodon]]></title>
-        <id>https://yawn.net/blog/mte-for-mastodon/</id>
-        <link href="https://yawn.net/blog/mte-for-mastodon/"/>
         <updated>2026-11-28T16:00:00.000Z</updated>
         <published>2026-11-28T16:00:00.000Z</published>
     </entry>
