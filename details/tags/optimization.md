@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-11-30 18:01:24。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-11-30 21:02:02。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -7,6 +7,7 @@
 
 
 
+- [2026-11-30-Fixing-Layout-Shift-and-Input-Lag-in-Browser-Games:-From-a-71-to-98-Mobile-Lighthouse-Score](https://dev.to/codderboxman/building-a-faster-freecell-game-website-using-ai-and-lighthouse-to-improve-web-performance-5go5) 
 - [2026-11-27-Local-SEO-checklist-for-developers-shipping-small-business-sites](https://dev.to/leadreef_ai/local-seo-checklist-for-developers-shipping-small-business-sites-58bl) 
 - [2026-11-26-One-page,-four-addresses:-the-SEO-bugs-your-browser-can't-show-you](https://dev.to/superfire/one-page-four-addresses-the-seo-bugs-your-browser-cant-show-you-1298) 
 - [2026-11-23-Technical-SEO-for-Modern-Websites:-7-Mistakes-Developers-Should-Avoid](https://dev.to/imolecule_softech/technical-seo-for-modern-websites-7-mistakes-developers-should-avoid-2gim) 
