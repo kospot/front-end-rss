@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-01 23:02:42。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-02 06:01:42。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -7,8 +7,8 @@
 
 
 
-- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-12-01-Where-to-Watch-Avengers:-Doomsday-and-Upcoming-Movies:-Building-a-Streaming-&amp;-SEO-Site](https://dev.to/gisttv/where-to-watch-avengers-doomsday-and-upcoming-movies-building-a-streaming-seo-site-4m3k) 
+- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-11-30-Fixing-Layout-Shift-and-Input-Lag-in-Browser-Games:-From-a-71-to-98-Mobile-Lighthouse-Score](https://dev.to/codderboxman/building-a-faster-freecell-game-website-using-ai-and-lighthouse-to-improve-web-performance-5go5) 
 - [2026-11-27-Local-SEO-checklist-for-developers-shipping-small-business-sites](https://dev.to/leadreef_ai/local-seo-checklist-for-developers-shipping-small-business-sites-58bl) 
 - [2026-11-26-One-page,-four-addresses:-the-SEO-bugs-your-browser-can't-show-you](https://dev.to/superfire/one-page-four-addresses-the-seo-bugs-your-browser-cant-show-you-1298) 

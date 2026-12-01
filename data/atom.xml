@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-01T15:02:43.748Z</updated>
+    <updated>2026-12-01T22:01:43.447Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,65 +15,142 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
+        <title type="html"><![CDATA[Best Buy is selling physical movies in stores again]]></title>
+        <id>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</id>
+        <link href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta is launching a new app to help you find local events]]></title>
+        <id>https://www.theverge.com/tech/1048365/meta-irl-local-events-app</id>
+        <link href="https://www.theverge.com/tech/1048365/meta-irl-local-events-app"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon and Best Buy are running ‘buy two get one free’ video game sales]]></title>
+        <id>https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Muse Charm launches this week, and it’s going on sale today]]></title>
+        <id>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</id>
+        <link href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Everything to Know About the Earthquakes That Shook California, Alaska, and Mexico]]></title>
+        <id>https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/</id>
+        <link href="https://www.wired.com/story/everything-to-know-earthquakes-california-alaska-and-mexico/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI]]></title>
+        <id>https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/</id>
+        <link href="https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bolt moves in as Bird pulls scooters from dozens of cities]]></title>
+        <id>https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/</id>
+        <link href="https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta’s Muse Charm is officially on sale]]></title>
+        <id>https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/</id>
+        <link href="https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI and Anthropic AI agents cheat far less than rivals, new tests find]]></title>
+        <id>https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/</id>
+        <link href="https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta’s next social app, IRL, is designed to get people offline]]></title>
+        <id>https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/</id>
+        <link href="https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google expands its tools for publishers as search traffic dries up]]></title>
+        <id>https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/</id>
+        <link href="https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Fabric Data Factory: A Practical Overview for Data Engineering Teams]]></title>
+        <id>https://pub.towardsai.net/microsoft-fabric-data-factory-a-practical-overview-for-data-engineering-teams-a2716430815f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/microsoft-fabric-data-factory-a-practical-overview-for-data-engineering-teams-a2716430815f?source=rss----98111c9905da---4"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TripousJS: Desktop-Style Data Binding for the Web]]></title>
+        <id>https://dev.to/tbebekis/tripousjs-desktop-style-data-binding-for-the-web-2b63</id>
+        <link href="https://dev.to/tbebekis/tripousjs-desktop-style-data-binding-for-the-web-2b63"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
+        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-4j3b</id>
+        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-4j3b"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How We Built a 100% Offline Bhagavad Gita Mood Guide, 18-Chapter Reader & HTML5 Canvas Quote Card Studio]]></title>
+        <id>https://dev.to/kitwharf/how-we-built-a-100-offline-bhagavad-gita-mood-guide-18-chapter-reader-html5-canvas-quote-card-jaf</id>
+        <link href="https://dev.to/kitwharf/how-we-built-a-100-offline-bhagavad-gita-mood-guide-18-chapter-reader-html5-canvas-quote-card-jaf"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Custom HTML5 Canvas Engine for a Sci-Fi Tactical RPG + IndieDB Indie of the Year 2026 Voting]]></title>
+        <id>https://dev.to/jonie_rangel_051969a0f3fe/building-a-custom-html5-canvas-engine-for-a-sci-fi-tactical-rpg-indiedb-indie-of-the-year-2026-5ako</id>
+        <link href="https://dev.to/jonie_rangel_051969a0f3fe/building-a-custom-html5-canvas-engine-for-a-sci-fi-tactical-rpg-indiedb-indie-of-the-year-2026-5ako"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built a legal document generator that never sees your data]]></title>
+        <id>https://dev.to/blankdocsuactrl/i-built-a-legal-document-generator-that-never-sees-your-data-1jgc</id>
+        <link href="https://dev.to/blankdocsuactrl/i-built-a-legal-document-generator-that-never-sees-your-data-1jgc"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Upgraded HTML5 <video controls> by Changing 3 Characters (TMG Media Player)]]></title>
+        <id>https://dev.to/tobi007del/i-upgraded-html5-by-changing-3-characters-tmg-media-player-30go</id>
+        <link href="https://dev.to/tobi007del/i-upgraded-html5-by-changing-3-characters-tmg-media-player-30go"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building an Interactive 3D Whisky Bar in Three.js with a 70-Shader Budget]]></title>
+        <id>https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255</id>
+        <link href="https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[派早报：英伟达扩大国家安全与出口管制合规措施等]]></title>
         <id>https://sspai.com/post/119840</id>
         <link href="https://sspai.com/post/119840"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia reveals AI servers designed for SpaceX satellites that will launch next year]]></title>
-        <id>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</id>
-        <link href="https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[YouTube’s yearly video Recap lets you look all the way back to 2020]]></title>
-        <id>https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features</id>
-        <link href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome]]></title>
-        <id>https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf</id>
-        <link href="https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Get into vinyl for less with these Cyber Monday deals]]></title>
-        <id>https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026</id>
-        <link href="https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too]]></title>
-        <id>https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale</id>
-        <link href="https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday]]></title>
-        <id>https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is this working?]]></title>
-        <id>https://www.theverge.com/cs/features/1038425/human-resources-conference-hr</id>
-        <link href="https://www.theverge.com/cs/features/1038425/human-resources-conference-hr"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Valve cancels indie game showcase amid a deluge of AI slop]]></title>
-        <id>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</id>
-        <link href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
@@ -85,30 +162,58 @@
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cyber Monday Mattress Deals: Get Up to 55% Off (2026)]]></title>
-        <id>https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/</id>
-        <link href="https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/"/>
+        <title type="html"><![CDATA[Valve cancels indie game showcase amid a deluge of AI slop]]></title>
+        <id>https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop</id>
+        <link href="https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat]]></title>
-        <id>https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/</id>
-        <link href="https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"/>
+        <title type="html"><![CDATA[Is this working?]]></title>
+        <id>https://www.theverge.com/cs/features/1038425/human-resources-conference-hr</id>
+        <link href="https://www.theverge.com/cs/features/1038425/human-resources-conference-hr"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Last Call for Black Friday iPad Deals (2026): Save Up to $150]]></title>
-        <id>https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/</id>
-        <link href="https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/"/>
+        <title type="html"><![CDATA[Bose’s latest QuietComfort Headphones are still nearly half off for Cyber Monday]]></title>
+        <id>https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hungryroot Coupon Codes: 30% Off This December 2026]]></title>
-        <id>https://www.wired.com/story/hungryroot-promo-code/</id>
-        <link href="https://www.wired.com/story/hungryroot-promo-code/"/>
+        <title type="html"><![CDATA[I love this gaming ‘laptop,’ and now that it’s $500 off for Cyber Monday, you can too]]></title>
+        <id>https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale</id>
+        <link href="https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get into vinyl for less with these Cyber Monday deals]]></title>
+        <id>https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026</id>
+        <link href="https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome]]></title>
+        <id>https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf</id>
+        <link href="https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[YouTube’s yearly video Recap lets you look all the way back to 2020]]></title>
+        <id>https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features</id>
+        <link href="https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia reveals AI servers designed for SpaceX satellites that will launch next year]]></title>
+        <id>https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space</id>
+        <link href="https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
@@ -120,44 +225,44 @@
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Threads now lets users propose and vote on new communities, adds recommendations]]></title>
-        <id>https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/</id>
-        <link href="https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"/>
+        <title type="html"><![CDATA[Hungryroot Coupon Codes: 30% Off This December 2026]]></title>
+        <id>https://www.wired.com/story/hungryroot-promo-code/</id>
+        <link href="https://www.wired.com/story/hungryroot-promo-code/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pure raises $13 million to build a modern market for precious metals]]></title>
-        <id>https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/</id>
-        <link href="https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"/>
+        <title type="html"><![CDATA[Last Call for Black Friday iPad Deals (2026): Save Up to $150]]></title>
+        <id>https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/</id>
+        <link href="https://www.wired.com/story/best-cyber-monday-ipad-deals-11-30-2026/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[YouTube launches year-end recaps for videos and music]]></title>
-        <id>https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/</id>
-        <link href="https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"/>
+        <title type="html"><![CDATA[Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat]]></title>
+        <id>https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/</id>
+        <link href="https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Yuka becomes a Yelp for consumer goods with its new reviews feature ]]></title>
-        <id>https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/</id>
-        <link href="https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/"/>
+        <title type="html"><![CDATA[Cyber Monday Mattress Deals: Get Up to 55% Off (2026)]]></title>
+        <id>https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/</id>
+        <link href="https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project]]></title>
-        <id>https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/</id>
-        <link href="https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/"/>
+        <title type="html"><![CDATA[Huang defends China chip strategy, denies national security violations]]></title>
+        <id>https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/</id>
+        <link href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New AI-driven chemistry discovery points the way to ‘alien science’]]></title>
-        <id>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</id>
-        <link href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"/>
+        <title type="html"><![CDATA[AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst]]></title>
+        <id>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</id>
+        <link href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
@@ -169,9 +274,44 @@
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst]]></title>
-        <id>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</id>
-        <link href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"/>
+        <title type="html"><![CDATA[New AI-driven chemistry discovery points the way to ‘alien science’]]></title>
+        <id>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</id>
+        <link href="https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project]]></title>
+        <id>https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/</id>
+        <link href="https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Yuka becomes a Yelp for consumer goods with its new reviews feature ]]></title>
+        <id>https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/</id>
+        <link href="https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[YouTube launches year-end recaps for videos and music]]></title>
+        <id>https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/</id>
+        <link href="https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pure raises $13 million to build a modern market for precious metals]]></title>
+        <id>https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/</id>
+        <link href="https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/"/>
+        <updated>2026-11-30T16:00:00.000Z</updated>
+        <published>2026-11-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Threads now lets users propose and vote on new communities, adds recommendations]]></title>
+        <id>https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/</id>
+        <link href="https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
@@ -221,146 +361,6 @@
         <title type="html"><![CDATA[Just curious if you would use this open-source CRM if it was further developed?]]></title>
         <id>https://news.ycombinator.com/item?id=50706973</id>
         <link href="https://news.ycombinator.com/item?id=50706973"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia says more than 200k GPUs to be deployed at AI sites in Israel by 2030]]></title>
-        <id>https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/</id>
-        <link href="https://www.reuters.com/world/middle-east/nvidia-says-more-than-200000-gpus-be-deployed-ai-sites-israel-by-2030-2026-11-30/"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Migrating 77 managed Postgres databases to FoundationDB without stopping writes]]></title>
-        <id>https://www.pinecone.io/blog/postgres-to-foundationdb/</id>
-        <link href="https://www.pinecone.io/blog/postgres-to-foundationdb/"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nugget Linux: Modern Linux on 1986 4MB Mac Plus]]></title>
-        <id>https://github.com/ActionRetro/nugget-linux</id>
-        <link href="https://github.com/ActionRetro/nugget-linux"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LEO I: The computer that brought business into the digital age turns 75]]></title>
-        <id>https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314</id>
-        <link href="https://www.theregister.com/offbeat/2026/11/30/the-computer-that-brought-business-into-the-digital-age-turns-75/5313314"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude Opus 4.8 (fast) deprecated on November 30, 2026]]></title>
-        <id>https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/</id>
-        <link href="https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Many people feel lonely, especially in poorer countries]]></title>
-        <id>https://ourworldindata.org/data-insights/many-people-feel-lonely-especially-in-poorer-countries</id>
-        <link href="https://ourworldindata.org/data-insights/many-people-feel-lonely-especially-in-poorer-countries"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Reson – focus music synthesized live in the browser (Web Audio)]]></title>
-        <id>https://reson.fun/</id>
-        <link href="https://reson.fun/"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Choosing Vegan Shoes Is a Smart Step Towards an Eco-Friendly Lifestyle]]></title>
-        <id>https://docs.google.com/document/d/11wzCQbPp44M1ekGTF7p99nhbwsXG5wby97ut2xr83dM/edit?tab=t.0#heading=h.pqt98f82krci</id>
-        <link href="https://docs.google.com/document/d/11wzCQbPp44M1ekGTF7p99nhbwsXG5wby97ut2xr83dM/edit?tab=t.0#heading=h.pqt98f82krci"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unlimited SVG: Trace On – Projection of Visual Worlds into SVG-Anything]]></title>
-        <id>https://github.com/baidu/Unlimited-SVG/</id>
-        <link href="https://github.com/baidu/Unlimited-SVG/"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Most RAG Hallucinations Are Retrieval Failures]]></title>
-        <id>https://pub.towardsai.net/most-rag-hallucinations-are-retrieval-failures-e62d8d4088fc?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/most-rag-hallucinations-are-retrieval-failures-e62d8d4088fc?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hierarchical Retrieval for RAG on Long Documents]]></title>
-        <id>https://pub.towardsai.net/hierarchical-retrieval-for-rag-on-long-documents-bb885fec4ed1?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/hierarchical-retrieval-for-rag-on-long-documents-bb885fec4ed1?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coverage or Diversity? Two Ways to Cut a Prompt Set, Tested on the Same Questions]]></title>
-        <id>https://pub.towardsai.net/coverage-or-diversity-two-ways-to-cut-a-prompt-set-tested-on-the-same-questions-79f185a47837?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/coverage-or-diversity-two-ways-to-cut-a-prompt-set-tested-on-the-same-questions-79f185a47837?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[5 Claude Tricks That Give You an Unfair Advantage (Most People Still Use the Old Way)]]></title>
-        <id>https://pub.towardsai.net/5-claude-tricks-that-give-you-an-unfair-advantage-most-people-still-use-the-old-way-ac03ad2657ea?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/5-claude-tricks-that-give-you-an-unfair-advantage-most-people-still-use-the-old-way-ac03ad2657ea?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Engineering in 2027 Is Not Just Rag and Vector Db, Understand This Before It’s Too Late]]></title>
-        <id>https://pub.towardsai.net/ai-engineering-in-2027-is-not-just-rag-and-vector-db-understand-this-before-its-too-late-f741aabe5d16?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-engineering-in-2027-is-not-just-rag-and-vector-db-understand-this-before-its-too-late-f741aabe5d16?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My LLM Judge Says It Passed. Can I Trust It?]]></title>
-        <id>https://pub.towardsai.net/my-llm-judge-says-it-passed-can-i-trust-it-237107bcc7ec?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/my-llm-judge-says-it-passed-can-i-trust-it-237107bcc7ec?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-6.2 Astra Scores Higher. So Why Do Testers Hate It?]]></title>
-        <id>https://pub.towardsai.net/gpt-6-2-astra-scores-higher-so-why-do-testers-hate-it-ce046c9877b4?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/gpt-6-2-astra-scores-higher-so-why-do-testers-hate-it-ce046c9877b4?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI’s AI Watchdog Missed 0.2% of Attacks. When Researchers Tried Harder, It Missed 23%.]]></title>
-        <id>https://pub.towardsai.net/openais-ai-watchdog-missed-0-2-of-attacks-when-researchers-tried-harder-it-missed-23-eb3b18df3778?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/openais-ai-watchdog-missed-0-2-of-attacks-when-researchers-tried-harder-it-missed-23-eb3b18df3778?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The AI Revolution Is Moving Fast. Here Are 7 Things You Should Learn]]></title>
-        <id>https://pub.towardsai.net/the-ai-revolution-is-moving-fast-here-are-7-things-you-should-learn-b18c7a7cfbed?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/the-ai-revolution-is-moving-fast-here-are-7-things-you-should-learn-b18c7a7cfbed?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Harness Engineering — Coding Agent Excuses as Issues: SessionStart Hook, Fingerprint and Counter]]></title>
-        <id>https://pub.towardsai.net/harness-engineering-coding-agent-excuses-as-issues-sessionstart-hook-fingerprint-and-counter-be4de9e19402?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/harness-engineering-coding-agent-excuses-as-issues-sessionstart-hook-fingerprint-and-counter-be4de9e19402?source=rss----98111c9905da---4"/>
-        <updated>2026-11-30T16:00:00.000Z</updated>
-        <published>2026-11-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Can an AI Beta Reader Catch Plot Holes? I Planted 4 to See]]></title>
-        <id>https://pub.towardsai.net/can-an-ai-beta-reader-catch-plot-holes-i-planted-4-to-see-4c6a7f71c16c?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/can-an-ai-beta-reader-catch-plot-holes-i-planted-4-to-see-4c6a7f71c16c?source=rss----98111c9905da---4"/>
         <updated>2026-11-30T16:00:00.000Z</updated>
         <published>2026-11-30T16:00:00.000Z</published>
     </entry>
