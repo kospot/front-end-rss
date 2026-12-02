@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-02 23:02:01。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-03 06:01:54。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -7,8 +7,8 @@
 
 
 
-- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-12-01-Where-to-Watch-Avengers:-Doomsday-and-Upcoming-Movies:-Building-a-Streaming-&amp;-SEO-Site](https://dev.to/gisttv/where-to-watch-avengers-doomsday-and-upcoming-movies-building-a-streaming-seo-site-4m3k) 
+- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-11-30-Fixing-Layout-Shift-and-Input-Lag-in-Browser-Games:-From-a-71-to-98-Mobile-Lighthouse-Score](https://dev.to/codderboxman/building-a-faster-freecell-game-website-using-ai-and-lighthouse-to-improve-web-performance-5go5) 
 - [2026-11-27-Local-SEO-checklist-for-developers-shipping-small-business-sites](https://dev.to/leadreef_ai/local-seo-checklist-for-developers-shipping-small-business-sites-58bl) 
 - [2026-11-26-One-page,-four-addresses:-the-SEO-bugs-your-browser-can't-show-you](https://dev.to/superfire/one-page-four-addresses-the-seo-bugs-your-browser-cant-show-you-1298) 
@@ -19,7 +19,6 @@
 - [2026-11-17-Fail-CI-when-Lighthouse-budgets-slip:-GitHub-Actions-+-a-hosted-audit](https://dev.to/jerrylin1102/fail-ci-when-lighthouse-budgets-slip-github-actions-a-hosted-audit-1557) 
 - [2026-11-13-A/B-Testing-a-Law-Firm-Site-Without-Flicker-or-SEO-Trouble](https://dev.to/sbdmarketing/ab-testing-a-law-firm-site-without-flicker-or-seo-trouble-4nhp) 
 - [2026-11-10-INP-explained:-why-Lighthouse-cannot-measure-it,-and-how-to-find-the-pages-that-fail-it](https://dev.to/josh99smith/inp-explained-why-lighthouse-cannot-measure-it-and-how-to-find-the-pages-that-fail-it-29n4) 
-- [2026-11-03-Pagination-SEO-in-2026:-rel=next-is-dead,-and-these-5-checks-matter-instead](https://dev.to/seotto/pagination-seo-in-2026-relnext-is-dead-and-these-5-checks-matter-instead-16e0) 
 - [2026-11-14-GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) 
 - [2026-11-17-《Agent评测白皮书》系列02：商家-AI-助手的评测与优化闭环实践](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html) 
 - [2026-11-14-SLM-生成式高并发推理引擎：延迟约束下的有效吞吐优化](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html) 
