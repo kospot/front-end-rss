@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-02T07:01:51.056Z</updated>
+    <updated>2026-12-02T10:01:39.966Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,37 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Congress passed a giant infrastructure bill]]></title>
-        <id>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</id>
-        <link href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jensen Huang’s congressional gauntlet is just getting started]]></title>
-        <id>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</id>
-        <link href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Itch.io announces indie game festival after Steam cancellation]]></title>
-        <id>https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</id>
-        <link href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Muse Charm launches this week, and it’s going on sale today]]></title>
-        <id>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</id>
-        <link href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon and Best Buy are running ‘buy two get one free’ video game sales]]></title>
-        <id>https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale"/>
+        <title type="html"><![CDATA[Best Buy is selling physical movies in stores again]]></title>
+        <id>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</id>
+        <link href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
@@ -57,9 +29,37 @@
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Best Buy is selling physical movies in stores again]]></title>
-        <id>https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores</id>
-        <link href="https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores"/>
+        <title type="html"><![CDATA[Amazon and Best Buy are running ‘buy two get one free’ video game sales]]></title>
+        <id>https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Muse Charm launches this week, and it’s going on sale today]]></title>
+        <id>https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date</id>
+        <link href="https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Itch.io announces indie game festival after Steam cancellation]]></title>
+        <id>https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest</id>
+        <link href="https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jensen Huang’s congressional gauntlet is just getting started]]></title>
+        <id>https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill</id>
+        <link href="https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congress passed a giant infrastructure bill]]></title>
+        <id>https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers</id>
+        <link href="https://www.theverge.com/policy/1048405/bipartisan-infrastructure-bill-baaja-passes-energy-data-centers"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
@@ -134,23 +134,58 @@
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Love of My Life [video]]]></title>
-        <id>https://www.youtube.com/watch?v=lBx86QE4k3s</id>
-        <link href="https://www.youtube.com/watch?v=lBx86QE4k3s"/>
+        <title type="html"><![CDATA[Adyen BFCM – a threejs dashboard to showcase live BFCM weekend data]]></title>
+        <id>https://bfcm.adyen.com</id>
+        <link href="https://bfcm.adyen.com"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Wierd Little Guys of FOSS]]></title>
-        <id>https://drewdevault.com/weird-guys/</id>
-        <link href="https://drewdevault.com/weird-guys/"/>
+        <title type="html"><![CDATA[An open-source scanner that finds wasted LLM tokens in your code]]></title>
+        <id>https://github.com/florijan12/llm-cost-audit</id>
+        <link href="https://github.com/florijan12/llm-cost-audit"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Breast cancer patients on GLP-1s had lower cancer recurrence, any cause death]]></title>
-        <id>https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681</id>
-        <link href="https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681"/>
+        <title type="html"><![CDATA[A finance team should set and optimize an AI budget]]></title>
+        <id>https://ramp.com/blog/how-to-set-an-ai-budget</id>
+        <link href="https://ramp.com/blog/how-to-set-an-ai-budget"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Troupekit, Rust Framework for Agents That Resume After a Crash]]></title>
+        <id>https://github.com/ChaoticQubit/troupekit</id>
+        <link href="https://github.com/ChaoticQubit/troupekit"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[We made disk writes on natbox 100 times faster, at a cost]]></title>
+        <id>https://natbox.io/blog/faster-disk-writes</id>
+        <link href="https://natbox.io/blog/faster-disk-writes"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Troupekit: Open-Source Rust Framework for LLM Agents That Resume After a Crash]]></title>
+        <id>https://troupekit.org</id>
+        <link href="https://troupekit.org"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Changing my router's Mac address made downloads 27 times faster]]></title>
+        <id>https://dino.opij.ac/posts/changing-mac-made-my-internet-faster/</id>
+        <link href="https://dino.opij.ac/posts/changing-mac-made-my-internet-faster/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Legendary investor Warren Buffett dies]]></title>
+        <id>https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway</id>
+        <link href="https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
@@ -162,9 +197,23 @@
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Legendary investor Warren Buffett dies]]></title>
-        <id>https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway</id>
-        <link href="https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"/>
+        <title type="html"><![CDATA[Breast cancer patients on GLP-1s had lower cancer recurrence, any cause death]]></title>
+        <id>https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681</id>
+        <link href="https://abcnews.com/Health/breast-cancer-patients-glp-1s-lower-cancer-recurrence/story?id=138530681"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wierd Little Guys of FOSS]]></title>
+        <id>https://drewdevault.com/weird-guys/</id>
+        <link href="https://drewdevault.com/weird-guys/"/>
+        <updated>2026-12-01T16:00:00.000Z</updated>
+        <published>2026-12-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Love of My Life [video]]]></title>
+        <id>https://www.youtube.com/watch?v=lBx86QE4k3s</id>
+        <link href="https://www.youtube.com/watch?v=lBx86QE4k3s"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
@@ -231,142 +280,93 @@ https://dev.to/subito/we-migrated-10144-tests-from-jest-to-vitest-in-3-weeks-the
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Stop Fake COD Orders: Confirm Orders with a WhatsApp OTP (Node.js Tutorial)]]></title>
-        <id>https://dev.to/authly/stop-fake-cod-orders-confirm-orders-with-a-whatsapp-otp-nodejs-tutorial-gm</id>
-        <link href="https://dev.to/authly/stop-fake-cod-orders-confirm-orders-with-a-whatsapp-otp-nodejs-tutorial-gm"/>
+        <title type="html"><![CDATA[How to Format and Validate JSON Online Without Uploading Your Data]]></title>
+        <id>https://dev.to/bhadreshcodes/how-to-format-and-validate-json-online-without-uploading-your-data-p2g</id>
+        <link href="https://dev.to/bhadreshcodes/how-to-format-and-validate-json-online-without-uploading-your-data-p2g"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Finding Speaker Rattles with a Web Audio Frequency Sweep]]></title>
-        <id>https://dev.to/fix_myspeaker_ae36cdb0fa/finding-speaker-rattles-with-a-web-audio-frequency-sweep-4a72</id>
-        <link href="https://dev.to/fix_myspeaker_ae36cdb0fa/finding-speaker-rattles-with-a-web-audio-frequency-sweep-4a72"/>
+        <title type="html"><![CDATA[Three npm commands for debugging before your next release]]></title>
+        <id>https://dev.to/techsfc/three-npm-commands-for-debugging-before-your-next-release-b3o</id>
+        <link href="https://dev.to/techsfc/three-npm-commands-for-debugging-before-your-next-release-b3o"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Decoding USDT TRC-20 Transfers on TRON: Trust the Log, Not the Input]]></title>
-        <id>https://dev.to/usdtpull_com/decoding-usdt-trc-20-transfers-on-tron-trust-the-log-not-the-input-1m52</id>
-        <link href="https://dev.to/usdtpull_com/decoding-usdt-trc-20-transfers-on-tron-trust-the-log-not-the-input-1m52"/>
+        <title type="html"><![CDATA[Your PDF tools don't need your files: processing documents entirely in the browser]]></title>
+        <id>https://dev.to/gsralan/your-pdf-tools-dont-need-your-files-processing-documents-entirely-in-the-browser-19bn</id>
+        <link href="https://dev.to/gsralan/your-pdf-tools-dont-need-your-files-processing-documents-entirely-in-the-browser-19bn"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Engineered a 71KB Single-File HTML CRM to Replace $99/mo SaaS]]></title>
-        <id>https://dev.to/atlasnovahq_vm/how-i-engineered-a-71kb-single-file-html-crm-to-replace-99mo-saas-3n5g</id>
-        <link href="https://dev.to/atlasnovahq_vm/how-i-engineered-a-71kb-single-file-html-crm-to-replace-99mo-saas-3n5g"/>
+        <title type="html"><![CDATA[Fixing Native Promise Limits with Interoperable Async Workflows for Cancellation, Typed Errors, and Dependencies]]></title>
+        <id>https://dev.to/pavkode/fixing-native-promise-limits-with-interoperable-async-workflows-for-cancellation-typed-errors-and-3oe6</id>
+        <link href="https://dev.to/pavkode/fixing-native-promise-limits-with-interoperable-async-workflows-for-cancellation-typed-errors-and-3oe6"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 Cookie Consent Implementation Mistakes Developers Should Test for in 2027]]></title>
-        <id>https://dev.to/intelligencexcybersecurity/10-cookie-consent-implementation-mistakes-developers-should-test-for-in-2027-3e4h</id>
-        <link href="https://dev.to/intelligencexcybersecurity/10-cookie-consent-implementation-mistakes-developers-should-test-for-in-2027-3e4h"/>
+        <title type="html"><![CDATA[Building a Privacy-First CSS/Tailwind/SVG Inspector With Zero Dependencies and Three Permissions]]></title>
+        <id>https://dev.to/kintolabs/building-a-privacy-first-csstailwindsvg-inspector-with-zero-dependencies-and-three-permissions-3mi3</id>
+        <link href="https://dev.to/kintolabs/building-a-privacy-first-csstailwindsvg-inspector-with-zero-dependencies-and-three-permissions-3mi3"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One more tool, one more everyday question: Vietnam's land units — sào, mẫu and công]]></title>
-        <id>https://dev.to/zaidi617796/one-more-tool-one-more-everyday-question-vietnams-land-units-sao-mau-and-cong-3g9k</id>
-        <link href="https://dev.to/zaidi617796/one-more-tool-one-more-everyday-question-vietnams-land-units-sao-mau-and-cong-3g9k"/>
+        <title type="html"><![CDATA[One dependency bump took our audit from 130 advisories to 7, and only one of its four pnpm overrides does anything on a fresh install]]></title>
+        <id>https://dev.to/daniel_pertu/one-dependency-bump-took-our-audit-from-130-advisories-to-7-and-only-one-of-its-four-pnpm-2klg</id>
+        <link href="https://dev.to/daniel_pertu/one-dependency-bump-took-our-audit-from-130-advisories-to-7-and-only-one-of-its-four-pnpm-2klg"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Read a 2GB ZIP File in the Browser Without Crashing Mobile RAM (Zero Dependencies)]]></title>
-        <id>https://dev.to/kaiyilu/how-to-read-a-2gb-zip-file-in-the-browser-without-crashing-mobile-ram-zero-dependencies-1k6</id>
-        <link href="https://dev.to/kaiyilu/how-to-read-a-2gb-zip-file-in-the-browser-without-crashing-mobile-ram-zero-dependencies-1k6"/>
+        <title type="html"><![CDATA[How to Fix Hermes Errors in React Native]]></title>
+        <id>https://dev.to/asta_dev/how-to-fix-hermes-errors-in-react-native-45f1</id>
+        <link href="https://dev.to/asta_dev/how-to-fix-hermes-errors-in-react-native-45f1"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[rspack_rails 2.3: Hotwire, TypeScript and Tailwind presets, plus a bundle analyzer, in one command]]></title>
-        <id>https://dev.to/tungnt1203/rspackrails-23-hotwire-typescript-and-tailwind-presets-plus-a-bundle-analyzer-in-one-command-j1j</id>
-        <link href="https://dev.to/tungnt1203/rspackrails-23-hotwire-typescript-and-tailwind-presets-plus-a-bundle-analyzer-in-one-command-j1j"/>
+        <title type="html"><![CDATA[How I built a scratch card that feels real, in plain canvas]]></title>
+        <id>https://dev.to/frantisek_gejdos_052e39f7/how-i-built-a-scratch-card-that-feels-real-in-plain-canvas-2n0n</id>
+        <link href="https://dev.to/frantisek_gejdos_052e39f7/how-i-built-a-scratch-card-that-feels-real-in-plain-canvas-2n0n"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Extract Live Startup Fundraising Rounds from SEC EDGAR Form D XML in Node.js (Zero Paid APIs)]]></title>
-        <id>https://dev.to/egg9372000/how-to-extract-live-startup-fundraising-rounds-from-sec-edgar-form-d-xml-in-nodejs-zero-paid-apis-1h6l</id>
-        <link href="https://dev.to/egg9372000/how-to-extract-live-startup-fundraising-rounds-from-sec-edgar-form-d-xml-in-nodejs-zero-paid-apis-1h6l"/>
+        <title type="html"><![CDATA[Building Little Kingdom Chess with Three.js and Meshy: From Assets to a Playable Browser Game]]></title>
+        <id>https://dev.to/meshyai/building-little-kingdom-chess-with-threejs-and-meshy-from-assets-to-a-playable-browser-game-gjm</id>
+        <link href="https://dev.to/meshyai/building-little-kingdom-chess-with-threejs-and-meshy-from-assets-to-a-playable-browser-game-gjm"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[NULLPOINT Launches on Playgama: A Fast-Paced, Procedural Raycast FPS]]></title>
-        <id>https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-launches-on-playgama-a-fast-paced-procedural-raycast-fps-54f3</id>
-        <link href="https://dev.to/kehinde_owolabi_e2e54567a/nullpoint-launches-on-playgama-a-fast-paced-procedural-raycast-fps-54f3"/>
+        <title type="html"><![CDATA[Digital Mystery 01: Same Korean letter, different search results]]></title>
+        <id>https://dev.to/uulab/digital-mystery-01-same-korean-letter-different-search-results-2a99</id>
+        <link href="https://dev.to/uulab/digital-mystery-01-same-korean-letter-different-search-results-2a99"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A commenter told me where my PDF compressor was wasting memory. They were right.]]></title>
-        <id>https://dev.to/sad1247/a-commenter-told-me-where-my-pdf-compressor-was-wasting-memory-they-were-right-4g46</id>
-        <link href="https://dev.to/sad1247/a-commenter-told-me-where-my-pdf-compressor-was-wasting-memory-they-were-right-4g46"/>
+        <title type="html"><![CDATA[Engineering a Zero-Expiry Bulk QR Code Generator: Run-Length SVG Merging & Web Worker ZIP Pipelines]]></title>
+        <id>https://dev.to/uchitchakma/engineering-a-zero-expiry-bulk-qr-code-generator-run-length-svg-merging-web-worker-zip-pipelines-51hm</id>
+        <link href="https://dev.to/uchitchakma/engineering-a-zero-expiry-bulk-qr-code-generator-run-length-svg-merging-web-worker-zip-pipelines-51hm"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Node.js Patched a Brotli Remote Code Execution Bug. Check Whether You're Exposed]]></title>
-        <id>https://dev.to/mango7777/nodejs-patched-a-brotli-remote-code-execution-bug-check-whether-youre-exposed-5kk</id>
-        <link href="https://dev.to/mango7777/nodejs-patched-a-brotli-remote-code-execution-bug-check-whether-youre-exposed-5kk"/>
+        <title type="html"><![CDATA[Conduit offset math in a few lines: multipliers, shrink, and why take-up has no default]]></title>
+        <id>https://dev.to/kanchaishaoxia/conduit-offset-math-in-a-few-lines-multipliers-shrink-and-why-take-up-has-no-default-1232</id>
+        <link href="https://dev.to/kanchaishaoxia/conduit-offset-math-in-a-few-lines-multipliers-shrink-and-why-take-up-has-no-default-1232"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A client-side utility or energy-bill estimator still ships its tariff bands]]></title>
-        <id>https://dev.to/veilvm/a-client-side-utility-or-energy-bill-estimator-still-ships-its-tariff-bands-32a6</id>
-        <link href="https://dev.to/veilvm/a-client-side-utility-or-energy-bill-estimator-still-ships-its-tariff-bands-32a6"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TripousJS: Desktop-Style Data Binding for the Web]]></title>
-        <id>https://dev.to/tbebekis/tripousjs-desktop-style-data-binding-for-the-web-2b63</id>
-        <link href="https://dev.to/tbebekis/tripousjs-desktop-style-data-binding-for-the-web-2b63"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
-        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-4j3b</id>
-        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-4j3b"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How We Built a 100% Offline Bhagavad Gita Mood Guide, 18-Chapter Reader & HTML5 Canvas Quote Card Studio]]></title>
-        <id>https://dev.to/kitwharf/how-we-built-a-100-offline-bhagavad-gita-mood-guide-18-chapter-reader-html5-canvas-quote-card-jaf</id>
-        <link href="https://dev.to/kitwharf/how-we-built-a-100-offline-bhagavad-gita-mood-guide-18-chapter-reader-html5-canvas-quote-card-jaf"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Custom HTML5 Canvas Engine for a Sci-Fi Tactical RPG + IndieDB Indie of the Year 2026 Voting]]></title>
-        <id>https://dev.to/jonie_rangel_051969a0f3fe/building-a-custom-html5-canvas-engine-for-a-sci-fi-tactical-rpg-indiedb-indie-of-the-year-2026-5ako</id>
-        <link href="https://dev.to/jonie_rangel_051969a0f3fe/building-a-custom-html5-canvas-engine-for-a-sci-fi-tactical-rpg-indiedb-indie-of-the-year-2026-5ako"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a legal document generator that never sees your data]]></title>
-        <id>https://dev.to/blankdocsuactrl/i-built-a-legal-document-generator-that-never-sees-your-data-1jgc</id>
-        <link href="https://dev.to/blankdocsuactrl/i-built-a-legal-document-generator-that-never-sees-your-data-1jgc"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Upgraded HTML5 <video controls> by Changing 3 Characters (TMG Media Player)]]></title>
-        <id>https://dev.to/tobi007del/i-upgraded-html5-by-changing-3-characters-tmg-media-player-30go</id>
-        <link href="https://dev.to/tobi007del/i-upgraded-html5-by-changing-3-characters-tmg-media-player-30go"/>
-        <updated>2026-12-01T16:00:00.000Z</updated>
-        <published>2026-12-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building an Interactive 3D Whisky Bar in Three.js with a 70-Shader Budget]]></title>
-        <id>https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255</id>
-        <link href="https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255"/>
+        <title type="html"><![CDATA[Check every URL in your sitemap for noindex, bad canonicals and redirects with one Node script]]></title>
+        <id>https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f</id>
+        <link href="https://dev.to/rizehub-ph/check-every-url-in-your-sitemap-for-noindex-bad-canonicals-and-redirects-with-one-node-script-4k0f"/>
         <updated>2026-12-01T16:00:00.000Z</updated>
         <published>2026-12-01T16:00:00.000Z</published>
     </entry>
