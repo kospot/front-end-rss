@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-03T10:01:58.158Z</updated>
+    <updated>2026-12-03T13:02:03.928Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,30 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects]]></title>
-        <id>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google says its new Gemini 4 voice model is faster — and can speak before you do]]></title>
-        <id>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</id>
-        <link href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Xbox is cracking down on achievement stacking]]></title>
-        <id>https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review</id>
-        <link href="https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This big and bold Bose Bluetooth speaker is $120 off right now]]></title>
-        <id>https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale"/>
+        <title type="html"><![CDATA[Mastodon launches a big update with pop-out composer and a visual refresh]]></title>
+        <id>https://www.theverge.com/tech/1048839/mastodon-redesign-5-update</id>
+        <link href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -50,16 +29,51 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mastodon launches a big update with pop-out composer and a visual refresh]]></title>
-        <id>https://www.theverge.com/tech/1048839/mastodon-redesign-5-update</id>
-        <link href="https://www.theverge.com/tech/1048839/mastodon-redesign-5-update"/>
+        <title type="html"><![CDATA[This big and bold Bose Bluetooth speaker is $120 off right now]]></title>
+        <id>https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers]]></title>
-        <id>https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/</id>
-        <link href="https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/"/>
+        <title type="html"><![CDATA[Xbox is cracking down on achievement stacking]]></title>
+        <id>https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review</id>
+        <link href="https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google says its new Gemini 4 voice model is faster — and can speak before you do]]></title>
+        <id>https://www.theverge.com/tech/1048977/google-gemini-4-live-launch</id>
+        <link href="https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cricut’s Joy 2 is $60 off and comes with enough supplies for 150 projects]]></title>
+        <id>https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Peloton Tread+ Vision Review: Is It Worth It?]]></title>
+        <id>https://www.wired.com/review/review-peloton-tread-plus-vision/</id>
+        <link href="https://www.wired.com/review/review-peloton-tread-plus-vision/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury]]></title>
+        <id>https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/</id>
+        <link href="https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Do Not Ignore This’: Tech Giants Sound Urgent New Alarm on Threats to Encryption]]></title>
+        <id>https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/</id>
+        <link href="https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -71,37 +85,23 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Waymo is opening its robotaxi services to teens in six more cities]]></title>
-        <id>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</id>
-        <link href="https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"/>
+        <title type="html"><![CDATA[Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers]]></title>
+        <id>https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/</id>
+        <link href="https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Someone made a website to help you find your Spotify Wrapped Audio Twin]]></title>
-        <id>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</id>
-        <link href="https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"/>
+        <title type="html"><![CDATA[This geothermal startup is betting lasers can slash drilling costs 95%]]></title>
+        <id>https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/</id>
+        <link href="https://techcrunch.com/2026/12/03/this-geothermal-startup-is-betting-lasers-can-slash-drilling-costs-95/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’]]></title>
-        <id>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</id>
-        <link href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mastodon redesigns its app, putting custom feeds in the spotlight]]></title>
-        <id>https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/</id>
-        <link href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients]]></title>
-        <id>https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/</id>
-        <link href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"/>
+        <title type="html"><![CDATA[Android’s new voice broadcasting feature could make noisy places more accessible]]></title>
+        <id>https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/</id>
+        <link href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -113,9 +113,37 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Android’s new voice broadcasting feature could make noisy places more accessible]]></title>
-        <id>https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/</id>
-        <link href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"/>
+        <title type="html"><![CDATA[Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients]]></title>
+        <id>https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/</id>
+        <link href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mastodon redesigns its app, putting custom feeds in the spotlight]]></title>
+        <id>https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/</id>
+        <link href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’]]></title>
+        <id>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</id>
+        <link href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Someone made a website to help you find your Spotify Wrapped Audio Twin]]></title>
+        <id>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</id>
+        <link href="https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Waymo is opening its robotaxi services to teens in six more cities]]></title>
+        <id>https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/</id>
+        <link href="https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -330,37 +358,9 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Amazon Just Launched Ergo. It Writes Code 75x Faster Than You Can Read It.]]></title>
-        <id>https://pub.towardsai.net/amazon-just-launched-ergo-it-writes-code-75x-faster-than-you-can-read-it-1fccf5c729d2?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/amazon-just-launched-ergo-it-writes-code-75x-faster-than-you-can-read-it-1fccf5c729d2?source=rss----98111c9905da---4"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Was Blamed for 121,000 Layoffs This Year. Here’s Where the New Jobs Are.]]></title>
-        <id>https://pub.towardsai.net/ai-was-blamed-for-121-000-layoffs-this-year-heres-where-the-new-jobs-are-2f682b12e8d4?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-was-blamed-for-121-000-layoffs-this-year-heres-where-the-new-jobs-are-2f682b12e8d4?source=rss----98111c9905da---4"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Agent Harness: The 6 Components Every Production Agent Needs]]></title>
-        <id>https://pub.towardsai.net/ai-agent-harness-the-6-components-every-production-agent-needs-19f26015e649?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-agent-harness-the-6-components-every-production-agent-needs-19f26015e649?source=rss----98111c9905da---4"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Do Transformers Understand Language? Attention, Word Order and RoPE Explained]]></title>
-        <id>https://pub.towardsai.net/how-do-transformers-understand-language-attention-word-order-and-rope-explained-6b585bda5e5b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-do-transformers-understand-language-attention-word-order-and-rope-explained-6b585bda5e5b?source=rss----98111c9905da---4"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LLM Evaluation 108: LLM Benchmarking — How Benchmarks Work and Why You Shouldn't Trust Them Blindly]]></title>
-        <id>https://pub.towardsai.net/llm-evaluation-108-llm-benchmarking-how-benchmarks-work-and-why-you-shouldnt-trust-them-blindly-7dea43dd0f5a?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/llm-evaluation-108-llm-benchmarking-how-benchmarks-work-and-why-you-shouldnt-trust-them-blindly-7dea43dd0f5a?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[What Would It Take to Simulate GTA 6’s Open World in Python?]]></title>
+        <id>https://pub.towardsai.net/what-would-it-take-to-simulate-gta-6s-open-world-in-python-b55420b3dd56?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-would-it-take-to-simulate-gta-6s-open-world-in-python-b55420b3dd56?source=rss----98111c9905da---4"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
