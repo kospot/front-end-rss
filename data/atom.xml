@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-03T04:01:16.914Z</updated>
+    <updated>2026-12-03T07:01:51.532Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -57,13 +57,6 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New Human Rights Complaint Targets OpenAI’s Emissions]]></title>
-        <id>https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/</id>
-        <link href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Flock Cuts Hundreds of Jobs as Cities Abandon Its License Plate Readers]]></title>
         <id>https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/</id>
         <link href="https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/"/>
@@ -71,44 +64,9 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Android’s new voice broadcasting feature could make noisy places more accessible]]></title>
-        <id>https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/</id>
-        <link href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI software factories still need human help, says Sonar CEO Tariq Shaukat]]></title>
-        <id>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</id>
-        <link href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients]]></title>
-        <id>https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/</id>
-        <link href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mastodon redesigns its app, putting custom feeds in the spotlight]]></title>
-        <id>https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/</id>
-        <link href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’]]></title>
-        <id>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</id>
-        <link href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Someone made a website to help you find your Spotify Wrapped Audio Twin]]></title>
-        <id>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</id>
-        <link href="https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"/>
+        <title type="html"><![CDATA[New Human Rights Complaint Targets OpenAI’s Emissions]]></title>
+        <id>https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/</id>
+        <link href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -120,79 +78,121 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OmniDrive: Firmware for optical drives to read proprietary game discs]]></title>
-        <id>https://github.com/RibShark/OmniDrive</id>
-        <link href="https://github.com/RibShark/OmniDrive"/>
+        <title type="html"><![CDATA[Someone made a website to help you find your Spotify Wrapped Audio Twin]]></title>
+        <id>https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/</id>
+        <link href="https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Chengdu Roam – Hand-painted 3D open-world Chengdu in Three.js]]></title>
-        <id>https://studio.nodebudget.dev/games/chengdu-roam/</id>
-        <link href="https://studio.nodebudget.dev/games/chengdu-roam/"/>
+        <title type="html"><![CDATA[Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’]]></title>
+        <id>https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/</id>
+        <link href="https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Transformer Architecture: From Intuition to Implementation]]></title>
-        <id>https://waylandz.com/llm-transformer-book-en/</id>
-        <link href="https://waylandz.com/llm-transformer-book-en/"/>
+        <title type="html"><![CDATA[Mastodon redesigns its app, putting custom feeds in the spotlight]]></title>
+        <id>https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/</id>
+        <link href="https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities]]></title>
-        <id>https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities</id>
-        <link href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"/>
+        <title type="html"><![CDATA[Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients]]></title>
+        <id>https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/</id>
+        <link href="https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Electronics Journal (1930)[pdf]]]></title>
-        <id>https://www.worldradiohistory.com/Archive-Electronics/30s/Electronics-1930-04-Original.pdf</id>
-        <link href="https://www.worldradiohistory.com/Archive-Electronics/30s/Electronics-1930-04-Original.pdf"/>
+        <title type="html"><![CDATA[AI software factories still need human help, says Sonar CEO Tariq Shaukat]]></title>
+        <id>https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/</id>
+        <link href="https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
-        <id>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</id>
-        <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"/>
+        <title type="html"><![CDATA[Android’s new voice broadcasting feature could make noisy places more accessible]]></title>
+        <id>https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/</id>
+        <link href="https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The New Science of Managing Agents]]></title>
-        <id>https://agent-sciences.org/blog/ams/</id>
-        <link href="https://agent-sciences.org/blog/ams/"/>
+        <title type="html"><![CDATA[Nvidia lawyer Teter testified suspected Chinese spy asked Jensen for job: Meeks]]></title>
+        <id>https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html</id>
+        <link href="https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Use H.264 to decide which tokens of video diffusion condition can skip]]></title>
-        <id>https://github.com/Kiteretsu77/CodecOPSD</id>
-        <link href="https://github.com/Kiteretsu77/CodecOPSD"/>
+        <title type="html"><![CDATA[Set GOMAXPROCS of small Go program to avoid overhead when run it on large host]]></title>
+        <id>https://peng.fyi/post/gomaxprocs-for-small-go-programs/</id>
+        <link href="https://peng.fyi/post/gomaxprocs-for-small-go-programs/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A rule buried among 3k facts: pushing rules to coding agents vs. search]]></title>
-        <id>https://news.ycombinator.com/item?id=50739278</id>
-        <link href="https://news.ycombinator.com/item?id=50739278"/>
+        <title type="html"><![CDATA[Show HN: Nutation is a browser extension for translating pages efficiently]]></title>
+        <id>https://github.com/streamwhite/nutation</id>
+        <link href="https://github.com/streamwhite/nutation"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Modern WebKit on OS X 10.9 with support for uBlock Origin]]></title>
-        <id>https://github.com/Wowfunhappy/WebKit</id>
-        <link href="https://github.com/Wowfunhappy/WebKit"/>
+        <title type="html"><![CDATA[Show HN: Get Bingo Card – free 2027 goal bingo card maker, no sign-up]]></title>
+        <id>https://getbingocard.com/</id>
+        <link href="https://getbingocard.com/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple's HomeView Is Backordered into February]]></title>
-        <id>https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/</id>
-        <link href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/"/>
+        <title type="html"><![CDATA[ZeroCut: Trim your long DJI videos thereby saving space]]></title>
+        <id>https://github.com/sahilsk/ZeroCut</id>
+        <link href="https://github.com/sahilsk/ZeroCut"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[She Brought Meta and Trump Together–Just in Time for the Democratic Onslaught]]></title>
+        <id>https://www.wsj.com/tech/dina-powell-mccormick-meta-trump-zuckerberg-ai-d5984bdc</id>
+        <link href="https://www.wsj.com/tech/dina-powell-mccormick-meta-trump-zuckerberg-ai-d5984bdc"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Musk is running from what he did to the world's poorest kids]]></title>
+        <id>https://www.editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids/</id>
+        <link href="https://www.editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: debian-on-fuchsia - Run an unmodified Debian graphically on Fuchsia]]></title>
+        <id>https://github.com/flamecoals/debian-on-fuchsia/tree/main</id>
+        <link href="https://github.com/flamecoals/debian-on-fuchsia/tree/main"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Really Stream Into Your LiveView Streams]]></title>
+        <id>https://krasen.be/really-stream-into-your-live-view-streams.html</id>
+        <link href="https://krasen.be/really-stream-into-your-live-view-streams.html"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A guide to tradeoffs when designing a data format]]></title>
+        <id>https://mostlyquantized.com/blog/format-coordinates</id>
+        <link href="https://mostlyquantized.com/blog/format-coordinates"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Namibia's 'fairy circles' may be explained at last (2017)]]></title>
+        <id>https://www.theguardian.com/science/2017/jan/18/the-secret-of-namibias-fairy-circles-may-be-explained-at-last</id>
+        <link href="https://www.theguardian.com/science/2017/jan/18/the-secret-of-namibias-fairy-circles-may-be-explained-at-last"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -204,9 +204,79 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Namibia's 'fairy circles' may be explained at last (2017)]]></title>
-        <id>https://www.theguardian.com/science/2017/jan/18/the-secret-of-namibias-fairy-circles-may-be-explained-at-last</id>
-        <link href="https://www.theguardian.com/science/2017/jan/18/the-secret-of-namibias-fairy-circles-may-be-explained-at-last"/>
+        <title type="html"><![CDATA[Apple's HomeView Is Backordered into February]]></title>
+        <id>https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/</id>
+        <link href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Modern WebKit on OS X 10.9 with support for uBlock Origin]]></title>
+        <id>https://github.com/Wowfunhappy/WebKit</id>
+        <link href="https://github.com/Wowfunhappy/WebKit"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A rule buried among 3k facts: pushing rules to coding agents vs. search]]></title>
+        <id>https://news.ycombinator.com/item?id=50739278</id>
+        <link href="https://news.ycombinator.com/item?id=50739278"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Use H.264 to decide which tokens of video diffusion condition can skip]]></title>
+        <id>https://github.com/Kiteretsu77/CodecOPSD</id>
+        <link href="https://github.com/Kiteretsu77/CodecOPSD"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The New Science of Managing Agents]]></title>
+        <id>https://agent-sciences.org/blog/ams/</id>
+        <link href="https://agent-sciences.org/blog/ams/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
+        <id>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</id>
+        <link href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Electronics Journal (1930)[pdf]]]></title>
+        <id>https://www.worldradiohistory.com/Archive-Electronics/30s/Electronics-1930-04-Original.pdf</id>
+        <link href="https://www.worldradiohistory.com/Archive-Electronics/30s/Electronics-1930-04-Original.pdf"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities]]></title>
+        <id>https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities</id>
+        <link href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Transformer Architecture: From Intuition to Implementation]]></title>
+        <id>https://waylandz.com/llm-transformer-book-en/</id>
+        <link href="https://waylandz.com/llm-transformer-book-en/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Chengdu Roam – Hand-painted 3D open-world Chengdu in Three.js]]></title>
+        <id>https://studio.nodebudget.dev/games/chengdu-roam/</id>
+        <link href="https://studio.nodebudget.dev/games/chengdu-roam/"/>
+        <updated>2026-12-02T16:00:00.000Z</updated>
+        <published>2026-12-02T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OmniDrive: Firmware for optical drives to read proprietary game discs]]></title>
+        <id>https://github.com/RibShark/OmniDrive</id>
+        <link href="https://github.com/RibShark/OmniDrive"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -239,16 +309,16 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Datasette Charts: Datasette Advent Day 2]]></title>
-        <id>https://simonwillison.net/2026/Dec/2/datasette-charts/</id>
-        <link href="https://simonwillison.net/2026/Dec/2/datasette-charts/"/>
+        <title type="html"><![CDATA[datasette 1.0a47]]></title>
+        <id>https://simonwillison.net/2026/Dec/2/datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/2/datasette/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[datasette 1.0a47]]></title>
-        <id>https://simonwillison.net/2026/Dec/2/datasette/</id>
-        <link href="https://simonwillison.net/2026/Dec/2/datasette/"/>
+        <title type="html"><![CDATA[Datasette Charts: Datasette Advent Day 2]]></title>
+        <id>https://simonwillison.net/2026/Dec/2/datasette-charts/</id>
+        <link href="https://simonwillison.net/2026/Dec/2/datasette-charts/"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
@@ -260,107 +330,37 @@
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why does my Web Audio gain click when a MIDI fader moves?]]></title>
-        <id>https://dev.to/shubhra_saha_9b6c62430559/why-does-my-web-audio-gain-click-when-a-midi-fader-moves-1fj6</id>
-        <link href="https://dev.to/shubhra_saha_9b6c62430559/why-does-my-web-audio-gain-click-when-a-midi-fader-moves-1fj6"/>
+        <title type="html"><![CDATA[Web Audio plays my sample once. Why does the second MIDI hit fail?]]></title>
+        <id>https://dev.to/shubhra_saha_9b6c62430559/web-audio-plays-my-sample-once-why-does-the-second-midi-hit-fail-3j79</id>
+        <link href="https://dev.to/shubhra_saha_9b6c62430559/web-audio-plays-my-sample-once-why-does-the-second-midi-hit-fail-3j79"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I Built a 100% Client-Side 3D STL, 3MF, SVG & G-code Workbench in Pure JavaScript (Zero Cloud Uploads)]]></title>
-        <id>https://dev.to/cicadaca/why-i-built-a-100-client-side-3d-stl-3mf-svg-g-code-workbench-in-pure-javascript-zero-cloud-4ncb</id>
-        <link href="https://dev.to/cicadaca/why-i-built-a-100-client-side-3d-stl-3mf-svg-g-code-workbench-in-pure-javascript-zero-cloud-4ncb"/>
+        <title type="html"><![CDATA[Devlog: Set English as the Default Language]]></title>
+        <id>https://dev.to/weirdcodesofficial/devlog-set-english-as-the-default-language-29e4</id>
+        <link href="https://dev.to/weirdcodesofficial/devlog-set-english-as-the-default-language-29e4"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The WebMCP Security Checklist: Protecting Client-Side Agent Tools Before Release]]></title>
-        <id>https://dev.to/webmcply/the-webmcp-security-checklist-protecting-client-side-agent-tools-before-release-3k48</id>
-        <link href="https://dev.to/webmcply/the-webmcp-security-checklist-protecting-client-side-agent-tools-before-release-3k48"/>
+        <title type="html"><![CDATA[Your Static Host Can Silently Break Import Attributes]]></title>
+        <id>https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3</id>
+        <link href="https://dev.to/parsajiravand/your-static-host-can-silently-break-import-attributes-56g3"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Shuffle once, then deal: making balanced teams in JavaScript]]></title>
-        <id>https://dev.to/_a365abd8a5814ad1fb697/shuffle-once-then-deal-making-balanced-teams-in-javascript-4lm7</id>
-        <link href="https://dev.to/_a365abd8a5814ad1fb697/shuffle-once-then-deal-making-balanced-teams-in-javascript-4lm7"/>
+        <title type="html"><![CDATA[A live pay dashboard in one HTML file: a static Hugging Face Space on a keyless API]]></title>
+        <id>https://dev.to/aitrainingpay/a-live-pay-dashboard-in-one-html-file-a-static-hugging-face-space-on-a-keyless-api-i5l</id>
+        <link href="https://dev.to/aitrainingpay/a-live-pay-dashboard-in-one-html-file-a-static-hugging-face-space-on-a-keyless-api-i5l"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Digital Mystery 02: Why doesn’t 0.30 match 0.30?]]></title>
-        <id>https://dev.to/uulab/digital-mystery-02-why-doesnt-030-match-030-59h2</id>
-        <link href="https://dev.to/uulab/digital-mystery-02-why-doesnt-030-match-030-59h2"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Daily Pick 02: Use Papa Parse to catch CSV item-code collisions]]></title>
-        <id>https://dev.to/uulab/daily-pick-02-use-papa-parse-to-catch-csv-item-code-collisions-579n</id>
-        <link href="https://dev.to/uulab/daily-pick-02-use-papa-parse-to-catch-csv-item-code-collisions-579n"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sell a digital download from a static site with Stripe Payment Links: no backend, tested end to end]]></title>
-        <id>https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij</id>
-        <link href="https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two routes to the same NaOH + HCl reaction give the same -101.8 kJ/mol, checked in JavaScript (Hess's law)]]></title>
-        <id>https://dev.to/surendrasinghkamboj/two-routes-to-the-same-naoh-hcl-reaction-give-the-same-1018-kjmol-checked-in-javascript-4lol</id>
-        <link href="https://dev.to/surendrasinghkamboj/two-routes-to-the-same-naoh-hcl-reaction-give-the-same-1018-kjmol-checked-in-javascript-4lol"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Decibels are logarithmic: a factory floor is 100,000,000x louder than a whisper, not 5x, in JavaScript]]></title>
-        <id>https://dev.to/surendrasinghkamboj/decibels-are-logarithmic-a-factory-floor-is-100000000x-louder-than-a-whisper-not-5x-in-1788</id>
-        <link href="https://dev.to/surendrasinghkamboj/decibels-are-logarithmic-a-factory-floor-is-100000000x-louder-than-a-whisper-not-5x-in-1788"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How close can a 5.5 MeV alpha particle get to a gold nucleus? Rutherford scattering in JavaScript]]></title>
-        <id>https://dev.to/surendrasinghkamboj/how-close-can-a-55-mev-alpha-particle-get-to-a-gold-nucleus-rutherford-scattering-in-javascript-833</id>
-        <link href="https://dev.to/surendrasinghkamboj/how-close-can-a-55-mev-alpha-particle-get-to-a-gold-nucleus-rutherford-scattering-in-javascript-833"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Slipping a dielectric into a capacitor in JavaScript: C and Q both jump by the same factor]]></title>
-        <id>https://dev.to/surendrasinghkamboj/slipping-a-dielectric-into-a-capacitor-in-javascript-c-and-q-both-jump-by-the-same-factor-1kh</id>
-        <link href="https://dev.to/surendrasinghkamboj/slipping-a-dielectric-into-a-capacitor-in-javascript-c-and-q-both-jump-by-the-same-factor-1kh"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why a cyclotron never needs to retune its frequency, checked in JavaScript]]></title>
-        <id>https://dev.to/surendrasinghkamboj/why-a-cyclotron-never-needs-to-retune-its-frequency-checked-in-javascript-47m6</id>
-        <link href="https://dev.to/surendrasinghkamboj/why-a-cyclotron-never-needs-to-retune-its-frequency-checked-in-javascript-47m6"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The geometry of hanging a TV, in 40 lines of JavaScript]]></title>
-        <id>https://dev.to/getmediawall/the-geometry-of-hanging-a-tv-in-40-lines-of-javascript-2m92</id>
-        <link href="https://dev.to/getmediawall/the-geometry-of-hanging-a-tv-in-40-lines-of-javascript-2m92"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When a daily exchange rate isn't enough: getting rates that update every minute]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/when-a-daily-exchange-rate-isnt-enough-getting-rates-that-update-every-minute-2i17</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/when-a-daily-exchange-rate-isnt-enough-getting-rates-that-update-every-minute-2i17"/>
-        <updated>2026-12-02T16:00:00.000Z</updated>
-        <published>2026-12-02T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Human-like gestures and identity reset on Phonebox]]></title>
-        <id>https://dev.to/phonebox/human-like-gestures-and-identity-reset-on-phonebox-1edl</id>
-        <link href="https://dev.to/phonebox/human-like-gestures-and-identity-reset-on-phonebox-1edl"/>
+        <title type="html"><![CDATA[Running a selfie color-season test entirely in the browser with MediaPipe]]></title>
+        <id>https://dev.to/venn/running-a-selfie-color-season-test-entirely-in-the-browser-with-mediapipe-10k</id>
+        <link href="https://dev.to/venn/running-a-selfie-color-season-test-entirely-in-the-browser-with-mediapipe-10k"/>
         <updated>2026-12-02T16:00:00.000Z</updated>
         <published>2026-12-02T16:00:00.000Z</published>
     </entry>
