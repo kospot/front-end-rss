@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-04T10:01:26.228Z</updated>
+    <updated>2026-12-04T13:01:54.071Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,13 +15,6 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[派早报：微信适配液态玻璃和 iPhone Duo 等]]></title>
-        <id>https://sspai.com/post/119998</id>
-        <link href="https://sspai.com/post/119998"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器]]></title>
         <id>https://sspai.com/post/119956</id>
         <link href="https://sspai.com/post/119956"/>
@@ -29,16 +22,23 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sony is offering preorders for refurbished PS5s — this is where we’re at]]></title>
-        <id>https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders</id>
-        <link href="https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"/>
+        <title type="html"><![CDATA[派早报：微信适配液态玻璃和 iPhone Duo 等]]></title>
+        <id>https://sspai.com/post/119998</id>
+        <link href="https://sspai.com/post/119998"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LinkedIn still has a ton of AI posts]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"/>
+        <title type="html"><![CDATA[Valve’s canceled indie showcase has left some developers scrambling]]></title>
+        <id>https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled</id>
+        <link href="https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Googlebooks now let you remap Caps Lock]]></title>
+        <id>https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping</id>
+        <link href="https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
@@ -50,23 +50,30 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inference startup Baseten raises $3B at $30B valuation]]></title>
-        <id>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</id>
-        <link href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"/>
+        <title type="html"><![CDATA[LinkedIn still has a ton of AI posts]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin]]></title>
-        <id>https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/</id>
-        <link href="https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"/>
+        <title type="html"><![CDATA[Sony is offering preorders for refurbished PS5s — this is where we’re at]]></title>
+        <id>https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders</id>
+        <link href="https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The most important indicator in AI hasn’t turned red yet]]></title>
-        <id>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</id>
-        <link href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"/>
+        <title type="html"><![CDATA[AI Kids Toys Are Close to Extinction This Christmas]]></title>
+        <id>https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/</id>
+        <link href="https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CMF Speaker S and Speaker M Review: Pint-Sized Fun]]></title>
+        <id>https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/</id>
+        <link href="https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
@@ -78,275 +85,72 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Face tracking without camera?"PiEEG XR," which map muscle activity to an avatar]]></title>
-        <id>https://metacul-frontier.com/?p=41240</id>
-        <link href="https://metacul-frontier.com/?p=41240"/>
+        <title type="html"><![CDATA[The most important indicator in AI hasn’t turned red yet]]></title>
+        <id>https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/</id>
+        <link href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenTubeX is an open-source, highly customizable, privacy-focused YouTube client]]></title>
-        <id>https://github.com/OpenTubeX/OpenTubeX</id>
-        <link href="https://github.com/OpenTubeX/OpenTubeX"/>
+        <title type="html"><![CDATA[Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin]]></title>
+        <id>https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/</id>
+        <link href="https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta faces fines as EU accuses it of failing to protect users from scammers]]></title>
-        <id>https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/</id>
-        <link href="https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/"/>
+        <title type="html"><![CDATA[Inference startup Baseten raises $3B at $30B valuation]]></title>
+        <id>https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/</id>
+        <link href="https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Iame – An Emacs-style terminal Matrix client]]></title>
-        <id>https://github.com/haschka/iame</id>
-        <link href="https://github.com/haschka/iame"/>
+        <title type="html"><![CDATA[Making BM25 OR queries fast for agents, inside and across Parquet files]]></title>
+        <id>https://infino.ai/blog/or-queries/</id>
+        <link href="https://infino.ai/blog/or-queries/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Blessh: SSH over BLE]]></title>
-        <id>https://github.com/lomalkin/blessh</id>
-        <link href="https://github.com/lomalkin/blessh"/>
+        <title type="html"><![CDATA[Ukraine's robot missions and Russian war casualties both reach record highs]]></title>
+        <id>https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/</id>
+        <link href="https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Euclyd takes aim at Nvidia with 100x more efficient AI chip]]></title>
-        <id>https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip</id>
-        <link href="https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip"/>
+        <title type="html"><![CDATA[For the First Time, Physicists Have Observed Light Reflecting Backward in Time]]></title>
+        <id>https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time</id>
+        <link href="https://www.sciencealert.com/for-the-first-time-physicists-have-observed-light-reflecting-backward-in-time"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fantastical Maps from Legendary Stories]]></title>
-        <id>https://zentralbibliothek.pageflow.io/fantastical-maps-from-legendary-stories</id>
-        <link href="https://zentralbibliothek.pageflow.io/fantastical-maps-from-legendary-stories"/>
+        <title type="html"><![CDATA[Wood becomes strong, flexible and transparent with a new chemical method]]></title>
+        <id>https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html</id>
+        <link href="https://phys.org/news/2026-12-wood-strong-flexible-transparent-chemical.html"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Getting my home IT ready for quantum computers]]></title>
-        <id>https://marionogueira.com/Post-Quantum-Encryption/</id>
-        <link href="https://marionogueira.com/Post-Quantum-Encryption/"/>
+        <title type="html"><![CDATA[AWS research: AI systems are the fastest-growing target for threat actors]]></title>
+        <id>https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence</id>
+        <link href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Soldiers of Misfortune: The Drawings of Urs Graf the Elder]]></title>
-        <id>https://publicdomainreview.org/essay/soldiers-of-misfortune/</id>
-        <link href="https://publicdomainreview.org/essay/soldiers-of-misfortune/"/>
+        <title type="html"><![CDATA[Show HN: Python script to help local agents connect Colab/pod easier with E2EE]]></title>
+        <id>https://github.com/chaosprint/podwire</id>
+        <link href="https://github.com/chaosprint/podwire"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Reverse Video Search – trace the source of any video clip]]></title>
-        <id>https://reversevideosearch.co/</id>
-        <link href="https://reversevideosearch.co/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Nails, a Rails-inspired web framework in Rust]]></title>
-        <id>https://github.com/wesleygrimes/nails</id>
-        <link href="https://github.com/wesleygrimes/nails"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-Live [video]]]></title>
-        <id>https://www.youtube.com/watch?v=87DwPZhcdTQ</id>
-        <link href="https://www.youtube.com/watch?v=87DwPZhcdTQ"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Free Domainsproject.org Tool – Website Audit]]></title>
-        <id>https://domainsproject.org/tools/audit</id>
-        <link href="https://domainsproject.org/tools/audit"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The NSA's six steps to prepare for post-quantum cryptography]]></title>
-        <id>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</id>
-        <link href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Basic post-quantum mitigations on Windows 11]]></title>
-        <id>https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/</id>
-        <link href="https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Demand for Frontier Intelligence]]></title>
-        <id>https://openai.com/index/the-demand-for-frontier-intelligence/</id>
-        <link href="https://openai.com/index/the-demand-for-frontier-intelligence/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FantasticML: Expert-Verified Evaluation of Agents at the Frontier of ML Research]]></title>
-        <id>https://arxiv.org/abs/2612.03329</id>
-        <link href="https://arxiv.org/abs/2612.03329"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia CEO faces ridicule and rebuke from both parties over affair scandal]]></title>
-        <id>https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/</id>
-        <link href="https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Europa Concept (Full Documentary) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Lbnb_HZP9io</id>
-        <link href="https://www.youtube.com/watch?v=Lbnb_HZP9io"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What This Week's Cryptography News Means for You]]></title>
-        <id>https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you</id>
-        <link href="https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: PosKVM – Open SSH and VNC from the same device card]]></title>
-        <id>https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350</id>
-        <link href="https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Get notified when an outage happens]]></title>
-        <id>https://pushout.app/@outages</id>
-        <link href="https://pushout.app/@outages"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lojycal Procurement, From purchase to vendor dispatch, asset register and ERP]]></title>
-        <id>https://www.lojycal.com/procurement</id>
-        <link href="https://www.lojycal.com/procurement"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A tool to check post-quantum cryptography readiness of websites]]></title>
-        <id>https://ispostquantumready.com/</id>
-        <link href="https://ispostquantumready.com/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computing ab+CD and other expressions with correct rounding in binary floating-p]]></title>
-        <id>https://hal.science/hal-05874593</id>
-        <link href="https://hal.science/hal-05874593"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Marble3 – a 3D game engine for the web]]></title>
-        <id>https://marble3.dev/</id>
-        <link href="https://marble3.dev/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code]]></title>
-        <id>https://github.com/ADevBelgie/zmb-audit</id>
-        <link href="https://github.com/ADevBelgie/zmb-audit"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]]]></title>
-        <id>https://www.youtube.com/watch?v=e9w-cutHG4c</id>
-        <link href="https://www.youtube.com/watch?v=e9w-cutHG4c"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[People are reading too much into the gov advisories and listening to conjecture]]></title>
-        <id>https://twitter.com/RGB_Lights/status/2128484066400047581</id>
-        <link href="https://twitter.com/RGB_Lights/status/2128484066400047581"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Covid: Something different seems to be happening this year]]></title>
-        <id>https://twitter.com/1goodtern/status/2128235567855157514</id>
-        <link href="https://twitter.com/1goodtern/status/2128235567855157514"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HTML is dead: Markdown is the new Markup]]></title>
-        <id>https://disassociated.com/html-dead-markdown-new-markup/</id>
-        <link href="https://disassociated.com/html-dead-markdown-new-markup/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[0-dep REST API and MCP unifying Polymarket, Kalshi and Manifold live odds]]></title>
-        <id>https://github.com/matiascorrea2024-star/prediction-markets-intelligence-api</id>
-        <link href="https://github.com/matiascorrea2024-star/prediction-markets-intelligence-api"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: ISH – a Rust agent runtime with SDKs for six languages]]></title>
-        <id>https://github.com/ish-harness/ish-harness</id>
-        <link href="https://github.com/ish-harness/ish-harness"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rust Anything: Migrate your app to Rust and check it still behaves the same]]></title>
-        <id>https://github.com/erkamyaman/rust-anything</id>
-        <link href="https://github.com/erkamyaman/rust-anything"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tell HN: The next frontier in AI is making it sound like a normal person]]></title>
-        <id>https://news.ycombinator.com/item?id=50757067</id>
-        <link href="https://news.ycombinator.com/item?id=50757067"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Spatie ported their Laravel packages to Rust and Go]]></title>
-        <id>https://spatie.be/blog/weve-brought-our-packages-to-rust</id>
-        <link href="https://spatie.be/blog/weve-brought-our-packages-to-rust"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SolDocs: Free, encrypted document and pdf editor]]></title>
-        <id>https://soldocs.org/</id>
-        <link href="https://soldocs.org/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[P-256 certificate authorities will be blocked by Google Chrome on March 15, 2027]]></title>
-        <id>https://twitter.com/iangcarroll/status/2128716458159190202</id>
-        <link href="https://twitter.com/iangcarroll/status/2128716458159190202"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)]]></title>
-        <id>https://thinpack.dev/how-it-works</id>
-        <link href="https://thinpack.dev/how-it-works"/>
+        <title type="html"><![CDATA[The journey of a fast accessible web app: 25 years of traintimes.org.uk]]></title>
+        <id>https://www.youtube.com/watch?v=4S0RLnOtqN4</id>
+        <link href="https://www.youtube.com/watch?v=4S0RLnOtqN4"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
@@ -358,9 +162,205 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Agent Skills at Scale: What Uber Learned from a Million Skill Invocations a Month]]></title>
-        <id>https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)]]></title>
+        <id>https://thinpack.dev/how-it-works</id>
+        <link href="https://thinpack.dev/how-it-works"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[P-256 certificate authorities will be blocked by Google Chrome on March 15, 2027]]></title>
+        <id>https://twitter.com/iangcarroll/status/2128716458159190202</id>
+        <link href="https://twitter.com/iangcarroll/status/2128716458159190202"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SolDocs: Free, encrypted document and pdf editor]]></title>
+        <id>https://soldocs.org/</id>
+        <link href="https://soldocs.org/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spatie ported their Laravel packages to Rust and Go]]></title>
+        <id>https://spatie.be/blog/weve-brought-our-packages-to-rust</id>
+        <link href="https://spatie.be/blog/weve-brought-our-packages-to-rust"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tell HN: The next frontier in AI is making it sound like a normal person]]></title>
+        <id>https://news.ycombinator.com/item?id=50757067</id>
+        <link href="https://news.ycombinator.com/item?id=50757067"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rust Anything: Migrate your app to Rust and check it still behaves the same]]></title>
+        <id>https://github.com/erkamyaman/rust-anything</id>
+        <link href="https://github.com/erkamyaman/rust-anything"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: ISH – a Rust agent runtime with SDKs for six languages]]></title>
+        <id>https://github.com/ish-harness/ish-harness</id>
+        <link href="https://github.com/ish-harness/ish-harness"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[0-dep REST API and MCP unifying Polymarket, Kalshi and Manifold live odds]]></title>
+        <id>https://github.com/matiascorrea2024-star/prediction-markets-intelligence-api</id>
+        <link href="https://github.com/matiascorrea2024-star/prediction-markets-intelligence-api"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML is dead: Markdown is the new Markup]]></title>
+        <id>https://disassociated.com/html-dead-markdown-new-markup/</id>
+        <link href="https://disassociated.com/html-dead-markdown-new-markup/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Covid: Something different seems to be happening this year]]></title>
+        <id>https://twitter.com/1goodtern/status/2128235567855157514</id>
+        <link href="https://twitter.com/1goodtern/status/2128235567855157514"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[People are reading too much into the gov advisories and listening to conjecture]]></title>
+        <id>https://twitter.com/RGB_Lights/status/2128484066400047581</id>
+        <link href="https://twitter.com/RGB_Lights/status/2128484066400047581"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]]]></title>
+        <id>https://www.youtube.com/watch?v=e9w-cutHG4c</id>
+        <link href="https://www.youtube.com/watch?v=e9w-cutHG4c"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code]]></title>
+        <id>https://github.com/ADevBelgie/zmb-audit</id>
+        <link href="https://github.com/ADevBelgie/zmb-audit"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Marble3 – a 3D game engine for the web]]></title>
+        <id>https://marble3.dev/</id>
+        <link href="https://marble3.dev/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Computing ab+CD and other expressions with correct rounding in binary floating-p]]></title>
+        <id>https://hal.science/hal-05874593</id>
+        <link href="https://hal.science/hal-05874593"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A tool to check post-quantum cryptography readiness of websites]]></title>
+        <id>https://ispostquantumready.com/</id>
+        <link href="https://ispostquantumready.com/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lojycal Procurement, From purchase to vendor dispatch, asset register and ERP]]></title>
+        <id>https://www.lojycal.com/procurement</id>
+        <link href="https://www.lojycal.com/procurement"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get notified when an outage happens]]></title>
+        <id>https://pushout.app/@outages</id>
+        <link href="https://pushout.app/@outages"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: PosKVM – Open SSH and VNC from the same device card]]></title>
+        <id>https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350</id>
+        <link href="https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What This Week's Cryptography News Means for You]]></title>
+        <id>https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Europa Concept (Full Documentary) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Lbnb_HZP9io</id>
+        <link href="https://www.youtube.com/watch?v=Lbnb_HZP9io"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia CEO faces ridicule and rebuke from both parties over affair scandal]]></title>
+        <id>https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/</id>
+        <link href="https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FantasticML: Expert-Verified Evaluation of Agents at the Frontier of ML Research]]></title>
+        <id>https://arxiv.org/abs/2612.03329</id>
+        <link href="https://arxiv.org/abs/2612.03329"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Demand for Frontier Intelligence]]></title>
+        <id>https://openai.com/index/the-demand-for-frontier-intelligence/</id>
+        <link href="https://openai.com/index/the-demand-for-frontier-intelligence/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Basic post-quantum mitigations on Windows 11]]></title>
+        <id>https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/</id>
+        <link href="https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The NSA's six steps to prepare for post-quantum cryptography]]></title>
+        <id>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</id>
+        <link href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Free Domainsproject.org Tool – Website Audit]]></title>
+        <id>https://domainsproject.org/tools/audit</id>
+        <link href="https://domainsproject.org/tools/audit"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-Live [video]]]></title>
+        <id>https://www.youtube.com/watch?v=87DwPZhcdTQ</id>
+        <link href="https://www.youtube.com/watch?v=87DwPZhcdTQ"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Nails, a Rails-inspired web framework in Rust]]></title>
+        <id>https://github.com/wesleygrimes/nails</id>
+        <link href="https://github.com/wesleygrimes/nails"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>

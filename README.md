@@ -10,13 +10,13 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-04 18:01:25，:rocket: 更新条数: +2837， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-04 21:01:52，:rocket: 更新条数: +2925， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
 - [Node-Weekly](#node-weekly)  
 - [JavaScript-Weekly](#javascript-weekly)  
-- [MDN-Blog](#mdn-blog)  
+- [MDN-Blog](#mdn-blog)![](/assets/dot.png)   
 - [CSS-Tricks](#css-tricks)  
 - [Smashing-Magazine](#smashing-magazine)![](/assets/dot.png)   
 - [Frontend-Masters-Blog](#frontend-masters-blog)  
@@ -33,23 +33,23 @@
 - [阮一峰](#阮一峰)  
 - [Anthony-Fu](#anthony-fu)![](/assets/dot.png)   
 - [Randy's-Blog](#randy's-blog)![](/assets/dot.png)   
-- [GitHub-Trending-JS](#github-trending-js)  
+- [GitHub-Trending-JS](#github-trending-js)![](/assets/dot.png)   
 - [美团技术团队](#美团技术团队)  
 - [InfoQ](#infoq)  
 - [GitHub-Engineering](#github-engineering)  
-- [O'Reilly-Radar](#o'reilly-radar)  
+- [O'Reilly-Radar](#o'reilly-radar)![](/assets/dot.png)   
 - [Martin-Fowler](#martin-fowler)![](/assets/dot.png)   
 - [arXiv-ML](#arxiv-ml)  
 - [HuggingFace-Blog](#huggingface-blog)  
 - [smol.ai](#smol.ai)![](/assets/dot.png)   
-- [Towards-AI](#towards-ai)  
+- [Towards-AI](#towards-ai)![](/assets/dot.png)   
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
 - [Hacker-News](#hacker-news)![](/assets/dot.png)   
 - [TechCrunch](#techcrunch)![](/assets/dot.png)   
-- [Wired](#wired)  
-- [Engadget](#engadget)  
+- [Wired](#wired)![](/assets/dot.png)   
+- [Engadget](#engadget)![](/assets/dot.png)   
 - [少数派](#少数派)![](/assets/dot.png)   
 
 ## 文章链接
@@ -134,8 +134,8 @@
 
 - [2026-12-01-Building-A-Personal-Cross-Browser-Testing-Checklist-From-Hard-Won-Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/)  
 - [2026-11-30-A-Little-Magic-In-December’s-Hustle-2026-Wallpapers-Edition](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/)  
-- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-17-AI-Sped-Up-The-Build:-How-Can-Accessibility-Testing-Keep-Up?](https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/)  
+- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-12-Should-You-Actually-Add-AI-To-That?-A-Four-Question-Audit-For-Product-Teams](https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/)  
 - [2026-11-06-A-New-Community-For-In-House-UX-People](https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/)  
 - [2026-11-05-Making-Immersive-LLM-Chat-Experiences-More-Accessible](https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/)  
@@ -255,26 +255,26 @@
 </summary>
 
 
-- [2026-12-04-I-built-a-dead-link-resurrector-spec-first-with-Kiro-—-here's-what-the-spec-caught-that-vibe-coding-wouldn't](https://dev.to/darendrarp/i-built-a-dead-link-resurrector-spec-first-with-kiro-heres-what-the-spec-caught-that-vibe-coding-5gpk)  
-- [2026-12-04-Before-Adding-a-JavaScript-Library,-Check-What-the-Browser-Can-Do](https://dev.to/jamesjf7/before-adding-a-javascript-library-check-what-the-browser-can-do-79g)  
-- [2026-12-04-Making-an-Angular-App-Installable-on-Android-AND-iPhone-Install-Button,-iOS-Safari,-Update-Prompts](https://dev.to/clipzy_video_4853195be3df/making-an-angular-app-installable-on-android-and-iphone-install-button-ios-safari-update-prompts-496c)  
-- [2026-12-04-The-Rise-of-Spec-First-Development-in-an-AI-Coding-World](https://dev.to/eva_clari_289d85ecc68da48/the-rise-of-spec-first-development-in-an-ai-coding-world-5dna)  
-- [2026-12-04-ZeroVault:-Local-First-Browser-Encryption-Suite](https://dev.to/hakan_ekici_5e488b322192b/zerovault-local-first-browser-encryption-suite-2bii)  
-- [2026-12-04-I-put-gofmt,-Ruff-and-rustfmt-in-a-browser-tab-so-my-code-screenshots-format-themselves](https://dev.to/pixperk/i-put-gofmt-ruff-and-rustfmt-in-a-browser-tab-so-my-code-screenshots-format-themselves-4m4n)  
-- [2026-12-04-How-to-Get-Transfermarkt-Player-Market-Values-&amp;-Transfer-History-via-REST-API-in-2026-No-Scrapers](https://dev.to/alik472_/how-to-get-transfermarkt-player-market-values-transfer-history-via-rest-api-in-2026-no-scrapers-46bg)  
-- [2026-12-04-How-Big-Is-a-String-in-Bytes-in-Node?](https://dev.to/shipstackai/how-big-is-a-string-in-bytes-in-node-10o1)  
-- [2026-12-04-Why-"Closing-Balance-Matches"-Isn't-Enough-When-Parsing-Bank-Statement-PDFs](https://dev.to/tasha_pina_96030488985c7e/why-closing-balance-matches-isnt-enough-when-parsing-bank-statement-pdfs-1c8o)  
-- [2026-12-04-No-OpenAI-key?-Build-AI-prototypes-on-the-GitHub-Copilot-you-already-have](https://dev.to/mahesh_sd_76c22cef6fa98b9/no-openai-key-build-ai-prototypes-on-the-github-copilot-you-already-have-b69)  
-- [2026-12-04-Three-more-tools,-three-more-everyday-questions:-Khmer-and-Sinhala-filler-text,-and-Dhivehi-in-English-letters](https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-khmer-and-sinhala-filler-text-and-dhivehi-in-2e5)  
-- [2026-12-04-A-small-dependency-checker-for-AI-suggested-npm-and-PyPI-packages-browser,-CLI,-MCP](https://dev.to/kumarmiskin/a-small-dependency-checker-for-ai-suggested-npm-and-pypi-packages-browser-cli-mcp-4ag7)  
-- [2026-12-04-Word-level-caption-timing-in-the-browser:-Whisper-+-forced-alignment,-measured](https://dev.to/zac_wayne_b0a5b910b8cd0f1/word-level-caption-timing-in-the-browser-whisper-forced-alignment-measured-3jke)  
-- [2026-12-04-Binary-to-Text-Without-the-Garbage:-Decoding-a-UTF-8-Dump-in-Python-3.11,-Node-22-and-the-Browser](https://dev.to/meng_meng_56f17e28e55f140/binary-to-text-without-the-garbage-decoding-a-utf-8-dump-in-python-311-node-22-and-the-browser-29c6)  
-- [2026-12-04-How-Tech-Bloggers,-Creators-&amp;-Educators-Earn-40%-Monthly-/-30%-Annual-Recurring-Revenue-Embedding-Zero-Upload-Browser-Tools](https://dev.to/karanyadav97/how-tech-bloggers-creators-educators-earn-40-monthly-30-annual-recurring-revenue-embedding-4cc0)  
-- [2026-12-04-Why-I-Built-30+-100%-Local-Browser-Privacy-Tools-Zero-Server-Uploads](https://dev.to/rexchou/why-i-built-30-100-local-browser-privacy-tools-zero-server-uploads-5fi1)  
-- [2026-12-04-Our-dependency-check-passed.-It-had-skipped-an-entire-package.](https://dev.to/shikiyusuke/our-dependency-check-passed-it-had-skipped-an-entire-package-3lof)  
-- [2026-12-04-How-the-bot-in-my-browser-Worms-like-picks-a-shot:-fork-the-match,-score,-repeat](https://dev.to/api_ton_5a09e89ff79d2435b/how-the-bot-in-my-browser-worms-like-picks-a-shot-fork-the-match-score-repeat-42n3)  
-- [2026-12-04-Netcode-for-a-browser-Worms-like:-seed,-inputs-and-one-player-pacing-the-turn](https://dev.to/api_ton_5a09e89ff79d2435b/netcode-for-a-browser-worms-like-seed-inputs-and-one-player-pacing-the-turn-2c0)  
-- [2026-12-04-I-let-a-vision-model-QA-every-product-photo-—-it-caught-9-of-11-lies](https://dev.to/kai_dev/i-let-a-vision-model-qa-every-product-photo-it-caught-9-of-11-lies-4h43)  
+- [2026-12-04-Run-async-tasks-with-a-concurrency-limit-in-plain-JavaScript-with-a-test-you-can-run](https://dev.to/yehiaalzayet/run-async-tasks-with-a-concurrency-limit-in-plain-javascript-with-a-test-you-can-run-4hg2)  
+- [2026-12-04-We-blurred-a-QR-code-until-it-broke:-error-correction-doesn't-help](https://dev.to/endureqr/we-blurred-a-qr-code-until-it-broke-error-correction-doesnt-help-n58)  
+- [2026-12-04-Converting-Stripe-Invoices-to-German-XRechnung-/-EN-16931-XML:-Fixing-the-1-Cent-Rounding-Bug-and-Missing-BR-DE-Fields](https://dev.to/s_l_d1e1e748350b92d29c733/converting-stripe-invoices-to-german-xrechnung-en-16931-xml-fixing-the-1-cent-rounding-bug-and-9la)  
+- [2026-12-04-How-to-Install-esbuild-and-Set-Up-Your-First-Build](https://dev.to/dasred/how-to-install-esbuild-and-set-up-your-first-build-m3j)  
+- [2026-12-04-The-math-behind-a-fair-Secret-Santa-draw-and-why-"no-couples"-can-make-it-impossible](https://dev.to/secretadvent/the-math-behind-a-fair-secret-santa-draw-and-why-no-couples-can-make-it-impossible-3kgf)  
+- [2026-12-04-Add-subscriptions-to-your-Next.js-app-with-Paddle-and-never-think-about-sales-tax-again](https://dev.to/itsproali/adding-subscriptions-to-your-saas-with-paddle-billing-checkout-webhooks-the-customer-portal-143n)  
+- [2026-12-04-Validate-an-Indian-GSTIN-in-JavaScript-Format-and-Check-Character](https://dev.to/vobero_/validate-an-indian-gstin-in-javascript-format-and-check-character-12ce)  
+- [2026-12-04-How-I-Built-a-166KB-Single-File-Offline-Carousel-Studio-with-Pure-Canvas-2D-and-a-70-Line-JS-ZIP-Encoder](https://dev.to/longotbx/how-i-built-a-166kb-single-file-offline-carousel-studio-with-pure-canvas-2d-and-a-70-line-js-zip-3okc)  
+- [2026-12-04-How-to-Build-an-SMS-Link-Flow-for-Ticketless-Check-In](https://dev.to/valekit/how-to-build-an-sms-link-flow-for-ticketless-check-in-35c5)  
+- [2026-12-04-Decoding-Google-Consent-Mode-v2's-6-Bit-Base64-gcd-Parameter-and-the-'-'-Trap-That-Breaks-Regex-Parsers](https://dev.to/ordesign/decoding-google-consent-mode-v2s-6-bit-base64-gcd-parameter-and-the-trap-that-breaks-regex-5gae)  
+- [2026-12-04-Online-Payment-Gateway:-Choose-Redirect,-Embedded-or-Direct-API](https://dev.to/jafaronpayments/online-payment-gateway-choose-redirect-embedded-or-direct-api-48n)  
+- [2026-12-04-How-We-Cut-Initial-3D-Load-by-34%-and-Killed-18ms-Frame-Spikes-in-a-534-Model-Three.js-Game](https://dev.to/slivenred/how-we-cut-initial-3d-load-by-34-and-killed-18ms-frame-spikes-in-a-534-model-threejs-game-2n54)  
+- [2026-12-04-Your-Small-Business-Does-Not-Need-a-$39/Month-Website-Builder.-It-Needs-One-Page-That-Sells.](https://dev.to/faraz_farhan_83ed23a154a2/your-small-business-does-not-need-a-39month-website-builder-it-needs-one-page-that-sells-52jc)  
+- [2026-12-04-Building-a-Zero-Upload-Client-Side-PDF-Editor:-Normalized-Viewport-Transforms,-Text-Overlays-&amp;-Signature-Flattening-with-pdf-lib](https://dev.to/uchitchakma/building-a-zero-upload-client-side-pdf-editor-normalized-viewport-transforms-text-overlays--4p0e)  
+- [2026-12-04-WebMCP-Registers-Tools-Inside-the-Page.-My-MCP-Server-Keeps-Its-Secrets-Outside-It.](https://dev.to/enjoy_kumawat/webmcp-registers-tools-inside-the-page-my-mcp-server-keeps-its-secrets-outside-it-mle)  
+- [2026-12-04-A-Video-Background-Remover-that-runs-entirely-in-the-browser-WebGPU-+-WebCodecs](https://dev.to/mccormick_93069724e00338c/a-video-background-remover-that-runs-entirely-in-the-browser-webgpu-webcodecs-3em0)  
+- [2026-12-04-I-built-a-real-time-soap-bubble-wish-wall-in-vanilla-JS-+-Cloudflare-Workers-&amp;-D1](https://dev.to/nateliao717/i-built-a-real-time-soap-bubble-wish-wall-in-vanilla-js-cloudflare-workers-d1-12jp)  
+- [2026-12-04-React-developer-jobs-in-Nepal-for-freshers,-read-from-13-posts](https://dev.to/saarathi_academy/react-developer-jobs-in-nepal-for-freshers-read-from-13-posts-42m8)  
+- [2026-12-04-Sou-iniciante-e-publiquei-meu-primeiro-jogo-e-meu-primeiro-app-em-JavaScript-puro.-Quero-críticas](https://dev.to/henrique_uriellagranhad/sou-iniciante-e-publiquei-meu-primeiro-jogo-e-meu-primeiro-app-em-javascript-puro-quero-criticas-a5l)  
+- [2026-12-04-Building-a-Real-Time-Esports-Platform-with-Three.js-and-Firebase](https://dev.to/sidhantpande222/building-a-real-time-esports-platform-with-threejs-and-firebase-d7)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -350,16 +350,20 @@
 </summary>
 
 
-- [2026-12-04-michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)  
-- [2026-12-04--React-Forms-and-React.memo:-Understanding-What-Actually-Re-Renders-](
-https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
+- [2026-12-04--Why-Node.js-and-TypeScript-Are-Great-for-REST-APIs-](
+https://frontendcurated.curated.co/issues/3
 )  
 - [2026-12-04--Hidden-Form-Fields-Can-Still-End-Up-in-Your-API-Requests-](
 https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end
 )  
-- [2026-12-04--Why-Node.js-and-TypeScript-Are-Great-for-REST-APIs-](
-https://frontendcurated.curated.co/issues/3
+- [2026-12-04--React-Forms-and-React.memo:-Understanding-What-Actually-Re-Renders-](
+https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
 )  
+- [2026-12-04-michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)  
+- [2026-12-04-Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun) ![](/assets/new.png)  
+- [2026-12-04-phaserjs/phaser](https://github.com/phaserjs/phaser) ![](/assets/new.png)  
+- [2026-12-04-tt-a1i/archify](https://github.com/tt-a1i/archify) ![](/assets/new.png)  
+- [2026-12-04-remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs) ![](/assets/new.png)  
 - [2026-12-02--We-Migrated-10,144-Tests-from-Jest-to-Vitest-in-3-Weeks:-The-Honest,-AI-Assisted-Truth-](
 https://dev.to/subito/we-migrated-10144-tests-from-jest-to-vitest-in-3-weeks-the-honest-ai-assisted-truth-527
 )  
@@ -369,40 +373,28 @@ https://github.com/jskits/openapi-chain
 - [2026-11-27--Vite+-1.0-is-out-](
 https://voidzero.dev/posts/announcing-vite-plus-1-0
 )  
-- [2026-11-26--Maze-Maker:-Square,-circle,-triangle,-hexagon,-star-and-heart-mazes-with-seven-algorithms-](
-https://github.com/evoluteur/maze-maker
-)  
-- [2026-11-26--Lightfin:-A-lightweight,-TradingView-price-chart-alternative-](
-https://lightfin.io/
+- [2026-11-26--React-Transitions,-useDeferredValue-and-Suspense-Explained-](
+https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 )  
 - [2026-11-26--State-of-JavaScript-Survey-2026-](
 https://survey.devographics.com/en-US/survey/state-of-js/2026
 )  
-- [2026-11-26--React-Transitions,-useDeferredValue-and-Suspense-Explained-](
-https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
+- [2026-11-26--Lightfin:-A-lightweight,-TradingView-price-chart-alternative-](
+https://lightfin.io/
+)  
+- [2026-11-26--Maze-Maker:-Square,-circle,-triangle,-hexagon,-star-and-heart-mazes-with-seven-algorithms-](
+https://github.com/evoluteur/maze-maker
 )  
 - [2026-11-25-qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn)  
-- [2026-11-24-affaan-m/ECC](https://github.com/affaan-m/ECC)  
 - [2026-11-24--Node.JS-Built-Ins-That-Replaced-NPM-Packages-](
 https://flaviocopes.com/node-builtins/
 )  
-- [2026-11-21--structured-filter-react:-React-component-for-structured-queries-](
-https://github.com/evoluteur/structured-filter-react
-)  
-- [2026-11-21--Tibetan-Singing-Bowls:-Strike-or-rub-a-set-of-virtual-Tibetan-singing-bowls---synthesized-in-the-browser-with-Web-Audio,-with-the-beating-overtones-of-the-real-thing-](
-https://github.com/evoluteur/tibetan-singing-bowls
-)  
-- [2026-11-21--EchoJS-Meta:-I'm-Going-Home-](
-https://www.echojs.com/news/43449
-)  
+- [2026-11-24-affaan-m/ECC](https://github.com/affaan-m/ECC)  
 - [2026-11-21--Repo-Atlas---Any-GitHub-user’s-work,-mapped-and-clustered,-with-stale-favorites-flagged.-](
 https://github.com/evoluteur/repo-atlas
 )  
-- [2026-11-20--SVAR-Gantt-v2.8-for-React,-Svelte,-Vue:-upgraded-scheduling-engine-&amp;-live-updates-](
-https://svar.dev/blog/svar-gantt-2-8-released/
-)  
-- [2026-11-20--Vovk.ts-–-Turn-Next.js-route-handlers-into-MCP-tools-and-typed-clients-](
-https://vovk.dev
+- [2026-11-21--EchoJS-Meta:-I'm-Going-Home-](
+https://www.echojs.com/news/43449
 )  
 - [......【查看更多】......](/details/GitHub Trending JS.md)
 
@@ -479,26 +471,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-03-How-renewables-can-work-together-for-cheaper-power](https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/)  
-- [2026-12-03-The-Download:-A-renewables-power-couple-and-encryption-alarm-bells](https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/)  
-- [2026-12-03-Building-for-two-complementary-modes-of-AI-work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)  
+- [2026-12-04-Air-breathing-engines-are-in-a-race-for-the-lowest-Earth-orbits](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/) ![](/assets/new.png)  
+- [2026-12-04-Here’s-how-AI-is-hijacking-the-drug-industry-from-the-inside](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ![](/assets/new.png)  
 - [2026-12-03-Rethinking-governance-for-AI-at-scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/)  
-- [2026-12-02-Roundtables:-What’s-Working,-What’s-Changing,-What’s-Next-in-2027](https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)  
+- [2026-12-03-Building-for-two-complementary-modes-of-AI-work](https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/)  
+- [2026-12-03-The-Download:-A-renewables-power-couple-and-encryption-alarm-bells](https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/)  
+- [2026-12-03-How-renewables-can-work-together-for-cheaper-power](https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/)  
 - [2026-12-02-The-Download:-Nvidia’s-chip-smuggling-admission-and-the-noise-hurting-animals](https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/)  
-- [2026-12-01-The-Download:-AI’s-impacts-on-cryptography-and-medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/)  
-- [2026-12-01-Securing-the-enterprise-with-AI-detection-and-response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)  
-- [2026-12-01-AI-has-helped-crack-the-No.-1-problem-in-math.-What-now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)  
-- [2026-12-01-Here’s-what-you-need-to-know-about-AI’s-potential-threat-to-encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)  
-- [2026-12-01-Anthropic’s-bombshell-cryptography-breakthrough-is-kind-of-fine,-actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)  
-- [2026-12-01-Raising-the-stakes-for-enterprise-networks-with-AI-modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)  
+- [2026-12-02-Roundtables:-What’s-Working,-What’s-Changing,-What’s-Next-in-2027](https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/)  
 - [2026-12-01-Building-the-next-cognitive-network](https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/)  
-- [2026-11-30-AI-learns-from-us.-How-can-we-learn-from-AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)  
-- [2026-11-30-Greater-Zurich:-A-frontier-lab-for-physical-AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)  
+- [2026-12-01-Raising-the-stakes-for-enterprise-networks-with-AI-modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/)  
+- [2026-12-01-Anthropic’s-bombshell-cryptography-breakthrough-is-kind-of-fine,-actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/)  
+- [2026-12-01-Here’s-what-you-need-to-know-about-AI’s-potential-threat-to-encryption](https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/)  
+- [2026-12-01-AI-has-helped-crack-the-No.-1-problem-in-math.-What-now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/)  
+- [2026-12-01-Securing-the-enterprise-with-AI-detection-and-response](https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/)  
+- [2026-12-01-The-Download:-AI’s-impacts-on-cryptography-and-medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/)  
 - [2026-11-30-The-Download:-AI’s-prediction-revolution-and-Starlink’s-Iran-controversy](https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/)  
-- [2026-11-27-Our-2027-Innovators-Under-35-competition-is-now-open](https://www.technologyreview.com/2026/11/27/1149857/2027-innovators-under-35-competition-nominate/)  
-- [2026-11-27-How-cutting-edge-prosthetics-can-help-probe-the-human-mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/)  
+- [2026-11-30-Greater-Zurich:-A-frontier-lab-for-physical-AI](https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/)  
+- [2026-11-30-AI-learns-from-us.-How-can-we-learn-from-AI?](https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/)  
 - [2026-11-27-The-Download:-Innovators-Under-35-nominations-are-open,-and-a-bionic-window-into-the-mind](https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/)  
-- [2026-11-26-The-next-generation-of-bionic-hands-is-here—and-they-can-feel](https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/)  
+- [2026-11-27-How-cutting-edge-prosthetics-can-help-probe-the-human-mind](https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/)  
 - [......【查看更多】......](/details/O'Reilly Radar.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -515,8 +507,8 @@ https://vovk.dev
 - [2026-11-17-Deterministic-Simulation-Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)  
 - [2026-11-12-Bliki:-Generated-Glossary](https://martinfowler.com/bliki/GeneratedGlossary.html)  
 - [2026-11-11-Tests-as-data:-ensuring-AI-generated-code-does-what-we-want](https://martinfowler.com/articles/tests-as-data.html)  
-- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [2026-11-10-Fragments:-November-10](https://martinfowler.com/fragments/2026-11-10.html)  
+- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [2026-11-05-The-Data-Product-Platform-Navigator](https://martinfowler.com/articles/data-product-platform-nav.html)  
 - [......【查看更多】......](/details/Martin Fowler.md)
 
@@ -602,26 +594,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-What-GitBook’s-Postmortem-Leaves-Out](https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4)  
-- [2026-12-04-AI-Agents-Need-Their-Own-Memory-System.-Here’s-How-to-Build-One](https://pub.towardsai.net/ai-agents-need-their-own-memory-system-heres-how-to-build-one-747ec5c517b3?source=rss----98111c9905da---4)  
-- [2026-12-04-AI-Ready-Data:-Why-Data-Quality-Matters-for-AI-and-the-Role-of-Web-Scraping](https://pub.towardsai.net/ai-ready-data-why-data-quality-matters-for-ai-and-the-role-of-web-scraping-1fd3df468681?source=rss----98111c9905da---4)  
-- [2026-12-04-I-Built-a-Private-Spending-Analyser-from-My-Phone’s-Bank-SMS-with-Claude-Code](https://pub.towardsai.net/i-built-a-private-spending-analyser-from-my-phones-bank-sms-with-claude-code-0b886fa58bc6?source=rss----98111c9905da---4)  
-- [2026-12-04-AI-Agents-Are-Taking-Over-Software-Development.-Here-Are-7-Things-to-Learn-First](https://pub.towardsai.net/ai-agents-are-taking-over-software-development-here-are-7-things-to-learn-first-bc1cd2c3835a?source=rss----98111c9905da---4)  
-- [2026-12-04-Lessons-for-Beginners-From-Building-a-Local-RAG-System](https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4)  
-- [2026-12-04-Okay,-Claude-Solved-It.-But-What-Is-the-Riemann-Hypothesis?](https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4)  
-- [2026-12-04-Inside-CCAR-P:-What-Anthropic’s-Claude-Certified-Architect-Professional-Exam-Tests](https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4)  
-- [2026-12-04-Java-Is-Catching-Up-in-AI-Engineering,-but-Python-Still-Owns-the-Lab](https://pub.towardsai.net/java-is-catching-up-in-ai-engineering-but-python-still-owns-the-lab-9b26ca5ca9dd?source=rss----98111c9905da---4)  
-- [2026-12-04-A-Sample-Is-Not-the-Whole-Truth:-Minimal-Statistics](https://pub.towardsai.net/a-sample-is-not-the-whole-truth-minimal-statistics-a6359400f777?source=rss----98111c9905da---4)  
-- [2026-12-04-Is-My-Improvement-Real?-When-a-Difference-Is-More-Than-Chance](https://pub.towardsai.net/is-my-improvement-real-when-a-difference-is-more-than-chance-006b76a5e259?source=rss----98111c9905da---4)  
-- [2026-12-04-Entropy:-How-Much-Information-There-Is-and-How-a-Model-Learns-by-Measuring-It](https://pub.towardsai.net/entropy-how-much-information-there-is-and-how-a-model-learns-by-measuring-it-f2c5787d526a?source=rss----98111c9905da---4)  
-- [2026-12-04-From-Prompts-to-Actions:-How-LLMs-Use-Function-Calling-and-External-APIs](https://pub.towardsai.net/from-prompts-to-actions-how-llms-use-function-calling-and-external-apis-c382ef416f24?source=rss----98111c9905da---4)  
-- [2026-12-04-12-GitHub-Repos-That-Turn-Claude-Code-and-Codex-Into-Your-Job-Search-Team](https://pub.towardsai.net/github-repos-job-search-claude-code-codex-4a0db1e33e2f?source=rss----98111c9905da---4)  
-- [2026-12-04-Agent-Skills-at-Scale:-What-Uber-Learned-from-a-Million-Skill-Invocations-a-Month](https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4)  
-- [2026-12-04-Everyone-Says-They-Worry-About-Accuracy.-Almost-Nobody-Checks.](https://pub.towardsai.net/everyone-says-they-worry-about-accuracy-almost-nobody-checks-9ab0baf1e504?source=rss----98111c9905da---4)  
-- [2026-12-04-Testing-LLM-Architectures,-Part-1:-Memory-and-Speed](https://pub.towardsai.net/testing-llm-architectures-part-1-memory-and-speed-3e9df0f91fd2?source=rss----98111c9905da---4)  
 - [2026-12-04-Bits-of-π](https://pub.towardsai.net/bits-of-%CF%80-505348e105a6?source=rss----98111c9905da---4)  
-- [2026-12-03-How-to-Write-a-Good-CLAUDE.md-File](https://pub.towardsai.net/how-to-write-a-good-claude-md-file-ee372ab3e2fb?source=rss----98111c9905da---4)  
-- [2026-12-03-Europe-Has-2-Notable-AI-Models-to-America’s-59.-No-Company-Should-Wait-for-a-European-Champion.](https://pub.towardsai.net/europe-has-2-notable-ai-models-to-americas-59-no-company-should-wait-for-a-european-champion-be821e92f7be?source=rss----98111c9905da---4)  
+- [2026-12-04-Testing-LLM-Architectures,-Part-1:-Memory-and-Speed](https://pub.towardsai.net/testing-llm-architectures-part-1-memory-and-speed-3e9df0f91fd2?source=rss----98111c9905da---4)  
+- [2026-12-04-Everyone-Says-They-Worry-About-Accuracy.-Almost-Nobody-Checks.](https://pub.towardsai.net/everyone-says-they-worry-about-accuracy-almost-nobody-checks-9ab0baf1e504?source=rss----98111c9905da---4)  
+- [2026-12-04-Agent-Skills-at-Scale:-What-Uber-Learned-from-a-Million-Skill-Invocations-a-Month](https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4)  
+- [2026-12-04-12-GitHub-Repos-That-Turn-Claude-Code-and-Codex-Into-Your-Job-Search-Team](https://pub.towardsai.net/github-repos-job-search-claude-code-codex-4a0db1e33e2f?source=rss----98111c9905da---4)  
+- [2026-12-04-From-Prompts-to-Actions:-How-LLMs-Use-Function-Calling-and-External-APIs](https://pub.towardsai.net/from-prompts-to-actions-how-llms-use-function-calling-and-external-apis-c382ef416f24?source=rss----98111c9905da---4)  
+- [2026-12-04-Entropy:-How-Much-Information-There-Is-and-How-a-Model-Learns-by-Measuring-It](https://pub.towardsai.net/entropy-how-much-information-there-is-and-how-a-model-learns-by-measuring-it-f2c5787d526a?source=rss----98111c9905da---4)  
+- [2026-12-04-Is-My-Improvement-Real?-When-a-Difference-Is-More-Than-Chance](https://pub.towardsai.net/is-my-improvement-real-when-a-difference-is-more-than-chance-006b76a5e259?source=rss----98111c9905da---4)  
+- [2026-12-04-A-Sample-Is-Not-the-Whole-Truth:-Minimal-Statistics](https://pub.towardsai.net/a-sample-is-not-the-whole-truth-minimal-statistics-a6359400f777?source=rss----98111c9905da---4)  
+- [2026-12-04-Java-Is-Catching-Up-in-AI-Engineering,-but-Python-Still-Owns-the-Lab](https://pub.towardsai.net/java-is-catching-up-in-ai-engineering-but-python-still-owns-the-lab-9b26ca5ca9dd?source=rss----98111c9905da---4)  
+- [2026-12-04-Inside-CCAR-P:-What-Anthropic’s-Claude-Certified-Architect-Professional-Exam-Tests](https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4)  
+- [2026-12-04-Okay,-Claude-Solved-It.-But-What-Is-the-Riemann-Hypothesis?](https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4)  
+- [2026-12-04-Lessons-for-Beginners-From-Building-a-Local-RAG-System](https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4)  
+- [2026-12-04-AI-Agents-Are-Taking-Over-Software-Development.-Here-Are-7-Things-to-Learn-First](https://pub.towardsai.net/ai-agents-are-taking-over-software-development-here-are-7-things-to-learn-first-bc1cd2c3835a?source=rss----98111c9905da---4)  
+- [2026-12-04-I-Built-a-Private-Spending-Analyser-from-My-Phone’s-Bank-SMS-with-Claude-Code](https://pub.towardsai.net/i-built-a-private-spending-analyser-from-my-phones-bank-sms-with-claude-code-0b886fa58bc6?source=rss----98111c9905da---4)  
+- [2026-12-04-AI-Ready-Data:-Why-Data-Quality-Matters-for-AI-and-the-Role-of-Web-Scraping](https://pub.towardsai.net/ai-ready-data-why-data-quality-matters-for-ai-and-the-role-of-web-scraping-1fd3df468681?source=rss----98111c9905da---4)  
+- [2026-12-04-AI-Agents-Need-Their-Own-Memory-System.-Here’s-How-to-Build-One](https://pub.towardsai.net/ai-agents-need-their-own-memory-system-heres-how-to-build-one-747ec5c517b3?source=rss----98111c9905da---4)  
+- [2026-12-04-What-GitBook’s-Postmortem-Leaves-Out](https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4)  
+- [2026-12-04-Claude-Fable-5.2-Just-Broke-Every-Rule-in-Software-Engineering](https://pub.towardsai.net/claude-fable-5-2-just-broke-every-rule-in-software-engineering-aee234b8c2d8?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-03-7-Python-Libraries-for-Getting-Structured-Outputs-from-LLMs](https://pub.towardsai.net/7-python-libraries-for-getting-structured-outputs-from-llms-516258f62254?source=rss----98111c9905da---4)  
 - [......【查看更多】......](/details/Towards AI.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -656,26 +648,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
-- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
-- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
-- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
 - [2026-12-03-Intuit-and-OpenAI-build-NightFalcon-to-secure-complex-workflows](https://openai.com/business/customer-stories/intuit)  
-- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
-- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
-- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
-- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
-- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
+- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
+- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
+- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
 - [2026-12-02-Bringing-dots-to-more-people-in-ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)  
-- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
-- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
+- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
+- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
+- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
 - [2026-11-30-Smart-Biz-iT-builds-a-cyber-coach-for-small-businesses-with-dots](https://openai.com/business/customer-stories/smart-biz-it-dots)  
-- [2026-11-24-GPT-6-models-demonstrate-intrinsic-protein-design-capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)  
-- [2026-11-24-Searching-for-distant-planets-with-Astra](https://openai.com/index/searching-for-distant-planets-with-astra)  
-- [2026-11-24-How-Intentful-uses-dots-to-make-more-time-for-growth](https://openai.com/business/customer-stories/intentful-dots)  
-- [2026-11-24-How-iFood-scales-coding-agents-across-15,000-repositories](https://openai.com/business/customer-stories/ifood)  
-- [2026-11-24-OpenAI-and-Cisco-introduce-Shirudo](https://openai.com/index/introducing-shirudo)  
+- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
 - [2026-11-24-Clay-helps-sales-teams-win-with-Codex-and-ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)  
+- [2026-11-24-OpenAI-and-Cisco-introduce-Shirudo](https://openai.com/index/introducing-shirudo)  
+- [2026-11-24-How-iFood-scales-coding-agents-across-15,000-repositories](https://openai.com/business/customer-stories/ifood)  
+- [2026-11-24-How-Intentful-uses-dots-to-make-more-time-for-growth](https://openai.com/business/customer-stories/intentful-dots)  
+- [2026-11-24-Searching-for-distant-planets-with-Astra](https://openai.com/index/searching-for-distant-planets-with-astra)  
+- [2026-11-24-GPT-6-models-demonstrate-intrinsic-protein-design-capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -687,26 +679,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-Riemann-Con-Leche](https://www.joachim-breitner.de/blog/820-Riemann_con_leche)  
-- [2026-12-04-Google-cannot-index-Blogger.com.-Bing-can.-But-it-is-Blogspot's-bug](https://software.mihvoi.org/2026/11/how-to-fix-google-not-indexing-blogger-blog.html)  
-- [2026-12-04-Saving-money-moving-homelab-CI-runners-to-AWS](https://blog.mattsbit.co.uk/2026/12/04/hetzner-to-aws/)  
-- [2026-12-04-Stratoshark-1.0.0](https://stratoshark.org/docs/relnotes/stratoshark-1.0.0/)  
-- [2026-12-04-Show-HN:-KanuniLabs-PivotGrid,Processing-1M-Rows-in-Browser](https://github.com/kanunilabsdev/support)  
-- [2026-12-04-SonicBoom-0.1.0-Released](https://github.com/hardenedlinux/SonicBoom/releases/tag/v0.1.0)  
-- [2026-12-04-Wireshark-5.0.0](https://www.wireshark.org/docs/relnotes/wireshark-5.0.0.html)  
-- [2026-12-04-Structural-Whole-Cell-Models](https://claude.ai/artifact/9ucWZoVe7X1hv7VjgDoRN2?sk=iH9uxjSWFofvJjQH2dPe6Q)  
-- [2026-12-04-Future-of-Software-Is-Open-Source](https://bexx.io/post/future-of-software-is-open-source/)  
-- [2026-12-04-Absolute-Voter-Analysis-from-North-Carolina-Guaranteed](https://nc-voter-dashboard.puter.site/)  
-- [2026-12-04-Show-HN:-Thinpack.js-–-Pack-tsc-into-a-9-MiB-binary-with-QuickJS-vs-110M-Bun](https://thinpack.dev/how-it-works)  
-- [2026-12-04-P-256-certificate-authorities-will-be-blocked-by-Google-Chrome-on-March-15,-2027](https://twitter.com/iangcarroll/status/2128716458159190202)  
-- [2026-12-04-SolDocs:-Free,-encrypted-document-and-pdf-editor](https://soldocs.org/)  
-- [2026-12-04-YouTube-to-pay-$415M-to-air-the-Oscars-in-a-multiyear-deal](https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html)  
-- [2026-12-04-Spatie-ported-their-Laravel-packages-to-Rust-and-Go](https://spatie.be/blog/weve-brought-our-packages-to-rust)  
-- [2026-12-04-Wispr-Flow-sends-desktop-app-text-to-the-cloud-by-default-how-to-turn-it-off](https://docs.wisprflow.ai/articles/4678293671-feature-context-awareness)  
-- [2026-12-04-Tell-HN:-The-next-frontier-in-AI-is-making-it-sound-like-a-normal-person](https://news.ycombinator.com/item?id=50757067)  
-- [2026-12-04-Rust-Anything:-Migrate-your-app-to-Rust-and-check-it-still-behaves-the-same](https://github.com/erkamyaman/rust-anything)  
-- [2026-12-04-Cryptographic-Algorithm-Plans-and-Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms.html)  
-- [2026-12-04-Show-HN:-ISH-–-a-Rust-agent-runtime-with-SDKs-for-six-languages](https://github.com/ish-harness/ish-harness)  
+- [2026-12-04-Face-tracking-without-camera?"PiEEG-XR,"-which-map-muscle-activity-to-an-avatar](https://metacul-frontier.com/?p=41240)  
+- [2026-12-04-Toward-a-political-revolution-at-the-United-Nations:-the-draft-Framework-Convent](https://thomaspiketty.wordpress.com/2026/11/24/toward-a-political-revolution-at-the-united-nations/)  
+- [2026-12-04-Gorgeous-award-winning-wildflower-photographs](https://amateurphotographer.com/latest/photo-news/gorgeous-award-winning-wildflower-photographs-show-why-we-need-these-overlooked-plants-more-than-ever-before/)  
+- [2026-12-04-Five-dead-in-serious-incident-at-Russian-nuclear-centre,-officials-say](https://www.bbc.com/news/articles/c8zx9325q13eo)  
+- [2026-12-04-OpenTubeX-is-an-open-source,-highly-customizable,-privacy-focused-YouTube-client](https://github.com/OpenTubeX/OpenTubeX)  
+- [2026-12-04-Show-HN:-Semantic-Function-Diffs-and-Voice-Chat-About-Your-Diff](https://rex.mindmeld360.com/blog/review-pull-requests-from-your-session)  
+- [2026-12-04-Brain-LLM](https://mind.sabi.com/)  
+- [2026-12-04-Computed-Permutation-Trellis-Coding-CPTC:-Near-Optimal-Quantization](https://arxiv.org/abs/2611.22019)  
+- [2026-12-04-An-OS-with-no-threads:-The-Actor-Model](https://www.timdbg.com/posts/dbgos-actor-model/)  
+- [2026-12-04-A-Riddle-Wrapped-in-an-Enigma-2015-pdf](https://eprint.iacr.org/2015/1018.pdf)  
+- [2026-12-04-Meta-faces-fines-as-EU-accuses-it-of-failing-to-protect-users-from-scammers](https://www.reuters.com/legal/litigation/meta-faces-fines-eu-accuses-it-failing-protect-facebook-instagram-users-scammers-2026-12-03/)  
+- [2026-12-04-Iame-–-An-Emacs-style-terminal-Matrix-client](https://github.com/haschka/iame)  
+- [2026-12-04-OpenAI-Erlang-SDK:-Introduction](https://scalicon.medium.com/openai-erlang-sdk-introduction-81fbfaa0f77a)  
+- [2026-12-04-US-banks-are-sharing-Social-Security-numbers-with-advertising-giants-Reddit/X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)  
+- [2026-12-04-Programmability-is-a-curse-2001/2009-pdf](https://nime.org/proceedings/2009/nime2009_218.pdf)  
+- [2026-12-04-Blessh:-SSH-over-BLE](https://github.com/lomalkin/blessh)  
+- [2026-12-04-Euclyd-takes-aim-at-Nvidia-with-100x-more-efficient-AI-chip](https://ioplus.nl/en/posts/euclyd-takes-aim-at-nvidia-with-100x-more-efficient-ai-chip)  
+- [2026-12-04-Show-HN:-Oh-My-CPA-–-dashboard-for-all-AI-subscriptions-usage,-cost,-quotas](https://github.com/WizisCool/oh-my-cpa)  
+- [2026-12-04-Fantastical-Maps-from-Legendary-Stories](https://zentralbibliothek.pageflow.io/fantastical-maps-from-legendary-stories)  
+- [2026-12-04-Getting-my-home-IT-ready-for-quantum-computers](https://marionogueira.com/Post-Quantum-Encryption/)  
 - [......【查看更多】......](/details/Hacker News.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -718,26 +710,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-T.-Rowe-Price-raises-$880M-for-late-stage-startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)  
-- [2026-12-04-Nvidia-CEO-Jensen-Huang’s-credibility-takes-a-beating-in-the-Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)  
-- [2026-12-04-Jensen-Huang-lied-to-Congress-and-should-be-prosecuted,-Warren-says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)  
-- [2026-12-04-Tesla-and-SpaceX-aren’t-merging-yet.-‘We-cannot-guarantee-that-we-will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)  
-- [2026-12-04-Cognition-reaches-$78B-valuation-just-3-months-after-hitting-$48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)  
-- [2026-12-04-The-most-important-indicator-in-AI-hasn’t-turned-red-yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)  
-- [2026-12-04-Nvidia-CEO-Jensen-Huang-blamed-supply-chain-‘leakages’-for-chip-smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)  
-- [2026-12-04-YouTube-TV’s-base-plan-price-is-increasing-by-$7](https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/)  
-- [2026-12-04-Tesla-is-revamping-service-centers-for-the-Cybercab,-and-existing-customers-might-feel-the-pain](https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/)  
-- [2026-12-04-Google’s-newest-app-is-a-collaborative-game-builder,-Pillowfort](https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/)  
-- [2026-12-04-Sorry,-folks,-you-might-not-be-your-Spotify-Wrapped-Audio-Twin’s-twin](https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/)  
-- [2026-12-04-‘The-board-did-not-ask-me-to-leave,’-Jensen-Huang-says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)  
-- [2026-12-04-Backbone-expands-into-PC-gaming-and-debuts-its-new-PlayStation-style-controller](https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/)  
-- [2026-12-04-Huang-explains-why-Nvidia-banned-Megaspeed-in-June-2025](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)  
-- [2026-12-04-Aikido-quadruples-its-valuation-to-$4B,-becoming-Europe’s-most-valuable-cybersecurity-startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)  
-- [2026-12-04-US-banks-are-sharing-Social-Security-numbers-with-advertising-giants-Reddit-and-X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/) ![](/assets/new.png)  
-- [2026-12-04-Vibe-coding-startups-look-to-advertising-for-growth,-but-spam-risks-loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)  
-- [2026-12-04-Trump-backs-congressional-investigation-into-Nvidia-CEO-Jensen-Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)  
+- [2026-12-04-A-former-textile-factory-in-Lithuania-aims-to-become-Europe’s-largest-tech-campus](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/)  
 - [2026-12-04-Inference-startup-Baseten-raises-$3B-at-$30B-valuation](https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/)  
-- [2026-12-04-A-former-textile-factory-in-Lithuania-aims-to-become-Europe’s-largest-tech-campus](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/) ![](/assets/new.png)  
+- [2026-12-04-Trump-backs-congressional-investigation-into-Nvidia-CEO-Jensen-Huang](https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/)  
+- [2026-12-04-Vibe-coding-startups-look-to-advertising-for-growth,-but-spam-risks-loom](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)  
+- [2026-12-04-US-banks-are-sharing-Social-Security-numbers-with-advertising-giants-Reddit-and-X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/)  
+- [2026-12-04-Aikido-quadruples-its-valuation-to-$4B,-becoming-Europe’s-most-valuable-cybersecurity-startup](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)  
+- [2026-12-04-Huang-explains-why-Nvidia-banned-Megaspeed-in-June-2025](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)  
+- [2026-12-04-Backbone-expands-into-PC-gaming-and-debuts-its-new-PlayStation-style-controller](https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/)  
+- [2026-12-04-‘The-board-did-not-ask-me-to-leave,’-Jensen-Huang-says](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)  
+- [2026-12-04-Sorry,-folks,-you-might-not-be-your-Spotify-Wrapped-Audio-Twin’s-twin](https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/)  
+- [2026-12-04-Google’s-newest-app-is-a-collaborative-game-builder,-Pillowfort](https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/)  
+- [2026-12-04-Tesla-is-revamping-service-centers-for-the-Cybercab,-and-existing-customers-might-feel-the-pain](https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/)  
+- [2026-12-04-YouTube-TV’s-base-plan-price-is-increasing-by-$7](https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/)  
+- [2026-12-04-Nvidia-CEO-Jensen-Huang-blamed-supply-chain-‘leakages’-for-chip-smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)  
+- [2026-12-04-The-most-important-indicator-in-AI-hasn’t-turned-red-yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)  
+- [2026-12-04-Cognition-reaches-$78B-valuation-just-3-months-after-hitting-$48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/)  
+- [2026-12-04-Tesla-and-SpaceX-aren’t-merging-yet.-‘We-cannot-guarantee-that-we-will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/)  
+- [2026-12-04-Jensen-Huang-lied-to-Congress-and-should-be-prosecuted,-Warren-says](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)  
+- [2026-12-04-Nvidia-CEO-Jensen-Huang’s-credibility-takes-a-beating-in-the-Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)  
+- [2026-12-04-T.-Rowe-Price-raises-$880M-for-late-stage-startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)  
 - [......【查看更多】......](/details/TechCrunch.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -749,26 +741,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-Jensen-Huang’s-Story-Keeps-Changing](https://www.wired.com/story/jensen-huangs-story-keeps-changing/)  
-- [2026-12-04-The-World-Just-Had-Its-Hottest-Month-on-Record.-That’s-Not-Even-the-Bad-News](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/)  
-- [2026-12-04-How-to-Understand-the-NSA’s-and-Big-Tech’s-AI-Encryption-Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)  
-- [2026-12-04-Jensen-Huang’s-‘I-Don’t-Recall’-Testimony](https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/)  
-- [2026-12-04-Adidas-Promo-Code-|-60%-Off-|-December-2026](https://www.wired.com/story/adidas-promo-code/)  
-- [2026-12-04-Alo-Discount-Code:-20%-Off-December-2026](https://www.wired.com/story/alo-yoga-discount-code/)  
-- [2026-12-04-30%-VistaPrint-Coupon-&amp;-Promo-Codes-|-December-2026](https://www.wired.com/story/vistaprint-coupon-code/)  
-- [2026-12-04-Hoka-Coupon-Codes:-30%-Off-in-December-2026](https://www.wired.com/story/hoka-coupon-code/)  
 - [2026-12-04-30%-Off-Canon-Promo-Codes-|-December-2026](https://www.wired.com/story/canon-promo-code/)  
-- [2026-12-03-SteelSeries-Coupon-Codes:-15%-Off-in-December-2026](https://www.wired.com/story/steelseries-coupon-code/)  
-- [2026-12-03-Hostinger-Promo-Code:-85%-Off-for-December-2026](https://www.wired.com/story/hostinger-coupon-code/)  
-- [2026-12-03-Motorola-Signature-27-Review:-Daring-and-Decadent](https://www.wired.com/review/motorola-signature-27/)  
-- [2026-12-03-That-Dystopian-AI-Breakup-Service-Is-Actually-a-Marketing-Stunt](https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/)  
-- [2026-12-03-Farts-Are-Taking-Over-the-Internet](https://www.wired.com/story/farts-are-taking-over-the-internet/)  
-- [2026-12-03-20%-Off-Sephora-Promo-Code-|-December-2026](https://www.wired.com/story/sephora-promo-code/)  
-- [2026-12-03-Congress-Isn’t-Going-to-Be-Done-With-Jensen-Huang-and-Nvidia-Anytime-Soon](https://www.wired.com/story/congress-isnt-going-to-be-done-with-jensen-huang-and-nvidia-anytime-soon/)  
-- [2026-12-03-Popular-Deepfake-‘Nudify’-Apps-Are-Still-Available-in-Europe-Despite-Ban](https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/)  
-- [2026-12-03-The-Energy-Department-Wants-to-Fund-the-Most-Out-There-New-Ideas-for-Power-It-Can-Find](https://www.wired.com/story/the-energy-department-wants-to-fund-the-most-out-there-new-ideas-for-power-it-can-find/)  
-- [2026-12-03-They-Fatally-Shot-People.-One-Killed-a-Dog.-DHS-Hired-Them-Anyway](https://www.wired.com/story/they-fatally-shot-people-one-killed-a-dog-dhs-hired-them-anyway/)  
-- [2026-12-03-Flock-Cuts-Hundreds-of-Jobs-as-Cities-Abandon-Its-License-Plate-Readers](https://www.wired.com/story/flock-cuts-hundreds-of-jobs-as-cities-abandon-its-license-plate-readers/)  
+- [2026-12-04-Hoka-Coupon-Codes:-30%-Off-in-December-2026](https://www.wired.com/story/hoka-coupon-code/)  
+- [2026-12-04-30%-VistaPrint-Coupon-&amp;-Promo-Codes-|-December-2026](https://www.wired.com/story/vistaprint-coupon-code/)  
+- [2026-12-04-Alo-Discount-Code:-20%-Off-December-2026](https://www.wired.com/story/alo-yoga-discount-code/)  
+- [2026-12-04-Adidas-Promo-Code-|-60%-Off-|-December-2026](https://www.wired.com/story/adidas-promo-code/)  
+- [2026-12-04-Jensen-Huang’s-‘I-Don’t-Recall’-Testimony](https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/)  
+- [2026-12-04-How-to-Understand-the-NSA’s-and-Big-Tech’s-AI-Encryption-Warnings](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)  
+- [2026-12-04-The-World-Just-Had-Its-Hottest-Month-on-Record.-That’s-Not-Even-the-Bad-News](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/)  
+- [2026-12-04-Jensen-Huang’s-Story-Keeps-Changing](https://www.wired.com/story/jensen-huangs-story-keeps-changing/)  
+- [2026-12-04-The-Geminid-Meteor-Shower-Will-Soon-Be-at-Its-Peak.-Here’s-How-to-Watch-It](https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/) ![](/assets/new.png)  
+- [2026-12-04-AI-Generated-Math-Is-Littered-With-Problems.-Humans-Are-Trying-to-Fix-It-With-AI](https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/) ![](/assets/new.png)  
+- [2026-12-04-CMF-Speaker-S-and-Speaker-M-Review:-Pint-Sized-Fun](https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/) ![](/assets/new.png)  
+- [2026-12-04-AI-Kids-Toys-Are-Close-to-Extinction-This-Christmas](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/) ![](/assets/new.png)  
+- [2026-12-04-4-Best-Alexa-Speakers-2026:-Echo-Dot-Max,-Echo-Show-11](https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/) ![](/assets/new.png)  
+- [2026-12-04-Researchers-Posed-as-Insecure-Teen-Boys-on-TikTok.-They-Were-Flooded-With-Looksmaxxing-Content](https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/) ![](/assets/new.png)  
+- [2026-12-03-Helix-Mattress-Cyber-Monday-Sale-2026:-Save-on-Midnight-Luxe](https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/)  
+- [2026-12-03-Peloton-Tread+-Vision-Review:-Is-It-Worth-It?](https://www.wired.com/review/review-peloton-tread-plus-vision/)  
+- [2026-12-03-Asus-ROG-Xbox-Ally-X20-Anniversary-Bundle-Review:-Gaming-Handheld-Luxury](https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/)  
+- [2026-12-03-‘Do-Not-Ignore-This’:-Tech-Giants-Sound-Urgent-New-Alarm-on-Threats-to-Encryption](https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/)  
+- [2026-12-03-17-Best-White-Elephant-Gifts,-Plus-a-Prank-Box-to-Put-Them-In-2026](https://www.wired.com/gallery/best-white-elephant-gifts-2026/)  
 - [......【查看更多】......](/details/Wired.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -780,26 +772,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-Silicon-Valley,-is-this-your-king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)  
-- [2026-12-04-Rumors-of-the-encryption-AI-apocalypse-keep-coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)  
-- [2026-12-04-LinkedIn-still-has-a-ton-of-AI-posts](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)  
-- [2026-12-04-My-AI-shopping-agent-failed-me-on-Black-Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)  
-- [2026-12-04-Google-has-a-new-game-making-tool-for-‘co-creation’-with-AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)  
-- [2026-12-04-Sony-is-offering-preorders-for-refurbished-PS5s-—-this-is-where-we’re-at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)  
-- [2026-12-04-OpenAI-slapped-with-a-human-rights-complaint-over-its-climate-pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)  
-- [2026-12-04-Google’s-easy-to-use-mesh-router-is-on-sale-for-nearly-a-third-of-its-usual-price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)  
-- [2026-12-04-Twitch’s-new-CEO-says-gaming-prepared-him-to-become-an-executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)  
-- [2026-12-04-Congress-to-Jensen:-Seriously?](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)  
-- [2026-12-04-9-big-moments-from-Jensen-Huang’s-hearing](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)  
 - [2026-12-04-Tesla-shareholders-lavish-praise-on-Elon-Musk-and-his-robots-—-and-avoid-SpaceX-merger-talks](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence)  
-- [2026-12-03-Can-Ford-democratize-hands-free-driving?](https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving)  
-- [2026-12-03-Xgimi-is-introducing-a-laser-engraver-with-a-projector-that-previews-your-design](https://www.theverge.com/tech/1048833/xgimi-makezen-laser-engraver-projector-diy)  
-- [2026-12-03-Leica’s-Q3-43-camera-now-comes-in-an-$8,500-black-and-white-only-version](https://www.theverge.com/gadgets/1049225/leica-q3-43-monochrom-black-and-white-camera-price-specs)  
-- [2026-12-03-Nvidia’s-head-lawyer-just-made-Jensen-Huang-look-even-worse](https://www.theverge.com/policy/1049204/tim-teter-jensen-huang-congress-interview)  
-- [2026-12-03-Cricut’s-Joy-2-is-$60-off-and-comes-with-enough-supplies-for-150-projects](https://www.theverge.com/gadgets/1048894/cricut-joy-2-bundle-cyber-monday-2026-deal-sale)  
-- [2026-12-03-Google-says-its-new-Gemini-4-voice-model-is-faster-—-and-can-speak-before-you-do](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch)  
-- [2026-12-03-Xbox-is-cracking-down-on-achievement-stacking](https://www.theverge.com/games/1048934/xbox-achievement-stacking-playtest-review)  
-- [2026-12-03-This-big-and-bold-Bose-Bluetooth-speaker-is-$120-off-right-now](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)  
+- [2026-12-04-9-big-moments-from-Jensen-Huang’s-hearing](https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments)  
+- [2026-12-04-Congress-to-Jensen:-Seriously?](https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing)  
+- [2026-12-04-Twitch’s-new-CEO-says-gaming-prepared-him-to-become-an-executive](https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming)  
+- [2026-12-04-Google’s-easy-to-use-mesh-router-is-on-sale-for-nearly-a-third-of-its-usual-price](https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026)  
+- [2026-12-04-OpenAI-slapped-with-a-human-rights-complaint-over-its-climate-pollution](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate)  
+- [2026-12-04-Sony-is-offering-preorders-for-refurbished-PS5s-—-this-is-where-we’re-at](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders)  
+- [2026-12-04-Google-has-a-new-game-making-tool-for-‘co-creation’-with-AI](https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming)  
+- [2026-12-04-My-AI-shopping-agent-failed-me-on-Black-Friday](https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test)  
+- [2026-12-04-LinkedIn-still-has-a-ton-of-AI-posts](https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase)  
+- [2026-12-04-Rumors-of-the-encryption-AI-apocalypse-keep-coming](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)  
+- [2026-12-04-Silicon-Valley,-is-this-your-king?](https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress)  
+- [2026-12-04-Googlebooks-now-let-you-remap-Caps-Lock](https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping) ![](/assets/new.png)  
+- [2026-12-04-Reframing-reality](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat) ![](/assets/new.png)  
+- [2026-12-04-Valve’s-canceled-indie-showcase-has-left-some-developers-scrambling](https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled) ![](/assets/new.png)  
+- [2026-12-03-2026-showed-that-Windows-cannot-be-Xbox](https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally)  
+- [2026-12-03-Anthropic,-OpenAI,-and-others-push-for-urgent-upgrade-to-advanced-encryption](https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement)  
+- [2026-12-03-GameStop-is-auctioning-off-the-‘Game-Informer-Vault’](https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction)  
+- [2026-12-03-The-iPhone-Duo-might-have-more-hinge-issues](https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs)  
+- [2026-12-03-Google-Meet&amp;#8217;s-new-&amp;#8216;Capturing&amp;#8217;-badge-shows-a-call-is-being-recorded](https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed)  
 - [......【查看更多】......](/details/Engadget.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -811,26 +803,26 @@ https://vovk.dev
 </summary>
 
 
-- [2026-12-04-为了不让阅读输给短视频，我做了「每次只读-100-字」的阅读器](https://sspai.com/post/119956)  
+- [2026-12-04-怀旧手记｜惠普-OmniBook-900B：1999-年的美系轻薄笔记本](https://sspai.com/post/119145)  
 - [2026-12-04-派早报：微信适配液态玻璃和-iPhone-Duo-等](https://sspai.com/post/119998)  
-- [2026-12-04-怀旧手记｜惠普-OmniBook-900B：1999-年的美系轻薄笔记本](https://sspai.com/post/119145) ![](/assets/new.png)  
-- [2026-12-03-又一年-App-Store-Awards-年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)  
-- [2026-12-03-Oura-Ring-5-体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)  
-- [2026-12-03-派早报：PICO-发布旗舰-MR-头显-Space-Pro、富士推出-X-T6-相机等](https://sspai.com/post/119930)  
+- [2026-12-04-为了不让阅读输给短视频，我做了「每次只读-100-字」的阅读器](https://sspai.com/post/119956)  
+- [2026-12-04-本周看什么-|-最近值得一看的-9-部作品](https://sspai.com/post/120038) ![](/assets/new.png)  
 - [2026-12-03-新玩意-257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)  
-- [2026-12-02-一日一技｜在-Windows-11-上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)  
-- [2026-12-02-久违的金属机身，重回-6-英寸的便携感受：Kindle-2026-体验](https://sspai.com/post/119867)  
-- [2026-12-02-派早报：影石发布-Ace-Pro-3、Google-调整-Antigravity-用户条款等](https://sspai.com/post/119902)  
+- [2026-12-03-派早报：PICO-发布旗舰-MR-头显-Space-Pro、富士推出-X-T6-相机等](https://sspai.com/post/119930)  
+- [2026-12-03-Oura-Ring-5-体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)  
+- [2026-12-03-又一年-App-Store-Awards-年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)  
 - [2026-12-02-入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)  
-- [2026-12-01-社区速递-168｜PITAKA-手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)  
-- [2026-12-01-怀旧手记｜联想天玑-1000：一台试图「与世界同步」的国产-PDA](https://sspai.com/post/119006)  
-- [2026-12-01-派早报：英伟达扩大国家安全与出口管制合规措施等](https://sspai.com/post/119840)  
+- [2026-12-02-派早报：影石发布-Ace-Pro-3、Google-调整-Antigravity-用户条款等](https://sspai.com/post/119902)  
+- [2026-12-02-久违的金属机身，重回-6-英寸的便携感受：Kindle-2026-体验](https://sspai.com/post/119867)  
+- [2026-12-02-一日一技｜在-Windows-11-上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)  
 - [2026-12-01-往返日本数次，这是我的东京购物地图](https://sspai.com/post/119848)  
-- [2026-11-30-派评-|-近期值得关注的-App](https://sspai.com/post/119811)  
-- [2026-11-30-秋冬的甜与糯：南瓜和栗子的-13-道食谱](https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days)  
-- [2026-11-30-思维导图：要自己「画」，不要「读」别人的](https://sspai.com/post/119533)  
-- [2026-11-30-派早报：Anthropic-否认-Claude-故意破坏行为](https://sspai.com/post/119766)  
+- [2026-12-01-派早报：英伟达扩大国家安全与出口管制合规措施等](https://sspai.com/post/119840)  
+- [2026-12-01-怀旧手记｜联想天玑-1000：一台试图「与世界同步」的国产-PDA](https://sspai.com/post/119006)  
+- [2026-12-01-社区速递-168｜PITAKA-手机壳、苹果年度打分与双十一退烧](https://sspai.com/post/119862)  
 - [2026-11-30-从「存起来」到「跑起来」：如何用-AI-卡片工作台盘活你的旧笔记？](https://sspai.com/post/119669)  
+- [2026-11-30-派早报：Anthropic-否认-Claude-故意破坏行为](https://sspai.com/post/119766)  
+- [2026-11-30-思维导图：要自己「画」，不要「读」别人的](https://sspai.com/post/119533)  
+- [2026-11-30-秋冬的甜与糯：南瓜和栗子的-13-道食谱](https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days)  
 - [......【查看更多】......](/details/少数派.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
