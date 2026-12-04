@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-04T04:02:03.716Z</updated>
+    <updated>2026-12-04T07:02:08.801Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器]]></title>
+        <id>https://sspai.com/post/119956</id>
+        <link href="https://sspai.com/post/119956"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[派早报：微信适配液态玻璃和 iPhone Duo 等]]></title>
         <id>https://sspai.com/post/119998</id>
@@ -71,170 +78,58 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Getting my home IT ready for quantum computers]]></title>
-        <id>https://marionogueira.com/Post-Quantum-Encryption/</id>
-        <link href="https://marionogueira.com/Post-Quantum-Encryption/"/>
+        <title type="html"><![CDATA[Riemann Con Leche]]></title>
+        <id>https://www.joachim-breitner.de/blog/820-Riemann_con_leche</id>
+        <link href="https://www.joachim-breitner.de/blog/820-Riemann_con_leche"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Soldiers of Misfortune: The Drawings of Urs Graf the Elder]]></title>
-        <id>https://publicdomainreview.org/essay/soldiers-of-misfortune/</id>
-        <link href="https://publicdomainreview.org/essay/soldiers-of-misfortune/"/>
+        <title type="html"><![CDATA[Show HN: Thinpack.js – Pack tsc into a 9 MiB binary with QuickJS (vs 110M Bun)]]></title>
+        <id>https://thinpack.dev/how-it-works</id>
+        <link href="https://thinpack.dev/how-it-works"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Reverse Video Search – trace the source of any video clip]]></title>
-        <id>https://reversevideosearch.co/</id>
-        <link href="https://reversevideosearch.co/"/>
+        <title type="html"><![CDATA[P-256 certificate authorities will be blocked by Google Chrome on March 15, 2027]]></title>
+        <id>https://twitter.com/iangcarroll/status/2128716458159190202</id>
+        <link href="https://twitter.com/iangcarroll/status/2128716458159190202"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Nails, a Rails-inspired web framework in Rust]]></title>
-        <id>https://github.com/wesleygrimes/nails</id>
-        <link href="https://github.com/wesleygrimes/nails"/>
+        <title type="html"><![CDATA[SolDocs: Free, encrypted document and pdf editor]]></title>
+        <id>https://soldocs.org/</id>
+        <link href="https://soldocs.org/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GPT-Live [video]]]></title>
-        <id>https://www.youtube.com/watch?v=87DwPZhcdTQ</id>
-        <link href="https://www.youtube.com/watch?v=87DwPZhcdTQ"/>
+        <title type="html"><![CDATA[Spatie ported their Laravel packages to Rust and Go]]></title>
+        <id>https://spatie.be/blog/weve-brought-our-packages-to-rust</id>
+        <link href="https://spatie.be/blog/weve-brought-our-packages-to-rust"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Free Domainsproject.org Tool – Website Audit]]></title>
-        <id>https://domainsproject.org/tools/audit</id>
-        <link href="https://domainsproject.org/tools/audit"/>
+        <title type="html"><![CDATA[Tell HN: The next frontier in AI is making it sound like a normal person]]></title>
+        <id>https://news.ycombinator.com/item?id=50757067</id>
+        <link href="https://news.ycombinator.com/item?id=50757067"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The NSA's six steps to prepare for post-quantum cryptography]]></title>
-        <id>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</id>
-        <link href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"/>
+        <title type="html"><![CDATA[Rust Anything: Migrate your app to Rust and check it still behaves the same]]></title>
+        <id>https://github.com/erkamyaman/rust-anything</id>
+        <link href="https://github.com/erkamyaman/rust-anything"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Basic post-quantum mitigations on Windows 11]]></title>
-        <id>https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/</id>
-        <link href="https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Demand for Frontier Intelligence]]></title>
-        <id>https://openai.com/index/the-demand-for-frontier-intelligence/</id>
-        <link href="https://openai.com/index/the-demand-for-frontier-intelligence/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FantasticML: Expert-Verified Evaluation of Agents at the Frontier of ML Research]]></title>
-        <id>https://arxiv.org/abs/2612.03329</id>
-        <link href="https://arxiv.org/abs/2612.03329"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nvidia CEO faces ridicule and rebuke from both parties over affair scandal]]></title>
-        <id>https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/</id>
-        <link href="https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Europa Concept (Full Documentary) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Lbnb_HZP9io</id>
-        <link href="https://www.youtube.com/watch?v=Lbnb_HZP9io"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What This Week's Cryptography News Means for You]]></title>
-        <id>https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you</id>
-        <link href="https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: PosKVM – Open SSH and VNC from the same device card]]></title>
-        <id>https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350</id>
-        <link href="https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Get notified when an outage happens]]></title>
-        <id>https://pushout.app/@outages</id>
-        <link href="https://pushout.app/@outages"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lojycal Procurement, From purchase to vendor dispatch, asset register and ERP]]></title>
-        <id>https://www.lojycal.com/procurement</id>
-        <link href="https://www.lojycal.com/procurement"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A tool to check post-quantum cryptography readiness of websites]]></title>
-        <id>https://ispostquantumready.com/</id>
-        <link href="https://ispostquantumready.com/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Computing ab+CD and other expressions with correct rounding in binary floating-p]]></title>
-        <id>https://hal.science/hal-05874593</id>
-        <link href="https://hal.science/hal-05874593"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Marble3 – a 3D game engine for the web]]></title>
-        <id>https://marble3.dev/</id>
-        <link href="https://marble3.dev/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code]]></title>
-        <id>https://github.com/ADevBelgie/zmb-audit</id>
-        <link href="https://github.com/ADevBelgie/zmb-audit"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]]]></title>
-        <id>https://www.youtube.com/watch?v=e9w-cutHG4c</id>
-        <link href="https://www.youtube.com/watch?v=e9w-cutHG4c"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[People are reading too much into the gov advisories and listening to conjecture]]></title>
-        <id>https://twitter.com/RGB_Lights/status/2128484066400047581</id>
-        <link href="https://twitter.com/RGB_Lights/status/2128484066400047581"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Covid: Something different seems to be happening this year]]></title>
-        <id>https://twitter.com/1goodtern/status/2128235567855157514</id>
-        <link href="https://twitter.com/1goodtern/status/2128235567855157514"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[HTML is dead: Markdown is the new Markup]]></title>
-        <id>https://disassociated.com/html-dead-markdown-new-markup/</id>
-        <link href="https://disassociated.com/html-dead-markdown-new-markup/"/>
+        <title type="html"><![CDATA[Show HN: ISH – a Rust agent runtime with SDKs for six languages]]></title>
+        <id>https://github.com/ish-harness/ish-harness</id>
+        <link href="https://github.com/ish-harness/ish-harness"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
@@ -246,30 +141,184 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What GitBook’s Postmortem Leaves Out]]></title>
-        <id>https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[HTML is dead: Markdown is the new Markup]]></title>
+        <id>https://disassociated.com/html-dead-markdown-new-markup/</id>
+        <link href="https://disassociated.com/html-dead-markdown-new-markup/"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Lessons for Beginners From Building a Local RAG System]]></title>
-        <id>https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Covid: Something different seems to be happening this year]]></title>
+        <id>https://twitter.com/1goodtern/status/2128235567855157514</id>
+        <link href="https://twitter.com/1goodtern/status/2128235567855157514"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Okay, Claude Solved It. But What Is the Riemann Hypothesis?]]></title>
-        <id>https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[People are reading too much into the gov advisories and listening to conjecture]]></title>
+        <id>https://twitter.com/RGB_Lights/status/2128484066400047581</id>
+        <link href="https://twitter.com/RGB_Lights/status/2128484066400047581"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inside CCAR-P: What Anthropic’s Claude Certified Architect Professional Exam Tests]]></title>
-        <id>https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]]]></title>
+        <id>https://www.youtube.com/watch?v=e9w-cutHG4c</id>
+        <link href="https://www.youtube.com/watch?v=e9w-cutHG4c"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Zmb-audit – Zero-dep Python AST auditor for AI-generated dead code]]></title>
+        <id>https://github.com/ADevBelgie/zmb-audit</id>
+        <link href="https://github.com/ADevBelgie/zmb-audit"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Marble3 – a 3D game engine for the web]]></title>
+        <id>https://marble3.dev/</id>
+        <link href="https://marble3.dev/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Computing ab+CD and other expressions with correct rounding in binary floating-p]]></title>
+        <id>https://hal.science/hal-05874593</id>
+        <link href="https://hal.science/hal-05874593"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A tool to check post-quantum cryptography readiness of websites]]></title>
+        <id>https://ispostquantumready.com/</id>
+        <link href="https://ispostquantumready.com/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lojycal Procurement, From purchase to vendor dispatch, asset register and ERP]]></title>
+        <id>https://www.lojycal.com/procurement</id>
+        <link href="https://www.lojycal.com/procurement"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get notified when an outage happens]]></title>
+        <id>https://pushout.app/@outages</id>
+        <link href="https://pushout.app/@outages"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: PosKVM – Open SSH and VNC from the same device card]]></title>
+        <id>https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350</id>
+        <link href="https://apps.apple.com/us/app/poskvm-remote-desktop-vnc/id6823037350"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What This Week's Cryptography News Means for You]]></title>
+        <id>https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you</id>
+        <link href="https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Europa Concept (Full Documentary) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Lbnb_HZP9io</id>
+        <link href="https://www.youtube.com/watch?v=Lbnb_HZP9io"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nvidia CEO faces ridicule and rebuke from both parties over affair scandal]]></title>
+        <id>https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/</id>
+        <link href="https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FantasticML: Expert-Verified Evaluation of Agents at the Frontier of ML Research]]></title>
+        <id>https://arxiv.org/abs/2612.03329</id>
+        <link href="https://arxiv.org/abs/2612.03329"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Demand for Frontier Intelligence]]></title>
+        <id>https://openai.com/index/the-demand-for-frontier-intelligence/</id>
+        <link href="https://openai.com/index/the-demand-for-frontier-intelligence/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Basic post-quantum mitigations on Windows 11]]></title>
+        <id>https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/</id>
+        <link href="https://ssg.dev/basic-post-quantum-mitigations-on-windows-11/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The NSA's six steps to prepare for post-quantum cryptography]]></title>
+        <id>https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/</id>
+        <link href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Free Domainsproject.org Tool – Website Audit]]></title>
+        <id>https://domainsproject.org/tools/audit</id>
+        <link href="https://domainsproject.org/tools/audit"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-Live [video]]]></title>
+        <id>https://www.youtube.com/watch?v=87DwPZhcdTQ</id>
+        <link href="https://www.youtube.com/watch?v=87DwPZhcdTQ"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Nails, a Rails-inspired web framework in Rust]]></title>
+        <id>https://github.com/wesleygrimes/nails</id>
+        <link href="https://github.com/wesleygrimes/nails"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reverse Video Search – trace the source of any video clip]]></title>
+        <id>https://reversevideosearch.co/</id>
+        <link href="https://reversevideosearch.co/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Soldiers of Misfortune: The Drawings of Urs Graf the Elder]]></title>
+        <id>https://publicdomainreview.org/essay/soldiers-of-misfortune/</id>
+        <link href="https://publicdomainreview.org/essay/soldiers-of-misfortune/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Getting my home IT ready for quantum computers]]></title>
+        <id>https://marionogueira.com/Post-Quantum-Encryption/</id>
+        <link href="https://marionogueira.com/Post-Quantum-Encryption/"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agent Skills at Scale: What Uber Learned from a Million Skill Invocations a Month]]></title>
+        <id>https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/agent-skills-at-scale-what-uber-learned-from-a-million-skill-invocations-a-month-ca869d8dc6c2?source=rss----98111c9905da---4"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[12 GitHub Repos That Turn Claude Code and Codex Into Your Job Search Team]]></title>
+        <id>https://pub.towardsai.net/github-repos-job-search-claude-code-codex-4a0db1e33e2f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/github-repos-job-search-claude-code-codex-4a0db1e33e2f?source=rss----98111c9905da---4"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
@@ -281,104 +330,37 @@
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Inside CCAR-P: What Anthropic’s Claude Certified Architect Professional Exam Tests]]></title>
+        <id>https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/inside-ccar-p-what-anthropics-claude-certified-architect-professional-exam-tests-f5e726e074ff?source=rss----98111c9905da---4"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Okay, Claude Solved It. But What Is the Riemann Hypothesis?]]></title>
+        <id>https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/riemann-hypothesis-explained-simply-claude-603c24930b11?source=rss----98111c9905da---4"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lessons for Beginners From Building a Local RAG System]]></title>
+        <id>https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/lessons-for-beginners-from-building-a-local-rag-system-61b57f21c6ec?source=rss----98111c9905da---4"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What GitBook’s Postmortem Leaves Out]]></title>
+        <id>https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-gitbooks-postmortem-leaves-out-437fc9f569c8?source=rss----98111c9905da---4"/>
+        <updated>2026-12-03T16:00:00.000Z</updated>
+        <published>2026-12-03T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Creating tables and data entry in Datasette (Datasette Advent Day 3)]]></title>
         <id>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</id>
         <link href="https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-graphql 3.1a0]]></title>
-        <id>https://simonwillison.net/2026/Dec/3/datasette-graphql/</id>
-        <link href="https://simonwillison.net/2026/Dec/3/datasette-graphql/"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-Why Node.js and TypeScript Are Great for REST APIs
-]]></title>
-        <id>
-https://frontendcurated.curated.co/issues/3
-</id>
-        <link href="
-https://frontendcurated.curated.co/issues/3
-"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-Hidden Form Fields Can Still End Up in Your API Requests
-]]></title>
-        <id>
-https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end
-</id>
-        <link href="
-https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end
-"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-React Forms and React.memo: Understanding What Actually Re-Renders
-]]></title>
-        <id>
-https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
-</id>
-        <link href="
-https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
-"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Zero-Upload Client-Side PDF Editor: Normalized Viewport Transforms, Text Overlays & Signature Flattening with pdf-lib]]></title>
-        <id>https://dev.to/uchitchakma/building-a-zero-upload-client-side-pdf-editor-normalized-viewport-transforms-text-overlays--4p0e</id>
-        <link href="https://dev.to/uchitchakma/building-a-zero-upload-client-side-pdf-editor-normalized-viewport-transforms-text-overlays--4p0e"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WebMCP Registers Tools Inside the Page. My MCP Server Keeps Its Secrets Outside It.]]></title>
-        <id>https://dev.to/enjoy_kumawat/webmcp-registers-tools-inside-the-page-my-mcp-server-keeps-its-secrets-outside-it-mle</id>
-        <link href="https://dev.to/enjoy_kumawat/webmcp-registers-tools-inside-the-page-my-mcp-server-keeps-its-secrets-outside-it-mle"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Video Background Remover that runs entirely in the browser (WebGPU + WebCodecs)]]></title>
-        <id>https://dev.to/mccormick_93069724e00338c/a-video-background-remover-that-runs-entirely-in-the-browser-webgpu-webcodecs-3em0</id>
-        <link href="https://dev.to/mccormick_93069724e00338c/a-video-background-remover-that-runs-entirely-in-the-browser-webgpu-webcodecs-3em0"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a real-time soap-bubble wish wall in vanilla JS + Cloudflare Workers & D1]]></title>
-        <id>https://dev.to/nateliao717/i-built-a-real-time-soap-bubble-wish-wall-in-vanilla-js-cloudflare-workers-d1-12jp</id>
-        <link href="https://dev.to/nateliao717/i-built-a-real-time-soap-bubble-wish-wall-in-vanilla-js-cloudflare-workers-d1-12jp"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[React developer jobs in Nepal for freshers, read from 13 posts]]></title>
-        <id>https://dev.to/saarathi_academy/react-developer-jobs-in-nepal-for-freshers-read-from-13-posts-42m8</id>
-        <link href="https://dev.to/saarathi_academy/react-developer-jobs-in-nepal-for-freshers-read-from-13-posts-42m8"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sou iniciante e publiquei meu primeiro jogo e meu primeiro app em JavaScript puro. Quero críticas]]></title>
-        <id>https://dev.to/henrique_uriellagranhad/sou-iniciante-e-publiquei-meu-primeiro-jogo-e-meu-primeiro-app-em-javascript-puro-quero-criticas-a5l</id>
-        <link href="https://dev.to/henrique_uriellagranhad/sou-iniciante-e-publiquei-meu-primeiro-jogo-e-meu-primeiro-app-em-javascript-puro-quero-criticas-a5l"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Real-Time Esports Platform with Three.js and Firebase]]></title>
-        <id>https://dev.to/sidhantpande222/building-a-real-time-esports-platform-with-threejs-and-firebase-d7</id>
-        <link href="https://dev.to/sidhantpande222/building-a-real-time-esports-platform-with-threejs-and-firebase-d7"/>
         <updated>2026-12-03T16:00:00.000Z</updated>
         <published>2026-12-03T16:00:00.000Z</published>
     </entry>
