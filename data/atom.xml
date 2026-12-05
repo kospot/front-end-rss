@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-05T10:02:02.268Z</updated>
+    <updated>2026-12-05T13:01:34.020Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -36,6 +36,20 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is]]></title>
+        <id>https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/</id>
+        <link href="https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades]]></title>
+        <id>https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/</id>
+        <link href="https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[OpenAI is restricting its independent evaluators, Apollo Research exec says]]></title>
         <id>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</id>
         <link href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"/>
@@ -50,163 +64,65 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post-quantum RSA (terabyte key) (2017)]]></title>
-        <id>https://eprint.iacr.org/2017/351</id>
-        <link href="https://eprint.iacr.org/2017/351"/>
+        <title type="html"><![CDATA[The future of Lume: porting from Deno to Node as Lume 4]]></title>
+        <id>https://lume.land/blog/posts/lume-4/</id>
+        <link href="https://lume.land/blog/posts/lume-4/"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Hidden Cost of Getting Everything Right]]></title>
-        <id>https://www.derekthompson.org/p/what-happens-when-we-build-a-machine</id>
-        <link href="https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"/>
+        <title type="html"><![CDATA[OpenSSH: "switch default key type generated to ECDSA NISTP384" P-384]]></title>
+        <id>https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8</id>
+        <link href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Nvidia just teamed up with a chip rival [video]]]></title>
-        <id>https://www.youtube.com/watch?v=ZQBsvs9_mds</id>
-        <link href="https://www.youtube.com/watch?v=ZQBsvs9_mds"/>
+        <title type="html"><![CDATA[Show HN: Post-quantum secure boot for the ESP32 and Pico 2]]></title>
+        <id>https://github.com/microtun/microtun-boot</id>
+        <link href="https://github.com/microtun/microtun-boot"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pushin becomes first Git forge to support post-quantum Git over SSH]]></title>
-        <id>https://pushin.eu/blog/2026-12-04-post-quantum-ssh</id>
-        <link href="https://pushin.eu/blog/2026-12-04-post-quantum-ssh"/>
+        <title type="html"><![CDATA[I Have Post-Quantum Depression]]></title>
+        <id>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</id>
+        <link href="https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What kind of facilities does the Internet Archive have and how is it operated?]]></title>
-        <id>https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/</id>
-        <link href="https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/"/>
+        <title type="html"><![CDATA[OpenEMR Electronic Health Record Platform Under Siege]]></title>
+        <id>https://www.vulncheck.com/blog/openemr-under-siege</id>
+        <link href="https://www.vulncheck.com/blog/openemr-under-siege"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New Legal Authority for Authorities to Intercept 2FA Messages to Access Accounts]]></title>
-        <id>https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/</id>
-        <link href="https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/"/>
+        <title type="html"><![CDATA[Show HN: A client-side OpenAPI validator that shows the line of each error]]></title>
+        <id>https://routebase.dev/openapi-validator/</id>
+        <link href="https://routebase.dev/openapi-validator/"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA['No one is coming to save you': Nvidia hearings preview oversight of Trump admin]]></title>
-        <id>https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919</id>
-        <link href="https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919"/>
+        <title type="html"><![CDATA[Game companies told to do more to protect children from loot boxes]]></title>
+        <id>https://www.bbc.co.uk/news/articles/cq98xjre6jeno</id>
+        <link href="https://www.bbc.co.uk/news/articles/cq98xjre6jeno"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[/Dev/Null Friends]]></title>
-        <id>https://hyloxira.pika.page/posts/devnull-friends</id>
-        <link href="https://hyloxira.pika.page/posts/devnull-friends"/>
+        <title type="html"><![CDATA[Cryptography changes in OpenSSH (in OpenBSD -current)]]></title>
+        <id>https://undeadly.org/cgi?action=article;sid=20261205121940</id>
+        <link href="https://undeadly.org/cgi?action=article;sid=20261205121940"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Verified LLM-Based Query Rewriting for Microsoft SQL Server]]></title>
-        <id>https://al.radbox.org/doi/10.14778/3827998.3828074</id>
-        <link href="https://al.radbox.org/doi/10.14778/3827998.3828074"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Man dies after eating cheesesteak, deepening mystery of tick-linked allergy]]></title>
-        <id>https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/</id>
-        <link href="https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What's the best book you read this year?]]></title>
-        <id>https://news.ycombinator.com/item?id=50769156</id>
-        <link href="https://news.ycombinator.com/item?id=50769156"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]]]></title>
-        <id>https://www.youtube.com/watch?v=41YCqYYxq_Y</id>
-        <link href="https://www.youtube.com/watch?v=41YCqYYxq_Y"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model]]></title>
-        <id>https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md</id>
-        <link href="https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC]]></title>
-        <id>https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps</id>
-        <link href="https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI's Riemann "proof" is a proof in name only]]></title>
-        <id>https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749</id>
-        <link href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI math owes us trust, it does not owe us understanding]]></title>
-        <id>https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding</id>
-        <link href="https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TypeScript 7.1 RC]]></title>
-        <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/</id>
-        <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cory Doctorow: Regulating, fast and slow]]></title>
-        <id>https://pluralistic.net/2026/12/04/quick-fixes/</id>
-        <link href="https://pluralistic.net/2026/12/04/quick-fixes/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SlimPeak Review: Benefits, Features, Ingredients and Results]]></title>
-        <id>https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp</id>
-        <link href="https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GTA VI's lessons for the Chinese gaming industry]]></title>
-        <id>https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent</id>
-        <link href="https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Lied about ad revenue lol]]></title>
-        <id>https://news.ycombinator.com/item?id=50770878</id>
-        <link href="https://news.ycombinator.com/item?id=50770878"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Curl_cffi Tutorial: Impersonate Chrome in Python]]></title>
-        <id>https://scrapfly.io/blog/posts/curl-cffi-web-scraping</id>
-        <link href="https://scrapfly.io/blog/posts/curl-cffi-web-scraping"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NSA, NIST, and post-quantum cryptography]]></title>
-        <id>https://blog.cr.yp.to/20220805-nsa.html</id>
-        <link href="https://blog.cr.yp.to/20220805-nsa.html"/>
+        <title type="html"><![CDATA[Drop the FFN – A Column Attention Transformer for TinyStories]]></title>
+        <id>https://github.com/jiaminres/drop-the-ffn</id>
+        <link href="https://github.com/jiaminres/drop-the-ffn"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
@@ -218,6 +134,167 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[NSA, NIST, and post-quantum cryptography]]></title>
+        <id>https://blog.cr.yp.to/20220805-nsa.html</id>
+        <link href="https://blog.cr.yp.to/20220805-nsa.html"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Curl_cffi Tutorial: Impersonate Chrome in Python]]></title>
+        <id>https://scrapfly.io/blog/posts/curl-cffi-web-scraping</id>
+        <link href="https://scrapfly.io/blog/posts/curl-cffi-web-scraping"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Lied about ad revenue lol]]></title>
+        <id>https://news.ycombinator.com/item?id=50770878</id>
+        <link href="https://news.ycombinator.com/item?id=50770878"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA VI's lessons for the Chinese gaming industry]]></title>
+        <id>https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent</id>
+        <link href="https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SlimPeak Review: Benefits, Features, Ingredients and Results]]></title>
+        <id>https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp</id>
+        <link href="https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cory Doctorow: Regulating, fast and slow]]></title>
+        <id>https://pluralistic.net/2026/12/04/quick-fixes/</id>
+        <link href="https://pluralistic.net/2026/12/04/quick-fixes/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TypeScript 7.1 RC]]></title>
+        <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/</id>
+        <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI math owes us trust, it does not owe us understanding]]></title>
+        <id>https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding</id>
+        <link href="https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI's Riemann "proof" is a proof in name only]]></title>
+        <id>https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749</id>
+        <link href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC]]></title>
+        <id>https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps</id>
+        <link href="https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model]]></title>
+        <id>https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md</id>
+        <link href="https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]]]></title>
+        <id>https://www.youtube.com/watch?v=41YCqYYxq_Y</id>
+        <link href="https://www.youtube.com/watch?v=41YCqYYxq_Y"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: What's the best book you read this year?]]></title>
+        <id>https://news.ycombinator.com/item?id=50769156</id>
+        <link href="https://news.ycombinator.com/item?id=50769156"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Man dies after eating cheesesteak, deepening mystery of tick-linked allergy]]></title>
+        <id>https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/</id>
+        <link href="https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Verified LLM-Based Query Rewriting for Microsoft SQL Server]]></title>
+        <id>https://al.radbox.org/doi/10.14778/3827998.3828074</id>
+        <link href="https://al.radbox.org/doi/10.14778/3827998.3828074"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[/Dev/Null Friends]]></title>
+        <id>https://hyloxira.pika.page/posts/devnull-friends</id>
+        <link href="https://hyloxira.pika.page/posts/devnull-friends"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['No one is coming to save you': Nvidia hearings preview oversight of Trump admin]]></title>
+        <id>https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919</id>
+        <link href="https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Legal Authority for Authorities to Intercept 2FA Messages to Access Accounts]]></title>
+        <id>https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/</id>
+        <link href="https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What kind of facilities does the Internet Archive have and how is it operated?]]></title>
+        <id>https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/</id>
+        <link href="https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pushin becomes first Git forge to support post-quantum Git over SSH]]></title>
+        <id>https://pushin.eu/blog/2026-12-04-post-quantum-ssh</id>
+        <link href="https://pushin.eu/blog/2026-12-04-post-quantum-ssh"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Nvidia just teamed up with a chip rival [video]]]></title>
+        <id>https://www.youtube.com/watch?v=ZQBsvs9_mds</id>
+        <link href="https://www.youtube.com/watch?v=ZQBsvs9_mds"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Hidden Cost of Getting Everything Right]]></title>
+        <id>https://www.derekthompson.org/p/what-happens-when-we-build-a-machine</id>
+        <link href="https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum RSA (terabyte key) (2017)]]></title>
+        <id>https://eprint.iacr.org/2017/351</id>
+        <link href="https://eprint.iacr.org/2017/351"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Expanding AI access for California’s public servants]]></title>
         <id>https://openai.com/index/expanding-ai-access-california-government</id>
         <link href="https://openai.com/index/expanding-ai-access-california-government"/>
@@ -225,51 +302,30 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This 27B Robot AI Can Follow a Motion Policy — or Write Code When It Needs to Adjust]]></title>
-        <id>https://pub.towardsai.net/this-27b-robot-ai-can-follow-a-motion-policy-or-write-code-when-it-needs-to-adjust-f6244e9b173f?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-27b-robot-ai-can-follow-a-motion-policy-or-write-code-when-it-needs-to-adjust-f6244e9b173f?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Forget DeepSeek: Amazon Just Broke Local AI]]></title>
+        <id>https://pub.towardsai.net/forget-deepseek-amazon-just-broke-local-ai-0ffc19e40bfa?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/forget-deepseek-amazon-just-broke-local-ai-0ffc19e40bfa?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This AI Model Doesn’t Answer Your Questions. It Decides What the Model Answering Them Should Read.]]></title>
-        <id>https://pub.towardsai.net/this-ai-model-doesnt-answer-your-questions-it-decides-what-the-model-answering-them-should-read-2566b00fd9b7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-ai-model-doesnt-answer-your-questions-it-decides-what-the-model-answering-them-should-read-2566b00fd9b7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Convolution in the Fourier Basis Explained by A 1927 Lottery]]></title>
+        <id>https://pub.towardsai.net/convolution-in-the-fourier-basis-explained-by-a-1927-lottery-43024e6ae093?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/convolution-in-the-fourier-basis-explained-by-a-1927-lottery-43024e6ae093?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This 9B Protein AI Relied on Labels — So Researchers Changed How It Reads Sequences]]></title>
-        <id>https://pub.towardsai.net/this-9b-protein-ai-relied-on-labels-so-researchers-changed-how-it-reads-sequences-9955d46fca5f?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-9b-protein-ai-relied-on-labels-so-researchers-changed-how-it-reads-sequences-9955d46fca5f?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[AI Adoption Maturity: The Executive Roadmap to Transformational Success]]></title>
+        <id>https://pub.towardsai.net/ai-adoption-maturity-the-executive-roadmap-to-transformational-success-4de6ca139dc3?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-adoption-maturity-the-executive-roadmap-to-transformational-success-4de6ca139dc3?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Vector Databases Explained: How AI Searches Through Millions of Documents]]></title>
-        <id>https://pub.towardsai.net/vector-databases-explained-how-ai-searches-through-millions-of-documents-44d9f44f61bc?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/vector-databases-explained-how-ai-searches-through-millions-of-documents-44d9f44f61bc?source=rss----98111c9905da---4"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RAG Systems Need Separate Tests for Retrieval and Generation]]></title>
-        <id>https://pub.towardsai.net/rag-systems-need-separate-tests-for-retrieval-and-generation-97872d4770fa?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/rag-systems-need-separate-tests-for-retrieval-and-generation-97872d4770fa?source=rss----98111c9905da---4"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inkling 2 Mini: A €250 GPU From 2017 vs a €990 RTX 4070]]></title>
-        <id>https://pub.towardsai.net/inkling-2-mini-a-250-gpu-from-2017-vs-a-990-rtx-4070-2f56db63e836?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/inkling-2-mini-a-250-gpu-from-2017-vs-a-990-rtx-4070-2f56db63e836?source=rss----98111c9905da---4"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amazon’s Ergo runs Claude Code. The 6x saving is an effort setting.]]></title>
-        <id>https://pub.towardsai.net/amazons-ergo-runs-claude-code-the-6x-saving-is-an-effort-setting-d4ac6c5c25ae?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/amazons-ergo-runs-claude-code-the-6x-saving-is-an-effort-setting-d4ac6c5c25ae?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Impeccable: 62 Rules That Catch AI Slop Without an LLM]]></title>
+        <id>https://pub.towardsai.net/impeccable-62-rules-that-catch-ai-slop-without-an-llm-9b3c5107287a?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/impeccable-62-rules-that-catch-ai-slop-without-an-llm-9b3c5107287a?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
@@ -281,86 +337,30 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Quoting Lawrence Lessig]]></title>
-        <id>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</id>
-        <link href="https://simonwillison.net/2026/Dec/5/lawrence-lessig/"/>
+        <title type="html"><![CDATA[Amazon’s Ergo runs Claude Code. The 6x saving is an effort setting.]]></title>
+        <id>https://pub.towardsai.net/amazons-ergo-runs-claude-code-the-6x-saving-is-an-effort-setting-d4ac6c5c25ae?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/amazons-ergo-runs-claude-code-the-6x-saving-is-an-effort-setting-d4ac6c5c25ae?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)]]></title>
-        <id>https://simonwillison.net/2026/Dec/4/datasette-lite/</id>
-        <link href="https://simonwillison.net/2026/Dec/4/datasette-lite/"/>
+        <title type="html"><![CDATA[Inkling 2 Mini: A €250 GPU From 2017 vs a €990 RTX 4070]]></title>
+        <id>https://pub.towardsai.net/inkling-2-mini-a-250-gpu-from-2017-vs-a-990-rtx-4070-2f56db63e836?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/inkling-2-mini-a-250-gpu-from-2017-vs-a-990-rtx-4070-2f56db63e836?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Talk Python: Hello Python 3.15, now we can use 3.11]]></title>
-        <id>https://simonwillison.net/2026/Dec/4/talk-python/</id>
-        <link href="https://simonwillison.net/2026/Dec/4/talk-python/"/>
+        <title type="html"><![CDATA[RAG Systems Need Separate Tests for Retrieval and Generation]]></title>
+        <id>https://pub.towardsai.net/rag-systems-need-separate-tests-for-retrieval-and-generation-97872d4770fa?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/rag-systems-need-separate-tests-for-retrieval-and-generation-97872d4770fa?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How We Built Zero-Server Couples Overlap Rooms Using URL #hash Fragments]]></title>
-        <id>https://dev.to/fenglq02/how-we-built-zero-server-couples-overlap-rooms-using-url-hash-fragments-5dim</id>
-        <link href="https://dev.to/fenglq02/how-we-built-zero-server-couples-overlap-rooms-using-url-hash-fragments-5dim"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build a tiny TTL cache in plain JavaScript (with a test you can run)]]></title>
-        <id>https://dev.to/yehiaalzayet/build-a-tiny-ttl-cache-in-plain-javascript-with-a-test-you-can-run-274e</id>
-        <link href="https://dev.to/yehiaalzayet/build-a-tiny-ttl-cache-in-plain-javascript-with-a-test-you-can-run-274e"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Converting HEIC to JPG in the browser: why canvas alone fails in Chrome]]></title>
-        <id>https://dev.to/dannewton/converting-heic-to-jpg-in-the-browser-why-canvas-alone-fails-in-chrome-2lah</id>
-        <link href="https://dev.to/dannewton/converting-heic-to-jpg-in-the-browser-why-canvas-alone-fails-in-chrome-2lah"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why String(1e21) Prints 1e+21 but String(1e20) Prints All 21 Digits]]></title>
-        <id>https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff</id>
-        <link href="https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bring WebRTC P2P File Sharing to Your Website with FFL.js]]></title>
-        <id>https://dev.to/bear0330/bring-webrtc-p2p-file-sharing-to-your-website-with-ffljs-5171</id>
-        <link href="https://dev.to/bear0330/bring-webrtc-p2p-file-sharing-to-your-website-with-ffljs-5171"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pulling a pretend menu out of our own minified bundle to publish as open data]]></title>
-        <id>https://dev.to/feedme_not_5ab5cde1726939/pulling-a-pretend-menu-out-of-our-own-minified-bundle-to-publish-as-open-data-iab</id>
-        <link href="https://dev.to/feedme_not_5ab5cde1726939/pulling-a-pretend-menu-out-of-our-own-minified-bundle-to-publish-as-open-data-iab"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Platform Six: building a quiet sea train in Three.js and WebGPU]]></title>
-        <id>https://dev.to/pcb_eggy/platform-six-building-a-quiet-sea-train-in-threejs-and-webgpu-3hfn</id>
-        <link href="https://dev.to/pcb_eggy/platform-six-building-a-quiet-sea-train-in-threejs-and-webgpu-3hfn"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JSON.parse(JSON.stringify()) vs structuredClone: What Survives the Copy]]></title>
-        <id>https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9</id>
-        <link href="https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Architecting 38+ Zero-Server Browser Utilities: WebAssembly, WebRTC DataChannels, OffscreenCanvas & Web Audio DSP]]></title>
-        <id>https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij</id>
-        <link href="https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij"/>
+        <title type="html"><![CDATA[Vector Databases Explained: How AI Searches Through Millions of Documents]]></title>
+        <id>https://pub.towardsai.net/vector-databases-explained-how-ai-searches-through-millions-of-documents-44d9f44f61bc?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/vector-databases-explained-how-ai-searches-through-millions-of-documents-44d9f44f61bc?source=rss----98111c9905da---4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
