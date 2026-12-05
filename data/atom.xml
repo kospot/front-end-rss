@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-05T02:01:30.298Z</updated>
+    <updated>2026-12-05T04:01:42.852Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -169,142 +169,58 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How We Built a Zero-Login 7, 12 & 24-Door Online Advent Calendar with 3D SVG Gift Boxes and Cloudflare R2]]></title>
-        <id>https://dev.to/helo2026/how-we-built-a-zero-login-7-12-24-door-online-advent-calendar-with-3d-svg-gift-boxes-and-4i61</id>
-        <link href="https://dev.to/helo2026/how-we-built-a-zero-login-7-12-24-door-online-advent-calendar-with-3d-svg-gift-boxes-and-4i61"/>
+        <title type="html"><![CDATA[JSON.parse(JSON.stringify()) vs structuredClone: What Survives the Copy]]></title>
+        <id>https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9</id>
+        <link href="https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures]]></title>
-        <id>https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937</id>
-        <link href="https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937"/>
+        <title type="html"><![CDATA[Architecting 38+ Zero-Server Browser Utilities: WebAssembly, WebRTC DataChannels, OffscreenCanvas & Web Audio DSP]]></title>
+        <id>https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij</id>
+        <link href="https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Handling eBay Seller Hub Order Reports: Blank Header Rows and Scientific Notation Tracking Numbers]]></title>
-        <id>https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he</id>
-        <link href="https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he"/>
+        <title type="html"><![CDATA[Generating Unambiguous Elementary Math Puzzles in JavaScript: Whole-Number Invariants for Input-Output Tables]]></title>
+        <id>https://dev.to/puexip/generating-unambiguous-elementary-math-puzzles-in-javascript-whole-number-invariants-for-5c4g</id>
+        <link href="https://dev.to/puexip/generating-unambiguous-elementary-math-puzzles-in-javascript-whole-number-invariants-for-5c4g"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Verified Caller Number Is Not Permission to Change an Account]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3"/>
+        <title type="html"><![CDATA[Hybrid SVG for journal figures: a raster base plus native vector labels]]></title>
+        <id>https://dev.to/kanchaishaoxia/hybrid-svg-for-journal-figures-a-raster-base-plus-native-vector-labels-24g4</id>
+        <link href="https://dev.to/kanchaishaoxia/hybrid-svg-for-journal-figures-a-raster-base-plus-native-vector-labels-24g4"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built a 60fps Frosted-Glass Shatter & Crystal Sound Effect with Pure CSS + Web Audio API (0 KB Audio Files)]]></title>
-        <id>https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79</id>
-        <link href="https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79"/>
+        <title type="html"><![CDATA[Stop Scaling Unprofitable Ads: Break-Even ROAS & Contribution Margin Math in JS]]></title>
+        <id>https://dev.to/_9e21de4e3a3194154f76a/stop-scaling-unprofitable-ads-break-even-roas-contribution-margin-math-in-js-k89</id>
+        <link href="https://dev.to/_9e21de4e3a3194154f76a/stop-scaling-unprofitable-ads-break-even-roas-contribution-margin-math-in-js-k89"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A 20-line Node script that prints the Fear & Greed Index next to Bitcoin's price]]></title>
-        <id>https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg</id>
-        <link href="https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg"/>
+        <title type="html"><![CDATA[Beyond LeetCode: My 60-Day Software Engineering Roadmap]]></title>
+        <id>https://dev.to/abhick09/-beyond-leetcode-my-60-day-software-engineering-roadmap-3an5</id>
+        <link href="https://dev.to/abhick09/-beyond-leetcode-my-60-day-software-engineering-roadmap-3an5"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Our client-side image resizer had a silent HEIC fallback, and Playwright caught it alongside a hidden mobile CTA]]></title>
-        <id>https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345</id>
-        <link href="https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345"/>
+        <title type="html"><![CDATA[Modeling 18 Single Types and 162 Dual-Type Combinations in the Browser: Engineering a Fast Pokemon Team Builder]]></title>
+        <id>https://dev.to/puexip/modeling-18-single-types-and-162-dual-type-combinations-in-the-browser-engineering-a-fast-pokemon-18ak</id>
+        <link href="https://dev.to/puexip/modeling-18-single-types-and-162-dual-type-combinations-in-the-browser-engineering-a-fast-pokemon-18ak"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Hash Table in JavaScript]]></title>
-        <id>https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3</id>
-        <link href="https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ten dominoes, one answer: how Reef Pairs proves every daily board is unique]]></title>
-        <id>https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25</id>
-        <link href="https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Preenchendo endereço pelo CEP com fetch, sem chave de API]]></title>
-        <id>https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo</id>
-        <link href="https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[seconds or milliseconds? count the digits on your unix timestamp]]></title>
-        <id>https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178</id>
-        <link href="https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An Image Has Content Credentials. What Have You Actually Verified?]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/an-image-has-content-credentials-what-have-you-actually-verified-39ao</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/an-image-has-content-credentials-what-have-you-actually-verified-39ao"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[decoding a JWT is not the same as checking it]]></title>
-        <id>https://dev.to/theomnikit/decoding-a-jwt-is-not-the-same-as-checking-it-59ho</id>
-        <link href="https://dev.to/theomnikit/decoding-a-jwt-is-not-the-same-as-checking-it-59ho"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cloudinary in an AI-built app: the API secret and the open upload preset]]></title>
-        <id>https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o</id>
-        <link href="https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Podcast Intro Generator]]></title>
-        <id>https://dev.to/voice_developer/how-to-build-a-podcast-intro-generator-27gc</id>
-        <link href="https://dev.to/voice_developer/how-to-build-a-podcast-intro-generator-27gc"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[That CORS error in Chrome: what's actually wrong, and how to keep working while it gets fixed]]></title>
-        <id>https://dev.to/volutiontech/that-cors-error-in-chrome-whats-actually-wrong-and-how-to-keep-working-while-it-gets-fixed-5fea</id>
-        <link href="https://dev.to/volutiontech/that-cors-error-in-chrome-whats-actually-wrong-and-how-to-keep-working-while-it-gets-fixed-5fea"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Data Review APIs for Autonomous AI Agents with x402]]></title>
-        <id>https://dev.to/signalcaseai/building-data-review-apis-for-autonomous-ai-agents-with-x402-36an</id>
-        <link href="https://dev.to/signalcaseai/building-data-review-apis-for-autonomous-ai-agents-with-x402-36an"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Domains]]></title>
-        <id>https://dev.to/ssdduidui/domains-6bb</id>
-        <link href="https://dev.to/ssdduidui/domains-6bb"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We built 5 standalone HTML5 retro games (with WebSocket 1v1 artillery & Gravity Defied-style moto physics) inside our Telegram Mini App]]></title>
-        <id>https://dev.to/shokkontent__df8fcbc5e/we-built-5-standalone-html5-retro-games-with-websocket-1v1-artillery-gravity-defied-style-moto-jp0</id>
-        <link href="https://dev.to/shokkontent__df8fcbc5e/we-built-5-standalone-html5-retro-games-with-websocket-1v1-artillery-gravity-defied-style-moto-jp0"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The three ways a bank statement CSV lies to your accounting software]]></title>
-        <id>https://dev.to/inbeomhan/the-three-ways-a-bank-statement-csv-lies-to-your-accounting-software-2k2f</id>
-        <link href="https://dev.to/inbeomhan/the-three-ways-a-bank-statement-csv-lies-to-your-accounting-software-2k2f"/>
+        <title type="html"><![CDATA[He called our elephant shit. We brought it back — properly this time.]]></title>
+        <id>https://dev.to/matthew_douglas_2fa684680/he-called-our-elephant-shit-we-brought-it-back-properly-this-time-3a76</id>
+        <link href="https://dev.to/matthew_douglas_2fa684680/he-called-our-elephant-shit-we-brought-it-back-properly-this-time-3a76"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
@@ -316,52 +232,136 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[为了不让阅读输给短视频，我做了「每次只读 100 字」的阅读器]]></title>
-        <id>https://sspai.com/post/119956</id>
-        <link href="https://sspai.com/post/119956"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[The three ways a bank statement CSV lies to your accounting software]]></title>
+        <id>https://dev.to/inbeomhan/the-three-ways-a-bank-statement-csv-lies-to-your-accounting-software-2k2f</id>
+        <link href="https://dev.to/inbeomhan/the-three-ways-a-bank-statement-csv-lies-to-your-accounting-software-2k2f"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[派早报：微信适配液态玻璃和 iPhone Duo 等]]></title>
-        <id>https://sspai.com/post/119998</id>
-        <link href="https://sspai.com/post/119998"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[We built 5 standalone HTML5 retro games (with WebSocket 1v1 artillery & Gravity Defied-style moto physics) inside our Telegram Mini App]]></title>
+        <id>https://dev.to/shokkontent__df8fcbc5e/we-built-5-standalone-html5-retro-games-with-websocket-1v1-artillery-gravity-defied-style-moto-jp0</id>
+        <link href="https://dev.to/shokkontent__df8fcbc5e/we-built-5-standalone-html5-retro-games-with-websocket-1v1-artillery-gravity-defied-style-moto-jp0"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Kindle is finally a great gadget]]></title>
-        <id>https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review</id>
-        <link href="https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Domains]]></title>
+        <id>https://dev.to/ssdduidui/domains-6bb</id>
+        <link href="https://dev.to/ssdduidui/domains-6bb"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sony is offering preorders for refurbished PS5s — this is where we’re at]]></title>
-        <id>https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders</id>
-        <link href="https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Building Data Review APIs for Autonomous AI Agents with x402]]></title>
+        <id>https://dev.to/signalcaseai/building-data-review-apis-for-autonomous-ai-agents-with-x402-36an</id>
+        <link href="https://dev.to/signalcaseai/building-data-review-apis-for-autonomous-ai-agents-with-x402-36an"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LinkedIn still has a ton of AI posts]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[That CORS error in Chrome: what's actually wrong, and how to keep working while it gets fixed]]></title>
+        <id>https://dev.to/volutiontech/that-cors-error-in-chrome-whats-actually-wrong-and-how-to-keep-working-while-it-gets-fixed-5fea</id>
+        <link href="https://dev.to/volutiontech/that-cors-error-in-chrome-whats-actually-wrong-and-how-to-keep-working-while-it-gets-fixed-5fea"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Silicon Valley, is this your king?]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How to Build a Podcast Intro Generator]]></title>
+        <id>https://dev.to/voice_developer/how-to-build-a-podcast-intro-generator-27gc</id>
+        <link href="https://dev.to/voice_developer/how-to-build-a-podcast-intro-generator-27gc"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Googlebooks now let you remap Caps Lock]]></title>
-        <id>https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping</id>
-        <link href="https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping"/>
-        <updated>2026-12-03T16:00:00.000Z</updated>
-        <published>2026-12-03T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Cloudinary in an AI-built app: the API secret and the open upload preset]]></title>
+        <id>https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o</id>
+        <link href="https://dev.to/proofforge_live/cloudinary-in-an-ai-built-app-the-api-secret-and-the-open-upload-preset-3m6o"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[decoding a JWT is not the same as checking it]]></title>
+        <id>https://dev.to/theomnikit/decoding-a-jwt-is-not-the-same-as-checking-it-59ho</id>
+        <link href="https://dev.to/theomnikit/decoding-a-jwt-is-not-the-same-as-checking-it-59ho"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Image Has Content Credentials. What Have You Actually Verified?]]></title>
+        <id>https://dev.to/isabelle_dubuis_d858453d7/an-image-has-content-credentials-what-have-you-actually-verified-39ao</id>
+        <link href="https://dev.to/isabelle_dubuis_d858453d7/an-image-has-content-credentials-what-have-you-actually-verified-39ao"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[seconds or milliseconds? count the digits on your unix timestamp]]></title>
+        <id>https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178</id>
+        <link href="https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Preenchendo endereço pelo CEP com fetch, sem chave de API]]></title>
+        <id>https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo</id>
+        <link href="https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ten dominoes, one answer: how Reef Pairs proves every daily board is unique]]></title>
+        <id>https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25</id>
+        <link href="https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Hash Table in JavaScript]]></title>
+        <id>https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3</id>
+        <link href="https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Our client-side image resizer had a silent HEIC fallback, and Playwright caught it alongside a hidden mobile CTA]]></title>
+        <id>https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345</id>
+        <link href="https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A 20-line Node script that prints the Fear & Greed Index next to Bitcoin's price]]></title>
+        <id>https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg</id>
+        <link href="https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a 60fps Frosted-Glass Shatter & Crystal Sound Effect with Pure CSS + Web Audio API (0 KB Audio Files)]]></title>
+        <id>https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79</id>
+        <link href="https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Verified Caller Number Is Not Permission to Change an Account]]></title>
+        <id>https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3</id>
+        <link href="https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Handling eBay Seller Hub Order Reports: Blank Header Rows and Scientific Notation Tracking Numbers]]></title>
+        <id>https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he</id>
+        <link href="https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures]]></title>
+        <id>https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937</id>
+        <link href="https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
     </entry>
 </feed>
