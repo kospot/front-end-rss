@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-05T07:01:41.218Z</updated>
+    <updated>2026-12-05T10:02:02.268Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款]]></title>
+        <id>https://sspai.com/post/120053</id>
+        <link href="https://sspai.com/post/120053"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Sonos adds iPhone home screen widgets to its iOS app]]></title>
         <id>https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets</id>
@@ -43,114 +50,51 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Physicists observe the 'time reflection' of optical light for the first time]]></title>
-        <id>https://phys.org/news/2026-12-physicists-optical-lab.html</id>
-        <link href="https://phys.org/news/2026-12-physicists-optical-lab.html"/>
+        <title type="html"><![CDATA[Post-quantum RSA (terabyte key) (2017)]]></title>
+        <id>https://eprint.iacr.org/2017/351</id>
+        <link href="https://eprint.iacr.org/2017/351"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[NSA, NIST, and post-quantum cryptography]]></title>
-        <id>https://blog.cr.yp.to/20220805-nsa.html</id>
-        <link href="https://blog.cr.yp.to/20220805-nsa.html"/>
+        <title type="html"><![CDATA[The Hidden Cost of Getting Everything Right]]></title>
+        <id>https://www.derekthompson.org/p/what-happens-when-we-build-a-machine</id>
+        <link href="https://www.derekthompson.org/p/what-happens-when-we-build-a-machine"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Curl_cffi Tutorial: Impersonate Chrome in Python]]></title>
-        <id>https://scrapfly.io/blog/posts/curl-cffi-web-scraping</id>
-        <link href="https://scrapfly.io/blog/posts/curl-cffi-web-scraping"/>
+        <title type="html"><![CDATA[Why Nvidia just teamed up with a chip rival [video]]]></title>
+        <id>https://www.youtube.com/watch?v=ZQBsvs9_mds</id>
+        <link href="https://www.youtube.com/watch?v=ZQBsvs9_mds"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAI Lied about ad revenue lol]]></title>
-        <id>https://news.ycombinator.com/item?id=50770878</id>
-        <link href="https://news.ycombinator.com/item?id=50770878"/>
+        <title type="html"><![CDATA[Pushin becomes first Git forge to support post-quantum Git over SSH]]></title>
+        <id>https://pushin.eu/blog/2026-12-04-post-quantum-ssh</id>
+        <link href="https://pushin.eu/blog/2026-12-04-post-quantum-ssh"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GTA VI's lessons for the Chinese gaming industry]]></title>
-        <id>https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent</id>
-        <link href="https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent"/>
+        <title type="html"><![CDATA[What kind of facilities does the Internet Archive have and how is it operated?]]></title>
+        <id>https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/</id>
+        <link href="https://gigazine.net/gsc_news/en/20260119-web-inside-internet-archives/"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SlimPeak Review: Benefits, Features, Ingredients and Results]]></title>
-        <id>https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp</id>
-        <link href="https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp"/>
+        <title type="html"><![CDATA[New Legal Authority for Authorities to Intercept 2FA Messages to Access Accounts]]></title>
+        <id>https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/</id>
+        <link href="https://decoded.legal/blog/2026/12/a-new-lawful-authority-for-the-interception-of-two-factor-authentication-one-time-password-messages-by-public-authorities-to-enable-access-to-online-accounts/"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cory Doctorow: Regulating, fast and slow]]></title>
-        <id>https://pluralistic.net/2026/12/04/quick-fixes/</id>
-        <link href="https://pluralistic.net/2026/12/04/quick-fixes/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TypeScript 7.1 RC]]></title>
-        <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/</id>
-        <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI math owes us trust, it does not owe us understanding]]></title>
-        <id>https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding</id>
-        <link href="https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI's Riemann "proof" is a proof in name only]]></title>
-        <id>https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749</id>
-        <link href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC]]></title>
-        <id>https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps</id>
-        <link href="https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model]]></title>
-        <id>https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md</id>
-        <link href="https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]]]></title>
-        <id>https://www.youtube.com/watch?v=41YCqYYxq_Y</id>
-        <link href="https://www.youtube.com/watch?v=41YCqYYxq_Y"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What's the best book you read this year?]]></title>
-        <id>https://news.ycombinator.com/item?id=50769156</id>
-        <link href="https://news.ycombinator.com/item?id=50769156"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Man dies after eating cheesesteak, deepening mystery of tick-linked allergy]]></title>
-        <id>https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/</id>
-        <link href="https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Verified LLM-Based Query Rewriting for Microsoft SQL Server]]></title>
-        <id>https://al.radbox.org/doi/10.14778/3827998.3828074</id>
-        <link href="https://al.radbox.org/doi/10.14778/3827998.3828074"/>
+        <title type="html"><![CDATA['No one is coming to save you': Nvidia hearings preview oversight of Trump admin]]></title>
+        <id>https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919</id>
+        <link href="https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
@@ -162,9 +106,114 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA['No one is coming to save you': Nvidia hearings preview oversight of Trump admin]]></title>
-        <id>https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919</id>
-        <link href="https://www.politico.com/news/2026/12/04/white-house-trump-nvidia-oversight-01193919"/>
+        <title type="html"><![CDATA[Verified LLM-Based Query Rewriting for Microsoft SQL Server]]></title>
+        <id>https://al.radbox.org/doi/10.14778/3827998.3828074</id>
+        <link href="https://al.radbox.org/doi/10.14778/3827998.3828074"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Man dies after eating cheesesteak, deepening mystery of tick-linked allergy]]></title>
+        <id>https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/</id>
+        <link href="https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: What's the best book you read this year?]]></title>
+        <id>https://news.ycombinator.com/item?id=50769156</id>
+        <link href="https://news.ycombinator.com/item?id=50769156"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugging Face CEO: OpenAI,Anthropic,Google Each Control as Much Compute as China [video]]]></title>
+        <id>https://www.youtube.com/watch?v=41YCqYYxq_Y</id>
+        <link href="https://www.youtube.com/watch?v=41YCqYYxq_Y"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI-written GPU kernels: 14 of 31 that pass their tests race under the PTX model]]></title>
+        <id>https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md</id>
+        <link href="https://github.com/ShreshthRajan/syncsan/blob/main/docs/findings/ai-kernels.md"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Xolotl's Fast Mode: DeepSeek-v4.1 at 41 tok/s on a Gaming PC]]></title>
+        <id>https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps</id>
+        <link href="https://indrasmirror.au/blog-xolotl-deepseek-v41-fast-mode-41-tps"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI's Riemann "proof" is a proof in name only]]></title>
+        <id>https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749</id>
+        <link href="https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI math owes us trust, it does not owe us understanding]]></title>
+        <id>https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding</id>
+        <link href="https://adrianfr.substack.com/p/ai-math-owes-us-trust-but-not-understanding"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TypeScript 7.1 RC]]></title>
+        <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/</id>
+        <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cory Doctorow: Regulating, fast and slow]]></title>
+        <id>https://pluralistic.net/2026/12/04/quick-fixes/</id>
+        <link href="https://pluralistic.net/2026/12/04/quick-fixes/"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SlimPeak Review: Benefits, Features, Ingredients and Results]]></title>
+        <id>https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp</id>
+        <link href="https://open.spotify.com/episode/3UsNk9fkFVjRbQp1Hen4Dp"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GTA VI's lessons for the Chinese gaming industry]]></title>
+        <id>https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent</id>
+        <link href="https://www.scmp.com/tech/tech-trends/article/3376871/grand-theft-auto-vis-lessons-chinese-gaming-giants-netease-tencent"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Lied about ad revenue lol]]></title>
+        <id>https://news.ycombinator.com/item?id=50770878</id>
+        <link href="https://news.ycombinator.com/item?id=50770878"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Curl_cffi Tutorial: Impersonate Chrome in Python]]></title>
+        <id>https://scrapfly.io/blog/posts/curl-cffi-web-scraping</id>
+        <link href="https://scrapfly.io/blog/posts/curl-cffi-web-scraping"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NSA, NIST, and post-quantum cryptography]]></title>
+        <id>https://blog.cr.yp.to/20220805-nsa.html</id>
+        <link href="https://blog.cr.yp.to/20220805-nsa.html"/>
+        <updated>2026-12-04T16:00:00.000Z</updated>
+        <published>2026-12-04T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Physicists observe the 'time reflection' of optical light for the first time]]></title>
+        <id>https://phys.org/news/2026-12-physicists-optical-lab.html</id>
+        <link href="https://phys.org/news/2026-12-physicists-optical-lab.html"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
@@ -253,114 +302,65 @@
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your AI Pilot Test Set May Already Be in the Demo]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/your-ai-pilot-test-set-may-already-be-in-the-demo-572k</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/your-ai-pilot-test-set-may-already-be-in-the-demo-572k"/>
+        <title type="html"><![CDATA[How We Built Zero-Server Couples Overlap Rooms Using URL #hash Fragments]]></title>
+        <id>https://dev.to/fenglq02/how-we-built-zero-server-couples-overlap-rooms-using-url-hash-fragments-5dim</id>
+        <link href="https://dev.to/fenglq02/how-we-built-zero-server-couples-overlap-rooms-using-url-hash-fragments-5dim"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Three more tools, three more everyday questions: Lao, Malay and Javanese filler text that actually looks like the language]]></title>
-        <id>https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-lao-malay-and-javanese-filler-text-that-actually-pd3</id>
-        <link href="https://dev.to/zaidi617796/three-more-tools-three-more-everyday-questions-lao-malay-and-javanese-filler-text-that-actually-pd3"/>
+        <title type="html"><![CDATA[Build a tiny TTL cache in plain JavaScript (with a test you can run)]]></title>
+        <id>https://dev.to/yehiaalzayet/build-a-tiny-ttl-cache-in-plain-javascript-with-a-test-you-can-run-274e</id>
+        <link href="https://dev.to/yehiaalzayet/build-a-tiny-ttl-cache-in-plain-javascript-with-a-test-you-can-run-274e"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Subscription Tracker With TypeScript]]></title>
-        <id>https://dev.to/smartwalt/how-to-build-a-subscription-tracker-with-typescript-nhe</id>
-        <link href="https://dev.to/smartwalt/how-to-build-a-subscription-tracker-with-typescript-nhe"/>
+        <title type="html"><![CDATA[Converting HEIC to JPG in the browser: why canvas alone fails in Chrome]]></title>
+        <id>https://dev.to/dannewton/converting-heic-to-jpg-in-the-browser-why-canvas-alone-fails-in-chrome-2lah</id>
+        <link href="https://dev.to/dannewton/converting-heic-to-jpg-in-the-browser-why-canvas-alone-fails-in-chrome-2lah"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built a 100% Client-Side PDF & Data Utility Suite for free with no ads and no sign ups]]></title>
-        <id>https://dev.to/jovan044/i-built-a-100-client-side-pdf-data-utility-suite-for-free-with-no-ads-and-no-sign-ups-f6p</id>
-        <link href="https://dev.to/jovan044/i-built-a-100-client-side-pdf-data-utility-suite-for-free-with-no-ads-and-no-sign-ups-f6p"/>
+        <title type="html"><![CDATA[Why String(1e21) Prints 1e+21 but String(1e20) Prints All 21 Digits]]></title>
+        <id>https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff</id>
+        <link href="https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[sort((a, b) => a > b) Left My Clip List Unsorted in Node and Threw Nothing: A JS Comparator Must Return a Negative Number]]></title>
-        <id>https://dev.to/superfunicular/sorta-b-a-b-left-my-clip-list-unsorted-in-node-and-threw-nothing-a-js-comparator-must-ac1</id>
-        <link href="https://dev.to/superfunicular/sorta-b-a-b-left-my-clip-list-unsorted-in-node-and-threw-nothing-a-js-comparator-must-ac1"/>
+        <title type="html"><![CDATA[Bring WebRTC P2P File Sharing to Your Website with FFL.js]]></title>
+        <id>https://dev.to/bear0330/bring-webrtc-p2p-file-sharing-to-your-website-with-ffljs-5171</id>
+        <link href="https://dev.to/bear0330/bring-webrtc-p2p-file-sharing-to-your-website-with-ffljs-5171"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How the JavaScript engine works: execution context, call stack and the event loop]]></title>
-        <id>https://dev.to/ganeshjoshi/how-the-javascript-engine-works-execution-context-call-stack-and-the-event-loop-3fa</id>
-        <link href="https://dev.to/ganeshjoshi/how-the-javascript-engine-works-execution-context-call-stack-and-the-event-loop-3fa"/>
+        <title type="html"><![CDATA[Pulling a pretend menu out of our own minified bundle to publish as open data]]></title>
+        <id>https://dev.to/feedme_not_5ab5cde1726939/pulling-a-pretend-menu-out-of-our-own-minified-bundle-to-publish-as-open-data-iab</id>
+        <link href="https://dev.to/feedme_not_5ab5cde1726939/pulling-a-pretend-menu-out-of-our-own-minified-bundle-to-publish-as-open-data-iab"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How We Built a Zero-Login 7, 12 & 24-Door Online Advent Calendar with 3D SVG Gift Boxes and Cloudflare R2]]></title>
-        <id>https://dev.to/helo2026/how-we-built-a-zero-login-7-12-24-door-online-advent-calendar-with-3d-svg-gift-boxes-and-4i61</id>
-        <link href="https://dev.to/helo2026/how-we-built-a-zero-login-7-12-24-door-online-advent-calendar-with-3d-svg-gift-boxes-and-4i61"/>
+        <title type="html"><![CDATA[Platform Six: building a quiet sea train in Three.js and WebGPU]]></title>
+        <id>https://dev.to/pcb_eggy/platform-six-building-a-quiet-sea-train-in-threejs-and-webgpu-3hfn</id>
+        <link href="https://dev.to/pcb_eggy/platform-six-building-a-quiet-sea-train-in-threejs-and-webgpu-3hfn"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Case Converter for React Inline Styles: Turning font-size into fontSize Without the Silent Failures]]></title>
-        <id>https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937</id>
-        <link href="https://dev.to/meng_meng_56f17e28e55f140/case-converter-for-react-inline-styles-turning-font-size-into-fontsize-without-the-silent-failures-5937"/>
+        <title type="html"><![CDATA[JSON.parse(JSON.stringify()) vs structuredClone: What Survives the Copy]]></title>
+        <id>https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9</id>
+        <link href="https://dev.to/shipstackai/jsonparsejsonstringify-vs-structuredclone-what-survives-the-copy-1cm9"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Handling eBay Seller Hub Order Reports: Blank Header Rows and Scientific Notation Tracking Numbers]]></title>
-        <id>https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he</id>
-        <link href="https://dev.to/honson_young/handling-ebay-seller-hub-order-reports-blank-header-rows-and-scientific-notation-tracking-numbers-37he"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Verified Caller Number Is Not Permission to Change an Account]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/a-verified-caller-number-is-not-permission-to-change-an-account-3jm3"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a 60fps Frosted-Glass Shatter & Crystal Sound Effect with Pure CSS + Web Audio API (0 KB Audio Files)]]></title>
-        <id>https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79</id>
-        <link href="https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-60fps-frosted-glass-shatter-crystal-sound-effect-with-pure-css-web-audio-api-0-3p79"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A 20-line Node script that prints the Fear & Greed Index next to Bitcoin's price]]></title>
-        <id>https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg</id>
-        <link href="https://dev.to/swapcoreexchange/a-20-line-node-script-that-prints-the-fear-greed-index-next-to-bitcoins-price-1bdg"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our client-side image resizer had a silent HEIC fallback, and Playwright caught it alongside a hidden mobile CTA]]></title>
-        <id>https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345</id>
-        <link href="https://dev.to/anders_lee_28dbcc2fd8e034/our-client-side-image-resizer-had-a-silent-heic-fallback-and-playwright-caught-it-alongside-a-2345"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Hash Table in JavaScript]]></title>
-        <id>https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3</id>
-        <link href="https://dev.to/mjstromberg/how-to-build-a-hash-table-in-javascript-3bb3"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ten dominoes, one answer: how Reef Pairs proves every daily board is unique]]></title>
-        <id>https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25</id>
-        <link href="https://dev.to/cx858888prog/ten-dominoes-one-answer-how-reef-pairs-proves-every-daily-board-is-unique-1o25"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Preenchendo endereço pelo CEP com fetch, sem chave de API]]></title>
-        <id>https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo</id>
-        <link href="https://dev.to/pauloribeirobr/preenchendo-endereco-pelo-cep-com-fetch-sem-chave-de-api-32lo"/>
+        <title type="html"><![CDATA[Architecting 38+ Zero-Server Browser Utilities: WebAssembly, WebRTC DataChannels, OffscreenCanvas & Web Audio DSP]]></title>
+        <id>https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij</id>
+        <link href="https://dev.to/uchitchakma/architecting-38-zero-server-browser-utilities-webassembly-webrtc-datachannels-offscreencanvas--5aij"/>
         <updated>2026-12-04T16:00:00.000Z</updated>
         <published>2026-12-04T16:00:00.000Z</published>
     </entry>
