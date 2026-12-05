@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-05 23:01:39。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-06 06:01:46。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -7,11 +7,11 @@
 
 
 
-- [2026-12-04-920-passing-tests,-perfect-Lighthouse-scores,-and-a-button-nobody-could-read](https://dev.to/kalyanbhattarai/920-passing-tests-perfect-lighthouse-scores-and-a-button-nobody-could-read-5bk2) 
 - [2026-12-04-Your-SEO-Competitor-List-Has-Missing-Data:-A-Bounded-Overlap-Audit](https://dev.to/isabelle_dubuis_d858453d7/your-seo-competitor-list-has-missing-data-a-bounded-overlap-audit-4949) 
+- [2026-12-04-920-passing-tests,-perfect-Lighthouse-scores,-and-a-button-nobody-could-read](https://dev.to/kalyanbhattarai/920-passing-tests-perfect-lighthouse-scores-and-a-button-nobody-could-read-5bk2) 
 - [2026-12-03-Debugging-Core-Web-Vitals-with-real-user-attribution-instead-of-Lighthouse-guesses](https://dev.to/liaxim/debugging-core-web-vitals-with-real-user-attribution-instead-of-lighthouse-guesses-1c3g) 
-- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-12-01-Where-to-Watch-Avengers:-Doomsday-and-Upcoming-Movies:-Building-a-Streaming-&amp;-SEO-Site](https://dev.to/gisttv/where-to-watch-avengers-doomsday-and-upcoming-movies-building-a-streaming-seo-site-4m3k) 
+- [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
 - [2026-11-30-Fixing-Layout-Shift-and-Input-Lag-in-Browser-Games:-From-a-71-to-98-Mobile-Lighthouse-Score](https://dev.to/codderboxman/building-a-faster-freecell-game-website-using-ai-and-lighthouse-to-improve-web-performance-5go5) 
 - [2026-11-27-Local-SEO-checklist-for-developers-shipping-small-business-sites](https://dev.to/leadreef_ai/local-seo-checklist-for-developers-shipping-small-business-sites-58bl) 
 - [2026-11-26-One-page,-four-addresses:-the-SEO-bugs-your-browser-can't-show-you](https://dev.to/superfire/one-page-four-addresses-the-seo-bugs-your-browser-cant-show-you-1298) 
@@ -31,5 +31,3 @@
 - [2026-11-21-Generative-Engine-Optimisation:-Good-Geo-Relies-on-Good-SEO](https://bitilia.com/blog/generative-engine-optimisation/) 
 - [2026-11-20-Show-HN:-A-SEO-Tool-to-get-found-by-Google-and-get-cited-by-AI](https://mozolite.com) 
 - [2026-11-12-Astronomers-Find-Hints-of-Star-Population-That-Failed-to-Explode](https://www.caltech.edu/about/news/astronomers-find-hints-of-star-population-that-failed-to-explode) 
-- [2026-11-06-Technical/eng-breakdown-of-Framer's-Lighthouse-13.6-optimizations](https://www.framer.com/blog/lighthouse-13-6/) 
-- [2026-11-06-Claude-Code,-but-for-SEO](https://twitter.com/brodieseo/status/2118299596292305356) 
