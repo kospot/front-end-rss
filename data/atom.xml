@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-06T00:01:07.880Z</updated>
+    <updated>2026-12-06T02:02:21.314Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -155,23 +155,9 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inside a GitLab MCP Fork: CQRS, Context Efficiency and Self-Hosted GitLab]]></title>
-        <id>https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build a Local Image and Video Search API with Clipstral, FastAPI and ChromaDB]]></title>
-        <id>https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dark Patterns in AI Chatbots: 5 Categories Designers Should Refuse]]></title>
-        <id>https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Cloudflare Is Rebuilding the Web Stack for Agents: Astro, VoidZero, and now Varlock]]></title>
+        <id>https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
@@ -183,128 +169,79 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cloudflare Is Rebuilding the Web Stack for Agents: Astro, VoidZero, and now Varlock]]></title>
-        <id>https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Dark Patterns in AI Chatbots: 5 Categories Designers Should Refuse]]></title>
+        <id>https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A WhatsApp Cancellation Request Is Not a Refund: A Four-Ledger Test]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-cancellation-request-is-not-a-refund-a-four-ledger-test-9pc</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-cancellation-request-is-not-a-refund-a-four-ledger-test-9pc"/>
+        <title type="html"><![CDATA[Build a Local Image and Video Search API with Clipstral, FastAPI and ChromaDB]]></title>
+        <id>https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built a Zero-Dependency Pure-JS Vector PDF 1.4 Engine for Print-Ready Puzzle Books]]></title>
-        <id>https://dev.to/_cfe1a931bfc889c84f7d5/how-i-built-a-zero-dependency-pure-js-vector-pdf-14-engine-for-print-ready-puzzle-books-1k2l</id>
-        <link href="https://dev.to/_cfe1a931bfc889c84f7d5/how-i-built-a-zero-dependency-pure-js-vector-pdf-14-engine-for-print-ready-puzzle-books-1k2l"/>
+        <title type="html"><![CDATA[Inside a GitLab MCP Fork: CQRS, Context Efficiency and Self-Hosted GitLab]]></title>
+        <id>https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Is My BMI Calculator Showing the Wrong BMI? A JavaScript Debugging Checklist (and a Bug Fingerprint Table)]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659"/>
+        <title type="html"><![CDATA[Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/datasette-agent/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/datasette-agent/"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Build an XRP Ledger Trading Bot in JavaScript]]></title>
-        <id>https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j</id>
-        <link href="https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j"/>
+        <title type="html"><![CDATA[datasette-llm 0.2a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/5/datasette-llm/</id>
+        <link href="https://simonwillison.net/2026/Dec/5/datasette-llm/"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[O modal abriu. Cadê o botão? Uma sessão de debug com Vue Teleport]]></title>
-        <id>https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6</id>
-        <link href="https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6"/>
+        <title type="html"><![CDATA[Building a Privacy-First Photo-to-DMC Cross-Stitch Chart Compiler in Pure JavaScript]]></title>
+        <id>https://dev.to/_cfe1a931bfc889c84f7d5/building-a-privacy-first-photo-to-dmc-cross-stitch-chart-compiler-in-pure-javascript-3ka8</id>
+        <link href="https://dev.to/_cfe1a931bfc889c84f7d5/building-a-privacy-first-photo-to-dmc-cross-stitch-chart-compiler-in-pure-javascript-3ka8"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fixing Next.js Client Component Props Errors (Including the Mongoose ObjectId Trap)]]></title>
-        <id>https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e</id>
-        <link href="https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e"/>
+        <title type="html"><![CDATA[Base64 Encoding a Unicode Name in Python 3.11, Node 22 and the Browser: Why btoa() Threw InvalidCharacterError on My Username]]></title>
+        <id>https://dev.to/meng_meng_56f17e28e55f140/base64-encoding-a-unicode-name-in-python-311-node-22-and-the-browser-why-btoa-threw-l8m</id>
+        <link href="https://dev.to/meng_meng_56f17e28e55f140/base64-encoding-a-unicode-name-in-python-311-node-22-and-the-browser-why-btoa-threw-l8m"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Build a Text-to-Speech App with ElevenLabs and Python]]></title>
-        <id>https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp</id>
-        <link href="https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp"/>
+        <title type="html"><![CDATA[I Built a Zero-Server Open Graph & Social Card Studio in Pure Browser Canvas (No Login)]]></title>
+        <id>https://dev.to/suyuelab/i-built-a-zero-server-open-graph-social-card-studio-in-pure-browser-canvas-no-login-3e91</id>
+        <link href="https://dev.to/suyuelab/i-built-a-zero-server-open-graph-social-card-studio-in-pure-browser-canvas-no-login-3e91"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Get jobs from Greenhouse, Lever and Ashby public job-board APIs]]></title>
-        <id>https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij</id>
-        <link href="https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij"/>
+        <title type="html"><![CDATA[chrome.downloads in a Manifest V3 extension: rejected names, a stopped worker and HTML saved as .jpg]]></title>
+        <id>https://dev.to/casper_tran_59c6a8b1e1f3d/chromedownloads-in-a-manifest-v3-extension-rejected-names-a-stopped-worker-and-html-saved-as-jpg-1ca7</id>
+        <link href="https://dev.to/casper_tran_59c6a8b1e1f3d/chromedownloads-in-a-manifest-v3-extension-rejected-names-a-stopped-worker-and-html-saved-as-jpg-1ca7"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Twelve Single-File Web Apps and One GitHub Pages Site: What Actually Stuck]]></title>
-        <id>https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo</id>
-        <link href="https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo"/>
+        <title type="html"><![CDATA[Your AI Voice and Captions Can Drift Apart: A Release Test for Edited Audio]]></title>
+        <id>https://dev.to/isabelle_dubuis_d858453d7/your-ai-voice-and-captions-can-drift-apart-a-release-test-for-edited-audio-3f38</id>
+        <link href="https://dev.to/isabelle_dubuis_d858453d7/your-ai-voice-and-captions-can-drift-apart-a-release-test-for-edited-audio-3f38"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Startup Ideation Pipeline for SaaS: A Technical Founder's Implementation Guide]]></title>
-        <id>https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb</id>
-        <link href="https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Integrating ElevenLabs with Next.js: Step-by-Step Guide]]></title>
-        <id>https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652</id>
-        <link href="https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your AI Agent Just Added 4 npm Packages You've Never Heard Of: 7 Tools to Check Them Before You Merge (2026)]]></title>
-        <id>https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6</id>
-        <link href="https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Outdoor HDRIs Look Wrong on Dark-Mode SaaS 3D Heroes (and How I Synthesized 24 Studio .hdr Domes on GPU)]]></title>
-        <id>https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po</id>
-        <link href="https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A minimal Minotauris extension: one view, one MCP tool, one skill]]></title>
-        <id>https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh</id>
-        <link href="https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When a page-fetch worker should requeue instead of retrying]]></title>
-        <id>https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</id>
-        <link href="https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Does delete leave a hole in an array in JavaScript?]]></title>
-        <id>https://dev.to/shipstackai/does-delete-leave-a-hole-in-an-array-in-javascript-29b3</id>
-        <link href="https://dev.to/shipstackai/does-delete-leave-a-hole-in-an-array-in-javascript-29b3"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Catching a Play button below the fold: how we playtest 49 browser games with Playwright]]></title>
-        <id>https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc</id>
-        <link href="https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc"/>
+        <title type="html"><![CDATA[Does Object.keys keep your insert order in JavaScript?]]></title>
+        <id>https://dev.to/shipstackai/does-objectkeys-keep-your-insert-order-in-javascript-28ff</id>
+        <link href="https://dev.to/shipstackai/does-objectkeys-keep-your-insert-order-in-javascript-28ff"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
@@ -316,52 +253,115 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这 7 款]]></title>
-        <id>https://sspai.com/post/120053</id>
-        <link href="https://sspai.com/post/120053"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Catching a Play button below the fold: how we playtest 49 browser games with Playwright]]></title>
+        <id>https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc</id>
+        <link href="https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook]]></title>
-        <id>https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook</id>
-        <link href="https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Does delete leave a hole in an array in JavaScript?]]></title>
+        <id>https://dev.to/shipstackai/does-delete-leave-a-hole-in-an-array-in-javascript-29b3</id>
+        <link href="https://dev.to/shipstackai/does-delete-leave-a-hole-in-an-array-in-javascript-29b3"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sonos adds iPhone home screen widgets to its iOS app]]></title>
-        <id>https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets</id>
-        <link href="https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[When a page-fetch worker should requeue instead of retrying]]></title>
+        <id>https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i</id>
+        <link href="https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hallmark’s PlayStation ornament is a great console replica for just $20]]></title>
-        <id>https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A minimal Minotauris extension: one view, one MCP tool, one skill]]></title>
+        <id>https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh</id>
+        <link href="https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Vagueposting Is Fueling AI-Related Encryption Panic]]></title>
-        <id>https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/</id>
-        <link href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why Outdoor HDRIs Look Wrong on Dark-Mode SaaS 3D Heroes (and How I Synthesized 24 Studio .hdr Domes on GPU)]]></title>
+        <id>https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po</id>
+        <link href="https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades]]></title>
-        <id>https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/</id>
-        <link href="https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Your AI Agent Just Added 4 npm Packages You've Never Heard Of: 7 Tools to Check Them Before You Merge (2026)]]></title>
+        <id>https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6</id>
+        <link href="https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is]]></title>
-        <id>https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/</id>
-        <link href="https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/"/>
-        <updated>2026-12-04T16:00:00.000Z</updated>
-        <published>2026-12-04T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Integrating ElevenLabs with Next.js: Step-by-Step Guide]]></title>
+        <id>https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652</id>
+        <link href="https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Startup Ideation Pipeline for SaaS: A Technical Founder's Implementation Guide]]></title>
+        <id>https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb</id>
+        <link href="https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Twelve Single-File Web Apps and One GitHub Pages Site: What Actually Stuck]]></title>
+        <id>https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo</id>
+        <link href="https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Get jobs from Greenhouse, Lever and Ashby public job-board APIs]]></title>
+        <id>https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij</id>
+        <link href="https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build a Text-to-Speech App with ElevenLabs and Python]]></title>
+        <id>https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp</id>
+        <link href="https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fixing Next.js Client Component Props Errors (Including the Mongoose ObjectId Trap)]]></title>
+        <id>https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e</id>
+        <link href="https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[O modal abriu. Cadê o botão? Uma sessão de debug com Vue Teleport]]></title>
+        <id>https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6</id>
+        <link href="https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build an XRP Ledger Trading Bot in JavaScript]]></title>
+        <id>https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j</id>
+        <link href="https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Is My BMI Calculator Showing the Wrong BMI? A JavaScript Debugging Checklist (and a Bug Fingerprint Table)]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a Zero-Dependency Pure-JS Vector PDF 1.4 Engine for Print-Ready Puzzle Books]]></title>
+        <id>https://dev.to/_cfe1a931bfc889c84f7d5/how-i-built-a-zero-dependency-pure-js-vector-pdf-14-engine-for-print-ready-puzzle-books-1k2l</id>
+        <link href="https://dev.to/_cfe1a931bfc889c84f7d5/how-i-built-a-zero-dependency-pure-js-vector-pdf-14-engine-for-print-ready-puzzle-books-1k2l"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
     </entry>
 </feed>

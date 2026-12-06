@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-06 08:01:06，:rocket: 更新条数: +2923， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-06 10:02:20，:rocket: 更新条数: +2903， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -19,7 +19,7 @@
 - [MDN-Blog](#mdn-blog)![](/assets/dot.png)   
 - [CSS-Tricks](#css-tricks)  
 - [Smashing-Magazine](#smashing-magazine)![](/assets/dot.png)   
-- [Frontend-Masters-Blog](#frontend-masters-blog)![](/assets/dot.png)   
+- [Frontend-Masters-Blog](#frontend-masters-blog)  
 - [Overreacted](#overreacted)![](/assets/dot.png)   
 - [2ality](#2ality)  
 - [Jake-Archibald](#jake-archibald)![](/assets/dot.png)   
@@ -33,23 +33,23 @@
 - [阮一峰](#阮一峰)  
 - [Anthony-Fu](#anthony-fu)![](/assets/dot.png)   
 - [Randy's-Blog](#randy's-blog)![](/assets/dot.png)   
-- [GitHub-Trending-JS](#github-trending-js)  
+- [GitHub-Trending-JS](#github-trending-js)![](/assets/dot.png)   
 - [美团技术团队](#美团技术团队)  
 - [InfoQ](#infoq)  
 - [GitHub-Engineering](#github-engineering)  
 - [O'Reilly-Radar](#o'reilly-radar)  
 - [Martin-Fowler](#martin-fowler)![](/assets/dot.png)   
 - [arXiv-ML](#arxiv-ml)  
-- [HuggingFace-Blog](#huggingface-blog)  
+- [HuggingFace-Blog](#huggingface-blog)![](/assets/dot.png)   
 - [smol.ai](#smol.ai)![](/assets/dot.png)   
 - [Towards-AI](#towards-ai)![](/assets/dot.png)   
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
-- [Engadget](#engadget)![](/assets/dot.png)   
+- [Engadget](#engadget)  
 - [少数派](#少数派)  
 
 ## 文章链接
@@ -133,8 +133,8 @@
 
 - [2026-12-01-Building-A-Personal-Cross-Browser-Testing-Checklist-From-Hard-Won-Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/)  
 - [2026-11-30-A-Little-Magic-In-December’s-Hustle-2026-Wallpapers-Edition](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/)  
-- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-17-AI-Sped-Up-The-Build:-How-Can-Accessibility-Testing-Keep-Up?](https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/)  
+- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-12-Should-You-Actually-Add-AI-To-That?-A-Four-Question-Audit-For-Product-Teams](https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/)  
 - [......【查看更多】......](/details/Smashing Magazine.md)
 
@@ -147,7 +147,7 @@
 </summary>
 
 
-- [2026-12-06-An-Angled-Tag,-Five-Ways](https://blog.master.dev/an-angled-tag-five-ways/) ![](/assets/new.png)  
+- [2026-12-06-An-Angled-Tag,-Five-Ways](https://blog.master.dev/an-angled-tag-five-ways/)  
 - [2026-12-04-A-first-look-at-native-swipe-menus-with-overscroll-area-in-HTML](https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/)  
 - [2026-12-03-Elastic/Stretching-UI-With-CSS-Anchors](https://blog.master.dev/elastic-stretching-ui-with-css-anchors/)  
 - [2026-12-02-Solid-2.0-–-The-Long-Hold](https://blog.master.dev/solid-2-0-the-long-hold/)  
@@ -252,26 +252,26 @@
 </summary>
 
 
-- [2026-12-06-Recursion-Not-Clicking?-Try-Rewriting-Each-Call-as-an-Expression](https://dev.to/tntetsu/recursion-not-clicking-try-rewriting-each-call-as-an-expression-158g)  
-- [2026-12-06-Catching-a-Play-button-below-the-fold:-how-we-playtest-49-browser-games-with-Playwright](https://dev.to/cx858888prog/catching-a-play-button-below-the-fold-how-we-playtest-49-browser-games-with-playwright-4dgc)  
-- [2026-12-06-Does-delete-leave-a-hole-in-an-array-in-JavaScript?](https://dev.to/shipstackai/does-delete-leave-a-hole-in-an-array-in-javascript-29b3)  
-- [2026-12-06-How-I-built-a-browser-pitch-detector-that-actually-holds-still](https://dev.to/nabeel_builds/how-i-built-a-browser-pitch-detector-that-actually-holds-still-2g87)  
-- [2026-12-06-When-a-page-fetch-worker-should-requeue-instead-of-retrying](https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i)  
-- [2026-12-06-My-Billing-Form-Thought-It-Was-Yesterday.-I-Live-Five-Hours-Ahead-of-UTC.](https://dev.to/nabeelbaghoor/my-billing-form-thought-it-was-yesterday-i-live-five-hours-ahead-of-utc-44kn)  
-- [2026-12-06-A-minimal-Minotauris-extension:-one-view,-one-MCP-tool,-one-skill](https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh)  
-- [2026-12-06-Why-Outdoor-HDRIs-Look-Wrong-on-Dark-Mode-SaaS-3D-Heroes-and-How-I-Synthesized-24-Studio-.hdr-Domes-on-GPU](https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po)  
-- [2026-12-06-Your-AI-Agent-Just-Added-4-npm-Packages-You've-Never-Heard-Of:-7-Tools-to-Check-Them-Before-You-Merge-2026](https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6)  
-- [2026-12-06-Integrating-ElevenLabs-with-Next.js:-Step-by-Step-Guide](https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652)  
-- [2026-12-06-Building-a-Startup-Ideation-Pipeline-for-SaaS:-A-Technical-Founder's-Implementation-Guide](https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb)  
+- [2026-12-06-A-WhatsApp-Cancellation-Request-Is-Not-a-Refund:-A-Four-Ledger-Test](https://dev.to/isabelle_dubuis_d858453d7/a-whatsapp-cancellation-request-is-not-a-refund-a-four-ledger-test-9pc)  
+- [2026-12-06-I-Gave-My-Website-a-Voice,-and-the-Voice-Was-the-Easy-Part](https://dev.to/makaminski1337/i-gave-my-website-a-voice-and-the-voice-was-the-easy-part-7g6)  
+- [2026-12-06-How-I-Built-a-Zero-Dependency-Pure-JS-Vector-PDF-1.4-Engine-for-Print-Ready-Puzzle-Books](https://dev.to/_cfe1a931bfc889c84f7d5/how-i-built-a-zero-dependency-pure-js-vector-pdf-14-engine-for-print-ready-puzzle-books-1k2l)  
+- [2026-12-06-Why-Is-My-BMI-Calculator-Showing-the-Wrong-BMI?-A-JavaScript-Debugging-Checklist-and-a-Bug-Fingerprint-Table](https://dev.to/charlotte_nelson_9aadde70/why-is-my-bmi-calculator-showing-the-wrong-bmi-a-javascript-debugging-checklist-and-a-bug-3659)  
+- [2026-12-06-XRPL-OHLC-Candle-Data-API:-Build-a-Price-Chart-in-5-Minutes](https://dev.to/xrplto/xrpl-ohlc-candle-data-api-build-a-price-chart-in-5-minutes-3eeo)  
+- [2026-12-06-Build-an-XRP-Ledger-Trading-Bot-in-JavaScript](https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j)  
+- [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6)  
+- [2026-12-06-Fixing-Next.js-Client-Component-Props-Errors-Including-the-Mongoose-ObjectId-Trap](https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e)  
+- [2026-12-06-Build-a-Text-to-Speech-App-with-ElevenLabs-and-Python](https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp)  
+- [2026-12-06-Added-Tutorial-Card-For-Kripa.](https://dev.to/weirdcodesofficial/added-tutorial-card-for-kripa-43c3)  
+- [2026-12-06-Get-jobs-from-Greenhouse,-Lever-and-Ashby-public-job-board-APIs](https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij)  
+- [2026-12-06-Twelve-Single-File-Web-Apps-and-One-GitHub-Pages-Site:-What-Actually-Stuck](https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo)  
 - [2026-12-06-We-built-a-free-x402-bill-reader-—-the-open-internet's-headers-humbled-us-in-24h](https://dev.to/paydlux/we-built-a-free-x402-bill-reader-the-open-internets-headers-humbled-us-in-24h-1394)  
-- [2026-12-06-Twelve-Single-File-Web-Apps-and-One-GitHub-Pages-Site:-What-Actually-Stuck](https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo) ![](/assets/new.png)  
-- [2026-12-06-Get-jobs-from-Greenhouse,-Lever-and-Ashby-public-job-board-APIs](https://dev.to/jobdatalabs/get-jobs-from-greenhouse-lever-and-ashby-public-job-board-apis-2eij) ![](/assets/new.png)  
-- [2026-12-06-Added-Tutorial-Card-For-Kripa.](https://dev.to/weirdcodesofficial/added-tutorial-card-for-kripa-43c3) ![](/assets/new.png)  
-- [2026-12-06-Build-a-Text-to-Speech-App-with-ElevenLabs-and-Python](https://dev.to/voice_developer/build-a-text-to-speech-app-with-elevenlabs-and-python-18fp) ![](/assets/new.png)  
-- [2026-12-06-Fixing-Next.js-Client-Component-Props-Errors-Including-the-Mongoose-ObjectId-Trap](https://dev.to/hasnain_alam/fixing-nextjs-client-component-props-errors-including-the-mongoose-objectid-trap-3p6e) ![](/assets/new.png)  
-- [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) ![](/assets/new.png)  
-- [2026-12-06-Build-an-XRP-Ledger-Trading-Bot-in-JavaScript](https://dev.to/xrplto/build-an-xrp-ledger-trading-bot-in-javascript-4b3j) ![](/assets/new.png)  
-- [2026-12-06-XRPL-OHLC-Candle-Data-API:-Build-a-Price-Chart-in-5-Minutes](https://dev.to/xrplto/xrpl-ohlc-candle-data-api-build-a-price-chart-in-5-minutes-3eeo) ![](/assets/new.png)  
+- [2026-12-06-Building-a-Startup-Ideation-Pipeline-for-SaaS:-A-Technical-Founder's-Implementation-Guide](https://dev.to/kbordoloi_heloix/building-a-startup-ideation-pipeline-for-saas-a-technical-founders-implementation-guide-4acb)  
+- [2026-12-06-Integrating-ElevenLabs-with-Next.js:-Step-by-Step-Guide](https://dev.to/voice_developer/integrating-elevenlabs-with-nextjs-step-by-step-guide-5652)  
+- [2026-12-06-Your-AI-Agent-Just-Added-4-npm-Packages-You've-Never-Heard-Of:-7-Tools-to-Check-Them-Before-You-Merge-2026](https://dev.to/jeff_feldman_7ab3898/your-ai-agent-just-added-4-npm-packages-youve-never-heard-of-7-tools-to-check-them-before-you-li6)  
+- [2026-12-06-Why-Outdoor-HDRIs-Look-Wrong-on-Dark-Mode-SaaS-3D-Heroes-and-How-I-Synthesized-24-Studio-.hdr-Domes-on-GPU](https://dev.to/l_vminhkhang_9dd96560/why-outdoor-hdris-look-wrong-on-dark-mode-saas-3d-heroes-and-how-i-synthesized-24-studio-hdr-10po)  
+- [2026-12-06-A-minimal-Minotauris-extension:-one-view,-one-MCP-tool,-one-skill](https://dev.to/ricky_ff_16878ab8c0b0d4d8/a-minimal-minotauris-extension-one-view-one-mcp-tool-one-skill-6jh)  
+- [2026-12-06-My-Billing-Form-Thought-It-Was-Yesterday.-I-Live-Five-Hours-Ahead-of-UTC.](https://dev.to/nabeelbaghoor/my-billing-form-thought-it-was-yesterday-i-live-five-hours-ahead-of-utc-44kn)  
+- [2026-12-06-When-a-page-fetch-worker-should-requeue-instead-of-retrying](https://dev.to/ipapiio/when-a-page-fetch-worker-should-requeue-instead-of-retrying-189i)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -345,24 +345,27 @@
 </summary>
 
 
-- [2026-12-05-hakimel/reveal.js](https://github.com/hakimel/reveal.js)  
-- [2026-12-05-algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)  
-- [2026-12-05-nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)  
+- [2026-12-06--Goyangi:-watch-what-Claude-Code-is-doing,-live:-every-step,-tool-call,-subagent,-token-and-cost-in-a-side-panel-](
+https://github.com/netil/goyangi
+) ![](/assets/new.png)  
 - [2026-12-05-CesiumGS/cesium](https://github.com/CesiumGS/cesium)  
-- [2026-12-04-remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)  
-- [2026-12-04-tt-a1i/archify](https://github.com/tt-a1i/archify)  
-- [2026-12-04-phaserjs/phaser](https://github.com/phaserjs/phaser)  
-- [2026-12-04-Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun)  
-- [2026-12-04-michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)  
-- [2026-12-04--React-Forms-and-React.memo:-Understanding-What-Actually-Re-Renders-](
-https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
+- [2026-12-05-nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)  
+- [2026-12-05-algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)  
+- [2026-12-05-hakimel/reveal.js](https://github.com/hakimel/reveal.js)  
+- [2026-12-04--Why-Node.js-and-TypeScript-Are-Great-for-REST-APIs-](
+https://frontendcurated.curated.co/issues/3
 )  
 - [2026-12-04--Hidden-Form-Fields-Can-Still-End-Up-in-Your-API-Requests-](
 https://reactdevelopment.substack.com/p/hidden-form-fields-can-still-end
 )  
-- [2026-12-04--Why-Node.js-and-TypeScript-Are-Great-for-REST-APIs-](
-https://frontendcurated.curated.co/issues/3
+- [2026-12-04--React-Forms-and-React.memo:-Understanding-What-Actually-Re-Renders-](
+https://reactdevelopment.substack.com/p/react-forms-and-reactmemo-understanding
 )  
+- [2026-12-04-michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude)  
+- [2026-12-04-Parcha-ai/agentrun](https://github.com/Parcha-ai/agentrun)  
+- [2026-12-04-phaserjs/phaser](https://github.com/phaserjs/phaser)  
+- [2026-12-04-tt-a1i/archify](https://github.com/tt-a1i/archify)  
+- [2026-12-04-remoteintech/remote-jobs](https://github.com/remoteintech/remote-jobs)  
 - [2026-12-02--We-Migrated-10,144-Tests-from-Jest-to-Vitest-in-3-Weeks:-The-Honest,-AI-Assisted-Truth-](
 https://dev.to/subito/we-migrated-10144-tests-from-jest-to-vitest-in-3-weeks-the-honest-ai-assisted-truth-527
 )  
@@ -372,19 +375,18 @@ https://github.com/jskits/openapi-chain
 - [2026-11-27--Vite+-1.0-is-out-](
 https://voidzero.dev/posts/announcing-vite-plus-1-0
 )  
-- [2026-11-26--Maze-Maker:-Square,-circle,-triangle,-hexagon,-star-and-heart-mazes-with-seven-algorithms-](
-https://github.com/evoluteur/maze-maker
-)  
-- [2026-11-26--Lightfin:-A-lightweight,-TradingView-price-chart-alternative-](
-https://lightfin.io/
+- [2026-11-26--React-Transitions,-useDeferredValue-and-Suspense-Explained-](
+https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 )  
 - [2026-11-26--State-of-JavaScript-Survey-2026-](
 https://survey.devographics.com/en-US/survey/state-of-js/2026
 )  
-- [2026-11-26--React-Transitions,-useDeferredValue-and-Suspense-Explained-](
-https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
+- [2026-11-26--Lightfin:-A-lightweight,-TradingView-price-chart-alternative-](
+https://lightfin.io/
 )  
-- [2026-11-25-qqxpee/antigravity2-cn](https://github.com/qqxpee/antigravity2-cn)  
+- [2026-11-26--Maze-Maker:-Square,-circle,-triangle,-hexagon,-star-and-heart-mazes-with-seven-algorithms-](
+https://github.com/evoluteur/maze-maker
+)  
 - [......【查看更多】......](/details/GitHub Trending JS.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -497,8 +499,8 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 - [2026-11-17-Deterministic-Simulation-Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)  
 - [2026-11-12-Bliki:-Generated-Glossary](https://martinfowler.com/bliki/GeneratedGlossary.html)  
 - [2026-11-11-Tests-as-data:-ensuring-AI-generated-code-does-what-we-want](https://martinfowler.com/articles/tests-as-data.html)  
-- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [2026-11-10-Fragments:-November-10](https://martinfowler.com/fragments/2026-11-10.html)  
+- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [......【查看更多】......](/details/Martin Fowler.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -542,25 +544,25 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 
 
 - [2026-12-06-Quoting-Joint-statement-from-OpenAI-and-Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/)  
-- [2026-12-05-Quoting-Lawrence-Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)  
-- [2026-12-05-November-sponsors-only-newsletter](https://simonwillison.net/2026/Dec/4/november/)  
-- [2026-12-05-Datasette-in-WebAssembly-using-Datasette-Lite-Datasette-Advent-Day-4](https://simonwillison.net/2026/Dec/4/datasette-lite/)  
+- [2026-12-06-datasette-llm-0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) ![](/assets/new.png)  
+- [2026-12-06-Datasette-Agent---an-AI-assistant-for-analyzing-data-in-SQLite-Datasette-Advent-Day-4](https://simonwillison.net/2026/Dec/5/datasette-agent/) ![](/assets/new.png)  
 - [2026-12-05-Talk-Python:-Hello-Python-3.15,-now-we-can-use-3.11](https://simonwillison.net/2026/Dec/4/talk-python/)  
-- [2026-12-04-datasette-graphql-3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)  
+- [2026-12-05-Datasette-in-WebAssembly-using-Datasette-Lite-Datasette-Advent-Day-4](https://simonwillison.net/2026/Dec/4/datasette-lite/)  
+- [2026-12-05-November-sponsors-only-newsletter](https://simonwillison.net/2026/Dec/4/november/)  
+- [2026-12-05-Quoting-Lawrence-Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/)  
 - [2026-12-04-Creating-tables-and-data-entry-in-Datasette-Datasette-Advent-Day-3](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/)  
-- [2026-12-03-Quoting-Matthew-Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)  
-- [2026-12-03-datasette-1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)  
+- [2026-12-04-datasette-graphql-3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/)  
 - [2026-12-03-Datasette-Charts:-Datasette-Advent-Day-2](https://simonwillison.net/2026/Dec/2/datasette-charts/)  
-- [2026-12-02-Large-CSV-imports-in-Datasette-Datasette-Advent-Day-1](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)  
-- [2026-12-02-datasette-1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)  
-- [2026-12-02-AT-Protocol:-The-Spaces-Public-Beta-is-Now-Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)  
-- [2026-12-02-Quoting-Josh-Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)  
+- [2026-12-03-datasette-1.0a47](https://simonwillison.net/2026/Dec/2/datasette/)  
+- [2026-12-03-Quoting-Matthew-Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/)  
 - [2026-12-02-ty-1.0](https://simonwillison.net/2026/Dec/1/ty/)  
-- [2026-12-01-datasette-1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)  
+- [2026-12-02-Quoting-Josh-Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/)  
+- [2026-12-02-AT-Protocol:-The-Spaces-Public-Beta-is-Now-Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/)  
+- [2026-12-02-datasette-1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/)  
+- [2026-12-02-Large-CSV-imports-in-Datasette-Datasette-Advent-Day-1](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/)  
 - [2026-12-01-Week-Progress](https://simonwillison.net/2026/Nov/30/week-progress/)  
-- [2026-11-30-sqlite-utils-4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/)  
+- [2026-12-01-datasette-1.0a45](https://simonwillison.net/2026/Dec/1/datasette/)  
 - [2026-11-30-Lenny's-Podcast:-Coding-is-solved—now-what-do-we-do?---Simon-Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/)  
-- [2026-11-29-Code-driven-AI-illustrations-are-more-useful-than-images-from-dedicated-image-models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)  
 - [......【查看更多】......](/details/HuggingFace Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -583,26 +585,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-06-Cloudflare-Is-Rebuilding-the-Web-Stack-for-Agents:-Astro,-VoidZero,-and-now-Varlock](https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4)  
-- [2026-12-06-I-Asked-a-1.5B-Model-Every-Question-10-Times-to-Catch-Its-Guesses](https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4)  
-- [2026-12-06-Dark-Patterns-in-AI-Chatbots:-5-Categories-Designers-Should-Refuse](https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4)  
-- [2026-12-06-Qwen4-Is-Finally-Open:-Slower-Than-Qwen3.6,-Better-on-My-Coding-Test](https://pub.towardsai.net/qwen4-is-finally-open-slower-than-qwen3-6-better-on-my-coding-test-4d6bba1d3fc2?source=rss----98111c9905da---4)  
-- [2026-12-06-Build-a-Local-Image-and-Video-Search-API-with-Clipstral,-FastAPI-and-ChromaDB](https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4)  
-- [2026-12-06-Qwen4-on-a-2014-Xeon-Reaches-104-Tokens-per-Second:-Strata-Against-llama.cpp](https://pub.towardsai.net/qwen4-on-a-2014-xeon-reaches-104-tokens-per-second-strata-against-llama-cpp-ddd9c08c1a5d?source=rss----98111c9905da---4)  
+- [2026-12-06-Inside-a-GitLab-MCP-Fork:-CQRS,-Context-Efficiency-and-Self-Hosted-GitLab](https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4)  
+- [2026-12-06-Qwen4–35B-A3B-vs-Qwen-3.8-27B:-Should-You-Switch?](https://pub.towardsai.net/qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17?source=rss----98111c9905da---4)  
 - [2026-12-06-I’m-Done-Building-AI-Agents-Without-Harnesses.-Here’s-What-Changed-My-Mind.](https://pub.towardsai.net/im-done-building-ai-agents-without-harnesses-here-s-what-changed-my-mind-5d5af2b9196e?source=rss----98111c9905da---4)  
-- [2026-12-06-Qwen4–35B-A3B-vs-Qwen-3.8-27B:-Should-You-Switch?](https://pub.towardsai.net/qwen4-35b-a3b-vs-qwen-3-8-27b-should-you-switch-3db972af9c17?source=rss----98111c9905da---4) ![](/assets/new.png)  
-- [2026-12-06-Inside-a-GitLab-MCP-Fork:-CQRS,-Context-Efficiency-and-Self-Hosted-GitLab](https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4) ![](/assets/new.png)  
-- [2026-12-05-The-1-Hour-Cache-Cut-My-Claude-Code-Bill.-90%-of-Sessions-Paid-More](https://pub.towardsai.net/the-1-hour-cache-cut-my-claude-code-bill-90-of-sessions-paid-more-792f058a5256?source=rss----98111c9905da---4)  
-- [2026-12-05-I-Tested-Sonnet-5.5-Against-Six-Opus-Models.-It-Tied-the-Best-for-Half-the-Cost.](https://pub.towardsai.net/i-tested-sonnet-5-5-against-six-opus-models-it-tied-the-best-for-half-the-cost-85aeabf3e051?source=rss----98111c9905da---4)  
-- [2026-12-05-Forget-DeepSeek:-Amazon-Just-Broke-Local-AI](https://pub.towardsai.net/forget-deepseek-amazon-just-broke-local-ai-0ffc19e40bfa?source=rss----98111c9905da---4)  
-- [2026-12-05-Your-AI-Agent-Needs-Watching-After-Launch,-Not-Just-a-Good-Model](https://pub.towardsai.net/your-ai-agent-needs-watching-after-launch-not-just-a-good-model-7b7ef7d43331?source=rss----98111c9905da---4)  
-- [2026-12-05-Convolution-in-the-Fourier-Basis-Explained-by-A-1927-Lottery](https://pub.towardsai.net/convolution-in-the-fourier-basis-explained-by-a-1927-lottery-43024e6ae093?source=rss----98111c9905da---4)  
-- [2026-12-05-AI-Adoption-Maturity:-The-Executive-Roadmap-to-Transformational-Success](https://pub.towardsai.net/ai-adoption-maturity-the-executive-roadmap-to-transformational-success-4de6ca139dc3?source=rss----98111c9905da---4)  
-- [2026-12-05-The-‘Lang’-Lineup:-LangChain,-LangGraph,-LangSmith,-LangServe-and-Langflow](https://pub.towardsai.net/the-lang-lineup-langchain-langgraph-langsmith-langserve-and-langflow-774890a0cda9?source=rss----98111c9905da---4)  
-- [2026-12-05-Build-Receipt-Extraction-API-using-Amazon-SageMaker,-Amazon-ECS,-vLLM-and-Google-Gemma-4](https://pub.towardsai.net/build-receipt-extraction-api-using-amazon-sagemaker-amazon-ecs-vllm-and-google-gemma-4-44dc14f4d2d2?source=rss----98111c9905da---4)  
-- [2026-12-05-How-to-Route-Rag-Results-Into-Business-Applications-Or-Emails](https://pub.towardsai.net/how-to-route-rag-results-into-business-applications-or-emails-0b07b1980910?source=rss----98111c9905da---4)  
-- [2026-12-05-Claude-Code-Projects:-Hand-Off-the-Goal,-Not-the-Session](https://pub.towardsai.net/claude-code-projects-hand-off-the-goal-not-the-session-ce6ec1bc6672?source=rss----98111c9905da---4)  
-- [2026-12-05-Impeccable:-62-Rules-That-Catch-AI-Slop-Without-an-LLM](https://pub.towardsai.net/impeccable-62-rules-that-catch-ai-slop-without-an-llm-9b3c5107287a?source=rss----98111c9905da---4)  
+- [2026-12-06-Qwen4-on-a-2014-Xeon-Reaches-104-Tokens-per-Second:-Strata-Against-llama.cpp](https://pub.towardsai.net/qwen4-on-a-2014-xeon-reaches-104-tokens-per-second-strata-against-llama-cpp-ddd9c08c1a5d?source=rss----98111c9905da---4)  
+- [2026-12-06-Build-a-Local-Image-and-Video-Search-API-with-Clipstral,-FastAPI-and-ChromaDB](https://pub.towardsai.net/build-a-local-image-and-video-search-api-with-clipstral-fastapi-and-chromadb-a5f45c18bf4e?source=rss----98111c9905da---4)  
+- [2026-12-06-Qwen4-Is-Finally-Open:-Slower-Than-Qwen3.6,-Better-on-My-Coding-Test](https://pub.towardsai.net/qwen4-is-finally-open-slower-than-qwen3-6-better-on-my-coding-test-4d6bba1d3fc2?source=rss----98111c9905da---4)  
+- [2026-12-06-Dark-Patterns-in-AI-Chatbots:-5-Categories-Designers-Should-Refuse](https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4)  
+- [2026-12-06-I-Asked-a-1.5B-Model-Every-Question-10-Times-to-Catch-Its-Guesses](https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4)  
+- [2026-12-06-Cloudflare-Is-Rebuilding-the-Web-Stack-for-Agents:-Astro,-VoidZero,-and-now-Varlock](https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4)  
+- [2026-12-06-Autonomous-Software-With-Claude-Code:-2,860-Prs-in-45-Days](https://pub.towardsai.net/autonomous-software-with-claude-code-2-860-prs-in-45-days-ef4fca89dff9?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-05-How-Much-Data-Is-Too-Much-Data?](https://pub.towardsai.net/how-much-data-is-too-much-data-6218334d086e?source=rss----98111c9905da---4)  
+- [2026-12-05-A-New-Podcast-on-How-People-Work-With-AI-Agents](https://pub.towardsai.net/a-new-podcast-on-how-people-work-with-ai-agents-0b49c27ee925?source=rss----98111c9905da---4)  
+- [2026-12-05-12-Data-Architecture-Patterns-Every-Data-Engineer-Needs-in-2026](https://pub.towardsai.net/12-data-architecture-patterns-every-data-engineer-needs-in-2026-ed6492f9633a?source=rss----98111c9905da---4)  
+- [2026-12-05-The-Strangest-Things-We’ve-Discovered-Inside-AI:-7-Rare-Facts-About-How-Modern-Neural-Networks…](https://pub.towardsai.net/the-strangest-things-weve-discovered-inside-ai-7-rare-facts-about-how-modern-neural-networks-3bfa9c032b98?source=rss----98111c9905da---4)  
+- [2026-12-05-How-to-Shrink-Big-Open-AI-Models-to-Run-Locally](https://pub.towardsai.net/how-to-shrink-big-open-ai-models-to-run-locally-708b2212ea25?source=rss----98111c9905da---4)  
+- [2026-12-05-This-27B-Robot-AI-Can-Follow-a-Motion-Policy-—-or-Write-Code-When-It-Needs-to-Adjust](https://pub.towardsai.net/this-27b-robot-ai-can-follow-a-motion-policy-or-write-code-when-it-needs-to-adjust-f6244e9b173f?source=rss----98111c9905da---4)  
+- [2026-12-05-This-AI-Model-Doesn’t-Answer-Your-Questions.-It-Decides-What-the-Model-Answering-Them-Should-Read.](https://pub.towardsai.net/this-ai-model-doesnt-answer-your-questions-it-decides-what-the-model-answering-them-should-read-2566b00fd9b7?source=rss----98111c9905da---4)  
+- [2026-12-05-Amazon-Just-Released-a-1.1-Trillion-Parameter-Model](https://pub.towardsai.net/amazon-just-released-a-1-1-trillion-parameter-model-d2d5ffdfb271?source=rss----98111c9905da---4)  
+- [2026-12-05-This-9B-Protein-AI-Relied-on-Labels-—-So-Researchers-Changed-How-It-Reads-Sequences](https://pub.towardsai.net/this-9b-protein-ai-relied-on-labels-so-researchers-changed-how-it-reads-sequences-9955d46fca5f?source=rss----98111c9905da---4)  
+- [2026-12-05-Vector-Databases-Explained:-How-AI-Searches-Through-Millions-of-Documents](https://pub.towardsai.net/vector-databases-explained-how-ai-searches-through-millions-of-documents-44d9f44f61bc?source=rss----98111c9905da---4)  
 - [......【查看更多】......](/details/Towards AI.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -637,26 +639,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-05-Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)  
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government)  
+- [2026-12-05-Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)  
 - [2026-12-04-Sierra-completes-3-months-of-work-in-2-days-with-Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)  
-- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
-- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
-- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
-- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
 - [2026-12-03-Intuit-and-OpenAI-build-NightFalcon-to-secure-complex-workflows](https://openai.com/business/customer-stories/intuit)  
-- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
-- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
-- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
-- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
-- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
+- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
+- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
+- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
 - [2026-12-02-Bringing-dots-to-more-people-in-ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)  
-- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
-- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
+- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
+- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
+- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
 - [2026-11-30-Smart-Biz-iT-builds-a-cyber-coach-for-small-businesses-with-dots](https://openai.com/business/customer-stories/smart-biz-it-dots)  
-- [2026-11-24-GPT-6-models-demonstrate-intrinsic-protein-design-capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)  
-- [2026-11-24-Searching-for-distant-planets-with-Astra](https://openai.com/index/searching-for-distant-planets-with-astra)  
-- [2026-11-24-How-Intentful-uses-dots-to-make-more-time-for-growth](https://openai.com/business/customer-stories/intentful-dots)  
+- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
+- [2026-11-24-Clay-helps-sales-teams-win-with-Codex-and-ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)  
+- [2026-11-24-OpenAI-and-Cisco-introduce-Shirudo](https://openai.com/index/introducing-shirudo)  
+- [2026-11-24-How-iFood-scales-coding-agents-across-15,000-repositories](https://openai.com/business/customer-stories/ifood)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -687,7 +689,7 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 - [2026-12-06-The-Unknown-Floor](https://www.symmetrybroken.com/the-unknown-floor/)  
 - [2026-12-06-OpenBridge,-a-modern-standard-for-industrial-UIs](https://www.openbridge.no)  
 - [2026-12-06-Ask-HN:-Buy-a-physical-security-key-now,-or-wait-for-post-quantum-versions?](https://news.ycombinator.com/item?id=50778033)  
-- [2026-12-06-Future-Sea-Level-Rise](https://undark.org/2026/11/27/sea-level-rise/) ![](/assets/new.png)  
+- [2026-12-06-Future-Sea-Level-Rise](https://undark.org/2026/11/27/sea-level-rise/)  
 - [......【查看更多】......](/details/Hacker News.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -765,7 +767,7 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 - [2026-12-06-Fortnite-launches-its-‘next-era’-with-a-new-way-to-play](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person)  
 - [2026-12-06-OpenAI-and-Anthropic-found-‘weaknesses’-in-internet-cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)  
 - [2026-12-06-Telepathic-Instruments-co-founder-Charl-Laubscher-feels-‘gross’-about-how-much-he-relies-on-Google](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview)  
-- [2026-12-06-Brooklyn-art-space-faces-backlash-after-hosting-Palantir-holiday-party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party) ![](/assets/new.png)  
+- [2026-12-06-Brooklyn-art-space-faces-backlash-after-hosting-Palantir-holiday-party](https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party)  
 - [2026-12-05-Hallmark’s-PlayStation-ornament-is-a-great-console-replica-for-just-$20](https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale)  
 - [2026-12-05-Chamberlain-is-giving-itself-a-permanent-license-to-your-data-and-may-use-it-to-train-AI](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license)  
 - [2026-12-05-TSMC-breaks-ground-on-fifth-Arizona-chipmaking-plant](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm)  
