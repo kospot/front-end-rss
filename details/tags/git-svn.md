@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-06 18:02:14。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-06 21:02:36。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Git、SVN
 
@@ -9,18 +9,18 @@
 
 - [2026-11-27-HelloGitHub-第-128-期](https://hellogithub.com/periodical/volume/128) 
 - [2026-12-06-Twelve-Single-File-Web-Apps-and-One-GitHub-Pages-Site:-What-Actually-Stuck](https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo) 
-- [2026-12-05-seconds-or-milliseconds?-count-the-digits-on-your-unix-timestamp](https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178) 
 - [2026-12-05-Why-String1e21-Prints-1e+21-but-String1e20-Prints-All-21-Digits](https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff) 
+- [2026-12-05-seconds-or-milliseconds?-count-the-digits-on-your-unix-timestamp](https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178) 
 - [2026-12-04-No-OpenAI-key?-Build-AI-prototypes-on-the-GitHub-Copilot-you-already-have](https://dev.to/mahesh_sd_76c22cef6fa98b9/no-openai-key-build-ai-prototypes-on-the-github-copilot-you-already-have-b69) 
-- [2026-12-03-Sell-a-digital-download-from-a-static-site-with-Stripe-Payment-Links:-no-backend,-tested-end-to-end](https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij) 
 - [2026-12-03-Digital-Mystery-02:-Why-doesn’t-0.30-match-0.30?](https://dev.to/uulab/digital-mystery-02-why-doesnt-030-match-030-59h2) 
+- [2026-12-03-Sell-a-digital-download-from-a-static-site-with-Stripe-Payment-Links:-no-backend,-tested-end-to-end](https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij) 
 - [2026-12-02-Digital-Mystery-01:-Same-Korean-letter,-different-search-results](https://dev.to/uulab/digital-mystery-01-same-korean-letter-different-search-results-2a99) 
 - [2026-11-28-OLAP-en-el-navegador:-explorar-ventas-con-Perspective-y-GitHub-Pages](https://dev.to/durdenxito/olap-en-el-navegador-explorar-ventas-con-perspective-y-github-pages-55eb) 
-- [2026-11-26-How-to-deliver-digital-downloads-automatically-after-BTCPay-invoices-with-Netlify-Functions](https://dev.to/secondwindmc/how-to-deliver-digital-downloads-automatically-after-btcpay-invoices-with-netlify-functions-c6j) 
 - [2026-11-26-Lightning-checkout-for-static-digital-products-with-OpenReceive,-NWC,-and-Netlify-Functions](https://dev.to/secondwindmc/lightning-checkout-for-static-digital-products-with-openreceive-nwc-and-netlify-functions-42bf) 
+- [2026-11-26-How-to-deliver-digital-downloads-automatically-after-BTCPay-invoices-with-Netlify-Functions](https://dev.to/secondwindmc/how-to-deliver-digital-downloads-automatically-after-btcpay-invoices-with-netlify-functions-c6j) 
 - [2026-11-21-How-We-Built-a-10-Language-Digital-Business-Card-Studio-With-RTL-Support](https://dev.to/rahalune-qr-studio/how-we-built-a-10-language-digital-business-card-studio-with-rtl-support-2235) 
-- [2026-11-18-Fixing-Modal-Keyboard-Traps-in-GitLab-UI:-Conditional-Escape-Key-Propagation-in-GlTokenSelector](https://dev.to/manishpatel00/fixing-modal-keyboard-traps-in-gitlab-ui-conditional-escape-key-propagation-in-gltokenselector-2l6m) 
 - [2026-11-18-GitLab-corrige-duas-falhas-XSS-armazenadas-com-CVSS-8,7](https://dev.to/guiadeti/gitlab-corrige-duas-falhas-xss-armazenadas-com-cvss-87-5cc4) 
+- [2026-11-18-Fixing-Modal-Keyboard-Traps-in-GitLab-UI:-Conditional-Escape-Key-Propagation-in-GlTokenSelector](https://dev.to/manishpatel00/fixing-modal-keyboard-traps-in-gitlab-ui-conditional-escape-key-propagation-in-gltokenselector-2l6m) 
 - [2026-11-14-Company-numbers-in-Sweden,-Norway,-Finland-and-France:-formats,-check-digits,-and-the-VAT-number-hiding-inside](https://dev.to/spellzcode/company-numbers-in-sweden-norway-finland-and-france-formats-check-digits-and-the-vat-number-2j7n) 
 - [2026-11-11-I-made-a-GitHub-profile-badge-that-counts-the-good-you-do](https://dev.to/aradar46/i-made-a-github-profile-badge-that-counts-the-good-you-do-351b) 
 - [2026-11-08--pathmask-matches-relative-paths-against-patterns-in-the-syntax-of-.gitignore-](
@@ -44,8 +44,8 @@ https://github.com/webdiscus/pathmask
 - [2026-11-19-Cursor-AI-vs-GitHub-Copilot-vs-Claude-Code:-Which-One-Should-Developers-Choose?](https://pub.towardsai.net/cursor-ai-vs-github-copilot-vs-claude-code-which-one-should-developers-choose-e13427754a8c?source=rss----98111c9905da---4) 
 - [2026-11-13-12-GitHub-Repos-That-Turn-AI-Into-Your-Slide,-Report-and-Marketing-Team-No-Coding-Needed](https://pub.towardsai.net/12-github-repos-that-turn-ai-into-your-slide-report-and-marketing-team-no-coding-needed-35071c96c885?source=rss----98111c9905da---4) 
 - [2026-11-11-Claude-Code’s-‘Don’t-Ask-Again’-Files-Exposed-Secrets-on-GitHub](https://pub.towardsai.net/claude-codes-don-t-ask-again-files-exposed-secrets-on-github-9bd63d39568c?source=rss----98111c9905da---4) 
-- [2026-11-09-Stop-Building-AI-Agents-From-Scratch.-Try-These-12-GitHub-Repos](https://pub.towardsai.net/stop-building-ai-agents-from-scratch-try-these-12-github-repos-8f6ad76f3599?source=rss----98111c9905da---4) 
 - [2026-11-09-GitHub’s-New-Copilot-Mode-Doesn’t-Pick-One-AI-Model-—-It-Picks-Whichever-One-The-Task-Needs](https://pub.towardsai.net/githubs-new-copilot-mode-doesn-t-pick-one-ai-model-it-picks-whichever-one-the-task-needs-880eaf1c381a?source=rss----98111c9905da---4) 
+- [2026-11-09-Stop-Building-AI-Agents-From-Scratch.-Try-These-12-GitHub-Repos](https://pub.towardsai.net/stop-building-ai-agents-from-scratch-try-these-12-github-repos-8f6ad76f3599?source=rss----98111c9905da---4) 
 - [2026-11-08-I-Stopped-Using-Claude-Code-Like-a-Chatbot.-These-10-GitHub-Tools-Changed-Everything.](https://pub.towardsai.net/i-stopped-using-claude-code-like-a-chatbot-these-10-github-tools-changed-everything-7a476d4d51d8?source=rss----98111c9905da---4) 
 - [2026-11-07-15-GitHub-Repos-That-Turn-Claude-Code,-Codex-and-OpenCode-Into-a-Real-Team](https://pub.towardsai.net/15-github-repos-that-turn-claude-code-codex-and-opencode-into-a-real-team-fb4b18a99efe?source=rss----98111c9905da---4) 
 - [2026-12-02-GitHub-Is-Down,-Again](https://www.githubstatus.com/incidents/4vb3myg6142y) 
@@ -84,8 +84,8 @@ https://github.com/webdiscus/pathmask
 - [2026-11-22-Best-Gifts-for-Mom-2026:-Digital-Wall-Calendars,-Better-Bags,-Personalized-Jewelry,-and-More](https://www.wired.com/story/best-gifts-for-moms-2026/) 
 - [2026-11-16-Best-Digital-Photo-Frames-2026:-Aura,-Skylight,-Amazon](https://www.wired.com/story/best-digital-photo-frames/) 
 - [2026-11-14-I-Put-the-Best-Digital-Notebooks-to-the-Test.-Here-Are-My-Favorites-2026](https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/) 
-- [2026-11-13-Logitech-Promo-Codes-and-Deals:-Up-to-$100-Off](https://www.wired.com/story/logitech-promo-code/) 
 - [2026-11-13-Western-Digital-Promo-Code:-15%-Off](https://www.wired.com/story/western-digital-promo-code/) 
+- [2026-11-13-Logitech-Promo-Codes-and-Deals:-Up-to-$100-Off](https://www.wired.com/story/logitech-promo-code/) 
 - [2026-11-23-Kodak’s-next-collectible-is-a-tiny-digital-photo-frame-that-doubles-as-a-tracker](https://www.theverge.com/tech/1038650/kodak-slidetag-keychain-photo-display-tracker-find-my-hub-google-apple-e-ink) 
 - [2026-11-22-Amazon’s-first-digital-photo-frame-is-up-to-50-percent-off-for-Black-Friday](https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale) 
 - [2026-11-14-The-smallest-version-of-Camp-Snap’s-retro-digital-camcorder-fits-on-your-keychain](https://www.theverge.com/tech/1033026/camp-snap-retro-digital-video-campcorder-cs-8-micro-keychain) 

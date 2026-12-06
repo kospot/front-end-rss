@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-06T10:02:15.312Z</updated>
+    <updated>2026-12-06T13:02:37.017Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,6 +15,13 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
+        <title type="html"><![CDATA[Yo, one of the most pointless apps ever, is back]]></title>
+        <id>https://www.theverge.com/tech/1050940/yo-social-app-back</id>
+        <link href="https://www.theverge.com/tech/1050940/yo-social-app-back"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google]]></title>
         <id>https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview</id>
         <link href="https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview"/>
@@ -22,9 +29,16 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Yo, one of the most pointless apps ever, is back]]></title>
-        <id>https://www.theverge.com/tech/1050940/yo-social-app-back</id>
-        <link href="https://www.theverge.com/tech/1050940/yo-social-app-back"/>
+        <title type="html"><![CDATA[Akai MPC Sample Review: I Made a Beat in 5 Minutes]]></title>
+        <id>https://www.wired.com/review/akai-mpc-sample/</id>
+        <link href="https://www.wired.com/review/akai-mpc-sample/"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A New Map Reveals That Empty Space Is far More Complex Than It Once Seemed]]></title>
+        <id>https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/</id>
+        <link href="https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
@@ -274,23 +288,30 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cloudflare Is Rebuilding the Web Stack for Agents: Astro, VoidZero, and now Varlock]]></title>
-        <id>https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How to Make Your Python API and Llm Calls Survive Failure]]></title>
+        <id>https://pub.towardsai.net/how-to-make-your-python-api-and-llm-calls-survive-failure-b1706c3b88a7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-to-make-your-python-api-and-llm-calls-survive-failure-b1706c3b88a7?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Asked a 1.5B Model Every Question 10 Times to Catch Its Guesses]]></title>
-        <id>https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Your AI Agent Is Slow. Trace the Request Before Adding GPUs]]></title>
+        <id>https://pub.towardsai.net/ai-agent-latency-aks-8661a28ef9d5?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-agent-latency-aks-8661a28ef9d5?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dark Patterns in AI Chatbots: 5 Categories Designers Should Refuse]]></title>
-        <id>https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How I Distilled a 3M Parameter Model into a 557K Parameter Guitar Chord Recognition Model]]></title>
+        <id>https://pub.towardsai.net/how-i-distilled-a-3m-parameter-model-into-a-557k-parameter-guitar-chord-recognition-model-913d4dc9c193?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-i-distilled-a-3m-parameter-model-into-a-557k-parameter-guitar-chord-recognition-model-913d4dc9c193?source=rss----98111c9905da---4"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside a GitLab MCP Fork: CQRS, Context Efficiency and Self-Hosted GitLab]]></title>
+        <id>https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
@@ -302,9 +323,23 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inside a GitLab MCP Fork: CQRS, Context Efficiency and Self-Hosted GitLab]]></title>
-        <id>https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/inside-a-gitlab-mcp-fork-cqrs-context-efficiency-and-self-hosted-gitlab-25e05562e1af?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Dark Patterns in AI Chatbots: 5 Categories Designers Should Refuse]]></title>
+        <id>https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/dark-patterns-in-ai-chatbots-5-categories-designers-should-refuse-2b55e8204dd7?source=rss----98111c9905da---4"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Asked a 1.5B Model Every Question 10 Times to Catch Its Guesses]]></title>
+        <id>https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-asked-a-1-5b-model-every-question-10-times-to-catch-its-guesses-daf24a8aceef?source=rss----98111c9905da---4"/>
+        <updated>2026-12-05T16:00:00.000Z</updated>
+        <published>2026-12-05T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Is Rebuilding the Web Stack for Agents: Astro, VoidZero, and now Varlock]]></title>
+        <id>https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/cloudflare-is-rebuilding-the-web-stack-for-agents-astro-voidzero-and-now-varlock-34d7cb07c0a4?source=rss----98111c9905da---4"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
@@ -323,44 +358,9 @@
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Split a script into caption-sized chunks in plain JavaScript]]></title>
-        <id>https://dev.to/yehiaalzayet/split-a-script-into-caption-sized-chunks-in-plain-javascript-319j</id>
-        <link href="https://dev.to/yehiaalzayet/split-a-script-into-caption-sized-chunks-in-plain-javascript-319j"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Digital Agencies Automate Multi-Client Social Media Fulfillment Using a REST JSON API (Python & Node.js Guide)]]></title>
-        <id>https://dev.to/saita_ma_e2c074f499900cc3/how-digital-agencies-automate-multi-client-social-media-fulfillment-using-a-rest-json-api-python--3p82</id>
-        <link href="https://dev.to/saita_ma_e2c074f499900cc3/how-digital-agencies-automate-multi-client-social-media-fulfillment-using-a-rest-json-api-python--3p82"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An SVG laptop with a scrolling website screenshot, in one web component]]></title>
-        <id>https://dev.to/andrzej_stacherski/an-svg-laptop-with-a-scrolling-website-screenshot-in-one-web-component-3fef</id>
-        <link href="https://dev.to/andrzej_stacherski/an-svg-laptop-with-a-scrolling-website-screenshot-in-one-web-component-3fef"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Pet Cats? Building Sub-2ms Optimistic Petting & a Zero-DB Leaderboard in React]]></title>
-        <id>https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i</id>
-        <link href="https://dev.to/katpolis/how-to-pet-cats-building-sub-2ms-optimistic-petting-a-zero-db-leaderboard-in-react-345i"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[App Review Report: A Weekly Template With 8 Metrics]]></title>
-        <id>https://dev.to/extensionbooster/app-review-report-a-weekly-template-with-8-metrics-4j1g</id>
-        <link href="https://dev.to/extensionbooster/app-review-report-a-weekly-template-with-8-metrics-4j1g"/>
-        <updated>2026-12-05T16:00:00.000Z</updated>
-        <published>2026-12-05T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Measuring Real Audio Output Latency in the Browser with Web Audio getOutputTimestamp() and Loopback Correlation]]></title>
-        <id>https://dev.to/teasoup90/measuring-real-audio-output-latency-in-the-browser-with-web-audio-getoutputtimestamp-and-loopback-4mde</id>
-        <link href="https://dev.to/teasoup90/measuring-real-audio-output-latency-in-the-browser-with-web-audio-getoutputtimestamp-and-loopback-4mde"/>
+        <title type="html"><![CDATA[eslint/eslint]]></title>
+        <id>https://github.com/eslint/eslint</id>
+        <link href="https://github.com/eslint/eslint"/>
         <updated>2026-12-05T16:00:00.000Z</updated>
         <published>2026-12-05T16:00:00.000Z</published>
     </entry>
