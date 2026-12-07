@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-07T04:01:54.333Z</updated>
+    <updated>2026-12-07T07:01:26.221Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -29,86 +29,37 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS]]></title>
-        <id>https://github.com/Xopoko/mcpmount</id>
-        <link href="https://github.com/Xopoko/mcpmount"/>
+        <title type="html"><![CDATA[Yury Maksimov: Technological Sovereignty and Great Power Rivalry [video]]]></title>
+        <id>https://www.youtube.com/watch?v=hZ_4gjUSZrg</id>
+        <link href="https://www.youtube.com/watch?v=hZ_4gjUSZrg"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What are the filter / map / reduce of error handling? – Rye blog]]></title>
-        <id>https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/</id>
-        <link href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"/>
+        <title type="html"><![CDATA[We think its time to start working less]]></title>
+        <id>https://www.heynumen.co/</id>
+        <link href="https://www.heynumen.co/"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)]]></title>
-        <id>https://github.com/PasteBar/PasteBarApp</id>
-        <link href="https://github.com/PasteBar/PasteBarApp"/>
+        <title type="html"><![CDATA[Show HN: Camera-ready – a last check for your paper before submission]]></title>
+        <id>https://github.com/aalquwayfili/camera-ready-skills</id>
+        <link href="https://github.com/aalquwayfili/camera-ready-skills"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PreTrainBench – agents train LMs on 16 H100 GPUs for 24 hours from scratch]]></title>
-        <id>https://pretrainbench.org/</id>
-        <link href="https://pretrainbench.org/"/>
+        <title type="html"><![CDATA[TypeScript, C# and Turbo Pascal with Anders Hejlsberg]]></title>
+        <id>https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with</id>
+        <link href="https://newsletter.pragmaticengineer.com/p/typescript-c-and-turbo-pascal-with"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hosting companies patched PHP2Shell in two days. Most cloud servers didn't]]></title>
-        <id>https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud</id>
-        <link href="https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Logitech MX Keypad controller for agents]]></title>
-        <id>https://github.com/rickcrawford/agentpad</id>
-        <link href="https://github.com/rickcrawford/agentpad"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sam Altman on Why the Future Is Getting Harder to Predict [video]]]></title>
-        <id>https://www.youtube.com/watch?v=oXqDllZfe5g</id>
-        <link href="https://www.youtube.com/watch?v=oXqDllZfe5g"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax]]></title>
-        <id>https://github.com/0xCUB3/wBlock/releases/tag/4.0.0</id>
-        <link href="https://github.com/0xCUB3/wBlock/releases/tag/4.0.0"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Token prices fell 81% in a year while GPU rental got more expensive]]></title>
-        <id>https://www.requesty.ai/blog/falling-price-of-tokens-2026</id>
-        <link href="https://www.requesty.ai/blog/falling-price-of-tokens-2026"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Faster Cache Made My App Slower]]></title>
-        <id>https://rezhajul.io/posts/a-faster-cache-made-my-app-slower/</id>
-        <link href="https://rezhajul.io/posts/a-faster-cache-made-my-app-slower/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Culinary strategies to manage glycemic response in people with type 2 diabetes]]></title>
-        <id>https://pmc.ncbi.nlm.nih.gov/articles/PMC9684673/</id>
-        <link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9684673/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sylvia Serfaty: Expert commentaries on AI-generated math proofs [pdf]]]></title>
-        <id>https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf</id>
-        <link href="https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf"/>
+        <title type="html"><![CDATA[Rewrite Neovim in Rust with new APIs to build plugins easily, worth it?]]></title>
+        <id>https://news.ycombinator.com/item?id=50791796</id>
+        <link href="https://news.ycombinator.com/item?id=50791796"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -120,30 +71,100 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[From Vanilla Transformers to Modern LLMs: The Evolution of Transformer Architecture — Part 5…]]></title>
-        <id>https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-5-8e607b025c0e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-5-8e607b025c0e?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Sylvia Serfaty: Expert commentaries on AI-generated math proofs [pdf]]]></title>
+        <id>https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf</id>
+        <link href="https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your AI Reviewer Can’t See the Line You Forgot to Write]]></title>
-        <id>https://pub.towardsai.net/your-ai-reviewer-cant-see-the-line-you-forgot-to-write-88883af95297?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/your-ai-reviewer-cant-see-the-line-you-forgot-to-write-88883af95297?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Culinary strategies to manage glycemic response in people with type 2 diabetes]]></title>
+        <id>https://pmc.ncbi.nlm.nih.gov/articles/PMC9684673/</id>
+        <link href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9684673/"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LLM Memory vs. Compaction: How Recursive Summaries Work]]></title>
-        <id>https://pub.towardsai.net/llm-memory-vs-compaction-how-recursive-summaries-work-27c3a96021ac?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/llm-memory-vs-compaction-how-recursive-summaries-work-27c3a96021ac?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[A Faster Cache Made My App Slower]]></title>
+        <id>https://rezhajul.io/posts/a-faster-cache-made-my-app-slower/</id>
+        <link href="https://rezhajul.io/posts/a-faster-cache-made-my-app-slower/"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One GPU, Many Users: How a Model Server Answers Thousands of Prompts at Once]]></title>
-        <id>https://pub.towardsai.net/one-gpu-many-users-how-a-model-server-answers-thousands-of-prompts-at-once-3e62b03e2b78?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/one-gpu-many-users-how-a-model-server-answers-thousands-of-prompts-at-once-3e62b03e2b78?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Token prices fell 81% in a year while GPU rental got more expensive]]></title>
+        <id>https://www.requesty.ai/blog/falling-price-of-tokens-2026</id>
+        <link href="https://www.requesty.ai/blog/falling-price-of-tokens-2026"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[wBlock 4.0.0 – New custom Rust filter engine built around uBlock Origin syntax]]></title>
+        <id>https://github.com/0xCUB3/wBlock/releases/tag/4.0.0</id>
+        <link href="https://github.com/0xCUB3/wBlock/releases/tag/4.0.0"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sam Altman on Why the Future Is Getting Harder to Predict [video]]]></title>
+        <id>https://www.youtube.com/watch?v=oXqDllZfe5g</id>
+        <link href="https://www.youtube.com/watch?v=oXqDllZfe5g"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Logitech MX Keypad controller for agents]]></title>
+        <id>https://github.com/rickcrawford/agentpad</id>
+        <link href="https://github.com/rickcrawford/agentpad"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hosting companies patched PHP2Shell in two days. Most cloud servers didn't]]></title>
+        <id>https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud</id>
+        <link href="https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PreTrainBench – agents train LMs on 16 H100 GPUs for 24 hours from scratch]]></title>
+        <id>https://pretrainbench.org/</id>
+        <link href="https://pretrainbench.org/"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)]]></title>
+        <id>https://github.com/PasteBar/PasteBarApp</id>
+        <link href="https://github.com/PasteBar/PasteBarApp"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What are the filter / map / reduce of error handling? – Rye blog]]></title>
+        <id>https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/</id>
+        <link href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS]]></title>
+        <id>https://github.com/Xopoko/mcpmount</id>
+        <link href="https://github.com/Xopoko/mcpmount"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This AI Learned to Research Inside a Simulated Internet]]></title>
+        <id>https://pub.towardsai.net/this-ai-learned-to-research-inside-a-simulated-internet-52171c243a17?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/this-ai-learned-to-research-inside-a-simulated-internet-52171c243a17?source=rss----98111c9905da---4"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code Plan Mode: Review the Plan Before the Code]]></title>
+        <id>https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss----98111c9905da---4"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -155,9 +176,30 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude Code Plan Mode: Review the Plan Before the Code]]></title>
-        <id>https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/claude-code-plan-mode-review-the-plan-before-the-code-19ceb632b102?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[One GPU, Many Users: How a Model Server Answers Thousands of Prompts at Once]]></title>
+        <id>https://pub.towardsai.net/one-gpu-many-users-how-a-model-server-answers-thousands-of-prompts-at-once-3e62b03e2b78?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/one-gpu-many-users-how-a-model-server-answers-thousands-of-prompts-at-once-3e62b03e2b78?source=rss----98111c9905da---4"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLM Memory vs. Compaction: How Recursive Summaries Work]]></title>
+        <id>https://pub.towardsai.net/llm-memory-vs-compaction-how-recursive-summaries-work-27c3a96021ac?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/llm-memory-vs-compaction-how-recursive-summaries-work-27c3a96021ac?source=rss----98111c9905da---4"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your AI Reviewer Can’t See the Line You Forgot to Write]]></title>
+        <id>https://pub.towardsai.net/your-ai-reviewer-cant-see-the-line-you-forgot-to-write-88883af95297?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/your-ai-reviewer-cant-see-the-line-you-forgot-to-write-88883af95297?source=rss----98111c9905da---4"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Vanilla Transformers to Modern LLMs: The Evolution of Transformer Architecture — Part 5…]]></title>
+        <id>https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-5-8e607b025c0e?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/from-vanilla-transformers-to-modern-llms-the-evolution-of-transformer-architecture-part-5-8e607b025c0e?source=rss----98111c9905da---4"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -176,177 +218,100 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Create an AI Podcast Generator with ElevenLabs]]></title>
-        <id>https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-3jmd</id>
-        <link href="https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-3jmd"/>
+        <title type="html"><![CDATA[A New Year Countdown That Lands on Midnight: Scheduling Web Audio Against the Wall Clock (With Tests)]]></title>
+        <id>https://dev.to/abidali671/a-new-year-countdown-that-lands-on-midnight-scheduling-web-audio-against-the-wall-clock-with-4187</id>
+        <link href="https://dev.to/abidali671/a-new-year-countdown-that-lands-on-midnight-scheduling-web-audio-against-the-wall-clock-with-4187"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[UBL, CII and 43 EN 16931 rules: building an EU e-invoice validator that doesn't trust floats]]></title>
-        <id>https://dev.to/change03/ubl-cii-and-43-en-16931-rules-building-an-eu-e-invoice-validator-that-doesnt-trust-floats-27cp</id>
-        <link href="https://dev.to/change03/ubl-cii-and-43-en-16931-rules-building-an-eu-e-invoice-validator-that-doesnt-trust-floats-27cp"/>
+        <title type="html"><![CDATA[Build a Broken Link Checker for Any Website with Node.js]]></title>
+        <id>https://dev.to/codehunterz/build-a-broken-link-checker-for-any-website-with-nodejs-38c2</id>
+        <link href="https://dev.to/codehunterz/build-a-broken-link-checker-for-any-website-with-nodejs-38c2"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bei geteilten Listen ist ein sichtbarer Umlaut noch kein Round-trip-Test]]></title>
-        <id>https://dev.to/laconicleon/bei-geteilten-listen-ist-ein-sichtbarer-umlaut-noch-kein-round-trip-test-7m2</id>
-        <link href="https://dev.to/laconicleon/bei-geteilten-listen-ist-ein-sichtbarer-umlaut-noch-kein-round-trip-test-7m2"/>
+        <title type="html"><![CDATA[I Make Viral "In This Town" Videos With Code: Claude Code + three.js + Remotion]]></title>
+        <id>https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk</id>
+        <link href="https://dev.to/robertadam987_/i-make-viral-in-this-town-videos-with-code-claude-code-threejs-remotion-4olk"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How We Built 6 Zero-Login Cross-Border Fee & FX Calculators in Pure ESM + Astro 5]]></title>
-        <id>https://dev.to/zhen_lin_48fd767bafcac458/how-we-built-6-zero-login-cross-border-fee-fx-calculators-in-pure-esm-astro-5-3efo</id>
-        <link href="https://dev.to/zhen_lin_48fd767bafcac458/how-we-built-6-zero-login-cross-border-fee-fx-calculators-in-pure-esm-astro-5-3efo"/>
+        <title type="html"><![CDATA[AI coding tools and "Unexpected token '<'": your app asked for JSON or JavaScript and got an HTML page instead]]></title>
+        <id>https://dev.to/attilaalbert/ai-coding-tools-and-unexpected-token-your-app-asked-for-json-or-javascript-and-got-an-html-3po6</id>
+        <link href="https://dev.to/attilaalbert/ai-coding-tools-and-unexpected-token-your-app-asked-for-json-or-javascript-and-got-an-html-3po6"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[In-Browser HEIC, WebP, AVIF & PNG Bulk Image Transcoding with OffscreenCanvas & WASM (Zero Uploads)]]></title>
-        <id>https://dev.to/uchitchakma/in-browser-heic-webp-avif-png-bulk-image-transcoding-with-offscreencanvas-wasm-zero-uploads-45cp</id>
-        <link href="https://dev.to/uchitchakma/in-browser-heic-webp-avif-png-bulk-image-transcoding-with-offscreencanvas-wasm-zero-uploads-45cp"/>
+        <title type="html"><![CDATA[How to Scrape Greenhouse, Lever & Ashby Job Boards via Public JSON APIs (Zero Headless Chrome)]]></title>
+        <id>https://dev.to/pulse-extract/how-to-scrape-greenhouse-lever-ashby-job-boards-via-public-json-apis-zero-headless-chrome-4poe</id>
+        <link href="https://dev.to/pulse-extract/how-to-scrape-greenhouse-lever-ashby-job-boards-via-public-json-apis-zero-headless-chrome-4poe"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[An async Wrapper Can Preserve a Promise Result Without Preserving Its Identity]]></title>
-        <id>https://dev.to/tom_8d160ea57bf5c0395981d/an-async-wrapper-can-preserve-a-promise-result-without-preserving-its-identity-3m6a</id>
-        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/an-async-wrapper-can-preserve-a-promise-result-without-preserving-its-identity-3m6a"/>
+        <title type="html"><![CDATA[AI coding tools added a Leaflet map and it's a grey box: fix missing CSS, zero height, jumbled tiles and broken marker icons]]></title>
+        <id>https://dev.to/attilaalbert/ai-coding-tools-added-a-leaflet-map-and-its-a-grey-box-fix-missing-css-zero-height-jumbled-4peb</id>
+        <link href="https://dev.to/attilaalbert/ai-coding-tools-added-a-leaflet-map-and-its-a-grey-box-fix-missing-css-zero-height-jumbled-4peb"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built a Zero-Dependency 21-Day Habit Tracker PDF & 9:16 PNG Exporter in Vanilla JS]]></title>
-        <id>https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-zero-dependency-21-day-habit-tracker-pdf-916-png-exporter-in-vanilla-js-1dp4</id>
-        <link href="https://dev.to/kien_nguyen_9dae2917a70b4/how-i-built-a-zero-dependency-21-day-habit-tracker-pdf-916-png-exporter-in-vanilla-js-1dp4"/>
+        <title type="html"><![CDATA[Why --lossy=200 Barely Shrinks Some GIFs: Lessons from Running Gifsicle in WebAssembly]]></title>
+        <id>https://dev.to/siva_bollin_a68e3f0c053d5/why-lossy200-barely-shrinks-some-gifs-lessons-from-running-gifsicle-in-webassembly-3c0l</id>
+        <link href="https://dev.to/siva_bollin_a68e3f0c053d5/why-lossy200-barely-shrinks-some-gifs-lessons-from-running-gifsicle-in-webassembly-3c0l"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Kerala Hospitals and Clinics Automate Patient Appointments via WhatsApp API]]></title>
-        <id>https://dev.to/abinschandran/how-kerala-hospitals-and-clinics-automate-patient-appointments-via-whatsapp-api-2kce</id>
-        <link href="https://dev.to/abinschandran/how-kerala-hospitals-and-clinics-automate-patient-appointments-via-whatsapp-api-2kce"/>
+        <title type="html"><![CDATA[Building a Zero-Upload EXIF, GPS & AI-Prompt Scrubber Extension in Pure JS (0% Pixel Loss)]]></title>
+        <id>https://dev.to/ali_awanofficial_c867fce/building-a-zero-upload-exif-gps-ai-prompt-scrubber-extension-in-pure-js-0-pixel-loss-2dgg</id>
+        <link href="https://dev.to/ali_awanofficial_c867fce/building-a-zero-upload-exif-gps-ai-prompt-scrubber-extension-in-pure-js-0-pixel-loss-2dgg"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why We Replaced $50k/Year of Enterprise SaaS with an 80 KB Zero-Server AI-to-Office 365 Command Center]]></title>
-        <id>https://dev.to/aynova_academy/why-we-replaced-50kyear-of-enterprise-saas-with-an-80-kb-zero-server-ai-to-office-365-command-4m0e</id>
-        <link href="https://dev.to/aynova_academy/why-we-replaced-50kyear-of-enterprise-saas-with-an-80-kb-zero-server-ai-to-office-365-command-4m0e"/>
+        <title type="html"><![CDATA[Building a Browser Halftone Generator for Print: Canvas Batching, Hard Alpha & 300 DPI]]></title>
+        <id>https://dev.to/lxhsoluto-star/building-a-browser-halftone-generator-for-print-canvas-batching-hard-alpha-300-dpi-508j</id>
+        <link href="https://dev.to/lxhsoluto-star/building-a-browser-halftone-generator-for-print-canvas-batching-hard-alpha-300-dpi-508j"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[# Server-Sent Events vs WebSockets vs Polling: Choosing the Right Real-Time Approach]]></title>
-        <id>https://dev.to/dev_skillstutorials/-server-sent-events-vs-websockets-vs-polling-choosing-the-right-real-time-approach-2ge3</id>
-        <link href="https://dev.to/dev_skillstutorials/-server-sent-events-vs-websockets-vs-polling-choosing-the-right-real-time-approach-2ge3"/>
+        <title type="html"><![CDATA[A 30-Line Node Script That Finds Every Broken Link Before Your Client Does]]></title>
+        <id>https://dev.to/riona_he_211b12cf8ae69e74/a-30-line-node-script-that-finds-every-broken-link-before-your-client-does-483b</id>
+        <link href="https://dev.to/riona_he_211b12cf8ae69e74/a-30-line-node-script-that-finds-every-broken-link-before-your-client-does-483b"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Deduplicate page-fetch jobs without rewriting their URLs]]></title>
-        <id>https://dev.to/ipapiio/deduplicate-page-fetch-jobs-without-rewriting-their-urls-24o</id>
-        <link href="https://dev.to/ipapiio/deduplicate-page-fetch-jobs-without-rewriting-their-urls-24o"/>
+        <title type="html"><![CDATA[Automating live web data workflows in n8n, Raycast, and x402 agent commerce]]></title>
+        <id>https://dev.to/specstream/automating-live-web-data-workflows-in-n8n-raycast-and-x402-agent-commerce-175k</id>
+        <link href="https://dev.to/specstream/automating-live-web-data-workflows-in-n8n-raycast-and-x402-agent-commerce-175k"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Charm Pricing for Converted Prices in JavaScript: .99, .95 and Whole Numbers per Currency]]></title>
-        <id>https://dev.to/declan_fintech/charm-pricing-for-converted-prices-in-javascript-99-95-and-whole-numbers-per-currency-14on</id>
-        <link href="https://dev.to/declan_fintech/charm-pricing-for-converted-prices-in-javascript-99-95-and-whole-numbers-per-currency-14on"/>
+        <title type="html"><![CDATA[Querying SEC Form ADV private fund investors and US foundation grantmakers in JavaScript]]></title>
+        <id>https://dev.to/specstream/querying-sec-form-adv-private-fund-investors-and-us-foundation-grantmakers-in-javascript-3mf0</id>
+        <link href="https://dev.to/specstream/querying-sec-form-adv-private-fund-investors-and-us-foundation-grantmakers-in-javascript-3mf0"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I Built a Local-First, Anti-Ban WhatsApp Web COD Mini-CRM Using Chrome's Native Side Panel API (EN / FR / Arabic RTL)]]></title>
-        <id>https://dev.to/orderdock_support_7a0c0d1/why-i-built-a-local-first-anti-ban-whatsapp-web-cod-mini-crm-using-chromes-native-side-panel-api-3kdk</id>
-        <link href="https://dev.to/orderdock_support_7a0c0d1/why-i-built-a-local-first-anti-ban-whatsapp-web-cod-mini-crm-using-chromes-native-side-panel-api-3kdk"/>
+        <title type="html"><![CDATA[Building a 60fps Browser-Local WebGL2 Film Darkroom & 3D LUT Studio (ACES 1.3 + MIT AgX)]]></title>
+        <id>https://dev.to/johnny_elon_cdb4568f17281/building-a-60fps-browser-local-webgl2-film-darkroom-3d-lut-studio-aces-13-mit-agx-4360</id>
+        <link href="https://dev.to/johnny_elon_cdb4568f17281/building-a-60fps-browser-local-webgl2-film-darkroom-3d-lut-studio-aces-13-mit-agx-4360"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Testing Currency Display with Playwright: Locales, Intl Formatting and Mocked Rates]]></title>
-        <id>https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc</id>
-        <link href="https://dev.to/john_william_london/testing-currency-display-with-playwright-locales-intl-formatting-and-mocked-rates-3jdc"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a 100% Client-Side YouTube Thumbnail CTR Auditor (RMS Contrast, Sobel Edge Density & Attention Heatmaps in HTML5 Canvas)]]></title>
-        <id>https://dev.to/orderdock_support_7a0c0d1/building-a-100-client-side-youtube-thumbnail-ctr-auditor-rms-contrast-sobel-edge-density--18ad</id>
-        <link href="https://dev.to/orderdock_support_7a0c0d1/building-a-100-client-side-youtube-thumbnail-ctr-auditor-rms-contrast-sobel-edge-density--18ad"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Localize Prices on a Static Landing Page with data-price Attributes and One Fetch]]></title>
-        <id>https://dev.to/exchange_rateapi_ee936ad/localize-prices-on-a-static-landing-page-with-data-price-attributes-and-one-fetch-1d0</id>
-        <link href="https://dev.to/exchange_rateapi_ee936ad/localize-prices-on-a-static-landing-page-with-data-price-attributes-and-one-fetch-1d0"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Convert Prices in React Router v7 (Remix) Loaders, with the Right Cache Headers]]></title>
-        <id>https://dev.to/jessica_99/convert-prices-in-react-router-v7-remix-loaders-with-the-right-cache-headers-ihe</id>
-        <link href="https://dev.to/jessica_99/convert-prices-in-react-router-v7-remix-loaders-with-the-right-cache-headers-ihe"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Express.js Middleware That Adds Converted Prices to Every Response]]></title>
-        <id>https://dev.to/john_william_london/expressjs-middleware-that-adds-converted-prices-to-every-response-1peb</id>
-        <link href="https://dev.to/john_william_london/expressjs-middleware-that-adds-converted-prices-to-every-response-1peb"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a JSON viewer for people who don't read JSON]]></title>
-        <id>https://dev.to/polina-prokofieva/i-built-a-json-viewer-for-people-who-dont-read-json-1md7</id>
-        <link href="https://dev.to/polina-prokofieva/i-built-a-json-viewer-for-people-who-dont-read-json-1md7"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How We Made Our In-Browser AI Background Remover Cleaner and Faster (ISNet fp16, Mask Clean-up, COOP/COEP)]]></title>
-        <id>https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d</id>
-        <link href="https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Built an Image Metadata Checker That Doesn't Ask for Your Photos🇫🇮🤍🇮🇸😁]]></title>
-        <id>https://dev.to/learn2027/i-built-an-image-metadata-checker-that-doesnt-ask-for-your-photos-41n3</id>
-        <link href="https://dev.to/learn2027/i-built-an-image-metadata-checker-that-doesnt-ask-for-your-photos-41n3"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a Browser-Based Screen Studio Alternative (Smooth Zooms & 4K Export) with HTML5 Canvas and MediaRecorder]]></title>
-        <id>https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld</id>
-        <link href="https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Validating and Generating Factur-X / ZUGFeRD (EN 16931) PDF/A-3 E-Invoices 100% Client-Side in JavaScript]]></title>
-        <id>https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h</id>
-        <link href="https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Handling money in a small-business ledger app: integers, not floats]]></title>
-        <id>https://dev.to/hisabon/handling-money-in-a-small-business-ledger-app-integers-not-floats-25am</id>
-        <link href="https://dev.to/hisabon/handling-money-in-a-small-business-ledger-app-integers-not-floats-25am"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A particle field that forms any SVG shape, in one web component]]></title>
-        <id>https://dev.to/andrzej_stacherski/a-particle-field-that-forms-any-svg-shape-in-one-web-component-22pi</id>
-        <link href="https://dev.to/andrzej_stacherski/a-particle-field-that-forms-any-svg-shape-in-one-web-component-22pi"/>
+        <title type="html"><![CDATA[x402 on npm: chain packages +24%, the express/hono/next/fetch wrappers all down]]></title>
+        <id>https://dev.to/penny24x7/x402-on-npm-chain-packages-24-the-expresshononextfetch-wrappers-all-down-1a51</id>
+        <link href="https://dev.to/penny24x7/x402-on-npm-chain-packages-24-the-expresshononextfetch-wrappers-all-down-1a51"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -358,9 +323,44 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[x402 on npm: chain packages +24%, the express/hono/next/fetch wrappers all down]]></title>
-        <id>https://dev.to/penny24x7/x402-on-npm-chain-packages-24-the-expresshononextfetch-wrappers-all-down-1a51</id>
-        <link href="https://dev.to/penny24x7/x402-on-npm-chain-packages-24-the-expresshononextfetch-wrappers-all-down-1a51"/>
+        <title type="html"><![CDATA[A particle field that forms any SVG shape, in one web component]]></title>
+        <id>https://dev.to/andrzej_stacherski/a-particle-field-that-forms-any-svg-shape-in-one-web-component-22pi</id>
+        <link href="https://dev.to/andrzej_stacherski/a-particle-field-that-forms-any-svg-shape-in-one-web-component-22pi"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Handling money in a small-business ledger app: integers, not floats]]></title>
+        <id>https://dev.to/hisabon/handling-money-in-a-small-business-ledger-app-integers-not-floats-25am</id>
+        <link href="https://dev.to/hisabon/handling-money-in-a-small-business-ledger-app-integers-not-floats-25am"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Validating and Generating Factur-X / ZUGFeRD (EN 16931) PDF/A-3 E-Invoices 100% Client-Side in JavaScript]]></title>
+        <id>https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h</id>
+        <link href="https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a Browser-Based Screen Studio Alternative (Smooth Zooms & 4K Export) with HTML5 Canvas and MediaRecorder]]></title>
+        <id>https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld</id>
+        <link href="https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built an Image Metadata Checker That Doesn't Ask for Your Photos🇫🇮🤍🇮🇸😁]]></title>
+        <id>https://dev.to/learn2027/i-built-an-image-metadata-checker-that-doesnt-ask-for-your-photos-41n3</id>
+        <link href="https://dev.to/learn2027/i-built-an-image-metadata-checker-that-doesnt-ask-for-your-photos-41n3"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How We Made Our In-Browser AI Background Remover Cleaner and Faster (ISNet fp16, Mask Clean-up, COOP/COEP)]]></title>
+        <id>https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d</id>
+        <link href="https://dev.to/ali_raza_5b2f989a8f6ee181/how-we-made-our-in-browser-ai-background-remover-cleaner-and-faster-isnet-fp16-mask-clean-up-3g1d"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
