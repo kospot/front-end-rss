@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-07T22:01:17.687Z</updated>
+    <updated>2026-12-08T00:01:19.485Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[The Fitbit Edge will now automatically turn off its screen when you’re asleep]]></title>
-        <id>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</id>
-        <link href="https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update"/>
-        <updated>2026-12-07T16:00:00.000Z</updated>
-        <published>2026-12-07T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kindle books are getting author commentaries]]></title>
-        <id>https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries</id>
-        <link href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"/>
+        <title type="html"><![CDATA[The Verge’s 2026 fitness and wellness gift guide]]></title>
+        <id>https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026</id>
+        <link href="https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
@@ -36,6 +29,27 @@
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Kindle books are getting author commentaries]]></title>
+        <id>https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries</id>
+        <link href="https://www.theverge.com/tech/1051506/amazon-kindle-author-notes-commentaries"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Fitbit Edge will now automatically turn off its screen when you’re asleep]]></title>
+        <id>https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update</id>
+        <link href="https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club]]></title>
+        <id>https://www.wired.com/story/farmers-dog-food-treats-review-impressions/</id>
+        <link href="https://www.wired.com/story/farmers-dog-food-treats-review-impressions/"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy]]></title>
         <id>https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/</id>
         <link href="https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/"/>
@@ -43,9 +57,9 @@
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up]]></title>
-        <id>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</id>
-        <link href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"/>
+        <title type="html"><![CDATA[Instinct and DoorDash team up for agent-led deliveries]]></title>
+        <id>https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/</id>
+        <link href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
@@ -57,16 +71,65 @@
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building Automations with n8n and Activepieces: Which Tool for Which Client?]]></title>
-        <id>https://pub.towardsai.net/building-automations-with-n8n-and-activepieces-which-tool-for-which-client-069bc325163b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/building-automations-with-n8n-and-activepieces-which-tool-for-which-client-069bc325163b?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up]]></title>
+        <id>https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/</id>
+        <link href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[12 AI System Design Questions I Wish Someone Had Explained to Me Earlier]]></title>
-        <id>https://pub.towardsai.net/12-ai-system-design-questions-i-wish-someone-had-explained-to-me-earlier-e354b5dc5407?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/12-ai-system-design-questions-i-wish-someone-had-explained-to-me-earlier-e354b5dc5407?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Pgtk – PostgreSQL's parser and type checker, in pure Rust]]></title>
+        <id>https://github.com/freshtonic/pgtk</id>
+        <link href="https://github.com/freshtonic/pgtk"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Life and Times of "Colorless Green Ideas Sleep Furiously"]]></title>
+        <id>https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/</id>
+        <link href="https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two Paragraphs is Enough to Steal Watermark Keys from HuggingFace Transformers]]></title>
+        <id>https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/</id>
+        <link href="https://www.ret2libc.com/posts/SynthID-Text-Key-Recovery/"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MobaRust: A free, open-source MobaXterm alternative built with Rust]]></title>
+        <id>https://github.com/OthmaneBlial/MobaRust</id>
+        <link href="https://github.com/OthmaneBlial/MobaRust"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Asymptotic analyses of stochastic gradient descent]]></title>
+        <id>https://francisbach.com/asymptotic-analyses-of-sgd/</id>
+        <link href="https://francisbach.com/asymptotic-analyses-of-sgd/"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A.I. May Threaten Vital Tool for Digital Security, NSA Fears]]></title>
+        <id>https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html</id>
+        <link href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tiny electronic device learns like the brain]]></title>
+        <id>https://www.sciencedaily.com/releases/2026/11/261129014725.htm</id>
+        <link href="https://www.sciencedaily.com/releases/2026/11/261129014725.htm"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A map of where a business ranks in Google's Local Services Ads]]></title>
+        <id>https://localserviceadsranking.com/sample</id>
+        <link href="https://localserviceadsranking.com/sample"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
@@ -78,44 +141,65 @@
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sunbelt Relocation Reality Check: 2026 Utility Bills in Phoenix, Austin, Dallas, Atlanta & Tampa (JSON Study)]]></title>
-        <id>https://dev.to/bara_elyazid_5a33fca07d19/sunbelt-relocation-reality-check-2026-utility-bills-in-phoenix-austin-dallas-atlanta-tampa-4p8</id>
-        <link href="https://dev.to/bara_elyazid_5a33fca07d19/sunbelt-relocation-reality-check-2026-utility-bills-in-phoenix-austin-dallas-atlanta-tampa-4p8"/>
+        <title type="html"><![CDATA[12 AI System Design Questions I Wish Someone Had Explained to Me Earlier]]></title>
+        <id>https://pub.towardsai.net/12-ai-system-design-questions-i-wish-someone-had-explained-to-me-earlier-e354b5dc5407?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/12-ai-system-design-questions-i-wish-someone-had-explained-to-me-earlier-e354b5dc5407?source=rss----98111c9905da---4"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oreste AI: un assistente digitale italiano che unisce intelligenza artificiale, creatività e inclusione]]></title>
-        <id>https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-4gpb</id>
-        <link href="https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-4gpb"/>
+        <title type="html"><![CDATA[Building Automations with n8n and Activepieces: Which Tool for Which Client?]]></title>
+        <id>https://pub.towardsai.net/building-automations-with-n8n-and-activepieces-which-tool-for-which-client-069bc325163b?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/building-automations-with-n8n-and-activepieces-which-tool-for-which-client-069bc325163b?source=rss----98111c9905da---4"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Under the Hood of a Browser DAW: Building a Three-Thread MIDI Synthesizer & SoundFont Engine Without External Libraries]]></title>
-        <id>https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m</id>
-        <link href="https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m"/>
+        <title type="html"><![CDATA[The config file existed. A # in its directory name made Node.js lose it.]]></title>
+        <id>https://dev.to/shikiyusuke/the-config-file-existed-a-in-its-directory-name-made-nodejs-lose-it-3io2</id>
+        <link href="https://dev.to/shikiyusuke/the-config-file-existed-a-in-its-directory-name-made-nodejs-lose-it-3io2"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Size is the only rule: the three design rules behind Antling Evolve, measured with a headless bot]]></title>
-        <id>https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i</id>
-        <link href="https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i"/>
+        <title type="html"><![CDATA[I built a 3D PC case airflow simulator in the browser with three.js and a 2D potential-flow solver]]></title>
+        <id>https://dev.to/illyas_sixtyfour_64/i-built-a-3d-pc-case-airflow-simulator-in-the-browser-with-threejs-and-a-2d-potential-flow-solver-3g9i</id>
+        <link href="https://dev.to/illyas_sixtyfour_64/i-built-a-3d-pc-case-airflow-simulator-in-the-browser-with-threejs-and-a-2d-potential-flow-solver-3g9i"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oreste AI: un assistente digitale italiano che unisce intelligenza artificiale, creatività e inclusione]]></title>
-        <id>https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-51ai</id>
-        <link href="https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-51ai"/>
+        <title type="html"><![CDATA[Compare npm and PyPI package popularity with real download numbers, no code]]></title>
+        <id>https://dev.to/hussain_ali_90678429e179f/compare-npm-and-pypi-package-popularity-with-real-download-numbers-no-code-54fo</id>
+        <link href="https://dev.to/hussain_ali_90678429e179f/compare-npm-and-pypi-package-popularity-with-real-download-numbers-no-code-54fo"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built a Tiny Wordle Helper in JavaScript — and What It Taught Me About Word Lists]]></title>
-        <id>https://dev.to/wordlehintstoday/i-built-a-tiny-wordle-helper-in-javascript-and-what-it-taught-me-about-word-lists-4bkn</id>
-        <link href="https://dev.to/wordlehintstoday/i-built-a-tiny-wordle-helper-in-javascript-and-what-it-taught-me-about-word-lists-4bkn"/>
+        <title type="html"><![CDATA[Skeleton-Based Scaling or Morph Targets? Building Height, Weight, Chest and Hip Sliders for a 3D Body in three.js]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/skeleton-based-scaling-or-morph-targets-building-height-weight-chest-and-hip-sliders-for-a-3d-d17</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/skeleton-based-scaling-or-morph-targets-building-height-weight-chest-and-hip-sliders-for-a-3d-d17"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PNG vs Lossless WebP for 2D Game Sprite Sheets: Real Download Bytes, Decoded RGBA8 VRAM, and Hidden Alpha Pixels]]></title>
+        <id>https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25</id>
+        <link href="https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why SSH Skips Hosts in Your Shell Loop—and How to Stop It Reading stdin]]></title>
+        <id>https://dev.to/__3381495fd2b/why-ssh-skips-hosts-in-your-shell-loop-and-how-to-stop-it-reading-stdin-3o3i</id>
+        <link href="https://dev.to/__3381495fd2b/why-ssh-skips-hosts-in-your-shell-loop-and-how-to-stop-it-reading-stdin-3o3i"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Calling C from TypeScript, the Python ctypes Way]]></title>
+        <id>https://dev.to/damiano_mazzella_abde3082/calling-c-from-typescript-the-python-ctypes-way-2k34</id>
+        <link href="https://dev.to/damiano_mazzella_abde3082/calling-c-from-typescript-the-python-ctypes-way-2k34"/>
         <updated>2026-12-07T16:00:00.000Z</updated>
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
@@ -127,16 +211,58 @@
         <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The biggest game of the year is made up of the tiniest details]]></title>
-        <id>https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee</id>
-        <link href="https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I Built a Tiny Wordle Helper in JavaScript — and What It Taught Me About Word Lists]]></title>
+        <id>https://dev.to/wordlehintstoday/i-built-a-tiny-wordle-helper-in-javascript-and-what-it-taught-me-about-word-lists-4bkn</id>
+        <link href="https://dev.to/wordlehintstoday/i-built-a-tiny-wordle-helper-in-javascript-and-what-it-taught-me-about-word-lists-4bkn"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Trump reportedly used TikTok settlement to fund DC arch and ballroom projects]]></title>
-        <id>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</id>
-        <link href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"/>
+        <title type="html"><![CDATA[Oreste AI: un assistente digitale italiano che unisce intelligenza artificiale, creatività e inclusione]]></title>
+        <id>https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-51ai</id>
+        <link href="https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-51ai"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Size is the only rule: the three design rules behind Antling Evolve, measured with a headless bot]]></title>
+        <id>https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i</id>
+        <link href="https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Under the Hood of a Browser DAW: Building a Three-Thread MIDI Synthesizer & SoundFont Engine Without External Libraries]]></title>
+        <id>https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m</id>
+        <link href="https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oreste AI: un assistente digitale italiano che unisce intelligenza artificiale, creatività e inclusione]]></title>
+        <id>https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-4gpb</id>
+        <link href="https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-4gpb"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sunbelt Relocation Reality Check: 2026 Utility Bills in Phoenix, Austin, Dallas, Atlanta & Tampa (JSON Study)]]></title>
+        <id>https://dev.to/bara_elyazid_5a33fca07d19/sunbelt-relocation-reality-check-2026-utility-bills-in-phoenix-austin-dallas-atlanta-tampa-4p8</id>
+        <link href="https://dev.to/bara_elyazid_5a33fca07d19/sunbelt-relocation-reality-check-2026-utility-bills-in-phoenix-austin-dallas-atlanta-tampa-4p8"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[An Easy & Practical Way to Get a Software Factory Going]]></title>
+        <id>https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/</id>
+        <link href="https://blog.master.dev/an-easy-practical-way-to-get-a-software-factory-going/"/>
+        <updated>2026-12-07T16:00:00.000Z</updated>
+        <published>2026-12-07T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wing and DoorDash are expanding drone delivery to seven new cities in 2027]]></title>
+        <id>https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities</id>
+        <link href="https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -148,16 +274,16 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Wing and DoorDash are expanding drone delivery to seven new cities in 2027]]></title>
-        <id>https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities</id>
-        <link href="https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities"/>
+        <title type="html"><![CDATA[Trump reportedly used TikTok settlement to fund DC arch and ballroom projects]]></title>
+        <id>https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover</id>
+        <link href="https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep]]></title>
-        <id>https://www.wired.com/story/the-best-organic-mattresses/</id>
-        <link href="https://www.wired.com/story/the-best-organic-mattresses/"/>
+        <title type="html"><![CDATA[The biggest game of the year is made up of the tiniest details]]></title>
+        <id>https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee</id>
+        <link href="https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
@@ -169,6 +295,13 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep]]></title>
+        <id>https://www.wired.com/story/the-best-organic-mattresses/</id>
+        <link href="https://www.wired.com/story/the-best-organic-mattresses/"/>
+        <updated>2026-12-06T16:00:00.000Z</updated>
+        <published>2026-12-06T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[QIZ Security raises $19 million Series A, promising better encryption in a time of cyber anxiety]]></title>
         <id>https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/</id>
         <link href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/"/>
@@ -176,191 +309,58 @@
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Adults have struggled to set rules for AI in school. These teens figured it out]]></title>
-        <id>https://www.npr.org/2026/07/30/nx-s1-5853571/students-set-ai-policy</id>
-        <link href="https://www.npr.org/2026/07/30/nx-s1-5853571/students-set-ai-policy"/>
+        <title type="html"><![CDATA[Password disclosure vulnerability in mini_httpd in Buffalo WCR-1166DHPL/N]]></title>
+        <id>https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html</id>
+        <link href="https://www.justus.pw/writeups/cves/2026-11-09-password-disclosure-buffalo-wcr-1166dhpln.html"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sober man's mince pie bite sparks label appeal]]></title>
-        <id>https://www.bbc.com/news/articles/ckn90j9j0prjo</id>
-        <link href="https://www.bbc.com/news/articles/ckn90j9j0prjo"/>
+        <title type="html"><![CDATA[Paged-K4V4 – 3.29x faster than FP16 SDPA, 6.37x vs. vLLM on H100]]></title>
+        <id>https://github.com/irislogic0/paged-k4v4</id>
+        <link href="https://github.com/irislogic0/paged-k4v4"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Search, Vectors, and Retrieval-Augmented Generation]]></title>
-        <id>https://stochastic.blog/search-vectors-and-retrieval-augmented-generation/</id>
-        <link href="https://stochastic.blog/search-vectors-and-retrieval-augmented-generation/"/>
+        <title type="html"><![CDATA[Vibecoded Photoshop clone dev process is a disaster]]></title>
+        <id>https://github.com/storytold/photocraft/issues/21415</id>
+        <link href="https://github.com/storytold/photocraft/issues/21415"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tech workers say AI means more work, more stress]]></title>
-        <id>https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817</id>
-        <link href="https://www.theregister.com/ai-and-ml/2026/12/07/tech-workers-say-ai-means-more-work-more-stress/5314817"/>
+        <title type="html"><![CDATA[Steadfast Update III: Quote/Unquote for Generating Ruby Code from ASTs]]></title>
+        <id>https://noteflakes.com/articles/2026-12-07-steadfast-update-3</id>
+        <link href="https://noteflakes.com/articles/2026-12-07-steadfast-update-3"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to get your Show HN to the front page]]></title>
-        <id>https://demegire.com/blog/show-hn-front-page</id>
-        <link href="https://demegire.com/blog/show-hn-front-page"/>
+        <title type="html"><![CDATA[Who Contributed to Postgres 19]]></title>
+        <id>https://theconsensus.dev/p/2026/11/29/who-contributed-to-postgres-19.html?focus=1</id>
+        <link href="https://theconsensus.dev/p/2026/11/29/who-contributed-to-postgres-19.html?focus=1"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Evolution as Puppeteer]]></title>
-        <id>https://www.asimov.press/p/evolution-puppet</id>
-        <link href="https://www.asimov.press/p/evolution-puppet"/>
+        <title type="html"><![CDATA[Ask HN: Why Can't LibreOffice Calc Catchup with MS-Excel in a Month with AI?]]></title>
+        <id>https://news.ycombinator.com/item?id=50794556</id>
+        <link href="https://news.ycombinator.com/item?id=50794556"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla battery supplier halts all global plants after cyberattack]]></title>
-        <id>https://www.thetimes.com/business/technology/article/07lg-cp2hsvdgn</id>
-        <link href="https://www.thetimes.com/business/technology/article/07lg-cp2hsvdgn"/>
+        <title type="html"><![CDATA[Yury Maksimov: Technological Sovereignty and Great Power Rivalry [video]]]></title>
+        <id>https://www.youtube.com/watch?v=hZ_4gjUSZrg</id>
+        <link href="https://www.youtube.com/watch?v=hZ_4gjUSZrg"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Microsoft enabling large-scale surveillance of Palestinians at Dutch data center]]></title>
-        <id>https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/</id>
-        <link href="https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I spent a year reverse engineering Rumble Racing's 3D worlds (PS2)]]></title>
-        <id>https://mattbruv.github.io/rumble-racing-re/</id>
-        <link href="https://mattbruv.github.io/rumble-racing-re/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Best cloud provider to buy GPU spot instances from?]]></title>
-        <id>https://news.ycombinator.com/item?id=50795780</id>
-        <link href="https://news.ycombinator.com/item?id=50795780"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mercedes staff agree to work more without pay to keep German factories open]]></title>
-        <id>https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html</id>
-        <link href="https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Warning ticket prices will rise if more budget airlines collapse]]></title>
-        <id>https://www.bbc.co.uk/news/articles/cklyew7pg22go</id>
-        <link href="https://www.bbc.co.uk/news/articles/cklyew7pg22go"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post‑Quantum Cryptography 101]]></title>
-        <id>https://pqc101.com/</id>
-        <link href="https://pqc101.com/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Is There a Claude Certified Engineer?]]></title>
-        <id>https://www.claudecertifiedarchitects.com/blog/claude-certified-engineer/</id>
-        <link href="https://www.claudecertifiedarchitects.com/blog/claude-certified-engineer/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Headstart – interactive guides for learning to draw (by a beginner)]]></title>
-        <id>https://tech-dex.github.io/headstart/</id>
-        <link href="https://tech-dex.github.io/headstart/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Techie read the manual and learned how to anonymously troll a horrible boss]]></title>
-        <id>https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550</id>
-        <link href="https://www.theregister.com/software/2026/12/07/techie-read-the-manual-and-learned-how-to-anonymously-troll-a-horrible-boss/5314550"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PiEEG XR: What a £499 Electrode Face Cushion for Quest 3 Can and Cannot]]></title>
-        <id>https://vr.org/articles/pieeg-xr-quest-3-electrode-face-cushion-kickstarter-2026</id>
-        <link href="https://vr.org/articles/pieeg-xr-quest-3-electrode-face-cushion-kickstarter-2026"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Incabin Automotive Cameras: From CMOS Pixel Physics to Linux V4L2 Drivers[video]]]></title>
-        <id>https://www.youtube.com/watch?v=BR-obBA_vng</id>
-        <link href="https://www.youtube.com/watch?v=BR-obBA_vng"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: SeeEveryTing is a free, quiet traffic inspector]]></title>
-        <id>https://mitmapp.com/</id>
-        <link href="https://mitmapp.com/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The quiet division of UVA that keeps finding evidence of reincarnation]]></title>
-        <id>https://www.pilotonline.com/2026/12/06/uva-reincarnation-research/</id>
-        <link href="https://www.pilotonline.com/2026/12/06/uva-reincarnation-research/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cephalopod brain expansion driven by neurogenesis outside central nervous system]]></title>
-        <id>https://www.science.org/doi/10.1126/science.aee8374</id>
-        <link href="https://www.science.org/doi/10.1126/science.aee8374"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Terence Tao – Reading the negative answer to the invariant subspace problem [video]]]></title>
-        <id>https://www.youtube.com/watch?v=uMrZxpr8gWE</id>
-        <link href="https://www.youtube.com/watch?v=uMrZxpr8gWE"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Mcpmount – mount MCP servers as a folder on Windows and macOS]]></title>
-        <id>https://github.com/Xopoko/mcpmount</id>
-        <link href="https://github.com/Xopoko/mcpmount"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What are the filter / map / reduce of error handling? – Rye blog]]></title>
-        <id>https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/</id>
-        <link href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PasteBar 0.8 – Free clipboard manager for macOS and Windows (Tauri 2)]]></title>
-        <id>https://github.com/PasteBar/PasteBarApp</id>
-        <link href="https://github.com/PasteBar/PasteBarApp"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PreTrainBench – agents train LMs on 16 H100 GPUs for 24 hours from scratch]]></title>
-        <id>https://pretrainbench.org/</id>
-        <link href="https://pretrainbench.org/"/>
-        <updated>2026-12-06T16:00:00.000Z</updated>
-        <published>2026-12-06T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hosting companies patched PHP2Shell in two days. Most cloud servers didn't]]></title>
-        <id>https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud</id>
-        <link href="https://ipinfo.io/blog/security-patch-adoption-managed-hosting-cloud"/>
+        <title type="html"><![CDATA[We think its time to start working less]]></title>
+        <id>https://www.heynumen.co/</id>
+        <link href="https://www.heynumen.co/"/>
         <updated>2026-12-06T16:00:00.000Z</updated>
         <published>2026-12-06T16:00:00.000Z</published>
     </entry>
