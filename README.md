@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-08 12:01:10，:rocket: 更新条数: +2918， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-08 15:02:14，:rocket: 更新条数: +2925， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -33,7 +33,7 @@
 - [阮一峰](#阮一峰)  
 - [Anthony-Fu](#anthony-fu)![](/assets/dot.png)   
 - [Randy's-Blog](#randy's-blog)![](/assets/dot.png)   
-- [GitHub-Trending-JS](#github-trending-js)  
+- [GitHub-Trending-JS](#github-trending-js)![](/assets/dot.png)   
 - [美团技术团队](#美团技术团队)  
 - [InfoQ](#infoq)  
 - [GitHub-Engineering](#github-engineering)  
@@ -48,9 +48,9 @@
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
 - [Hacker-News](#hacker-news)![](/assets/dot.png)   
 - [TechCrunch](#techcrunch)  
-- [Wired](#wired)  
+- [Wired](#wired)![](/assets/dot.png)   
 - [Engadget](#engadget)  
-- [少数派](#少数派)  
+- [少数派](#少数派)![](/assets/dot.png)   
 
 ## 文章链接
 
@@ -133,8 +133,8 @@
 
 - [2026-12-01-Building-A-Personal-Cross-Browser-Testing-Checklist-From-Hard-Won-Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/)  
 - [2026-11-30-A-Little-Magic-In-December’s-Hustle-2026-Wallpapers-Edition](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/)  
-- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-17-AI-Sped-Up-The-Build:-How-Can-Accessibility-Testing-Keep-Up?](https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/)  
+- [2026-11-17-Meet-AI-2027-Conference-Dec-1](https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/)  
 - [2026-11-12-Should-You-Actually-Add-AI-To-That?-A-Four-Question-Audit-For-Product-Teams](https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/)  
 - [......【查看更多】......](/details/Smashing Magazine.md)
 
@@ -253,26 +253,26 @@
 </summary>
 
 
-- [2026-12-08-Build-a-spoiler-safe-share-link-allowlist-for-a-browser-game](https://dev.to/_ed179994b6c24a61b5e3db/build-a-spoiler-safe-share-link-allowlist-for-a-browser-game-b3j)  
-- [2026-12-08-Designing-a-Trilingual-AEO-&amp;-Geo-Entity-Architecture-for-Vietnam's-UNESCO-Đạo-Mẫu-Heritage](https://dev.to/daomauvietnam/designing-a-trilingual-aeo-geo-entity-architecture-for-vietnams-unesco-dao-mau-heritage-3gl8)  
-- [2026-12-08-Your-SEO-Rank-Tracker-Is-Probably-Measuring-the-Wrong-Thing](https://dev.to/germey/your-seo-rank-tracker-is-probably-measuring-the-wrong-thing-3l4k)  
-- [2026-12-08-Anatomy-of-an-analytics-SDK:-what-actually-happens-between-track-and-the-warehouse](https://dev.to/tx7do/anatomy-of-an-analytics-sdk-what-actually-happens-between-track-and-the-warehouse-12g0)  
-- [2026-12-08-Chrome-device-mode-is-not-Safari:-what-actually-differs](https://dev.to/driftstack/chrome-device-mode-is-not-safari-what-actually-differs-13k2)  
-- [2026-12-08-How-I-Built-a-30-KB-Zero-Permission-Chrome-Extension-to-Export-Any-HTML-Table-or-React-ARIA-Grid-to-Styled-.xlsx](https://dev.to/liujiayi7vic/how-i-built-a-30-kb-zero-permission-chrome-extension-to-export-any-html-table-or-react-aria-grid-to-495j)  
-- [2026-12-08-Why-JSON.parse-Changes-Large-Integer-IDs-in-JavaScript](https://dev.to/sonicsunsky/why-jsonparse-changes-large-integer-ids-in-javascript-4lo4)  
-- [2026-12-08-Beyond-the-Hype:-Building-Production-Ready-PWAs-Without-the-Footguns](https://dev.to/emongmarcc/beyond-the-hype-building-production-ready-pwas-without-the-footguns-51ne)  
-- [2026-12-08-Inngest-alternatives-in-2026:-compared-by-what-each-one-bills](https://dev.to/hpoyrazk/inngest-alternatives-in-2026-compared-by-what-each-one-bills-311i)  
-- [2026-12-08-The-floating-point-edge-cases-in-our-13-trading-calculators](https://dev.to/sidechair/the-floating-point-edge-cases-in-our-13-trading-calculators-pp3)  
-- [2026-12-08-Lazy-Loading-a-Listings-Map-on-Static-Directory-Pages](https://dev.to/1clickdirectorybuilder/lazy-loading-a-listings-map-on-static-directory-pages-19oi)  
-- [2026-12-08-Supabase-"Invalid-Refresh-Token:-Refresh-Token-Not-Found":-handle-it-as-a-sign-out,-then-cut-the-extra-ones](https://dev.to/ahmed_hassanyaseen_1b7ab/supabase-invalid-refresh-token-refresh-token-not-found-handle-it-as-a-sign-out-then-cut-the-1l43)  
-- [2026-12-08-Sunbelt-Relocation-Reality-Check:-2026-Utility-Bills-in-Phoenix,-Austin,-Dallas,-Atlanta-&amp;-Tampa-JSON-Study](https://dev.to/bara_elyazid_5a33fca07d19/sunbelt-relocation-reality-check-2026-utility-bills-in-phoenix-austin-dallas-atlanta-tampa-4p8)  
-- [2026-12-08-Oreste-AI:-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale,-creatività-e-inclusione](https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-4gpb)  
-- [2026-12-08-Under-the-Hood-of-a-Browser-DAW:-Building-a-Three-Thread-MIDI-Synthesizer-&amp;-SoundFont-Engine-Without-External-Libraries](https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m)  
-- [2026-12-08-Size-is-the-only-rule:-the-three-design-rules-behind-Antling-Evolve,-measured-with-a-headless-bot](https://dev.to/cx858888prog/size-is-the-only-rule-the-three-design-rules-behind-antling-evolve-measured-with-a-headless-bot-2i0i)  
-- [2026-12-08-Oreste-AI:-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale,-creatività-e-inclusione](https://dev.to/oreste_dechiara_94b056fb/oreste-ai-un-assistente-digitale-italiano-che-unisce-intelligenza-artificiale-creativita-e-51ai)  
-- [2026-12-08-Nobody-ported-Android-to-the-browser.-They-ported-Linux.](https://dev.to/ianwieds/nobody-ported-android-to-the-browser-they-ported-linux-1kgc)  
-- [2026-12-08-What-it-takes-to-make-550-browser-tools-work-offline](https://dev.to/mkprimestudio/what-it-takes-to-make-550-browser-tools-work-offline-1akh)  
-- [2026-12-08-I-Built-a-Tiny-Wordle-Helper-in-JavaScript-—-and-What-It-Taught-Me-About-Word-Lists](https://dev.to/wordlehintstoday/i-built-a-tiny-wordle-helper-in-javascript-and-what-it-taught-me-about-word-lists-4bkn)  
+- [2026-12-08-Returning-JSON-Is-Only-Half-the-Job:-Connecting-an-AI-Tool-to-a-Real-UI](https://dev.to/ai_superapp/returning-json-is-only-half-the-job-connecting-an-ai-tool-to-a-real-ui-2b3b)  
+- [2026-12-08-Long-Polling-vs-Short-Polling:-Understanding-the-Differences-and-Trade-offs](https://dev.to/dev_skillstutorials/long-polling-vs-short-polling-understanding-the-differences-and-trade-offs-3d1j)  
+- [2026-12-08-Build-a-Free-RAG-App-That-Runs-in-Your-Browser](https://dev.to/andrecarbajal/build-a-free-rag-app-that-runs-in-your-browser-390i)  
+- [2026-12-08-Building-3-Zero-Backend-Interactive-Receipt-Generators-in-Pure-HTML/CSS/Canvas-$0-Hosting](https://dev.to/axionaut/building-3-zero-backend-interactive-receipt-generators-in-pure-htmlcsscanvas-0-hosting-5191)  
+- [2026-12-08-De-una-frase-en-español-a-una-operación-SQLite-con-JavaScript](https://dev.to/gabrielacohailaalvaradoe/de-una-frase-en-espanol-a-una-operacion-sqlite-con-javascript-lj8)  
+- [2026-12-08-47-Frontend-Interview-Questions-You-Can-Practise-Free,-With-Full-Answers](https://dev.to/anaya_kapoor_6bebcfb19b5f/47-frontend-interview-questions-you-can-practise-free-with-full-answers-3d57)  
+- [2026-12-08-Husky-Tutorial:-Git-Hooks-That-Stop-Bad-Shop-Commits](https://dev.to/practicaldevblog/husky-tutorial-git-hooks-that-stop-bad-shop-commits-44gc)  
+- [2026-12-08-I-built-a-lightweight-Manifest-V3-extension-to-bulk-download-highest-resolution-images-across-all-open-tabs](https://dev.to/madao_tk_dde85ec840d5be81/i-built-a-lightweight-manifest-v3-extension-to-bulk-download-highest-resolution-images-across-all-1hm9)  
+- [2026-12-08-Building-a-Zero-Upload-Client-Side-JSON-Formatter,-Auto-Repair-Lexer-&amp;-TypeScript-Interface-Generator](https://dev.to/uchitchakma/building-a-zero-upload-client-side-json-formatter-auto-repair-lexer-typescript-interface-oj0)  
+- [2026-12-08-My-Retry-Loop-Chased-a-1000-That-Could-Never-Succeed](https://dev.to/serpbase-dev/my-retry-loop-chased-a-1000-that-could-never-succeed-1e76)  
+- [2026-12-08-A-2-m-steel-wire-under-5-kg:-computing-the-Young's-modulus-extension-in-JavaScript](https://dev.to/surendrasinghkamboj/a-2-m-steel-wire-under-5-kg-computing-the-youngs-modulus-extension-in-javascript-11cm)  
+- [2026-12-08-Coulomb's-law-with-real-numbers:-0.6-N,-0.15-N-and-a-surprise-in-water-JavaScript](https://dev.to/surendrasinghkamboj/coulombs-law-with-real-numbers-06-n-015-n-and-a-surprise-in-water-javascript-dpc)  
+- [2026-12-08-The-config-file-existed.-A-#-in-its-directory-name-made-Node.js-lose-it.](https://dev.to/shikiyusuke/the-config-file-existed-a-in-its-directory-name-made-nodejs-lose-it-3io2)  
+- [2026-12-08-Extract-Company-Emails,-Socials-&amp;-Tech-Stack-from-Any-Website-via-API](https://dev.to/gpdigitaltools/extract-company-emails-socials-tech-stack-from-any-website-via-api-220d)  
+- [2026-12-08-Append-only-new-scraper-rows-to-Google-Sheets,-without-OAuth-Apps-Script-receiver-pattern](https://dev.to/forgedata/append-only-new-scraper-rows-to-google-sheets-without-oauth-apps-script-receiver-pattern-dao)  
+- [2026-12-08-I-built-a-3D-PC-case-airflow-simulator-in-the-browser-with-three.js-and-a-2D-potential-flow-solver](https://dev.to/illyas_sixtyfour_64/i-built-a-3d-pc-case-airflow-simulator-in-the-browser-with-threejs-and-a-2d-potential-flow-solver-3g9i)  
+- [2026-12-08-Compare-npm-and-PyPI-package-popularity-with-real-download-numbers,-no-code](https://dev.to/hussain_ali_90678429e179f/compare-npm-and-pypi-package-popularity-with-real-download-numbers-no-code-54fo)  
+- [2026-12-08-Skeleton-Based-Scaling-or-Morph-Targets?-Building-Height,-Weight,-Chest-and-Hip-Sliders-for-a-3D-Body-in-three.js](https://dev.to/charlotte_nelson_9aadde70/skeleton-based-scaling-or-morph-targets-building-height-weight-chest-and-hip-sliders-for-a-3d-d17)  
+- [2026-12-08-5-Consent-Mode-v2-mistakes-we-keep-finding-in-GTM-audits](https://dev.to/noxtag/5-consent-mode-v2-mistakes-we-keep-finding-in-gtm-audits-4l2o)  
+- [2026-12-08-PNG-vs-Lossless-WebP-for-2D-Game-Sprite-Sheets:-Real-Download-Bytes,-Decoded-RGBA8-VRAM,-and-Hidden-Alpha-Pixels](https://dev.to/member_ecae9f8e/png-vs-lossless-webp-for-2d-game-sprite-sheets-real-download-bytes-decoded-rgba8-vram-and-hidden-2l25)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -346,36 +346,36 @@
 </summary>
 
 
-- [2026-12-08-Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)  
-- [2026-12-08--pathmask-matches-relative-paths-against-patterns-in-the-syntax-of-.gitignore-](
-https://github.com/webdiscus/pathmask
-)  
 - [2026-12-08--Dual-JWT-Authentication:-Security,-Redis,-and-Trade-Offs-](
 https://www.jstools.space/blog/dual-jwt-authentication/
 )  
-- [2026-12-07-coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)  
-- [2026-12-07-OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)  
-- [2026-12-07-sveltejs/svelte](https://github.com/sveltejs/svelte)  
+- [2026-12-08--pathmask-matches-relative-paths-against-patterns-in-the-syntax-of-.gitignore-](
+https://github.com/webdiscus/pathmask
+)  
+- [2026-12-08-Anil-matcha/Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI)  
+- [2026-12-08--Turn-the-five-Platonic-solids-in-3D,-show-their-duals,-read-their-measurements-](
+https://github.com/evoluteur/platonic-solids
+) ![](/assets/new.png)  
 - [2026-12-07--Announcing-Parcel-3-Alpha-](
 https://v3.parceljs.org/blog/v3-alpha/?ck_subscriber_id=2125261785
 )  
-- [2026-12-06-eslint/eslint](https://github.com/eslint/eslint)  
-- [2026-12-06-jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)  
-- [2026-12-06-guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-)  
-- [2026-12-06-dataease/SQLBot](https://github.com/dataease/SQLBot)  
-- [2026-12-06-node-red/node-red](https://github.com/node-red/node-red)  
-- [2026-12-06-Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode)  
-- [2026-12-06-WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code)  
+- [2026-12-07-sveltejs/svelte](https://github.com/sveltejs/svelte)  
+- [2026-12-07-OpenAEC-Foundation/open-pdf-studio](https://github.com/OpenAEC-Foundation/open-pdf-studio)  
+- [2026-12-07-coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)  
 - [2026-12-06--Goyangi:-watch-what-Claude-Code-is-doing,-live:-every-step,-tool-call,-subagent,-token-and-cost-in-a-side-panel-](
 https://github.com/netil/goyangi
 )  
-- [2026-12-05-CesiumGS/cesium](https://github.com/CesiumGS/cesium)  
-- [2026-12-05-nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)  
-- [2026-12-05-algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)  
+- [2026-12-06-WorldFlowAI/everything-claude-code](https://github.com/WorldFlowAI/everything-claude-code)  
+- [2026-12-06-Acode-Foundation/Acode](https://github.com/Acode-Foundation/Acode)  
+- [2026-12-06-node-red/node-red](https://github.com/node-red/node-red)  
+- [2026-12-06-dataease/SQLBot](https://github.com/dataease/SQLBot)  
+- [2026-12-06-guoyue2010/lxmusic-](https://github.com/guoyue2010/lxmusic-)  
+- [2026-12-06-jackwener/OpenCLI](https://github.com/jackwener/OpenCLI)  
+- [2026-12-06-eslint/eslint](https://github.com/eslint/eslint)  
 - [2026-12-05-hakimel/reveal.js](https://github.com/hakimel/reveal.js)  
-- [2026-12-04--Why-Node.js-and-TypeScript-Are-Great-for-REST-APIs-](
-https://frontendcurated.curated.co/issues/3
-)  
+- [2026-12-05-algorithm-visualizer/algorithm-visualizer](https://github.com/algorithm-visualizer/algorithm-visualizer)  
+- [2026-12-05-nicobailon/visual-explainer](https://github.com/nicobailon/visual-explainer)  
+- [2026-12-05-CesiumGS/cesium](https://github.com/CesiumGS/cesium)  
 - [......【查看更多】......](/details/GitHub Trending JS.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -488,8 +488,8 @@ https://frontendcurated.curated.co/issues/3
 - [2026-11-17-Deterministic-Simulation-Testing](https://martinfowler.com/articles/deterministic-simulation-testing.html)  
 - [2026-11-12-Bliki:-Generated-Glossary](https://martinfowler.com/bliki/GeneratedGlossary.html)  
 - [2026-11-11-Tests-as-data:-ensuring-AI-generated-code-does-what-we-want](https://martinfowler.com/articles/tests-as-data.html)  
-- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [2026-11-10-Fragments:-November-10](https://martinfowler.com/fragments/2026-11-10.html)  
+- [2026-11-10-Long-horizon-agents-and-durable-execution](https://martinfowler.com/articles/durable-execution-agents.html)  
 - [......【查看更多】......](/details/Martin Fowler.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -628,26 +628,26 @@ https://frontendcurated.curated.co/issues/3
 </summary>
 
 
-- [2026-12-05-Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)  
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government)  
+- [2026-12-05-Joint-statement-from-OpenAI-and-Anthropic-on-recent-advances-in-cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)  
 - [2026-12-04-Sierra-completes-3-months-of-work-in-2-days-with-Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)  
-- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
-- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
-- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
-- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
 - [2026-12-03-Intuit-and-OpenAI-build-NightFalcon-to-secure-complex-workflows](https://openai.com/business/customer-stories/intuit)  
-- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
-- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
-- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
-- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
-- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-03-The-demand-for-frontier-intelligence](https://openai.com/index/the-demand-for-frontier-intelligence)  
+- [2026-12-03-How-Leave-a-Nest’s-CIO-caught-an-outdated-slide-with-his-dot](https://openai.com/business/customer-stories/leave-a-nest)  
+- [2026-12-03-Pillsbury-is-rethinking-access-to-its-collective-legal-knowledge](https://openai.com/business/customer-stories/pillsbury)  
+- [2026-12-03-How-we-measure-alignment](https://openai.com/index/how-we-measure-alignment)  
 - [2026-12-02-Bringing-dots-to-more-people-in-ChatGPT](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt)  
-- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
-- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-12-02-OpenAI-and-AWS-expand-partnership-at-re:Invent](https://openai.com/index/openai-aws-reinvent-2026)  
+- [2026-12-02-OpenAI-and-Salesforce-expand-partnership-to-bring-Salesforce-workflows-to-ChatGPT-and-dots](https://openai.com/index/expanding-our-salesforce-partnership)  
+- [2026-12-02-Momentic-builds-software-tests-that-adapt-as-products-change](https://openai.com/business/customer-stories/momentic)  
+- [2026-12-02-How-GoDaddy-brings-OpenAI-Daybreak-into-everyday-security-work](https://openai.com/business/customer-stories/godaddy)  
+- [2026-12-02-Joint-statement-on-transition-to-post-quantum-cryptography](https://openai.com/index/joint-statement-post-quantum-cryptography)  
 - [2026-11-30-Smart-Biz-iT-builds-a-cyber-coach-for-small-businesses-with-dots](https://openai.com/business/customer-stories/smart-biz-it-dots)  
-- [2026-11-24-GPT-6-models-demonstrate-intrinsic-protein-design-capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)  
-- [2026-11-24-Searching-for-distant-planets-with-Astra](https://openai.com/index/searching-for-distant-planets-with-astra)  
-- [2026-11-24-How-Intentful-uses-dots-to-make-more-time-for-growth](https://openai.com/business/customer-stories/intentful-dots)  
+- [2026-11-30-People-must-remain-in-control-of-the-future](https://openai.com/index/people-must-remain-in-control-of-the-future)  
+- [2026-11-30-Netomi-unlocks-the-agentic-web-for-the-enterprise](https://openai.com/business/customer-stories/netomi-2026)  
+- [2026-11-24-Clay-helps-sales-teams-win-with-Codex-and-ChatGPT](https://openai.com/business/customer-stories/clay-plugins-openai)  
+- [2026-11-24-OpenAI-and-Cisco-introduce-Shirudo](https://openai.com/index/introducing-shirudo)  
+- [2026-11-24-How-iFood-scales-coding-agents-across-15,000-repositories](https://openai.com/business/customer-stories/ifood)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -659,26 +659,26 @@ https://frontendcurated.curated.co/issues/3
 </summary>
 
 
-- [2026-12-08-Nvidia's-top-lawyer-contradicts-Commerce-Dept,-Huang-on-Megaspeed-'no-sell'-list](https://www.politico.com/news/2026/12/07/nvidia-lawyer-disputes-commerce-doj-account-of-when-it-cut-off-megaspeed-01196749)  
-- [2026-12-08-Embodied-Intelligence:-Perspectives-on-Natural,-Artificial,-and-Hybrid-Systems](https://direct.mit.edu/books/oa-edited-volume/6163/Embodied-IntelligenceMultidisciplinary)  
-- [2026-12-08-Show-HN:-Postbird-–-Lightweight-Postgres-GUI-for-Mac,-Linux-and-Windows](https://postbirdapp.com/)  
-- [2026-12-08-Beyond-Booleans](https://overreacted.io/beyond-booleans/) ![](/assets/new.png)  
-- [2026-12-08-Mathematicians-must-emerge-from-the-stages-of-AI-grief](https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d)  
-- [2026-12-08-HimitsuShell:-Shell-Scripts-and-Interpreter-in-One-Binary](https://github.com/HimitsuShell/HimitsuShell)  
-- [2026-12-08-Allstate-CEO:-widespread-tech-outage-was-'necessary'-and-done-'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)  
-- [2026-12-08-Europe's-Decrease-in-Cold-Deaths-Larger-Than-Its-Increase-in-Heat-Deaths](https://reason.com/2026/12/04/misleading-studies-fuel-alarming-headlines-about-europes-heat-deaths/)  
-- [2026-12-08-We-Live-in-the-Dependently-Typed-Future-Now-10/8/26](https://www.stephendiehl.com/posts/dependently_typed_future/)  
-- [2026-12-08-Show-HN:-Widget-Remote-for-Roku](https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991)  
-- [2026-12-08-Hexplained-–-What's-in-This-File?](https://hexplained.dev/)  
-- [2026-12-08-A-Window-into-Windows-on-Windows](https://tailscale.com/blog/windows-gui-features-1106)  
-- [2026-12-08-Asclepius-–-offline-scanner-for-quantum-vulnerable-Cryptography](https://github.com/aethyrai/asclepius)  
-- [2026-12-08-LightGBM-refused-AI-contributions-so-we-forked-it-and-made-it-27x-faster](https://mechafauna.ai/blog/falcata-1.3.0)  
-- [2026-12-08-Finding-a-zero-day-RCE-in-Zoom's-custom-video-codec](https://mrbruh.com/zoom/)  
-- [2026-12-08-A-Schism-in-the-OpenPGP-World](https://lwn.net/Articles/953797/)  
-- [2026-12-08-Does-Lung-cancer-affect-smokers-or-non-smokers-more?](https://www.foxnews.com/health/americas-deadliest-cancer-hitting-unexpected-group-harder-than-ever)  
-- [2026-12-08-MLB-pitchers-found-guilty-of-rigging-games,-laundering-money-in-corruption-case](https://www.cbc.ca/lite/story/9.7444960)  
-- [2026-12-08-Interac-reports-AI-assisted-data-breach](https://www.cbc.ca/player/play/video/9.7451235)  
-- [2026-12-08-UK-social-media-ban-for-under-16s-to-start-on-May-2027](https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027)  
+- [2026-12-08-Relentless-positivity-in-big-tech-companies](https://www.seangoedecke.com/relentless-positivity-in-big-tech-companies/)  
+- [2026-12-08-Nocebo](https://en.wikipedia.org/wiki/Nocebo)  
+- [2026-12-08-Show-HN:-Dewil-–-Serverless-Illustration-SNS-Built-on-Veilid-and-JPEG-XL](https://github.com/moli-green/moli-sns)  
+- [2026-12-08-Animated-ASCII-art-pieces-you-can-play-in-a-browser-or-a-terminal](https://www.ascii-magic.com/ascii)  
+- [2026-12-08-Phosphor-2.0-–-retro-VFD,-C64-and-Amiga-firmware-for-an-ESP32-display](https://melihkoray.github.io/phosphor/)  
+- [2026-12-08-Toaster-–-turns-whatever's-playing-into-live-Strudel-code](https://toaster.locust.lol)  
+- [2026-12-08-Agentic-Commerce-and-Cart-Construction](https://stratechery.com/2026/agentic-commerce-and-cart-construction/)  
+- [2026-12-08-Watch-a-Kubernetes-cluster-work,-one-event-at-a-time](https://kubelearn.joesabbagh.com/)  
+- [2026-12-08-How-the-Heck-Do-Touchscreens-Work?-An-Interactive-Exploration](https://perthirtysix.com/how-the-heck-do-touchscreens-work)  
+- [2026-12-08-Microsoft-Exchange-Server-vulnerability-CVE-2026-145693-in-active-exploitation](https://www.sophos.com/en-us/vulnerability-advisories/tpc_01m98ybq5gcn3awax382v2ype3)  
+- [2026-12-08-Peaks-on-Mars:-An-interactive-artistic-map-of-Mars](https://anvaka.github.io/mars/)  
+- [2026-12-08-LinuxRunner:-Run-ARM64-Linux-desktop-apps-on-iPhone,-no-jailbreak-needed](https://github.com/mxhm11cr/LinuxRunner)  
+- [2026-12-08-You-Have-Never-Seen-a-Fire-Extinguisher-Like-This-–-Ferosticker-video](https://www.youtube.com/watch?v=tvq06Yxo_Rc)  
+- [2026-12-08-Tom-Smykowski-has-died-:-](https://www.imdb.com/title/tt0151804/characters/nm0726223/)  
+- [2026-12-08-The-Future-of-World-Religions:-Population-Growth-Projections,-2020-2070](https://www.pewresearch.org/religion/2026/11/18/the-future-of-world-religions-population-growth-projections-2020-2070/)  
+- [2026-12-08-Congress's-Data-Center-Incoherence](https://www.nationalreview.com/article/congress-s-data-center-incoherence)  
+- [2026-12-08-Meta-Is-Contributing-Velox-to-the-Linux-Foundation](https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/)  
+- [2026-12-08-What-Happened-to-OS/2?](https://deadparrotbbs.com/what-happened-to-os-2/)  
+- [2026-12-08-Neovim-v0.12.7-Released](https://github.com/neovim/neovim/releases/tag/v0.12.7)  
+- [2026-12-08-Formally-detecting-logical-errors-in-US-law](https://lexifina.com/blog/logical-errors-in-us-law)  
 - [......【查看更多】......](/details/Hacker News.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -721,26 +721,26 @@ https://frontendcurated.curated.co/issues/3
 </summary>
 
 
-- [2026-12-08-The-Farmer’s-Dog-First-Impressions-2026:-An-Express-Ticket-to-the-Clean-Plate-Club](https://www.wired.com/story/farmers-dog-food-treats-review-impressions/)  
-- [2026-12-08-Trump’s-DOJ-Has-Been-Cagey-About-Its-Controversial-TikTok-Deal-for-Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)  
-- [2026-12-08-NASA’s-First-Roman-Space-Telescope-Images-Usher-in-New-Era-of-Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)  
 - [2026-12-08-Jensen-Huang-and-Nvidia’s-Top-Lawyer-Can’t-Get-Their-Stories-Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/)  
-- [2026-12-07-How-a-Secret-Longevity-Project-in-Bhutan-Fell-Apart](https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/)  
-- [2026-12-07-Astronomers-Release-the-Most-Detailed-3D-Map-of-the-Milky-Way](https://www.wired.com/story/most-detailed-3d-milky-way-map/)  
-- [2026-12-07-Eli-Lilly’s-New-Obesity-Drug-Led-to-More-Weight-Loss-Than-Zepbound](https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/)  
-- [2026-12-07-The-Best-Portable-CD-Players-2026](https://www.wired.com/story/best-portable-cd-player/)  
-- [2026-12-07-ICE-Admits-It-Paused-Training-That-Top-Officials-Swore-Under-Oath-Was-Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)  
-- [2026-12-07-The-Potential-Case—Sorry,-Cases—Against-Jensen-Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)  
+- [2026-12-08-NASA’s-First-Roman-Space-Telescope-Images-Usher-in-New-Era-of-Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/)  
+- [2026-12-08-Trump’s-DOJ-Has-Been-Cagey-About-Its-Controversial-TikTok-Deal-for-Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/)  
+- [2026-12-08-The-Farmer’s-Dog-First-Impressions-2026:-An-Express-Ticket-to-the-Clean-Plate-Club](https://www.wired.com/story/farmers-dog-food-treats-review-impressions/)  
+- [2026-12-08-Newegg-Promo-Codes-and-Coupons-for-December-2026](https://www.wired.com/story/newegg-promo-code/) ![](/assets/new.png)  
+- [2026-12-08-Wayfair-Coupons:-Up-to-80%-Off-December-2026](https://www.wired.com/story/wayfair-promo-code/) ![](/assets/new.png)  
+- [2026-12-08-Chewy-Promo-Codes:-50%-Off-December-2026](https://www.wired.com/story/chewy-promo-code/) ![](/assets/new.png)  
+- [2026-12-08-Dell-Coupon-Codes:-20%-Off-for-December-2026](https://www.wired.com/story/dell-coupon-code/) ![](/assets/new.png)  
 - [2026-12-07-Best-Organic-Mattresses-2026:-Certified-Nontoxic,-Natural-Sleep](https://www.wired.com/story/the-best-organic-mattresses/)  
-- [2026-12-06-A-Few-Questions-for-the-Guy-Who-Went-Snorkeling-in-a-Home-Depot-Retention-Pond](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/)  
-- [2026-12-06-A-New-Map-Reveals-That-Empty-Space-Is-far-More-Complex-Than-It-Once-Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)  
-- [2026-12-06-Akai-MPC-Sample-Review:-I-Made-a-Beat-in-5-Minutes](https://www.wired.com/review/akai-mpc-sample/)  
-- [2026-12-06-8-Best-Space-Heaters-2026:-Tested,-Measured,-and-Mistreated](https://www.wired.com/gallery/the-best-space-heaters/)  
+- [2026-12-07-The-Potential-Case—Sorry,-Cases—Against-Jensen-Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/)  
+- [2026-12-07-ICE-Admits-It-Paused-Training-That-Top-Officials-Swore-Under-Oath-Was-Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/)  
+- [2026-12-07-The-Best-Portable-CD-Players-2026](https://www.wired.com/story/best-portable-cd-player/)  
+- [2026-12-07-Eli-Lilly’s-New-Obesity-Drug-Led-to-More-Weight-Loss-Than-Zepbound](https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/)  
+- [2026-12-07-Astronomers-Release-the-Most-Detailed-3D-Map-of-the-Milky-Way](https://www.wired.com/story/most-detailed-3d-milky-way-map/)  
+- [2026-12-07-How-a-Secret-Longevity-Project-in-Bhutan-Fell-Apart](https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/)  
 - [2026-12-06-Tidal-Is-Building-a-Safe-Haven-From-AI-Music-Slop](https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/)  
-- [2026-12-05-Scientists-Found-the-Universe’s-Oldest-‘Little-Red-Dot’-Yet.-They-Still-Don’t-Know-What-It-Is](https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/)  
-- [2026-12-05-Dyson’s-Leaking-CameraJet-Toothbrush-Is-Back,-and-We-Now-Know-Why-It-Failed](https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/)  
-- [2026-12-05-Scientists-Are-Getting-Closer-to-Understanding-the-Extreme-Resilience-of-Tardigrades](https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/)  
-- [2026-12-05-Installing-Your-Own-Fonts-Is-the-Ultimate-Kindle-Customization-Hack](https://www.wired.com/story/installing-your-own-fonts-is-the-ultimate-kindle-customization-hack/)  
+- [2026-12-06-8-Best-Space-Heaters-2026:-Tested,-Measured,-and-Mistreated](https://www.wired.com/gallery/the-best-space-heaters/)  
+- [2026-12-06-Akai-MPC-Sample-Review:-I-Made-a-Beat-in-5-Minutes](https://www.wired.com/review/akai-mpc-sample/)  
+- [2026-12-06-A-New-Map-Reveals-That-Empty-Space-Is-far-More-Complex-Than-It-Once-Seemed](https://www.wired.com/story/a-new-map-reveals-that-empty-space-is-far-more-complex-than-it-once-seemed/)  
+- [2026-12-06-A-Few-Questions-for-the-Guy-Who-Went-Snorkeling-in-a-Home-Depot-Retention-Pond](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/)  
 - [......【查看更多】......](/details/Wired.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -784,25 +784,25 @@ https://frontendcurated.curated.co/issues/3
 
 
 - [2026-12-08-派早报：英国政府将于明年五月启动社交平台未成年人禁令等](https://sspai.com/post/120177)  
-- [2026-12-07-派评-|-近期值得关注的-App](https://sspai.com/post/120157)  
-- [2026-12-07-LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)  
-- [2026-12-07-派早报：特斯拉-FSD-在中国落地](https://sspai.com/post/120108)  
+- [2026-12-08-论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南](https://sspai.com/post/120065) ![](/assets/new.png)  
 - [2026-12-07-工作多年后，还有必要再读一个硕士吗？](https://sspai.com/post/120120)  
+- [2026-12-07-派早报：特斯拉-FSD-在中国落地](https://sspai.com/post/120108)  
+- [2026-12-07-LaunchOS：原生的启动台，给念旧的你](https://sspai.com/post/103701)  
+- [2026-12-07-派评-|-近期值得关注的-App](https://sspai.com/post/120157)  
 - [2026-12-06-OhMyShot：开源-CleanShot-X-替代，一站式搞定常见需求](https://sspai.com/post/119330)  
-- [2026-12-05-浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这-7-款](https://sspai.com/post/120053)  
 - [2026-12-05-具透-Plus：向后量子密码学的提前迁移；Android-生态推进侧载应用身份验证](https://sspai.com/prime/story/inside-release-notes-261205)  
-- [2026-12-04-本周看什么-|-最近值得一看的-9-部作品](https://sspai.com/post/120038)  
-- [2026-12-04-为了不让阅读输给短视频，我做了「每次只读-100-字」的阅读器](https://sspai.com/post/119956)  
-- [2026-12-04-派早报：微信适配液态玻璃和-iPhone-Duo-等](https://sspai.com/post/119998)  
+- [2026-12-05-浏览器扩展合集：实用而有趣的浏览器扩展，我们又为你找到了这-7-款](https://sspai.com/post/120053)  
 - [2026-12-04-怀旧手记｜惠普-OmniBook-900B：1999-年的美系轻薄笔记本](https://sspai.com/post/119145)  
-- [2026-12-03-又一年-App-Store-Awards-年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)  
-- [2026-12-03-Oura-Ring-5-体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)  
-- [2026-12-03-派早报：PICO-发布旗舰-MR-头显-Space-Pro、富士推出-X-T6-相机等](https://sspai.com/post/119930)  
+- [2026-12-04-派早报：微信适配液态玻璃和-iPhone-Duo-等](https://sspai.com/post/119998)  
+- [2026-12-04-为了不让阅读输给短视频，我做了「每次只读-100-字」的阅读器](https://sspai.com/post/119956)  
+- [2026-12-04-本周看什么-|-最近值得一看的-9-部作品](https://sspai.com/post/120038)  
 - [2026-12-03-新玩意-257｜少数派的编辑们最近买了啥？](https://sspai.com/post/119988)  
-- [2026-12-02-一日一技｜在-Windows-11-上手动启用新版搜索和运行对话框](https://sspai.com/post/119918)  
-- [2026-12-02-久违的金属机身，重回-6-英寸的便携感受：Kindle-2026-体验](https://sspai.com/post/119867)  
-- [2026-12-02-派早报：影石发布-Ace-Pro-3、Google-调整-Antigravity-用户条款等](https://sspai.com/post/119902)  
+- [2026-12-03-派早报：PICO-发布旗舰-MR-头显-Space-Pro、富士推出-X-T6-相机等](https://sspai.com/post/119930)  
+- [2026-12-03-Oura-Ring-5-体验：一枚替代不了手表的戒指](https://sspai.com/post/119957)  
+- [2026-12-03-又一年-App-Store-Awards-年度应用揭晓，我们和获奖开发者聊了聊](https://sspai.com/post/119984)  
 - [2026-12-02-入门到精通：从今天开始成为感冒专家](https://sspai.com/post/84574)  
+- [2026-12-02-派早报：影石发布-Ace-Pro-3、Google-调整-Antigravity-用户条款等](https://sspai.com/post/119902)  
+- [2026-12-02-久违的金属机身，重回-6-英寸的便携感受：Kindle-2026-体验](https://sspai.com/post/119867)  
 - [......【查看更多】......](/details/少数派.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
