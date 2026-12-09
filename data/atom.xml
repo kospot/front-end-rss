@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-09T07:01:01.723Z</updated>
+    <updated>2026-12-09T10:02:38.065Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Xbox brings GTA VI to Samsung’s smart TVs, no console required]]></title>
-        <id>https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</id>
-        <link href="https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A data center trade group set new standards for companies]]></title>
-        <id>https://www.theverge.com/news/1052007/data-center-coalition-standards</id>
-        <link href="https://www.theverge.com/news/1052007/data-center-coalition-standards"/>
+        <title type="html"><![CDATA[Apple’s robot HomeView may launch next year]]></title>
+        <id>https://www.theverge.com/tech/1052352/apple-robot-homeview</id>
+        <link href="https://www.theverge.com/tech/1052352/apple-robot-homeview"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
@@ -36,44 +29,23 @@
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple’s robot HomeView may launch next year]]></title>
-        <id>https://www.theverge.com/tech/1052352/apple-robot-homeview</id>
-        <link href="https://www.theverge.com/tech/1052352/apple-robot-homeview"/>
+        <title type="html"><![CDATA[A data center trade group set new standards for companies]]></title>
+        <id>https://www.theverge.com/news/1052007/data-center-coalition-standards</id>
+        <link href="https://www.theverge.com/news/1052007/data-center-coalition-standards"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers]]></title>
-        <id>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</id>
-        <link href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"/>
+        <title type="html"><![CDATA[Xbox brings GTA VI to Samsung’s smart TVs, no console required]]></title>
+        <id>https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs</id>
+        <link href="https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round]]></title>
-        <id>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</id>
-        <link href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nori launches an AI agent to help families manage their everyday lives]]></title>
-        <id>https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</id>
-        <link href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed]]></title>
-        <id>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</id>
-        <link href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic bans use of Claude to research vulnerabilities in widely used encryption]]></title>
-        <id>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</id>
-        <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"/>
+        <title type="html"><![CDATA[Concept raises $18M to teach AI agents how to be good coworkers]]></title>
+        <id>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</id>
+        <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
@@ -85,9 +57,37 @@
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Concept raises $18M to teach AI agents how to be good coworkers]]></title>
-        <id>https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/</id>
-        <link href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"/>
+        <title type="html"><![CDATA[Anthropic bans use of Claude to research vulnerabilities in widely used encryption]]></title>
+        <id>https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/</id>
+        <link href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed]]></title>
+        <id>https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/</id>
+        <link href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Nori launches an AI agent to help families manage their everyday lives]]></title>
+        <id>https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/</id>
+        <link href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round]]></title>
+        <id>https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/</id>
+        <link href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers]]></title>
+        <id>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/</id>
+        <link href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
