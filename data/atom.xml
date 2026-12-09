@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-09T04:01:56.722Z</updated>
+    <updated>2026-12-09T07:01:01.723Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -260,9 +260,23 @@
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Agentic AI Is Coming to Adobe Experience Platform: What AEP, AJO, and CJA Developers Need to Know]]></title>
+        <id>https://pub.towardsai.net/agentic-ai-is-coming-to-adobe-experience-platform-what-aep-ajo-and-cja-developers-need-to-know-944942ee6225?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/agentic-ai-is-coming-to-adobe-experience-platform-what-aep-ajo-and-cja-developers-need-to-know-944942ee6225?source=rss----98111c9905da---4"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Turning past contracts into a negotiation playbook with AI]]></title>
         <id>https://pub.towardsai.net/turning-past-contracts-into-a-negotiation-playbook-with-ai-6f850a9870fb?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/turning-past-contracts-into-a-negotiation-playbook-with-ai-6f850a9870fb?source=rss----98111c9905da---4"/>
+        <updated>2026-12-08T16:00:00.000Z</updated>
+        <published>2026-12-08T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette 1.0a48]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/datasette/"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
@@ -274,93 +288,79 @@
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Keeping a long phone recording alive in a PWA: Screen Wake Lock plus chunked uploads]]></title>
-        <id>https://dev.to/grixhub/keeping-a-long-phone-recording-alive-in-a-pwa-screen-wake-lock-plus-chunked-uploads-1aj5</id>
-        <link href="https://dev.to/grixhub/keeping-a-long-phone-recording-alive-in-a-pwa-screen-wake-lock-plus-chunked-uploads-1aj5"/>
+        <title type="html"><![CDATA[Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL]]></title>
+        <id>https://arxiv.org/abs/2305.18258</id>
+        <link href="https://arxiv.org/abs/2305.18258"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Keeping an AI-generated SVG mascot on-model across poses]]></title>
-        <id>https://dev.to/luochensvg/keeping-an-ai-generated-svg-mascot-on-model-across-poses-2de9</id>
-        <link href="https://dev.to/luochensvg/keeping-an-ai-generated-svg-mascot-on-model-across-poses-2de9"/>
+        <title type="html"><![CDATA[Projected Compression: Trainable Projection for Efficient Transformer Compression]]></title>
+        <id>https://arxiv.org/abs/2506.22255</id>
+        <link href="https://arxiv.org/abs/2506.22255"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Yarn Tutorial: Faster Installs for a Node.js Project]]></title>
-        <id>https://dev.to/practicaldevblog/yarn-tutorial-faster-installs-for-a-nodejs-project-54al</id>
-        <link href="https://dev.to/practicaldevblog/yarn-tutorial-faster-installs-for-a-nodejs-project-54al"/>
+        <title type="html"><![CDATA[Safety-Gated Sim-to-Real: Pre-Deployment Verification of Policies]]></title>
+        <id>https://arxiv.org/abs/2507.06111</id>
+        <link href="https://arxiv.org/abs/2507.06111"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Most ICS-to-CSV Converters Break Recurring Events (RRULE, EXDATE, TZID) — And How I Fixed It with Mozilla ical.js]]></title>
-        <id>https://dev.to/dylan_bob_1fc26f29a4365cb/why-most-ics-to-csv-converters-break-recurring-events-rrule-exdate-tzid-and-how-i-fixed-it-125m</id>
-        <link href="https://dev.to/dylan_bob_1fc26f29a4365cb/why-most-ics-to-csv-converters-break-recurring-events-rrule-exdate-tzid-and-how-i-fixed-it-125m"/>
+        <title type="html"><![CDATA[Metropolis-Scale Road Network Datasets for Fine-Grained Urban Traffic Modeling]]></title>
+        <id>https://arxiv.org/abs/2510.02278</id>
+        <link href="https://arxiv.org/abs/2510.02278"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Client-Side OOXML Table Merging, Font Metrics & PDF Export in the Browser (.docx Without Cloud Uploads)]]></title>
-        <id>https://dev.to/uchitchakma/client-side-ooxml-table-merging-font-metrics-pdf-export-in-the-browser-docx-without-cloud-1n6f</id>
-        <link href="https://dev.to/uchitchakma/client-side-ooxml-table-merging-font-metrics-pdf-export-in-the-browser-docx-without-cloud-1n6f"/>
+        <title type="html"><![CDATA[Reinforce-Ada: An Adaptive Sampling Framework under Non-linear RL Objectives]]></title>
+        <id>https://arxiv.org/abs/2510.04996</id>
+        <link href="https://arxiv.org/abs/2510.04996"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Next.js Patching Workflow Small Teams Can Keep]]></title>
-        <id>https://dev.to/kawakistudios/a-nextjs-patching-workflow-small-teams-can-keep-1dp8</id>
-        <link href="https://dev.to/kawakistudios/a-nextjs-patching-workflow-small-teams-can-keep-1dp8"/>
+        <title type="html"><![CDATA[Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers]]></title>
+        <id>https://arxiv.org/abs/2510.10645</id>
+        <link href="https://arxiv.org/abs/2510.10645"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Set.intersection Can Return Shared Values in the Smaller Set’s Order]]></title>
-        <id>https://dev.to/tom_8d160ea57bf5c0395981d/setintersection-can-return-shared-values-in-the-smaller-sets-order-1hai</id>
-        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/setintersection-can-return-shared-values-in-the-smaller-sets-order-1hai"/>
+        <title type="html"><![CDATA[Plug-and-Play Benchmarking of Reinforcement Learning Algorithms for Large-Scale Flow Control]]></title>
+        <id>https://arxiv.org/abs/2601.15015</id>
+        <link href="https://arxiv.org/abs/2601.15015"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Turning raw axe-core output into a client-ready WCAG 2.2 report]]></title>
-        <id>https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf</id>
-        <link href="https://dev.to/senajang/turning-raw-axe-core-output-into-a-client-ready-wcag-22-report-4lgf"/>
+        <title type="html"><![CDATA[Distributional value gradients for stochastic environments]]></title>
+        <id>https://arxiv.org/abs/2601.20071</id>
+        <link href="https://arxiv.org/abs/2601.20071"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Edge AI in Manufacturing: Why Sending Every Sensor Reading to the Cloud Isn't Always a Good Idea]]></title>
-        <id>https://dev.to/abrariqbal2002/edge-ai-in-manufacturing-why-sending-every-sensor-reading-to-the-cloud-isnt-always-a-good-idea-16l5</id>
-        <link href="https://dev.to/abrariqbal2002/edge-ai-in-manufacturing-why-sending-every-sensor-reading-to-the-cloud-isnt-always-a-good-idea-16l5"/>
+        <title type="html"><![CDATA[A Diffusion-Contrastive Graph Neural Network with Virtual Nodes for Wind Nowcasting in Unmonitored Locations]]></title>
+        <id>https://arxiv.org/abs/2604.10328</id>
+        <link href="https://arxiv.org/abs/2604.10328"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We Open-Sourced a Deterministic MCP Server for True Solar Time BaZi, Qi Men Dun Jia & I Ching (18/18 Exact-Second Verified)]]></title>
-        <id>https://dev.to/cardmove/we-open-sourced-a-deterministic-mcp-server-for-true-solar-time-bazi-qi-men-dun-jia-i-ching-13d8</id>
-        <link href="https://dev.to/cardmove/we-open-sourced-a-deterministic-mcp-server-for-true-solar-time-bazi-qi-men-dun-jia-i-ching-13d8"/>
+        <title type="html"><![CDATA[Beyond Importance Sampling: Rejection Policy Optimization]]></title>
+        <id>https://arxiv.org/abs/2604.14895</id>
+        <link href="https://arxiv.org/abs/2604.14895"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Word (.docx) vs. PDF Contract Diffs Break — 4 Hidden Bugs I Fixed Offline in One HTML File]]></title>
-        <id>https://dev.to/mscsupport2026lab/why-word-docx-vs-pdf-contract-diffs-break-4-hidden-bugs-i-fixed-offline-in-one-html-file-1jpk</id>
-        <link href="https://dev.to/mscsupport2026lab/why-word-docx-vs-pdf-contract-diffs-break-4-hidden-bugs-i-fixed-offline-in-one-html-file-1jpk"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reading ZUGFeRD and XRechnung e-invoices in the browser, without a server]]></title>
-        <id>https://dev.to/looksgoods/reading-zugferd-and-xrechnung-e-invoices-in-the-browser-without-a-server-36kp</id>
-        <link href="https://dev.to/looksgoods/reading-zugferd-and-xrechnung-e-invoices-in-the-browser-without-a-server-36kp"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Marks vs ranks: build an ATAR-style percentile rank calculator in JavaScript]]></title>
-        <id>https://dev.to/nextstepacademyau/marks-vs-ranks-build-an-atar-style-percentile-rank-calculator-in-javascript-co1</id>
-        <link href="https://dev.to/nextstepacademyau/marks-vs-ranks-build-an-atar-style-percentile-rank-calculator-in-javascript-co1"/>
+        <title type="html"><![CDATA[Kintsugi: Learning Policies by Repairing Executable Knowledge Bases]]></title>
+        <id>https://arxiv.org/abs/2605.09487</id>
+        <link href="https://arxiv.org/abs/2605.09487"/>
         <updated>2026-12-08T16:00:00.000Z</updated>
         <published>2026-12-08T16:00:00.000Z</published>
     </entry>
