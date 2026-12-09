@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-09 10:02:21。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-09 12:01:56。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 性能优化
 
@@ -9,11 +9,11 @@
 
 - [2026-12-09-What-an-SEO-checker-actually-checks:-28-on-page-tests,-their-thresholds-and-a-39-line-script](https://dev.to/linkbe/what-an-seo-checker-actually-checks-28-on-page-tests-their-thresholds-and-a-39-line-script-30f1) 
 - [2026-12-08-Your-SEO-Rank-Tracker-Is-Probably-Measuring-the-Wrong-Thing](https://dev.to/germey/your-seo-rank-tracker-is-probably-measuring-the-wrong-thing-3l4k) 
-- [2026-12-04-Your-SEO-Competitor-List-Has-Missing-Data:-A-Bounded-Overlap-Audit](https://dev.to/isabelle_dubuis_d858453d7/your-seo-competitor-list-has-missing-data-a-bounded-overlap-audit-4949) 
 - [2026-12-04-920-passing-tests,-perfect-Lighthouse-scores,-and-a-button-nobody-could-read](https://dev.to/kalyanbhattarai/920-passing-tests-perfect-lighthouse-scores-and-a-button-nobody-could-read-5bk2) 
+- [2026-12-04-Your-SEO-Competitor-List-Has-Missing-Data:-A-Bounded-Overlap-Audit](https://dev.to/isabelle_dubuis_d858453d7/your-seo-competitor-list-has-missing-data-a-bounded-overlap-audit-4949) 
 - [2026-12-03-Debugging-Core-Web-Vitals-with-real-user-attribution-instead-of-Lighthouse-guesses](https://dev.to/liaxim/debugging-core-web-vitals-with-real-user-attribution-instead-of-lighthouse-guesses-1c3g) 
-- [2026-12-01-Where-to-Watch-Avengers:-Doomsday-and-Upcoming-Movies:-Building-a-Streaming-&amp;-SEO-Site](https://dev.to/gisttv/where-to-watch-avengers-doomsday-and-upcoming-movies-building-a-streaming-seo-site-4m3k) 
 - [2026-12-01-How-I-built-my-portfolio:-a-static-site-with-its-own-admin-panel-and-a-98-Lighthouse-score](https://dev.to/dusanpudar/how-i-built-my-portfolio-a-static-site-with-its-own-admin-panel-and-a-98-lighthouse-score-533d) 
+- [2026-12-01-Where-to-Watch-Avengers:-Doomsday-and-Upcoming-Movies:-Building-a-Streaming-&amp;-SEO-Site](https://dev.to/gisttv/where-to-watch-avengers-doomsday-and-upcoming-movies-building-a-streaming-seo-site-4m3k) 
 - [2026-11-30-Fixing-Layout-Shift-and-Input-Lag-in-Browser-Games:-From-a-71-to-98-Mobile-Lighthouse-Score](https://dev.to/codderboxman/building-a-faster-freecell-game-website-using-ai-and-lighthouse-to-improve-web-performance-5go5) 
 - [2026-11-27-Local-SEO-checklist-for-developers-shipping-small-business-sites](https://dev.to/leadreef_ai/local-seo-checklist-for-developers-shipping-small-business-sites-58bl) 
 - [2026-11-26-One-page,-four-addresses:-the-SEO-bugs-your-browser-can't-show-you](https://dev.to/superfire/one-page-four-addresses-the-seo-bugs-your-browser-cant-show-you-1298) 
@@ -27,6 +27,7 @@
 - [2026-11-14-GoogleChrome/lighthouse](https://github.com/GoogleChrome/lighthouse) 
 - [2026-11-17-《Agent评测白皮书》系列02：商家-AI-助手的评测与优化闭环实践](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html) 
 - [2026-11-14-SLM-生成式高并发推理引擎：延迟约束下的有效吞吐优化](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html) 
+- [2026-12-09-Grok-4.8-teaser-hints-at-December-9-release-date](https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/) 
 - [2026-12-08-Show-HN:-Deduktus-–-logic-puzzles-with-hints-that-explain-the-deduction](https://deduktus.com/en/) 
 - [2026-12-05-Chrome-Prerendering-Is-Weird](https://tombennet.dev/blog/chrome-prerendering-is-weird) 
 - [2026-12-02-Show-HN:-Crescendo-–-MCP-server-and-CLI-agent-plugin-for-technical-SEO,-CWV,-GEO](https://github.com/CheckSim/Crescendo) 
