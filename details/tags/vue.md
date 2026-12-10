@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-10 18:01:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-10 21:02:08。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -8,15 +8,15 @@
 
 
 - [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) 
-- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
+- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-11-19-Keeping-Localized-Converter-Content-and-URLs-in-Sync-in-Vue](https://dev.to/begoodtool/keeping-localized-converter-content-and-urls-in-sync-in-vue-d56) 
 - [2026-11-18-Resetting-Vue-State-When-Related-Converter-Routes-Reuse-One-Component](https://dev.to/begoodtool/resetting-vue-state-when-related-converter-routes-reuse-one-component-3hgb) 
 - [2026-11-17-Building-a-Zero-Login,-Ephemeral-Chat-App-with-Vue.js-and-Supabase-feat.-QR-Invites](https://dev.to/dixitcoder/building-a-zero-login-ephemeral-chat-app-with-vuejs-and-supabase-feat-qr-invites-o5k) 
 - [2026-11-15-Shifting-Compute-to-the-Client:-Architecture-and-Advantages-of-Zero-Backend-File-Utilities](https://dev.to/janith_madusanka_49129a13/shifting-compute-to-the-client-architecture-and-advantages-of-zero-backend-file-utilities-o86) 
 - [2026-11-14-Preventing-Feedback-Loops-in-a-Two-Way-Vue-Unit-Converter](https://dev.to/begoodtool/preventing-feedback-loops-in-a-two-way-vue-unit-converter-1gni) 
-- [2026-11-11-What-a-Number-Guessing-Game-Teaches-About-Binary-Search-and-Vue-State](https://dev.to/begoodtool/what-a-number-guessing-game-teaches-about-binary-search-and-vue-state-445a) 
 - [2026-11-11-You're-Still-Optimizing-Re-Renders-Wrong:-The-Vue-3-Architecture-That-Outsmarted-the-Virtual-DOM](https://dev.to/smtahosin/youre-still-optimizing-re-renders-wrong-the-vue-3-architecture-that-outsmarted-the-virtual-dom-3fd1) 
+- [2026-11-11-What-a-Number-Guessing-Game-Teaches-About-Binary-Search-and-Vue-State](https://dev.to/begoodtool/what-a-number-guessing-game-teaches-about-binary-search-and-vue-state-445a) 
 - [2026-12-10-On-a-joint-simultaneous-learning-of-relevant-feature-subsets-and-subspaces-in-regression-like-problems](https://arxiv.org/abs/2607.28080) 
 - [2026-12-10-Geometric-Deformation-Does-Not-Imply-Task-Relevant-Information-Degradation-in-Neural-Representations](https://arxiv.org/abs/2612.11737) 
 - [2026-12-07-Assessing-Quantum-Advantage-for-Gaussian-Process-Regression](https://arxiv.org/abs/2505.22502) 
