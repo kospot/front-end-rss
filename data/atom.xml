@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-10T04:02:02.013Z</updated>
+    <updated>2026-12-10T07:01:11.301Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -22,9 +22,9 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anker’s 140W charger can power four gadgets at once, and it’s down to $60]]></title>
-        <id>https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"/>
+        <title type="html"><![CDATA[Kodak brings back microfilm as a backup against digital data loss]]></title>
+        <id>https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss</id>
+        <link href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -36,16 +36,16 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kodak brings back microfilm as a backup against digital data loss]]></title>
-        <id>https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss</id>
-        <link href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"/>
+        <title type="html"><![CDATA[Anker’s 140W charger can power four gadgets at once, and it’s down to $60]]></title>
+        <id>https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else]]></title>
-        <id>https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/</id>
-        <link href="https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/"/>
+        <title type="html"><![CDATA[Naturepedic Promo Codes: Get 20% Off Plus Free Pillows]]></title>
+        <id>https://www.wired.com/story/naturepedic-promo-code/</id>
+        <link href="https://www.wired.com/story/naturepedic-promo-code/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -53,6 +53,13 @@
         <title type="html"><![CDATA[The Guy Behind Siri Wants to Make Online Shopping Less Scammy]]></title>
         <id>https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/</id>
         <link href="https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else]]></title>
+        <id>https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/</id>
+        <link href="https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -106,135 +113,51 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Local, GPU-to-Table, High-Resolution Weather Forecast for Santa Fe, New Mexico]]></title>
-        <id>https://christopherren.substack.com/p/a-local-gpu-to-table-high-resolution</id>
-        <link href="https://christopherren.substack.com/p/a-local-gpu-to-table-high-resolution"/>
+        <title type="html"><![CDATA[EU to ensure nobody gets fired by an AI agent]]></title>
+        <id>https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e</id>
+        <link href="https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Escape from the Valley of Fantastic Ontology]]></title>
-        <id>https://73steves.substack.com/p/escape-from-the-valley-of-fantastic</id>
-        <link href="https://73steves.substack.com/p/escape-from-the-valley-of-fantastic"/>
+        <title type="html"><![CDATA[Show HN: Sshca]]></title>
+        <id>https://github.com/meysam81/sshca</id>
+        <link href="https://github.com/meysam81/sshca"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hoopoe – A terminal mail and calendar client with Emacs keybindings]]></title>
-        <id>https://github.com/haschka/hoopoe</id>
-        <link href="https://github.com/haschka/hoopoe"/>
+        <title type="html"><![CDATA[Backing Up Server Locally]]></title>
+        <id>https://patrickwu.blog/2026/12/10/server-backup/</id>
+        <link href="https://patrickwu.blog/2026/12/10/server-backup/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices]]></title>
-        <id>https://github.com/sandover/plasmite</id>
-        <link href="https://github.com/sandover/plasmite"/>
+        <title type="html"><![CDATA[Race AI Labs – An end-to-end AI platform for scientific research]]></title>
+        <id>https://www.raceai.tech/</id>
+        <link href="https://www.raceai.tech/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New META's Math lib computes ln(x) at 67.7GB/s on an AMD 9700X]]></title>
-        <id>https://github.com/meta/mathchamp</id>
-        <link href="https://github.com/meta/mathchamp"/>
+        <title type="html"><![CDATA[Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup]]></title>
+        <id>https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c</id>
+        <link href="https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster]]></title>
-        <id>https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm</id>
-        <link href="https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm"/>
+        <title type="html"><![CDATA[Simplefold2: Efficient Biomolecular Co-Folding with Transformers]]></title>
+        <id>https://github.com/apple-aiml-research/ml-simplefold</id>
+        <link href="https://github.com/apple-aiml-research/ml-simplefold"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: Anyone running zoekt for code search on a large scale?]]></title>
-        <id>https://news.ycombinator.com/item?id=50830797</id>
-        <link href="https://news.ycombinator.com/item?id=50830797"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Rise and Fall of Millennial Indie]]></title>
-        <id>https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie</id>
-        <link href="https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[QuinSQL- A next-generation SQL client for Oracle Databases]]></title>
-        <id>https://github.com/rgutierrez2004/quinsql</id>
-        <link href="https://github.com/rgutierrez2004/quinsql"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reverse engineering of ANGEL Doom 2 patch for deathmatch opponent's view]]></title>
-        <id>https://github.com/begoon/doom2-angel</id>
-        <link href="https://github.com/begoon/doom2-angel"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DuckDB Scales and DuckDB in Amazon Athena]]></title>
-        <id>https://duckdb.org/2026/12/01/duckdb-scales</id>
-        <link href="https://duckdb.org/2026/12/01/duckdb-scales"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CVE-2026-137827 – Apache HTTP Server mod_http2 RCE via host name lookups]]></title>
-        <id>https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827</id>
-        <link href="https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UK companies told to 'take immediate action' over 'critical vulnerability']]></title>
-        <id>https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636</id>
-        <link href="https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Seoulrama – Low-poly Seoul with live trains]]></title>
-        <id>https://seoulrama.select1.app</id>
-        <link href="https://seoulrama.select1.app"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI attacks hit at least 17 states' unemployment systems, 7 take portals offline]]></title>
-        <id>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</id>
-        <link href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Aedes v2.0.0 released – barebone MQTT broker for Node.js]]></title>
-        <id>https://github.com/moscajs/aedes/releases/tag/v2.0.0</id>
-        <link href="https://github.com/moscajs/aedes/releases/tag/v2.0.0"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton]]></title>
-        <id>https://github.com/inkandswitch/universal-plugin</id>
-        <link href="https://github.com/inkandswitch/universal-plugin"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Full Metal Jacket – copper edition]]></title>
-        <id>https://vollebak.com/en-us/products/full-metal-jacket-copper-edition</id>
-        <link href="https://vollebak.com/en-us/products/full-metal-jacket-copper-edition"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA]]></title>
-        <id>https://github.com/natsuku-lab/batchplan</id>
-        <link href="https://github.com/natsuku-lab/batchplan"/>
+        <title type="html"><![CDATA[Show HN: Engram – Agent-maintained Markdown knowledge graph in Git]]></title>
+        <id>https://github.com/kasimlohar/engram</id>
+        <link href="https://github.com/kasimlohar/engram"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -246,9 +169,135 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
-        <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
-        <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
+        <title type="html"><![CDATA[Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA]]></title>
+        <id>https://github.com/natsuku-lab/batchplan</id>
+        <link href="https://github.com/natsuku-lab/batchplan"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Full Metal Jacket – copper edition]]></title>
+        <id>https://vollebak.com/en-us/products/full-metal-jacket-copper-edition</id>
+        <link href="https://vollebak.com/en-us/products/full-metal-jacket-copper-edition"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton]]></title>
+        <id>https://github.com/inkandswitch/universal-plugin</id>
+        <link href="https://github.com/inkandswitch/universal-plugin"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Aedes v2.0.0 released – barebone MQTT broker for Node.js]]></title>
+        <id>https://github.com/moscajs/aedes/releases/tag/v2.0.0</id>
+        <link href="https://github.com/moscajs/aedes/releases/tag/v2.0.0"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI attacks hit at least 17 states' unemployment systems, 7 take portals offline]]></title>
+        <id>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</id>
+        <link href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Seoulrama – Low-poly Seoul with live trains]]></title>
+        <id>https://seoulrama.select1.app</id>
+        <link href="https://seoulrama.select1.app"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[UK companies told to 'take immediate action' over 'critical vulnerability']]></title>
+        <id>https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636</id>
+        <link href="https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CVE-2026-137827 – Apache HTTP Server mod_http2 RCE via host name lookups]]></title>
+        <id>https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827</id>
+        <link href="https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DuckDB Scales and DuckDB in Amazon Athena]]></title>
+        <id>https://duckdb.org/2026/12/01/duckdb-scales</id>
+        <link href="https://duckdb.org/2026/12/01/duckdb-scales"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reverse engineering of ANGEL Doom 2 patch for deathmatch opponent's view]]></title>
+        <id>https://github.com/begoon/doom2-angel</id>
+        <link href="https://github.com/begoon/doom2-angel"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QuinSQL- A next-generation SQL client for Oracle Databases]]></title>
+        <id>https://github.com/rgutierrez2004/quinsql</id>
+        <link href="https://github.com/rgutierrez2004/quinsql"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Rise and Fall of Millennial Indie]]></title>
+        <id>https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie</id>
+        <link href="https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Anyone running zoekt for code search on a large scale?]]></title>
+        <id>https://news.ycombinator.com/item?id=50830797</id>
+        <link href="https://news.ycombinator.com/item?id=50830797"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster]]></title>
+        <id>https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm</id>
+        <link href="https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New META's Math lib computes ln(x) at 67.7GB/s on an AMD 9700X]]></title>
+        <id>https://github.com/meta/mathchamp</id>
+        <link href="https://github.com/meta/mathchamp"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices]]></title>
+        <id>https://github.com/sandover/plasmite</id>
+        <link href="https://github.com/sandover/plasmite"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hoopoe – A terminal mail and calendar client with Emacs keybindings]]></title>
+        <id>https://github.com/haschka/hoopoe</id>
+        <link href="https://github.com/haschka/hoopoe"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Escape from the Valley of Fantastic Ontology]]></title>
+        <id>https://73steves.substack.com/p/escape-from-the-valley-of-fantastic</id>
+        <link href="https://73steves.substack.com/p/escape-from-the-valley-of-fantastic"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Local, GPU-to-Table, High-Resolution Weather Forecast for Santa Fe, New Mexico]]></title>
+        <id>https://christopherren.substack.com/p/a-local-gpu-to-table-high-resolution</id>
+        <link href="https://christopherren.substack.com/p/a-local-gpu-to-table-high-resolution"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -256,6 +305,13 @@
         <title type="html"><![CDATA[OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm]]></title>
         <id>https://openai.com/index/violence-interventions-in-chatgpt</id>
         <link href="https://openai.com/index/violence-interventions-in-chatgpt"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
+        <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
+        <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -274,9 +330,9 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)]]></title>
-        <id>https://simonwillison.net/2026/Dec/9/running-local-llms/</id>
-        <link href="https://simonwillison.net/2026/Dec/9/running-local-llms/"/>
+        <title type="html"><![CDATA[datasette-llama-server 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -288,85 +344,23 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[datasette-llama-server 0.1a0]]></title>
-        <id>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</id>
-        <link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/"/>
+        <title type="html"><![CDATA[Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/running-local-llms/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/running-local-llms/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GitHub availability report: November 2026]]></title>
-        <id>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</id>
-        <link href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"/>
+        <title type="html"><![CDATA[PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting]]></title>
+        <id>https://arxiv.org/abs/2612.13758</id>
+        <link href="https://arxiv.org/abs/2612.13758"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[12 years of the GitHub Security Bug Bounty program]]></title>
-        <id>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</id>
-        <link href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-theAuth: open-source TypeScript auth for AI agents, with an MCP OAuth 2.1 server
-]]></title>
-        <id>
-https://github.com/glincker/theauth
-</id>
-        <link href="
-https://github.com/glincker/theauth
-"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One Account Walked Away With My Entire Dataset in Under 200 Requests]]></title>
-        <id>https://dev.to/dng_phan_8c867d76caa8185/one-account-walked-away-with-my-entire-dataset-in-under-200-requests-3m5l</id>
-        <link href="https://dev.to/dng_phan_8c867d76caa8185/one-account-walked-away-with-my-entire-dataset-in-under-200-requests-3m5l"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[setTimeout(fn, 0) is 1 ms, setImmediate is 8 microseconds: what zero actually means]]></title>
-        <id>https://dev.to/shipstackai/settimeoutfn-0-is-1-ms-setimmediate-is-8-microseconds-what-zero-actually-means-3bma</id>
-        <link href="https://dev.to/shipstackai/settimeoutfn-0-is-1-ms-setimmediate-is-8-microseconds-what-zero-actually-means-3bma"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to View 100MB+ JSONL Files in the Browser Without Crashing or Uploading]]></title>
-        <id>https://dev.to/arturiapandragon/how-to-view-100mb-jsonl-files-in-the-browser-without-crashing-or-uploading-18ne</id>
-        <link href="https://dev.to/arturiapandragon/how-to-view-100mb-jsonl-files-in-the-browser-without-crashing-or-uploading-18ne"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sequelize Tutorial: Node.js SQL Without Raw Queries]]></title>
-        <id>https://dev.to/practicaldevblog/sequelize-tutorial-nodejs-sql-without-raw-queries-3ko5</id>
-        <link href="https://dev.to/practicaldevblog/sequelize-tutorial-nodejs-sql-without-raw-queries-3ko5"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lodash Tutorial: Cleaner JavaScript Without the Loops]]></title>
-        <id>https://dev.to/practicaldevblog/lodash-tutorial-cleaner-javascript-without-the-loops-2579</id>
-        <link href="https://dev.to/practicaldevblog/lodash-tutorial-cleaner-javascript-without-the-loops-2579"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Technical SEO for JavaScript Websites: 7 Issues Developers Should Fix]]></title>
-        <id>https://dev.to/credovale/technical-seo-for-javascript-websites-7-issues-developers-should-fix-2n44</id>
-        <link href="https://dev.to/credovale/technical-seo-for-javascript-websites-7-issues-developers-should-fix-2n44"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A "dare a friend" link with no backend: state in the URL, textContent only, and an Android intent fallback]]></title>
-        <id>https://dev.to/rajbhadane/a-dare-a-friend-link-with-no-backend-state-in-the-url-textcontent-only-and-an-android-intent-3cma</id>
-        <link href="https://dev.to/rajbhadane/a-dare-a-friend-link-with-no-backend-state-in-the-url-textcontent-only-and-an-android-intent-3cma"/>
+        <title type="html"><![CDATA[SHAPE: Shift-Aware Preference Alignment for Probabilistic Time Series Forecasting]]></title>
+        <id>https://arxiv.org/abs/2612.13760</id>
+        <link href="https://arxiv.org/abs/2612.13760"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
