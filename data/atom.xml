@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-10T00:01:35.695Z</updated>
+    <updated>2026-12-10T02:01:32.682Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,16 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Kodak brings back microfilm as a backup against digital data loss]]></title>
-        <id>https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss</id>
-        <link href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"/>
+        <title type="html"><![CDATA[派早报：OpenAI 推出 Dots 专属邮箱、Meta 发布新模型等]]></title>
+        <id>https://sspai.com/post/120288</id>
+        <link href="https://sspai.com/post/120288"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anker’s 140W charger can power four gadgets at once, and it’s down to $60]]></title>
+        <id>https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</id>
+        <link href="https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -29,9 +36,9 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anker’s 140W charger can power four gadgets at once, and it’s down to $60]]></title>
-        <id>https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale"/>
+        <title type="html"><![CDATA[Kodak brings back microfilm as a backup against digital data loss]]></title>
+        <id>https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss</id>
+        <link href="https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -50,37 +57,9 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Former product chief at X launches trust infrastructure startup called Foil]]></title>
-        <id>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</id>
-        <link href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals]]></title>
-        <id>https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/</id>
-        <link href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Karta raises $50M Series B to help rich foreigners use American credit cards]]></title>
-        <id>https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/</id>
-        <link href="https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger]]></title>
-        <id>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</id>
-        <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You might be able to get an iPhone Duo for the holidays after all]]></title>
-        <id>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</id>
-        <link href="https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"/>
+        <title type="html"><![CDATA[Nvidia has reduced CEO Jensen Huang’s salary to $1]]></title>
+        <id>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</id>
+        <link href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -92,93 +71,79 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Nvidia has reduced CEO Jensen Huang’s salary to $1]]></title>
-        <id>https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/</id>
-        <link href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"/>
+        <title type="html"><![CDATA[You might be able to get an iPhone Duo for the holidays after all]]></title>
+        <id>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</id>
+        <link href="https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Escape from the Valley of Fantastic Ontology]]></title>
-        <id>https://73steves.substack.com/p/escape-from-the-valley-of-fantastic</id>
-        <link href="https://73steves.substack.com/p/escape-from-the-valley-of-fantastic"/>
+        <title type="html"><![CDATA[As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger]]></title>
+        <id>https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/</id>
+        <link href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hoopoe – A terminal mail and calendar client with Emacs keybindings]]></title>
-        <id>https://github.com/haschka/hoopoe</id>
-        <link href="https://github.com/haschka/hoopoe"/>
+        <title type="html"><![CDATA[Karta raises $50M Series B to help rich foreigners use American credit cards]]></title>
+        <id>https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/</id>
+        <link href="https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices]]></title>
-        <id>https://github.com/sandover/plasmite</id>
-        <link href="https://github.com/sandover/plasmite"/>
+        <title type="html"><![CDATA[Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals]]></title>
+        <id>https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/</id>
+        <link href="https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New META's Math lib computes ln(x) at 67.7GB/s on an AMD 9700X]]></title>
-        <id>https://github.com/meta/mathchamp</id>
-        <link href="https://github.com/meta/mathchamp"/>
+        <title type="html"><![CDATA[Former product chief at X launches trust infrastructure startup called Foil]]></title>
+        <id>https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/</id>
+        <link href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster]]></title>
-        <id>https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm</id>
-        <link href="https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm"/>
+        <title type="html"><![CDATA[DOJ put antitrust attorneys on immigration suits, cut corporate investigations]]></title>
+        <id>https://www.axios.com/2026/12/08/doj-antitrust-attorneys-habeas-corpus-immigration-lawsuits</id>
+        <link href="https://www.axios.com/2026/12/08/doj-antitrust-attorneys-habeas-corpus-immigration-lawsuits"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: Anyone running zoekt for code search on a large scale?]]></title>
-        <id>https://news.ycombinator.com/item?id=50830797</id>
-        <link href="https://news.ycombinator.com/item?id=50830797"/>
+        <title type="html"><![CDATA[Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA]]></title>
+        <id>https://github.com/natsuku-lab/batchplan</id>
+        <link href="https://github.com/natsuku-lab/batchplan"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Rise and Fall of Millennial Indie]]></title>
-        <id>https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie</id>
-        <link href="https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie"/>
+        <title type="html"><![CDATA[Full Metal Jacket – copper edition]]></title>
+        <id>https://vollebak.com/en-us/products/full-metal-jacket-copper-edition</id>
+        <link href="https://vollebak.com/en-us/products/full-metal-jacket-copper-edition"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[QuinSQL- A next-generation SQL client for Oracle Databases]]></title>
-        <id>https://github.com/rgutierrez2004/quinsql</id>
-        <link href="https://github.com/rgutierrez2004/quinsql"/>
+        <title type="html"><![CDATA[Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton]]></title>
+        <id>https://github.com/inkandswitch/universal-plugin</id>
+        <link href="https://github.com/inkandswitch/universal-plugin"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Reverse engineering of ANGEL Doom 2 patch for deathmatch opponent's view]]></title>
-        <id>https://github.com/begoon/doom2-angel</id>
-        <link href="https://github.com/begoon/doom2-angel"/>
+        <title type="html"><![CDATA[Aedes v2.0.0 released – barebone MQTT broker for Node.js]]></title>
+        <id>https://github.com/moscajs/aedes/releases/tag/v2.0.0</id>
+        <link href="https://github.com/moscajs/aedes/releases/tag/v2.0.0"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[DuckDB Scales and DuckDB in Amazon Athena]]></title>
-        <id>https://duckdb.org/2026/12/01/duckdb-scales</id>
-        <link href="https://duckdb.org/2026/12/01/duckdb-scales"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CVE-2026-137827 – Apache HTTP Server mod_http2 RCE via host name lookups]]></title>
-        <id>https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827</id>
-        <link href="https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[UK companies told to 'take immediate action' over 'critical vulnerability']]></title>
-        <id>https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636</id>
-        <link href="https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636"/>
+        <title type="html"><![CDATA[AI attacks hit at least 17 states' unemployment systems, 7 take portals offline]]></title>
+        <id>https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e</id>
+        <link href="https://apnews.com/article/unemployment-systems-offline-cyberattacks-dcaa6e2515043c3442e8b0be5e305b6e"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -190,9 +155,86 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
-        <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
-        <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
+        <title type="html"><![CDATA[UK companies told to 'take immediate action' over 'critical vulnerability']]></title>
+        <id>https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636</id>
+        <link href="https://news.sky.com/story/uk-cyber-security-centre-urges-immediate-action-over-microsoft-critical-vulnerability-13620636"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CVE-2026-137827 – Apache HTTP Server mod_http2 RCE via host name lookups]]></title>
+        <id>https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827</id>
+        <link href="https://httpd.apache.org/security/vulnerabilities_24.html#CVE-2026-137827"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DuckDB Scales and DuckDB in Amazon Athena]]></title>
+        <id>https://duckdb.org/2026/12/01/duckdb-scales</id>
+        <link href="https://duckdb.org/2026/12/01/duckdb-scales"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reverse engineering of ANGEL Doom 2 patch for deathmatch opponent's view]]></title>
+        <id>https://github.com/begoon/doom2-angel</id>
+        <link href="https://github.com/begoon/doom2-angel"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QuinSQL- A next-generation SQL client for Oracle Databases]]></title>
+        <id>https://github.com/rgutierrez2004/quinsql</id>
+        <link href="https://github.com/rgutierrez2004/quinsql"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Rise and Fall of Millennial Indie]]></title>
+        <id>https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie</id>
+        <link href="https://www.newyorker.com/books/under-review/the-rise-and-fall-of-millennial-indie"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Anyone running zoekt for code search on a large scale?]]></title>
+        <id>https://news.ycombinator.com/item?id=50830797</id>
+        <link href="https://news.ycombinator.com/item?id=50830797"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Collapse of Sensemaking in Organizations: The Mann Gulch Disaster]]></title>
+        <id>https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm</id>
+        <link href="https://www.fs.usda.gov/t-d/pubs/htmlpubs/htm95512855/page18.htm"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New META's Math lib computes ln(x) at 67.7GB/s on an AMD 9700X]]></title>
+        <id>https://github.com/meta/mathchamp</id>
+        <link href="https://github.com/meta/mathchamp"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Plasmite 2.0 – Schemaless IPC for agent swarms and small devices]]></title>
+        <id>https://github.com/sandover/plasmite</id>
+        <link href="https://github.com/sandover/plasmite"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hoopoe – A terminal mail and calendar client with Emacs keybindings]]></title>
+        <id>https://github.com/haschka/hoopoe</id>
+        <link href="https://github.com/haschka/hoopoe"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Escape from the Valley of Fantastic Ontology]]></title>
+        <id>https://73steves.substack.com/p/escape-from-the-valley-of-fantastic</id>
+        <link href="https://73steves.substack.com/p/escape-from-the-valley-of-fantastic"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -204,9 +246,9 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Stopped Trusting AI Code Reviews. Here’s the Checklist I Use Instead.]]></title>
-        <id>https://pub.towardsai.net/i-stopped-trusting-ai-code-reviews-heres-the-checklist-i-use-instead-7850dc75be44?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-stopped-trusting-ai-code-reviews-heres-the-checklist-i-use-instead-7850dc75be44?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How Mazda and OpenAI are rethinking automotive design with Astra]]></title>
+        <id>https://openai.com/index/mazda-openai-automotive-design-astra</id>
+        <link href="https://openai.com/index/mazda-openai-automotive-design-astra"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -218,6 +260,41 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[I Stopped Trusting AI Code Reviews. Here’s the Checklist I Use Instead.]]></title>
+        <id>https://pub.towardsai.net/i-stopped-trusting-ai-code-reviews-heres-the-checklist-i-use-instead-7850dc75be44?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-stopped-trusting-ai-code-reviews-heres-the-checklist-i-use-instead-7850dc75be44?source=rss----98111c9905da---4"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/running-local-llms/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/running-local-llms/"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-llama-server-mac 1.1.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-llama-server 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</id>
+        <link href="https://simonwillison.net/2026/Dec/9/datasette-llama-server/"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub availability report: November 2026]]></title>
+        <id>https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/</id>
+        <link href="https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[12 years of the GitHub Security Bug Bounty program]]></title>
         <id>https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/</id>
         <link href="https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"/>
@@ -225,107 +302,37 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[No Build Step, No Backend: 11 Dev Tools in 11 Single HTML Files]]></title>
-        <id>https://dev.to/autocatsol/no-build-step-no-backend-11-dev-tools-in-11-single-html-files-5gc</id>
-        <link href="https://dev.to/autocatsol/no-build-step-no-backend-11-dev-tools-in-11-single-html-files-5gc"/>
+        <title type="html"><![CDATA[How to Roll Back a Bad Frontend Update With One Command (Versions, Channels and Private Previews)]]></title>
+        <id>https://dev.to/taggor/how-to-roll-back-a-bad-frontend-update-with-one-command-versions-channels-and-private-previews-188c</id>
+        <link href="https://dev.to/taggor/how-to-roll-back-a-bad-frontend-update-with-one-command-versions-channels-and-private-previews-188c"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Do You Calculate Your Real TDEE From Calories and Weight Trend? Build an Adaptive TDEE Estimator in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-your-real-tdee-from-calories-and-weight-trend-build-an-adaptive-tdee-1fgf</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-your-real-tdee-from-calories-and-weight-trend-build-an-adaptive-tdee-1fgf"/>
+        <title type="html"><![CDATA[How We Built a Pixel-Lock AI Box Region Editor on HTML5 Canvas (Nano Banana 3 + Dual-Image Spatial Grounding)]]></title>
+        <id>https://dev.to/visocanvas/how-we-built-a-pixel-lock-ai-box-region-editor-on-html5-canvas-nano-banana-3-dual-image-spatial-3a44</id>
+        <link href="https://dev.to/visocanvas/how-we-built-a-pixel-lock-ai-box-region-editor-on-html5-canvas-nano-banana-3-dual-image-spatial-3a44"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your CSS animations keep running after they scroll away]]></title>
-        <id>https://dev.to/shadyalieg/your-css-animations-keep-running-after-they-scroll-away-b3m</id>
-        <link href="https://dev.to/shadyalieg/your-css-animations-keep-running-after-they-scroll-away-b3m"/>
+        <title type="html"><![CDATA[A Four-Check Review Gate for Developer Release Notes on X]]></title>
+        <id>https://dev.to/ybouane/a-four-check-review-gate-for-developer-release-notes-on-x-4d55</id>
+        <link href="https://dev.to/ybouane/a-four-check-review-gate-for-developer-release-notes-on-x-4d55"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Catch breaking MCP tool changes and token regressions in PRs (zero-dependency diff CLI)]]></title>
-        <id>https://dev.to/atlaszmain/catch-breaking-mcp-tool-changes-and-token-regressions-in-prs-zero-dependency-diff-cli-4olk</id>
-        <link href="https://dev.to/atlaszmain/catch-breaking-mcp-tool-changes-and-token-regressions-in-prs-zero-dependency-diff-cli-4olk"/>
+        <title type="html"><![CDATA[Why 9 of 10 Chrome Text Expanders Ask for All-Site Access — and How We Built One With 3 MV3 Permissions]]></title>
+        <id>https://dev.to/quietbench/why-9-of-10-chrome-text-expanders-ask-for-all-site-access-and-how-we-built-one-with-3-mv3-7mk</id>
+        <link href="https://dev.to/quietbench/why-9-of-10-chrome-text-expanders-ask-for-all-site-access-and-how-we-built-one-with-3-mv3-7mk"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[When Cloudflare R2 Is Blocked on a Network: Building a Fallback for Presigned URLs (ERR_SSL_PROTOCOL_ERROR)]]></title>
-        <id>https://dev.to/kangchanghwan/when-cloudflare-r2-is-blocked-on-a-network-building-a-fallback-for-presigned-urls-3g85</id>
-        <link href="https://dev.to/kangchanghwan/when-cloudflare-r2-is-blocked-on-a-network-building-a-fallback-for-presigned-urls-3g85"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building an aquasoil and cap layer calculator in vanilla JS]]></title>
-        <id>https://dev.to/luke_9fc4c3c67a3ee14/building-an-aquasoil-and-cap-layer-calculator-in-vanilla-js-33ie</id>
-        <link href="https://dev.to/luke_9fc4c3c67a3ee14/building-an-aquasoil-and-cap-layer-calculator-in-vanilla-js-33ie"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[9 Website Design Mistakes That Quietly Cost You Customers (and How to Fix Them)]]></title>
-        <id>https://dev.to/thedesignape/9-website-design-mistakes-that-quietly-cost-you-customers-and-how-to-fix-them-15al</id>
-        <link href="https://dev.to/thedesignape/9-website-design-mistakes-that-quietly-cost-you-customers-and-how-to-fix-them-15al"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Round per entry or per period? 46 time entries, two invoices $270 apart]]></title>
-        <id>https://dev.to/tidycents/round-per-entry-or-per-period-46-time-entries-two-invoices-270-apart-3aje</id>
-        <link href="https://dev.to/tidycents/round-per-entry-or-per-period-46-time-entries-two-invoices-270-apart-3aje"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Desarrollo y despliegue de un chatbot SQL en lenguaje natural con JavaScript, SQLite y GitHub Actions]]></title>
-        <id>https://dev.to/yerrytc/desarrollo-y-despliegue-de-un-chatbot-sql-en-lenguaje-natural-con-javascript-sqlite-y-github-2gn2</id>
-        <link href="https://dev.to/yerrytc/desarrollo-y-despliegue-de-un-chatbot-sql-en-lenguaje-natural-con-javascript-sqlite-y-github-2gn2"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What AI crawlers see on your JavaScript site, and how to check every page]]></title>
-        <id>https://dev.to/somethingelsee/what-ai-crawlers-see-on-your-javascript-site-and-how-to-check-every-page-3b15</id>
-        <link href="https://dev.to/somethingelsee/what-ai-crawlers-see-on-your-javascript-site-and-how-to-check-every-page-3b15"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[eslint-plugin-import vs import-x: Benchmarking no-cycle on a production TypeScript App]]></title>
-        <id>https://dev.to/andrii256/eslint-plugin-import-vs-import-x-benchmarking-no-cycle-on-a-94k-line-typescript-app-4enk</id>
-        <link href="https://dev.to/andrii256/eslint-plugin-import-vs-import-x-benchmarking-no-cycle-on-a-94k-line-typescript-app-4enk"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Type a ticker, get the math: 5 free embeddable investing calculators with live stock lookup]]></title>
-        <id>https://dev.to/quotelinks/type-a-ticker-get-the-math-5-free-embeddable-investing-calculators-with-live-stock-lookup-kig</id>
-        <link href="https://dev.to/quotelinks/type-a-ticker-get-the-math-5-free-embeddable-investing-calculators-with-live-stock-lookup-kig"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Next.js 15 to 16 With Claude Code Doing the Grunt Work: My 8-Step Mac Workflow for 2026 (mise, @next/codemod, Difftastic)]]></title>
-        <id>https://dev.to/jeff_feldman_7ab3898/nextjs-15-to-16-with-claude-code-doing-the-grunt-work-my-8-step-mac-workflow-for-2026-mise-47hl</id>
-        <link href="https://dev.to/jeff_feldman_7ab3898/nextjs-15-to-16-with-claude-code-doing-the-grunt-work-my-8-step-mac-workflow-for-2026-mise-47hl"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Google Slides countdown timer as a Chrome extension (Manifest V3)]]></title>
-        <id>https://dev.to/saveshelf/building-a-google-slides-countdown-timer-as-a-chrome-extension-manifest-v3-56ob</id>
-        <link href="https://dev.to/saveshelf/building-a-google-slides-countdown-timer-as-a-chrome-extension-manifest-v3-56ob"/>
-        <updated>2026-12-09T16:00:00.000Z</updated>
-        <published>2026-12-09T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recreating 2004 Gravity Defied in HTML5 Canvas: 120 Hz spring-damper physics, 28 tracks across 5 leagues & physical crash debris]]></title>
-        <id>https://dev.to/shokkontent__df8fcbc5e/recreating-2004-gravity-defied-in-html5-canvas-120-hz-spring-damper-physics-28-tracks-across-5-1122</id>
-        <link href="https://dev.to/shokkontent__df8fcbc5e/recreating-2004-gravity-defied-in-html5-canvas-120-hz-spring-damper-physics-28-tracks-across-5-1122"/>
+        <title type="html"><![CDATA[WebP, JPEG or PNG: which one gets under an upload limit]]></title>
+        <id>https://dev.to/toolsyhub/webp-jpeg-or-png-which-one-gets-under-an-upload-limit-ca4</id>
+        <link href="https://dev.to/toolsyhub/webp-jpeg-or-png-which-one-gets-under-an-upload-limit-ca4"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
@@ -337,31 +344,24 @@
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[5 Cool CSS Features That Turned Baseline in 2026]]></title>
-        <id>https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/</id>
-        <link href="https://blog.master.dev/5-cool-css-features-that-turned-baseline-in-2026/"/>
+        <title type="html"><![CDATA[Recreating 2004 Gravity Defied in HTML5 Canvas: 120 Hz spring-damper physics, 28 tracks across 5 leagues & physical crash debris]]></title>
+        <id>https://dev.to/shokkontent__df8fcbc5e/recreating-2004-gravity-defied-in-html5-canvas-120-hz-spring-damper-physics-28-tracks-across-5-1122</id>
+        <link href="https://dev.to/shokkontent__df8fcbc5e/recreating-2004-gravity-defied-in-html5-canvas-120-hz-spring-damper-physics-28-tracks-across-5-1122"/>
         <updated>2026-12-09T16:00:00.000Z</updated>
         <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Spotify added a new catalog of unlimited audiobooks]]></title>
-        <id>https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers</id>
-        <link href="https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Building a Google Slides countdown timer as a Chrome extension (Manifest V3)]]></title>
+        <id>https://dev.to/saveshelf/building-a-google-slides-countdown-timer-as-a-chrome-extension-manifest-v3-56ob</id>
+        <link href="https://dev.to/saveshelf/building-a-google-slides-countdown-timer-as-a-chrome-extension-manifest-v3-56ob"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple’s robot HomeView may launch next year]]></title>
-        <id>https://www.theverge.com/tech/1052352/apple-robot-homeview</id>
-        <link href="https://www.theverge.com/tech/1052352/apple-robot-homeview"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case]]></title>
-        <id>https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case</id>
-        <link href="https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case"/>
-        <updated>2026-12-08T16:00:00.000Z</updated>
-        <published>2026-12-08T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Next.js 15 to 16 With Claude Code Doing the Grunt Work: My 8-Step Mac Workflow for 2026 (mise, @next/codemod, Difftastic)]]></title>
+        <id>https://dev.to/jeff_feldman_7ab3898/nextjs-15-to-16-with-claude-code-doing-the-grunt-work-my-8-step-mac-workflow-for-2026-mise-47hl</id>
+        <link href="https://dev.to/jeff_feldman_7ab3898/nextjs-15-to-16-with-claude-code-doing-the-grunt-work-my-8-step-mac-workflow-for-2026-mise-47hl"/>
+        <updated>2026-12-09T16:00:00.000Z</updated>
+        <published>2026-12-09T16:00:00.000Z</published>
     </entry>
 </feed>
