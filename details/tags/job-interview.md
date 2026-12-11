@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-11 23:02:16。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-12 06:01:32。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 招聘面试
 
@@ -13,6 +13,5 @@
 - [2026-11-14-I-received-a-job-offer,-and-they-hid-a-way-to-launch-malicious-code](https://www.reddit.com/r/programming/comments/1xvwjeh/how_i_received_a_job_offer_and_they_hid_a_way_to/) 
 - [2026-12-01-Eight-Sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices](https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/) 
 - [2026-12-01-Petlibro-Offers:-30%-Off-in-December-2026](https://www.wired.com/story/petlibro-discount-code/) 
-- [2026-11-12-Lovehoney-Coupon-Offers:-70%-Off](https://www.wired.com/story/lovehoney-discount-code/) 
 - [2026-11-26-Nothing-offers-a-full-look-at-its-AI-earbuds-and-charging-case](https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal) 
 - [2026-11-25-Dreame-and-Eufy-are-offering-nearly-60-percent-off-robovacs-for-Black-Friday](https://www.theverge.com/gadgets/1040315/black-friday-best-early-robot-vacuum-mop-deals-2026) 

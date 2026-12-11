@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-11 23:02:16。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-12 06:01:32。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Git、SVN
 
@@ -9,21 +9,21 @@
 
 - [2026-11-27-HelloGitHub-第-128-期](https://hellogithub.com/periodical/volume/128) 
 - [2026-12-11-A-vault-with-no-backend:-Web-Crypto,-a-6-digit-PIN,-and-Google-Drive's-appdata-folder](https://dev.to/codewithfigo/a-vault-with-no-backend-web-crypto-a-6-digit-pin-and-google-drives-appdata-folder-4jn1) 
-- [2026-12-07-Repositórios-falsos-no-GitHub-miram-credenciais-de-oficinas-com-malware](https://dev.to/guiadeti/repositorios-falsos-no-github-miram-credenciais-de-oficinas-com-malware-4jd5) 
 - [2026-12-07-Your-Git-Dependency-Is-Not-Invisible-to-the-Scanners.-The-Scan-Is-Just-Blocked.](https://dev.to/aheadkit/your-git-dependency-is-not-invisible-to-the-scanners-the-scan-is-just-blocked-4pgc) 
+- [2026-12-07-Repositórios-falsos-no-GitHub-miram-credenciais-de-oficinas-com-malware](https://dev.to/guiadeti/repositorios-falsos-no-github-miram-credenciais-de-oficinas-com-malware-4jd5) 
 - [2026-12-06-Twelve-Single-File-Web-Apps-and-One-GitHub-Pages-Site:-What-Actually-Stuck](https://dev.to/jkjung/twelve-single-file-web-apps-and-one-github-pages-site-what-actually-stuck-1mbo) 
-- [2026-12-05-seconds-or-milliseconds?-count-the-digits-on-your-unix-timestamp](https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178) 
 - [2026-12-05-Why-String1e21-Prints-1e+21-but-String1e20-Prints-All-21-Digits](https://dev.to/shipstackai/why-string1e21-prints-1e21-but-string1e20-prints-all-21-digits-58ff) 
+- [2026-12-05-seconds-or-milliseconds?-count-the-digits-on-your-unix-timestamp](https://dev.to/theomnikit/seconds-or-milliseconds-count-the-digits-on-your-unix-timestamp-4178) 
 - [2026-12-04-No-OpenAI-key?-Build-AI-prototypes-on-the-GitHub-Copilot-you-already-have](https://dev.to/mahesh_sd_76c22cef6fa98b9/no-openai-key-build-ai-prototypes-on-the-github-copilot-you-already-have-b69) 
-- [2026-12-03-Sell-a-digital-download-from-a-static-site-with-Stripe-Payment-Links:-no-backend,-tested-end-to-end](https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij) 
 - [2026-12-03-Digital-Mystery-02:-Why-doesn’t-0.30-match-0.30?](https://dev.to/uulab/digital-mystery-02-why-doesnt-030-match-030-59h2) 
+- [2026-12-03-Sell-a-digital-download-from-a-static-site-with-Stripe-Payment-Links:-no-backend,-tested-end-to-end](https://dev.to/fullyautoai/sell-a-digital-download-from-a-static-site-with-stripe-payment-links-no-backend-tested-end-to-end-1kij) 
 - [2026-12-02-Digital-Mystery-01:-Same-Korean-letter,-different-search-results](https://dev.to/uulab/digital-mystery-01-same-korean-letter-different-search-results-2a99) 
 - [2026-11-28-OLAP-en-el-navegador:-explorar-ventas-con-Perspective-y-GitHub-Pages](https://dev.to/durdenxito/olap-en-el-navegador-explorar-ventas-con-perspective-y-github-pages-55eb) 
-- [2026-11-26-How-to-deliver-digital-downloads-automatically-after-BTCPay-invoices-with-Netlify-Functions](https://dev.to/secondwindmc/how-to-deliver-digital-downloads-automatically-after-btcpay-invoices-with-netlify-functions-c6j) 
 - [2026-11-26-Lightning-checkout-for-static-digital-products-with-OpenReceive,-NWC,-and-Netlify-Functions](https://dev.to/secondwindmc/lightning-checkout-for-static-digital-products-with-openreceive-nwc-and-netlify-functions-42bf) 
+- [2026-11-26-How-to-deliver-digital-downloads-automatically-after-BTCPay-invoices-with-Netlify-Functions](https://dev.to/secondwindmc/how-to-deliver-digital-downloads-automatically-after-btcpay-invoices-with-netlify-functions-c6j) 
 - [2026-11-21-How-We-Built-a-10-Language-Digital-Business-Card-Studio-With-RTL-Support](https://dev.to/rahalune-qr-studio/how-we-built-a-10-language-digital-business-card-studio-with-rtl-support-2235) 
-- [2026-11-18-Fixing-Modal-Keyboard-Traps-in-GitLab-UI:-Conditional-Escape-Key-Propagation-in-GlTokenSelector](https://dev.to/manishpatel00/fixing-modal-keyboard-traps-in-gitlab-ui-conditional-escape-key-propagation-in-gltokenselector-2l6m) 
 - [2026-11-18-GitLab-corrige-duas-falhas-XSS-armazenadas-com-CVSS-8,7](https://dev.to/guiadeti/gitlab-corrige-duas-falhas-xss-armazenadas-com-cvss-87-5cc4) 
+- [2026-11-18-Fixing-Modal-Keyboard-Traps-in-GitLab-UI:-Conditional-Escape-Key-Propagation-in-GlTokenSelector](https://dev.to/manishpatel00/fixing-modal-keyboard-traps-in-gitlab-ui-conditional-escape-key-propagation-in-gltokenselector-2l6m) 
 - [2026-11-14-Company-numbers-in-Sweden,-Norway,-Finland-and-France:-formats,-check-digits,-and-the-VAT-number-hiding-inside](https://dev.to/spellzcode/company-numbers-in-sweden-norway-finland-and-france-formats-check-digits-and-the-vat-number-2j7n) 
 - [2026-12-08--pathmask-matches-relative-paths-against-patterns-in-the-syntax-of-.gitignore-](
 https://github.com/webdiscus/pathmask
@@ -86,14 +86,13 @@ https://github.com/webdiscus/pathmask
 - [2026-11-16-Woolworths-customers-report-funds-stolen-from-digital-gift-cards](https://www.abc.net.au/news/2026-11-16/woolworths-customers-report-money-stolen-from-digital-gift-cards/107387340) 
 - [2026-11-16-What-if-Linux-is-the-digital-body?-An-alternative-AGI-hypothesis](https://figshare.com/articles/preprint/_p_dir_ltr_The_Linux-Based_Cognitive_System_Hypothesis_A_Conceptual_AGI_Architecture_p_/35024944) 
 - [2026-11-15-Serving-Kimi-K3-–-DigitalOcean](https://www.digitalocean.com/blog/serving-kimi-k3-inference-engine) 
-- [2026-11-12-Ask-HN:-Are-clean-Git-commits-still-worth-it?](https://news.ycombinator.com/item?id=50463818) 
 - [2026-11-30-Most-adults-would-rather-quit-social-media-than-comply-with-digital-ID-age-checks](https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/) 
 - [2026-11-16-Flaming-Hydra’s-new-Kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending](https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/) 
 - [2026-11-22-Best-Gifts-for-Mom-2026:-Digital-Wall-Calendars,-Better-Bags,-Personalized-Jewelry,-and-More](https://www.wired.com/story/best-gifts-for-moms-2026/) 
 - [2026-11-16-Best-Digital-Photo-Frames-2026:-Aura,-Skylight,-Amazon](https://www.wired.com/story/best-digital-photo-frames/) 
 - [2026-11-14-I-Put-the-Best-Digital-Notebooks-to-the-Test.-Here-Are-My-Favorites-2026](https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/) 
-- [2026-11-13-Western-Digital-Promo-Code:-15%-Off](https://www.wired.com/story/western-digital-promo-code/) 
 - [2026-11-13-Logitech-Promo-Codes-and-Deals:-Up-to-$100-Off](https://www.wired.com/story/logitech-promo-code/) 
+- [2026-11-13-Western-Digital-Promo-Code:-15%-Off](https://www.wired.com/story/western-digital-promo-code/) 
 - [2026-12-10-Kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss](https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss) 
 - [2026-11-23-Kodak’s-next-collectible-is-a-tiny-digital-photo-frame-that-doubles-as-a-tracker](https://www.theverge.com/tech/1038650/kodak-slidetag-keychain-photo-display-tracker-find-my-hub-google-apple-e-ink) 
 - [2026-11-22-Amazon’s-first-digital-photo-frame-is-up-to-50-percent-off-for-Black-Friday](https://www.theverge.com/gadgets/1038762/amazon-alexa-photo-frame-black-friday-2026-deal-sale) 
