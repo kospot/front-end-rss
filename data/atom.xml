@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-12T04:01:54.860Z</updated>
+    <updated>2026-12-12T07:01:40.810Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -78,37 +78,44 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Slopwater – a game built by GPT-6.3 Astra]]></title>
-        <id>https://games.tslop.org/slopwater/</id>
-        <link href="https://games.tslop.org/slopwater/"/>
+        <title type="html"><![CDATA[Pqsee – post quantum cryptography measurement (like tcpdump)]]></title>
+        <id>https://github.com/ncsa/pqsee</id>
+        <link href="https://github.com/ncsa/pqsee"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Policy-Restricted SQL Access over MCP for PostgreSQL and ClickHouse]]></title>
-        <id>https://github.com/speakeasy-api/restricted-sql-mcp</id>
-        <link href="https://github.com/speakeasy-api/restricted-sql-mcp"/>
+        <title type="html"><![CDATA[Bruegel Had a Worldview]]></title>
+        <id>https://engelsbergideas.com/notebook/bruegel-had-a-worldview/</id>
+        <link href="https://engelsbergideas.com/notebook/bruegel-had-a-worldview/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sharp decline in China's oil consumption cements last year as demand peak]]></title>
-        <id>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</id>
-        <link href="https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/"/>
+        <title type="html"><![CDATA[Threejseval]]></title>
+        <id>https://threejseval.com/</id>
+        <link href="https://threejseval.com/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Panelists in four colloquia address questions of 'human importance' (2000)]]></title>
-        <id>https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance</id>
-        <link href="https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance"/>
+        <title type="html"><![CDATA[Understanding the Acceleration in AI Capabilities]]></title>
+        <id>https://www.anthropic.com/research/acceleration-in-ai-capabilities</id>
+        <link href="https://www.anthropic.com/research/acceleration-in-ai-capabilities"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts]]></title>
-        <id>https://news.ycombinator.com/item?id=50860773</id>
-        <link href="https://news.ycombinator.com/item?id=50860773"/>
+        <title type="html"><![CDATA[Can a Frontier Agent Be a Critic for Early-Stage Open-Ended Research?]]></title>
+        <id>https://derrickylj.github.io/blog/prophet/</id>
+        <link href="https://derrickylj.github.io/blog/prophet/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sandwich Bench: Can a vision model make a sandwich with a real-scale robot arm?]]></title>
+        <id>https://github.com/zjs81/sandwich-bench</id>
+        <link href="https://github.com/zjs81/sandwich-bench"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -120,9 +127,51 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts]]></title>
+        <id>https://news.ycombinator.com/item?id=50860773</id>
+        <link href="https://news.ycombinator.com/item?id=50860773"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Panelists in four colloquia address questions of 'human importance' (2000)]]></title>
+        <id>https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance</id>
+        <link href="https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharp decline in China's oil consumption cements last year as demand peak]]></title>
+        <id>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</id>
+        <link href="https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Policy-Restricted SQL Access over MCP for PostgreSQL and ClickHouse]]></title>
+        <id>https://github.com/speakeasy-api/restricted-sql-mcp</id>
+        <link href="https://github.com/speakeasy-api/restricted-sql-mcp"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Slopwater – a game built by GPT-6.3 Astra]]></title>
+        <id>https://games.tslop.org/slopwater/</id>
+        <link href="https://games.tslop.org/slopwater/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Introducing GPT‑6.3 Astra]]></title>
         <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
         <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If You Can Answer These 7 Questions, You’re Ready for Your Next AI Engineer Interview]]></title>
+        <id>https://pub.towardsai.net/if-you-can-answer-these-7-questions-youre-ready-for-your-next-ai-engineer-interview-6fe2c7d4b8d8?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/if-you-can-answer-these-7-questions-youre-ready-for-your-next-ai-engineer-interview-6fe2c7d4b8d8?source=rss----98111c9905da---4"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -181,163 +230,58 @@ https://github.com/unadlib/mutative
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Next.js Patching: A Maintenance Workflow Small Teams Can Keep]]></title>
-        <id>https://dev.to/kawakistudios/nextjs-patching-a-maintenance-workflow-small-teams-can-keep-3ia6</id>
-        <link href="https://dev.to/kawakistudios/nextjs-patching-a-maintenance-workflow-small-teams-can-keep-3ia6"/>
+        <title type="html"><![CDATA[The Best First Programming Language Is Python (Unless You Want the Web)]]></title>
+        <id>https://dev.to/aheadkit/the-best-first-programming-language-is-python-unless-you-want-the-web-31l2</id>
+        <link href="https://dev.to/aheadkit/the-best-first-programming-language-is-python-unless-you-want-the-web-31l2"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Instant Pricing for Custom Feather Flags and Banners, Duties Included]]></title>
-        <id>https://dev.to/signcrisplimited/instant-pricing-for-custom-feather-flags-and-banners-duties-included-3pof</id>
-        <link href="https://dev.to/signcrisplimited/instant-pricing-for-custom-feather-flags-and-banners-duties-included-3pof"/>
+        <title type="html"><![CDATA[Scarecrow Smasher enemy guide: how to beat all six scarecrow types and the Scarecrow King]]></title>
+        <id>https://dev.to/antgamesai/scarecrow-smasher-enemy-guide-how-to-beat-all-six-scarecrow-types-and-the-scarecrow-king-4akj</id>
+        <link href="https://dev.to/antgamesai/scarecrow-smasher-enemy-guide-how-to-beat-all-six-scarecrow-types-and-the-scarecrow-king-4akj"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Browser-Based 3D Channel Letter Designer with Live Factory Pricing]]></title>
-        <id>https://dev.to/signcrisplimited/building-a-browser-based-3d-channel-letter-designer-with-live-factory-pricing-31hl</id>
-        <link href="https://dev.to/signcrisplimited/building-a-browser-based-3d-channel-letter-designer-with-live-factory-pricing-31hl"/>
+        <title type="html"><![CDATA[Why I built a random meal decider with recipes and nearby restaurants scanner]]></title>
+        <id>https://dev.to/john757/why-i-built-a-random-meal-decider-with-recipes-and-nearby-restaurants-scanner-56bn</id>
+        <link href="https://dev.to/john757/why-i-built-a-random-meal-decider-with-recipes-and-nearby-restaurants-scanner-56bn"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Testing automation con GitLab CI/CD: pruebas unitarias y despliegue automático en GitLab Pages]]></title>
-        <id>https://dev.to/viccarretero/testing-automation-con-gitlab-cicd-pruebas-unitarias-y-despliegue-automatico-en-gitlab-pages-2d5p</id>
-        <link href="https://dev.to/viccarretero/testing-automation-con-gitlab-cicd-pruebas-unitarias-y-despliegue-automatico-en-gitlab-pages-2d5p"/>
+        <title type="html"><![CDATA[Technical SEO in 2027: A Developer's Playbook for the AI Search Era]]></title>
+        <id>https://dev.to/aasmandigitals/technical-seo-in-2027-a-developers-playbook-for-the-ai-search-era-557n</id>
+        <link href="https://dev.to/aasmandigitals/technical-seo-in-2027-a-developers-playbook-for-the-ai-search-era-557n"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to send only quote requests to Google Chat from an HTML form]]></title>
-        <id>https://dev.to/harsimran_jeetsingh_83e2/how-to-send-only-quote-requests-to-google-chat-from-an-html-form-4oe7</id>
-        <link href="https://dev.to/harsimran_jeetsingh_83e2/how-to-send-only-quote-requests-to-google-chat-from-an-html-form-4oe7"/>
+        <title type="html"><![CDATA[How I Built 24 Free Browser-Based Tools with Next.js and Client-Side Processing]]></title>
+        <id>https://dev.to/jameeldev/how-i-built-24-free-browser-based-tools-with-nextjs-and-client-side-processing-52ce</id>
+        <link href="https://dev.to/jameeldev/how-i-built-24-free-browser-based-tools-with-nextjs-and-client-side-processing-52ce"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Zero-Lag Browser Chess Game with Vanilla JavaScript]]></title>
-        <id>https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-chess-game-with-vanilla-javascript-3901</id>
-        <link href="https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-chess-game-with-vanilla-javascript-3901"/>
+        <title type="html"><![CDATA[JavaScript Cheat Sheet: Array Methods, String Methods, DOM and Examples]]></title>
+        <id>https://dev.to/adam_smith_c0b6cf7749d9d5/javascript-cheat-sheet-array-methods-string-methods-dom-and-examples-5b60</id>
+        <link href="https://dev.to/adam_smith_c0b6cf7749d9d5/javascript-cheat-sheet-array-methods-string-methods-dom-and-examples-5b60"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[XRPL Batch Amendment: What Batch Transactions Are and Why They Are Over a Fifth of All XRP Ledger Transactions]]></title>
-        <id>https://dev.to/xrplto/xrpl-batch-amendment-what-batch-transactions-are-and-why-they-are-over-a-fifth-of-all-xrp-ledger-2n60</id>
-        <link href="https://dev.to/xrplto/xrpl-batch-amendment-what-batch-transactions-are-and-why-they-are-over-a-fifth-of-all-xrp-ledger-2n60"/>
+        <title type="html"><![CDATA[HTML5 Canvas, PixiJS & Phaser 3 Sprite Sheets: Draw-Call Batching, Atlas JSON, and Lossless WebP]]></title>
+        <id>https://dev.to/member_ecae9f8e/html5-canvas-pixijs-phaser-3-sprite-sheets-draw-call-batching-atlas-json-and-lossless-webp-dp1</id>
+        <link href="https://dev.to/member_ecae9f8e/html5-canvas-pixijs-phaser-3-sprite-sheets-draw-call-batching-atlas-json-and-lossless-webp-dp1"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[4 free garden tools for Indian home gardeners, each in a single HTML file]]></title>
-        <id>https://dev.to/krisikartdesign/4-free-garden-tools-for-indian-home-gardeners-each-in-a-single-html-file-5cd2</id>
-        <link href="https://dev.to/krisikartdesign/4-free-garden-tools-for-indian-home-gardeners-each-in-a-single-html-file-5cd2"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What happened when we converted 58 text-heavy JPEGs to WebP]]></title>
-        <id>https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3</id>
-        <link href="https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Do You Calculate Ideal Body Weight for Someone Under 5 Feet? Devine, Hamwi, Robinson and Miller in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reading video orientation in code: ffprobe's rotation field reports a mirrored video as upside down, so read the display matrix]]></title>
-        <id>https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p</id>
-        <link href="https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
-        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
-        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
-        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
-        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules]]></title>
-        <id>https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9</id>
-        <link href="https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Catch swapped UTM tags with a tiny JavaScript test]]></title>
-        <id>https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n</id>
-        <link href="https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Find oversized images on any page with one console snippet]]></title>
-        <id>https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce</id>
-        <link href="https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
-        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
-        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How ICAO 9303 Passport & ID MRZ Check Digits Work (With Zero-Dependency Node.js Code)]]></title>
-        <id>https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i</id>
-        <link href="https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
-        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
-        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How we built 16 UK tax calculators in one JavaScript file]]></title>
-        <id>https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if</id>
-        <link href="https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[O que é o Node.js?]]></title>
-        <id>https://dev.to/carlos_viana/o-que-e-o-nodejs-90m</id>
-        <link href="https://dev.to/carlos_viana/o-que-e-o-nodejs-90m"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a recursive JSON-to-UI generator as a single .html file]]></title>
-        <id>https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2</id>
-        <link href="https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Protecting the JavaScript in your mobile or desktop app: obfuscation, bytecode, or machine code?]]></title>
-        <id>https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p</id>
-        <link href="https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p"/>
+        <title type="html"><![CDATA[Free 3D tower defense in your browser: your first run in APOGEE KEEP, wave by wave]]></title>
+        <id>https://dev.to/antgamesai/free-3d-tower-defense-in-your-browser-your-first-run-in-apogee-keep-wave-by-wave-15m8</id>
+        <link href="https://dev.to/antgamesai/free-3d-tower-defense-in-your-browser-your-first-run-in-apogee-keep-wave-by-wave-15m8"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -349,31 +293,87 @@ https://github.com/unadlib/mutative
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta’s Muse Charm is a little too cute]]></title>
-        <id>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</id>
-        <link href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Protecting the JavaScript in your mobile or desktop app: obfuscation, bytecode, or machine code?]]></title>
+        <id>https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p</id>
+        <link href="https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Microsoft’s 25th anniversary Xbox Series X is available by invite again]]></title>
-        <id>https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability</id>
-        <link href="https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I built a recursive JSON-to-UI generator as a single .html file]]></title>
+        <id>https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2</id>
+        <link href="https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cryptography for normies]]></title>
-        <id>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</id>
-        <link href="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
+        <title type="html"><![CDATA[O que é o Node.js?]]></title>
+        <id>https://dev.to/carlos_viana/o-que-e-o-nodejs-90m</id>
+        <link href="https://dev.to/carlos_viana/o-que-e-o-nodejs-90m"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude]]></title>
-        <id>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</id>
-        <link href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How we built 16 UK tax calculators in one JavaScript file]]></title>
+        <id>https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if</id>
+        <link href="https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
+        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
+        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How ICAO 9303 Passport & ID MRZ Check Digits Work (With Zero-Dependency Node.js Code)]]></title>
+        <id>https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i</id>
+        <link href="https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
+        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
+        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Find oversized images on any page with one console snippet]]></title>
+        <id>https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce</id>
+        <link href="https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Catch swapped UTM tags with a tiny JavaScript test]]></title>
+        <id>https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n</id>
+        <link href="https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules]]></title>
+        <id>https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9</id>
+        <link href="https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
+        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
+        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
+        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
+        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
     </entry>
 </feed>
