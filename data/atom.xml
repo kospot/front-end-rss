@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-12T10:02:35.264Z</updated>
+    <updated>2026-12-12T13:02:24.425Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,30 +15,16 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Google’s SynthID Detector is checking for C2PA metadata now]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"/>
+        <title type="html"><![CDATA[AI fan films have none of their low-budget predecessors’ human charm]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue]]></title>
-        <id>https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google</id>
-        <link href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This is Microsoft’s new Windows 11 wallpaper]]></title>
-        <id>https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper</id>
-        <link href="https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"/>
+        <title type="html"><![CDATA[The best microSD Express card for the Switch 2 is the cheapest one you can find]]></title>
+        <id>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</id>
+        <link href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -50,9 +36,51 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The best microSD Express card for the Switch 2 is the cheapest one you can find]]></title>
-        <id>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</id>
-        <link href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"/>
+        <title type="html"><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This is Microsoft’s new Windows 11 wallpaper]]></title>
+        <id>https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper</id>
+        <link href="https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue]]></title>
+        <id>https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google</id>
+        <link href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Google’s SynthID Detector is checking for C2PA metadata now]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion]]></title>
+        <id>https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/</id>
+        <link href="https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Arctic Gets a Failing Report Card for 2026]]></title>
+        <id>https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/</id>
+        <link href="https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets]]></title>
+        <id>https://www.wired.com/story/gifts-for-book-lovers/</id>
+        <link href="https://www.wired.com/story/gifts-for-book-lovers/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -78,72 +106,72 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pqsee – post quantum cryptography measurement (like tcpdump)]]></title>
-        <id>https://github.com/ncsa/pqsee</id>
-        <link href="https://github.com/ncsa/pqsee"/>
+        <title type="html"><![CDATA[Private git Hosting on OpenBSD (2023)]]></title>
+        <id>https://tevinzhang.com/en/git-hosting/</id>
+        <link href="https://tevinzhang.com/en/git-hosting/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bruegel Had a Worldview]]></title>
-        <id>https://engelsbergideas.com/notebook/bruegel-had-a-worldview/</id>
-        <link href="https://engelsbergideas.com/notebook/bruegel-had-a-worldview/"/>
+        <title type="html"><![CDATA[Stop the Waymo, I want to get off]]></title>
+        <id>https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf</id>
+        <link href="https://www.ft.com/content/cb42974d-9188-470f-9729-fe21311bbddf"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Threejseval]]></title>
-        <id>https://threejseval.com/</id>
-        <link href="https://threejseval.com/"/>
+        <title type="html"><![CDATA[We are interesting for what others don't have]]></title>
+        <id>https://izvir.org/post/we-are-interesting-for-what-others-don%27t-have-dy6gshvv</id>
+        <link href="https://izvir.org/post/we-are-interesting-for-what-others-don%27t-have-dy6gshvv"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Understanding the Acceleration in AI Capabilities]]></title>
-        <id>https://www.anthropic.com/research/acceleration-in-ai-capabilities</id>
-        <link href="https://www.anthropic.com/research/acceleration-in-ai-capabilities"/>
+        <title type="html"><![CDATA[Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling]]></title>
+        <id>https://github.com/arisAlexis/quiet-vault</id>
+        <link href="https://github.com/arisAlexis/quiet-vault"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Can a Frontier Agent Be a Critic for Early-Stage Open-Ended Research?]]></title>
-        <id>https://derrickylj.github.io/blog/prophet/</id>
-        <link href="https://derrickylj.github.io/blog/prophet/"/>
+        <title type="html"><![CDATA[Talks at Google: "Consciousness in Artificial Intelligence" (2015) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=rHKwIYsPXLg</id>
+        <link href="https://www.youtube.com/watch?v=rHKwIYsPXLg"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sandwich Bench: Can a vision model make a sandwich with a real-scale robot arm?]]></title>
-        <id>https://github.com/zjs81/sandwich-bench</id>
-        <link href="https://github.com/zjs81/sandwich-bench"/>
+        <title type="html"><![CDATA[If History's Geniuses Asked AI [video]]]></title>
+        <id>https://www.youtube.com/watch?v=mItmw9n2TFg</id>
+        <link href="https://www.youtube.com/watch?v=mItmw9n2TFg"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust]]></title>
-        <id>https://github.com/cienvita/pqc</id>
-        <link href="https://github.com/cienvita/pqc"/>
+        <title type="html"><![CDATA[Anthropic upgrades 'catastrophic risk' assessment for AI]]></title>
+        <id>https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html</id>
+        <link href="https://www.the-independent.com/tech/anthropic-ai-risk-claude-rsi-amodei-b3100876.html"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts]]></title>
-        <id>https://news.ycombinator.com/item?id=50860773</id>
-        <link href="https://news.ycombinator.com/item?id=50860773"/>
+        <title type="html"><![CDATA[US Supreme Court broadly interprets 1980s video privacy law for digital era]]></title>
+        <id>https://www.reuters.com/legal/government/us-supreme-court-broadly-interprets-1980s-video-privacy-law-digital-era-2026-12-09/</id>
+        <link href="https://www.reuters.com/legal/government/us-supreme-court-broadly-interprets-1980s-video-privacy-law-digital-era-2026-12-09/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Panelists in four colloquia address questions of 'human importance' (2000)]]></title>
-        <id>https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance</id>
-        <link href="https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance"/>
+        <title type="html"><![CDATA[DommyMommy-12B – Gemma 4 12B that gives orders]]></title>
+        <id>https://www.reddit.com/r/LocalLLaMA/comments/1yiui63/dommymommy12b_gemma_4_12b_that_gives_orders/</id>
+        <link href="https://www.reddit.com/r/LocalLLaMA/comments/1yiui63/dommymommy12b_gemma_4_12b_that_gives_orders/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sharp decline in China's oil consumption cements last year as demand peak]]></title>
-        <id>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</id>
-        <link href="https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/"/>
+        <title type="html"><![CDATA[Slopwater – a game built by GPT-6.3 Astra]]></title>
+        <id>https://games.tslop.org/slopwater/</id>
+        <link href="https://games.tslop.org/slopwater/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -155,9 +183,72 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Slopwater – a game built by GPT-6.3 Astra]]></title>
-        <id>https://games.tslop.org/slopwater/</id>
-        <link href="https://games.tslop.org/slopwater/"/>
+        <title type="html"><![CDATA[Sharp decline in China's oil consumption cements last year as demand peak]]></title>
+        <id>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</id>
+        <link href="https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Panelists in four colloquia address questions of 'human importance' (2000)]]></title>
+        <id>https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance</id>
+        <link href="https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts]]></title>
+        <id>https://news.ycombinator.com/item?id=50860773</id>
+        <link href="https://news.ycombinator.com/item?id=50860773"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust]]></title>
+        <id>https://github.com/cienvita/pqc</id>
+        <link href="https://github.com/cienvita/pqc"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sandwich Bench: Can a vision model make a sandwich with a real-scale robot arm?]]></title>
+        <id>https://github.com/zjs81/sandwich-bench</id>
+        <link href="https://github.com/zjs81/sandwich-bench"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Can a Frontier Agent Be a Critic for Early-Stage Open-Ended Research?]]></title>
+        <id>https://derrickylj.github.io/blog/prophet/</id>
+        <link href="https://derrickylj.github.io/blog/prophet/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understanding the Acceleration in AI Capabilities]]></title>
+        <id>https://www.anthropic.com/research/acceleration-in-ai-capabilities</id>
+        <link href="https://www.anthropic.com/research/acceleration-in-ai-capabilities"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Threejseval]]></title>
+        <id>https://threejseval.com/</id>
+        <link href="https://threejseval.com/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bruegel Had a Worldview]]></title>
+        <id>https://engelsbergideas.com/notebook/bruegel-had-a-worldview/</id>
+        <link href="https://engelsbergideas.com/notebook/bruegel-had-a-worldview/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pqsee – post quantum cryptography measurement (like tcpdump)]]></title>
+        <id>https://github.com/ncsa/pqsee</id>
+        <link href="https://github.com/ncsa/pqsee"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -230,149 +321,58 @@ https://github.com/unadlib/mutative
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Live Aviation METAR, TAF Weather & Airport IATA/ICAO Distance API for Travel & Logistics]]></title>
-        <id>https://dev.to/l0gi0ver/live-aviation-metar-taf-weather-airport-iataicao-distance-api-for-travel-logistics-14k2</id>
-        <link href="https://dev.to/l0gi0ver/live-aviation-metar-taf-weather-airport-iataicao-distance-api-for-travel-logistics-14k2"/>
+        <title type="html"><![CDATA[Why I build Apify Actors HTTP-only at 256 MB: measured memory, run time and margin]]></title>
+        <id>https://dev.to/mrwolf-dev/why-i-build-apify-actors-http-only-at-256-mb-measured-memory-run-time-and-margin-3e30</id>
+        <link href="https://dev.to/mrwolf-dev/why-i-build-apify-actors-http-only-at-256-mb-measured-memory-run-time-and-margin-3e30"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Decode Any 17-Character Vehicle VIN & Check Official US NHTSA Safety Recalls via REST API]]></title>
-        <id>https://dev.to/l0gi0ver/decode-any-17-character-vehicle-vin-check-official-us-nhtsa-safety-recalls-via-rest-api-1n91</id>
-        <link href="https://dev.to/l0gi0ver/decode-any-17-character-vehicle-vin-check-official-us-nhtsa-safety-recalls-via-rest-api-1n91"/>
+        <title type="html"><![CDATA[Will Instagram crop this image? Aspect-ratio checks in a few lines of JavaScript]]></title>
+        <id>https://dev.to/profilescan/will-instagram-crop-this-image-aspect-ratio-checks-in-a-few-lines-of-javascript-4pop</id>
+        <link href="https://dev.to/profilescan/will-instagram-crop-this-image-aspect-ratio-checks-in-a-few-lines-of-javascript-4pop"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Break-Even ROAS Explained (With the JavaScript Math Behind My Free Calculator)]]></title>
-        <id>https://dev.to/ali_arslanmughal_389a659/break-even-roas-explained-with-the-javascript-math-behind-my-free-calculator-1m3f</id>
-        <link href="https://dev.to/ali_arslanmughal_389a659/break-even-roas-explained-with-the-javascript-math-behind-my-free-calculator-1m3f"/>
+        <title type="html"><![CDATA[Reading App Store reviews by country: the official API for your app, the public feed for everyone else, and its 500-review wall]]></title>
+        <id>https://dev.to/laudedignus/reading-app-store-reviews-by-country-the-official-api-for-your-app-the-public-feed-for-everyone-500h</id>
+        <link href="https://dev.to/laudedignus/reading-app-store-reviews-by-country-the-official-api-for-your-app-the-public-feed-for-everyone-500h"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The straight-line distance between two cities is a floor, not an estimate]]></title>
-        <id>https://dev.to/yassine_bounaijat_9399f90/the-straight-line-distance-between-two-cities-is-a-floor-not-an-estimate-ja7</id>
-        <link href="https://dev.to/yassine_bounaijat_9399f90/the-straight-line-distance-between-two-cities-is-a-floor-not-an-estimate-ja7"/>
+        <title type="html"><![CDATA[Counting Instagram hashtags in JavaScript: a Unicode-aware regex and the duplicate check]]></title>
+        <id>https://dev.to/profilescan/counting-instagram-hashtags-in-javascript-a-unicode-aware-regex-and-the-duplicate-check-3ih3</id>
+        <link href="https://dev.to/profilescan/counting-instagram-hashtags-in-javascript-a-unicode-aware-regex-and-the-duplicate-check-3ih3"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Text-to-speech in the browser with no server: seven voices in two days]]></title>
-        <id>https://dev.to/vsdudakov/text-to-speech-in-the-browser-with-no-server-seven-voices-in-two-days-2gh</id>
-        <link href="https://dev.to/vsdudakov/text-to-speech-in-the-browser-with-no-server-seven-voices-in-two-days-2gh"/>
+        <title type="html"><![CDATA[Zero-Key Global Disaster, Seismic & Climate Risk Monitor in Node.js (NASA EONET + USGS + Open-Meteo)]]></title>
+        <id>https://dev.to/shaochen1491/zero-key-global-disaster-seismic-climate-risk-monitor-in-nodejs-nasa-eonet-usgs-open-meteo-43bk</id>
+        <link href="https://dev.to/shaochen1491/zero-key-global-disaster-seismic-climate-risk-monitor-in-nodejs-nasa-eonet-usgs-open-meteo-43bk"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[String .length lies: counting characters properly in JavaScript]]></title>
-        <id>https://dev.to/yehiaalzayet/string-length-lies-counting-characters-properly-in-javascript-408p</id>
-        <link href="https://dev.to/yehiaalzayet/string-length-lies-counting-characters-properly-in-javascript-408p"/>
+        <title type="html"><![CDATA[I shipped a Gmail extension to Chrome and Edge on the same day: 4 things I had to change]]></title>
+        <id>https://dev.to/tatsuyawwp/i-shipped-a-gmail-extension-to-chrome-and-edge-on-the-same-day-4-things-i-had-to-change-hp7</id>
+        <link href="https://dev.to/tatsuyawwp/i-shipped-a-gmail-extension-to-chrome-and-edge-on-the-same-day-4-things-i-had-to-change-hp7"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Browser-Only Nutrition Label OCR With Tesseract.js v5: The Bold Helvetica (55g) -> (559) Bug]]></title>
-        <id>https://dev.to/yxcerk/browser-only-nutrition-label-ocr-with-tesseractjs-v5-the-bold-helvetica-55g-559-bug-54c8</id>
-        <link href="https://dev.to/yxcerk/browser-only-nutrition-label-ocr-with-tesseractjs-v5-the-bold-helvetica-55g-559-bug-54c8"/>
+        <title type="html"><![CDATA[The same JWT decodes in Node and throws in the browser: padding, alphabet, and the three characters that decide]]></title>
+        <id>https://dev.to/autocatsol/the-same-jwt-decodes-in-node-and-throws-in-the-browser-padding-alphabet-and-the-three-characters-20eo</id>
+        <link href="https://dev.to/autocatsol/the-same-jwt-decodes-in-node-and-throws-in-the-browser-padding-alphabet-and-the-three-characters-20eo"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My API Returned 3 Artisans. My Map Showed Absolutely Nobody.]]></title>
-        <id>https://dev.to/night_burn/my-api-returned-3-artisans-my-map-showed-absolutely-nobody-3pm2</id>
-        <link href="https://dev.to/night_burn/my-api-returned-3-artisans-my-map-showed-absolutely-nobody-3pm2"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Next.js Patching: A Maintenance Workflow Small Teams Can Keep]]></title>
-        <id>https://dev.to/kawakistudios/nextjs-patching-a-maintenance-workflow-small-teams-can-keep-3ia6</id>
-        <link href="https://dev.to/kawakistudios/nextjs-patching-a-maintenance-workflow-small-teams-can-keep-3ia6"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Instant Pricing for Custom Feather Flags and Banners, Duties Included]]></title>
-        <id>https://dev.to/signcrisplimited/instant-pricing-for-custom-feather-flags-and-banners-duties-included-3pof</id>
-        <link href="https://dev.to/signcrisplimited/instant-pricing-for-custom-feather-flags-and-banners-duties-included-3pof"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Browser-Based 3D Channel Letter Designer with Live Factory Pricing]]></title>
-        <id>https://dev.to/signcrisplimited/building-a-browser-based-3d-channel-letter-designer-with-live-factory-pricing-31hl</id>
-        <link href="https://dev.to/signcrisplimited/building-a-browser-based-3d-channel-letter-designer-with-live-factory-pricing-31hl"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Testing automation con GitLab CI/CD: pruebas unitarias y despliegue automático en GitLab Pages]]></title>
-        <id>https://dev.to/viccarretero/testing-automation-con-gitlab-cicd-pruebas-unitarias-y-despliegue-automatico-en-gitlab-pages-2d5p</id>
-        <link href="https://dev.to/viccarretero/testing-automation-con-gitlab-cicd-pruebas-unitarias-y-despliegue-automatico-en-gitlab-pages-2d5p"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to send only quote requests to Google Chat from an HTML form]]></title>
-        <id>https://dev.to/harsimran_jeetsingh_83e2/how-to-send-only-quote-requests-to-google-chat-from-an-html-form-4oe7</id>
-        <link href="https://dev.to/harsimran_jeetsingh_83e2/how-to-send-only-quote-requests-to-google-chat-from-an-html-form-4oe7"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Zero-Lag Browser Chess Game with Vanilla JavaScript]]></title>
-        <id>https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-chess-game-with-vanilla-javascript-3901</id>
-        <link href="https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-lag-browser-chess-game-with-vanilla-javascript-3901"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XRPL Batch Amendment: What Batch Transactions Are and Why They Are Over a Fifth of All XRP Ledger Transactions]]></title>
-        <id>https://dev.to/xrplto/xrpl-batch-amendment-what-batch-transactions-are-and-why-they-are-over-a-fifth-of-all-xrp-ledger-2n60</id>
-        <link href="https://dev.to/xrplto/xrpl-batch-amendment-what-batch-transactions-are-and-why-they-are-over-a-fifth-of-all-xrp-ledger-2n60"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4 free garden tools for Indian home gardeners, each in a single HTML file]]></title>
-        <id>https://dev.to/krisikartdesign/4-free-garden-tools-for-indian-home-gardeners-each-in-a-single-html-file-5cd2</id>
-        <link href="https://dev.to/krisikartdesign/4-free-garden-tools-for-indian-home-gardeners-each-in-a-single-html-file-5cd2"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What happened when we converted 58 text-heavy JPEGs to WebP]]></title>
-        <id>https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3</id>
-        <link href="https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Do You Calculate Ideal Body Weight for Someone Under 5 Feet? Devine, Hamwi, Robinson and Miller in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reading video orientation in code: ffprobe's rotation field reports a mirrored video as upside down, so read the display matrix]]></title>
-        <id>https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p</id>
-        <link href="https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
-        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
-        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
-        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
-        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
+        <title type="html"><![CDATA[How to Parse 1GB+ CSV Files in Browser RAM Using Web Workers (Zero Server Uploads)]]></title>
+        <id>https://dev.to/dx1100/how-to-parse-1gb-csv-files-in-browser-ram-using-web-workers-zero-server-uploads-59b3</id>
+        <link href="https://dev.to/dx1100/how-to-parse-1gb-csv-files-in-browser-ram-using-web-workers-zero-server-uploads-59b3"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
