@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-11T22:01:33.025Z</updated>
+    <updated>2026-12-12T00:01:17.977Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,23 +15,16 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[The best microSD Express card for the Switch 2 is the cheapest one you can find]]></title>
-        <id>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</id>
-        <link href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"/>
+        <title type="html"><![CDATA[Google’s SynthID Detector is checking for C2PA metadata now]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Resident Evil Requiem is half off for the first time for a few more hours]]></title>
-        <id>https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox</id>
-        <link href="https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"/>
+        <title type="html"><![CDATA[Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue]]></title>
+        <id>https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google</id>
+        <link href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -43,9 +36,23 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue]]></title>
-        <id>https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google</id>
-        <link href="https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"/>
+        <title type="html"><![CDATA[OpenAI says GPT-6.3 Astra now natively understands video and audio]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Resident Evil Requiem is half off for the first time for a few more hours]]></title>
+        <id>https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox</id>
+        <link href="https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The best microSD Express card for the Switch 2 is the cheapest one you can find]]></title>
+        <id>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</id>
+        <link href="https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -71,6 +78,48 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Slopwater – a game built by GPT-6.3 Astra]]></title>
+        <id>https://games.tslop.org/slopwater/</id>
+        <link href="https://games.tslop.org/slopwater/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Policy-Restricted SQL Access over MCP for PostgreSQL and ClickHouse]]></title>
+        <id>https://github.com/speakeasy-api/restricted-sql-mcp</id>
+        <link href="https://github.com/speakeasy-api/restricted-sql-mcp"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharp decline in China's oil consumption cements last year as demand peak]]></title>
+        <id>https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/</id>
+        <link href="https://www.reuters.com/business/energy/sharp-decline-chinas-oil-consumption-cements-last-year-demand-peak-think-tank-2026-12-11/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Panelists in four colloquia address questions of 'human importance' (2000)]]></title>
+        <id>https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance</id>
+        <link href="https://news.mit.edu/2000/panelists-four-colloquia-address-questions-human-importance"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SeeMyMac 0.6.0 – remote audio on macOS and customizable shortcuts]]></title>
+        <id>https://news.ycombinator.com/item?id=50860773</id>
+        <link href="https://news.ycombinator.com/item?id=50860773"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Research into post-quantum cryptography: SHA-3M-DSA in C#, C and Rust]]></title>
+        <id>https://github.com/cienvita/pqc</id>
+        <link href="https://github.com/cienvita/pqc"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Introducing GPT‑6.3 Astra]]></title>
         <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
         <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
@@ -85,23 +134,51 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
-        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
-        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
+        <title type="html"><![CDATA[What happened when we converted 58 text-heavy JPEGs to WebP]]></title>
+        <id>https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3</id>
+        <link href="https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How ICAO 9303 Passport & ID MRZ Check Digits Work (With Zero-Dependency Node.js Code)]]></title>
-        <id>https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i</id>
-        <link href="https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i"/>
+        <title type="html"><![CDATA[How Do You Calculate Ideal Body Weight for Someone Under 5 Feet? Devine, Hamwi, Robinson and Miller in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
-        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
-        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
+        <title type="html"><![CDATA[Reading video orientation in code: ffprobe's rotation field reports a mirrored video as upside down, so read the display matrix]]></title>
+        <id>https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p</id>
+        <link href="https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
+        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
+        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
+        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
+        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules]]></title>
+        <id>https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9</id>
+        <link href="https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Catch swapped UTM tags with a tiny JavaScript test]]></title>
+        <id>https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n</id>
+        <link href="https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -113,16 +190,30 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude]]></title>
-        <id>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</id>
-        <link href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
+        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
+        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cryptography for normies]]></title>
-        <id>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</id>
-        <link href="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"/>
+        <title type="html"><![CDATA[How ICAO 9303 Passport & ID MRZ Check Digits Work (With Zero-Dependency Node.js Code)]]></title>
+        <id>https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i</id>
+        <link href="https://dev.to/metexxoo/how-icao-9303-passport-id-mrz-check-digits-work-with-zero-dependency-nodejs-code-5d7i"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
+        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
+        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta’s Muse Charm is a little too cute]]></title>
+        <id>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</id>
+        <link href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
@@ -134,30 +225,23 @@
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta’s Muse Charm is a little too cute]]></title>
-        <id>https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review</id>
-        <link href="https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review"/>
+        <title type="html"><![CDATA[Cryptography for normies]]></title>
+        <id>https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai</id>
+        <link href="https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies]]></title>
-        <id>https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/</id>
-        <link href="https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/"/>
+        <title type="html"><![CDATA[The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude]]></title>
+        <id>https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants</id>
+        <link href="https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This Chinese ‘Copycat’ EV Is Banned From Europe]]></title>
-        <id>https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/</id>
-        <link href="https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle]]></title>
-        <id>https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/</id>
-        <link href="https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"/>
+        <title type="html"><![CDATA[Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift]]></title>
+        <id>https://www.wired.com/story/aura-frames-holiday-sale-12-2026/</id>
+        <link href="https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
@@ -169,9 +253,23 @@
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift]]></title>
-        <id>https://www.wired.com/story/aura-frames-holiday-sale-12-2026/</id>
-        <link href="https://www.wired.com/story/aura-frames-holiday-sale-12-2026/"/>
+        <title type="html"><![CDATA[The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle]]></title>
+        <id>https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/</id>
+        <link href="https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/"/>
+        <updated>2026-12-10T16:00:00.000Z</updated>
+        <published>2026-12-10T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Chinese ‘Copycat’ EV Is Banned From Europe]]></title>
+        <id>https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/</id>
+        <link href="https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/"/>
+        <updated>2026-12-10T16:00:00.000Z</updated>
+        <published>2026-12-10T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies]]></title>
+        <id>https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/</id>
+        <link href="https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
@@ -239,128 +337,30 @@
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Customer guidance for the out-of-band IIS security update CVE-2026-105519]]></title>
-        <id>https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519</id>
-        <link href="https://www.microsoft.com/en-us/msrc/blog/2026/12/customer-guidance-for-the-out-of-band-iis-security-update-cve-2026-105519"/>
+        <title type="html"><![CDATA[Mikronomy Review – Automated Crypto Trading, Honestly]]></title>
+        <id>https://mikronomy.com/</id>
+        <link href="https://mikronomy.com/"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ledger confirms flaw in older Bitcoin app, urges affected users to move funds]]></title>
-        <id>https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711</id>
-        <link href="https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"/>
+        <title type="html"><![CDATA[Formal verification of Elixir's set-theoretic types]]></title>
+        <id>https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types</id>
+        <link href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[U.S. Air Force to test Agility's Digit humanoid in aircraft inspections]]></title>
-        <id>https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/</id>
-        <link href="https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"/>
+        <title type="html"><![CDATA[OpenEvolve experiment: a textbook algorithm outperformed LLM-generated solutions [video]]]></title>
+        <id>https://www.youtube.com/watch?v=awDqhZmY58A</id>
+        <link href="https://www.youtube.com/watch?v=awDqhZmY58A"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[VIP passports exposed by Swiss cheese border security]]></title>
-        <id>https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083</id>
-        <link href="https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Phosphor3D (rendering 3D in HTML5 like it's 1996)]]></title>
-        <id>https://engineersneedart.com/blog/phosphor/phosphor.html</id>
-        <link href="https://engineersneedart.com/blog/phosphor/phosphor.html"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Qwen - SVG]]></title>
-        <id>https://github.com/QwenLM/Qwen-SVG?utm_source=tldrai</id>
-        <link href="https://github.com/QwenLM/Qwen-SVG?utm_source=tldrai"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Benchmarking Baremetal vs. Proxmox vs. ESXi Performance]]></title>
-        <id>https://neil.computer/notes/baremetal-vs-proxmox-vs-esxi-performance-geekbench-scores/</id>
-        <link href="https://neil.computer/notes/baremetal-vs-proxmox-vs-esxi-performance-geekbench-scores/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Elevated errors for Claude Fable 5.2, Mythos 5.2 and Opus 5.5 fast mode]]></title>
-        <id>https://status.claude.com/incidents/ny2cxjf1b0hr</id>
-        <link href="https://status.claude.com/incidents/ny2cxjf1b0hr"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Frontier AI: Navigating the Next Challenge [video]]]></title>
-        <id>https://www.youtube.com/watch?v=s0Pu4pS1v-I</id>
-        <link href="https://www.youtube.com/watch?v=s0Pu4pS1v-I"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oracle Java SE 8 Programmer I do they reuse tests? If I fail can I just retake?]]></title>
-        <id>https://news.ycombinator.com/item?id=50848065</id>
-        <link href="https://news.ycombinator.com/item?id=50848065"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reset: Tools to Measure the Economy Are Getting an Upgrade]]></title>
-        <id>https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html</id>
-        <link href="https://www.nytimes.com/2026/12/10/business/economy/economic-data-modernize.html"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[500 papers report randomly generated numbers as data]]></title>
-        <id>https://blacklight.science/posts/papers-report-rng-data/</id>
-        <link href="https://blacklight.science/posts/papers-report-rng-data/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Update on the May 2026 GitHub security incident]]></title>
-        <id>https://blog.github.com/security/update-on-the-may-2026-github-security-incident/</id>
-        <link href="https://blog.github.com/security/update-on-the-may-2026-github-security-incident/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running Asp.net]]></title>
-        <id>https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet</id>
-        <link href="https://www.huntress.com/blog/nemesiis-exploitation-iis-aspnet"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Hipster Runoff obsessive reviews HN articles]]></title>
-        <id>https://intern.uettes.com/</id>
-        <link href="https://intern.uettes.com/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Llmutils – Unix Coreutils for LLMs in Rust]]></title>
-        <id>https://github.com/Fohlen/llmutils</id>
-        <link href="https://github.com/Fohlen/llmutils"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It shouldn't be this easy to launch an online smear campaign]]></title>
-        <id>https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/</id>
-        <link href="https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Aurral – Open-source music server and desktop app to replace Spotify]]></title>
-        <id>https://github.com/lklynet/aurral</id>
-        <link href="https://github.com/lklynet/aurral"/>
+        <title type="html"><![CDATA[SocialMedia Users Ask for Emergency Relief for Retaliatory Federal Investigation]]></title>
+        <id>https://www.aclu.org/press-releases/social-media-users-ask-for-emergency-relief-from-retaliatory-federal-investigation</id>
+        <link href="https://www.aclu.org/press-releases/social-media-users-ask-for-emergency-relief-from-retaliatory-federal-investigation"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
