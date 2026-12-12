@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-12T00:01:17.977Z</updated>
+    <updated>2026-12-12T02:02:23.489Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -64,16 +64,16 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anthropic co-founder Tom Brown is giving kids a piece of the AI boom]]></title>
-        <id>https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/</id>
-        <link href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"/>
+        <title type="html"><![CDATA[Threads gets its own version of Instagram’s ‘Close Friends’]]></title>
+        <id>https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/</id>
+        <link href="https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Threads gets its own version of Instagram’s ‘Close Friends’]]></title>
-        <id>https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/</id>
-        <link href="https://techcrunch.com/2026/12/11/threads-gets-its-own-version-of-instagrams-close-friends/"/>
+        <title type="html"><![CDATA[Anthropic co-founder Tom Brown is giving kids a piece of the AI boom]]></title>
+        <id>https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/</id>
+        <link href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -127,6 +127,27 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)]]></title>
+        <id>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</id>
+        <link href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra]]></title>
+        <id>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</id>
+        <link href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-graphql 3.2a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/11/datasette-graphql/</id>
+        <link href="https://simonwillison.net/2026/Dec/11/datasette-graphql/"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Why dim software factories are the way forward]]></title>
         <id>https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/</id>
         <link href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/"/>
@@ -134,65 +155,70 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What happened when we converted 58 text-heavy JPEGs to WebP]]></title>
-        <id>https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3</id>
-        <link href="https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3"/>
+        <title type="html"><![CDATA[
+We tested View Transitions and Speculation Rules. Here's why we rolled them back
+]]></title>
+        <id>
+https://dev.to/subito/we-tested-view-transitions-and-speculation-rules-heres-why-we-rolled-them-back-18lp
+</id>
+        <link href="
+https://dev.to/subito/we-tested-view-transitions-and-speculation-rules-heres-why-we-rolled-them-back-18lp
+"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Do You Calculate Ideal Body Weight for Someone Under 5 Feet? Devine, Hamwi, Robinson and Miller in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i"/>
+        <title type="html"><![CDATA[
+Mutative v2  - better immutability and faster immutable updates
+]]></title>
+        <id>
+https://github.com/unadlib/mutative
+</id>
+        <link href="
+https://github.com/unadlib/mutative
+"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Reading video orientation in code: ffprobe's rotation field reports a mirrored video as upside down, so read the display matrix]]></title>
-        <id>https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p</id>
-        <link href="https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p"/>
+        <title type="html"><![CDATA[Generating True-Scale 11x17 Architectural Site Plan PDFs (SP-101) and 7-Layer AutoCAD R12 .DXF in TypeScript]]></title>
+        <id>https://dev.to/clara_sutton/generating-true-scale-11x17-architectural-site-plan-pdfs-sp-101-and-7-layer-autocad-r12-dxf-in-1k7i</id>
+        <link href="https://dev.to/clara_sutton/generating-true-scale-11x17-architectural-site-plan-pdfs-sp-101-and-7-layer-autocad-r12-dxf-in-1k7i"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
-        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
-        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
+        <title type="html"><![CDATA[Protecting the JavaScript in your mobile or desktop app: obfuscation, bytecode, or machine code?]]></title>
+        <id>https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p</id>
+        <link href="https://dev.to/uuware/protecting-the-javascript-in-your-mobile-or-desktop-app-obfuscation-bytecode-or-machine-code-277p"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
-        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
-        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
+        <title type="html"><![CDATA[I built a recursive JSON-to-UI generator as a single .html file]]></title>
+        <id>https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2</id>
+        <link href="https://dev.to/nexusmedialab/i-built-a-recursive-json-to-ui-generator-as-a-single-html-file-5de2"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules]]></title>
-        <id>https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9</id>
-        <link href="https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9"/>
+        <title type="html"><![CDATA[O que é o Node.js?]]></title>
+        <id>https://dev.to/carlos_viana/o-que-e-o-nodejs-90m</id>
+        <link href="https://dev.to/carlos_viana/o-que-e-o-nodejs-90m"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Catch swapped UTM tags with a tiny JavaScript test]]></title>
-        <id>https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n</id>
-        <link href="https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n"/>
+        <title type="html"><![CDATA[How we built 16 UK tax calculators in one JavaScript file]]></title>
+        <id>https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if</id>
+        <link href="https://dev.to/expressaccountants/how-we-built-16-uk-tax-calculators-in-one-javascript-file-30if"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Find oversized images on any page with one console snippet]]></title>
-        <id>https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce</id>
-        <link href="https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce"/>
-        <updated>2026-12-11T16:00:00.000Z</updated>
-        <published>2026-12-11T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
-        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
-        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
+        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
+        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
+        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -204,9 +230,65 @@
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Implementing ISO 13616 IBAN (MOD-97-10) and SWIFT/BIC Validation in JavaScript Using BigInt]]></title>
-        <id>https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0</id>
-        <link href="https://dev.to/metexxoo/implementing-iso-13616-iban-mod-97-10-and-swiftbic-validation-in-javascript-using-bigint-4ob0"/>
+        <title type="html"><![CDATA[Corners, depth and a fair daily: tuning three Reversi AIs in 170 lines of JavaScript]]></title>
+        <id>https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8</id>
+        <link href="https://dev.to/cx858888prog/corners-depth-and-a-fair-daily-tuning-three-reversi-ais-in-170-lines-of-javascript-1fp8"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Find oversized images on any page with one console snippet]]></title>
+        <id>https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce</id>
+        <link href="https://dev.to/rizehub-ph/find-oversized-images-on-any-page-with-one-console-snippet-8ce"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Catch swapped UTM tags with a tiny JavaScript test]]></title>
+        <id>https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n</id>
+        <link href="https://dev.to/onepassapps_42c45928e2170/catch-swapped-utm-tags-with-a-tiny-javascript-test-298n"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 2026 $40,400 SALT Phase-Out Cliff (45.5% Effective Marginal Rate): Exact JS Math & OBBBA Rules]]></title>
+        <id>https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9</id>
+        <link href="https://dev.to/oriancy/the-2026-40400-salt-phase-out-cliff-455-effective-marginal-rate-exact-js-math-obbba-rules-3om9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Format NPCI UPI Payment and Wi-Fi MECARD QR Strings in Vanilla JavaScript]]></title>
+        <id>https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm</id>
+        <link href="https://dev.to/somashekar_dev/how-to-format-npci-upi-payment-and-wi-fi-mecard-qr-strings-in-vanilla-javascript-1lbm"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a tiny English vocabulary tracker: lessons from a Vietnamese learning site]]></title>
+        <id>https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9</id>
+        <link href="https://dev.to/pmda3010/building-a-tiny-english-vocabulary-tracker-lessons-from-a-vietnamese-learning-site-50i9"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reading video orientation in code: ffprobe's rotation field reports a mirrored video as upside down, so read the display matrix]]></title>
+        <id>https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p</id>
+        <link href="https://dev.to/aivideogt/reading-video-orientation-in-code-ffprobes-rotation-field-reports-a-mirrored-video-as-upside-o8p"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Do You Calculate Ideal Body Weight for Someone Under 5 Feet? Devine, Hamwi, Robinson and Miller in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/how-do-you-calculate-ideal-body-weight-for-someone-under-5-feet-devine-hamwi-robinson-and-miller-4k8i"/>
+        <updated>2026-12-11T16:00:00.000Z</updated>
+        <published>2026-12-11T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What happened when we converted 58 text-heavy JPEGs to WebP]]></title>
+        <id>https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3</id>
+        <link href="https://dev.to/onepassapps_42c45928e2170/what-happened-when-we-converted-58-text-heavy-jpegs-to-webp-43g3"/>
         <updated>2026-12-11T16:00:00.000Z</updated>
         <published>2026-12-11T16:00:00.000Z</published>
     </entry>
@@ -274,51 +356,9 @@
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[StrictlyVC’s going to Google X: Join Astro Teller and Gideon Yu February 4]]></title>
-        <id>https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/</id>
-        <link href="https://techcrunch.com/2026/12/10/strictlyvcs-going-to-google-x-join-astro-teller-and-gideon-yu-february-4/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ex-special forces founders raise $24.5M to bring military tactics to disasters]]></title>
-        <id>https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/</id>
-        <link href="https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It shouldn’t be this easy to launch an online smear campaign]]></title>
-        <id>https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/</id>
-        <link href="https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[StrictlyVC’s going to the Googleplex: Join Astro Teller and Gideon Yu February 4]]></title>
-        <id>https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/</id>
-        <link href="https://techcrunch.com/2026/12/10/strictlyvcs-going-to-the-googleplex-join-astro-teller-and-gideon-yu-february-4/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta adds paid plan to Edits with more storage and higher AI limits]]></title>
-        <id>https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/</id>
-        <link href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gemini in Chrome can now automatically apply saved AI skills]]></title>
-        <id>https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/</id>
-        <link href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise]]></title>
-        <id>https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/</id>
-        <link href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"/>
+        <title type="html"><![CDATA[Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims]]></title>
+        <id>https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/</id>
+        <link href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
@@ -330,37 +370,9 @@
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rocket Money promised subscription savings. Now it’s paying $27.5M to settle FTC claims]]></title>
-        <id>https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/</id>
-        <link href="https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mikronomy Review – Automated Crypto Trading, Honestly]]></title>
-        <id>https://mikronomy.com/</id>
-        <link href="https://mikronomy.com/"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Formal verification of Elixir's set-theoretic types]]></title>
-        <id>https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types</id>
-        <link href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenEvolve experiment: a textbook algorithm outperformed LLM-generated solutions [video]]]></title>
-        <id>https://www.youtube.com/watch?v=awDqhZmY58A</id>
-        <link href="https://www.youtube.com/watch?v=awDqhZmY58A"/>
-        <updated>2026-12-10T16:00:00.000Z</updated>
-        <published>2026-12-10T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SocialMedia Users Ask for Emergency Relief for Retaliatory Federal Investigation]]></title>
-        <id>https://www.aclu.org/press-releases/social-media-users-ask-for-emergency-relief-from-retaliatory-federal-investigation</id>
-        <link href="https://www.aclu.org/press-releases/social-media-users-ask-for-emergency-relief-from-retaliatory-federal-investigation"/>
+        <title type="html"><![CDATA[AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise]]></title>
+        <id>https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/</id>
+        <link href="https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/"/>
         <updated>2026-12-10T16:00:00.000Z</updated>
         <published>2026-12-10T16:00:00.000Z</published>
     </entry>
