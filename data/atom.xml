@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-13T07:02:10.147Z</updated>
+    <updated>2026-12-13T10:02:03.820Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -29,6 +29,13 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question]]></title>
+        <id>https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/</id>
+        <link href="https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game]]></title>
         <id>https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/</id>
         <link href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"/>
@@ -36,114 +43,58 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
-        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
-        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
+        <title type="html"><![CDATA[Show HN: AI Council – Code graph and file-anchored knowledge for coding agents]]></title>
+        <id>https://github.com/ai-council-io/ai-council</id>
+        <link href="https://github.com/ai-council-io/ai-council"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta to Ban Third-Party AI Agents via WhatsApp]]></title>
-        <id>https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html</id>
-        <link href="https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"/>
+        <title type="html"><![CDATA[EU organizations join forces to advance a resilient open-source alternative]]></title>
+        <id>https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative</id>
+        <link href="https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
-        <id>https://gmnz.xyz/motorlab/</id>
-        <link href="https://gmnz.xyz/motorlab/"/>
+        <title type="html"><![CDATA[Show HN: NUPM – package manager with a daemon fast path and one-line installers]]></title>
+        <id>https://github.com/Invarisum/Novium-Universal-Package-Manager</id>
+        <link href="https://github.com/Invarisum/Novium-Universal-Package-Manager"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SSH-only operating system for the Macintosh SE]]></title>
-        <id>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</id>
-        <link href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"/>
+        <title type="html"><![CDATA[The Bitter Lesson (2019)]]></title>
+        <id>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</id>
+        <link href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Local Git hook for active code review (Help needed)]]></title>
-        <id>https://afonsopaiva.github.io/kanko/</id>
-        <link href="https://afonsopaiva.github.io/kanko/"/>
+        <title type="html"><![CDATA[I'm still faster than AI (I think)]]></title>
+        <id>https://j11g.com/im-still-faster-than-an-llm-i-think</id>
+        <link href="https://j11g.com/im-still-faster-than-an-llm-i-think"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)]]></title>
-        <id>https://swarm.tips/research/kuznetsov-topological-completeness/</id>
-        <link href="https://swarm.tips/research/kuznetsov-topological-completeness/"/>
+        <title type="html"><![CDATA[Rustyfiles: A file manager for Windows and macOS that never freezes]]></title>
+        <id>https://rustyfiles.com</id>
+        <link href="https://rustyfiles.com"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Abliterated Models – Our Ticket to AI Freedom [video]]]></title>
-        <id>https://www.youtube.com/watch?v=BAXINBeihZ0</id>
-        <link href="https://www.youtube.com/watch?v=BAXINBeihZ0"/>
+        <title type="html"><![CDATA[Show HN: Cornell Notes from YouTube Videos]]></title>
+        <id>https://news.ycombinator.com/item?id=50874266</id>
+        <link href="https://news.ycombinator.com/item?id=50874266"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Astra 6.3 recognizes typing by user, hands partially blocked and keyboard hidden]]></title>
-        <id>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</id>
-        <link href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Baby Julieta received the smallest lungs in the world]]></title>
-        <id>https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html</id>
-        <link href="https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why JRR Tolkien never goes out of date]]></title>
-        <id>https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</id>
-        <link href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A slow SIM game built as an MCP with AI agent as client]]></title>
-        <id>https://eremoterra.com/</id>
-        <link href="https://eremoterra.com/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tactix: Towards a Programmable Strategy Interface for Flexible SAT Solving]]></title>
-        <id>https://arxiv.org/abs/2610.24369</id>
-        <link href="https://arxiv.org/abs/2610.24369"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: BabbleGem.app – send cypher messages to friends]]></title>
-        <id>https://babelgem.app/</id>
-        <link href="https://babelgem.app/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recover access to your User Profile with domain verification]]></title>
-        <id>https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/</id>
-        <link href="https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Faster matrix multiplication formulas verified across 17B equations]]></title>
-        <id>https://github.com/ZortexHQ/fast-matrix-multiplication-certificates</id>
-        <link href="https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Scheduling Is Just Another Async Operation]]></title>
-        <id>https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/</id>
-        <link href="https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/"/>
+        <title type="html"><![CDATA[Tips for Using Cleaning Floppies]]></title>
+        <id>https://dfarq.homeip.net/tips-for-using-cleaning-floppies/</id>
+        <link href="https://dfarq.homeip.net/tips-for-using-cleaning-floppies/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -155,9 +106,114 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tips for Using Cleaning Floppies]]></title>
-        <id>https://dfarq.homeip.net/tips-for-using-cleaning-floppies/</id>
-        <link href="https://dfarq.homeip.net/tips-for-using-cleaning-floppies/"/>
+        <title type="html"><![CDATA[Scheduling Is Just Another Async Operation]]></title>
+        <id>https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/</id>
+        <link href="https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Faster matrix multiplication formulas verified across 17B equations]]></title>
+        <id>https://github.com/ZortexHQ/fast-matrix-multiplication-certificates</id>
+        <link href="https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Recover access to your User Profile with domain verification]]></title>
+        <id>https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/</id>
+        <link href="https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: BabbleGem.app – send cypher messages to friends]]></title>
+        <id>https://babelgem.app/</id>
+        <link href="https://babelgem.app/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tactix: Towards a Programmable Strategy Interface for Flexible SAT Solving]]></title>
+        <id>https://arxiv.org/abs/2610.24369</id>
+        <link href="https://arxiv.org/abs/2610.24369"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: A slow SIM game built as an MCP with AI agent as client]]></title>
+        <id>https://eremoterra.com/</id>
+        <link href="https://eremoterra.com/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why JRR Tolkien never goes out of date]]></title>
+        <id>https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</id>
+        <link href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Baby Julieta received the smallest lungs in the world]]></title>
+        <id>https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html</id>
+        <link href="https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra 6.3 recognizes typing by user, hands partially blocked and keyboard hidden]]></title>
+        <id>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</id>
+        <link href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abliterated Models – Our Ticket to AI Freedom [video]]]></title>
+        <id>https://www.youtube.com/watch?v=BAXINBeihZ0</id>
+        <link href="https://www.youtube.com/watch?v=BAXINBeihZ0"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)]]></title>
+        <id>https://swarm.tips/research/kuznetsov-topological-completeness/</id>
+        <link href="https://swarm.tips/research/kuznetsov-topological-completeness/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Local Git hook for active code review (Help needed)]]></title>
+        <id>https://afonsopaiva.github.io/kanko/</id>
+        <link href="https://afonsopaiva.github.io/kanko/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSH-only operating system for the Macintosh SE]]></title>
+        <id>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</id>
+        <link href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
+        <id>https://gmnz.xyz/motorlab/</id>
+        <link href="https://gmnz.xyz/motorlab/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta to Ban Third-Party AI Agents via WhatsApp]]></title>
+        <id>https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html</id>
+        <link href="https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
+        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
+        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -252,121 +308,65 @@ https://evanhahn.com/java-and-javascript-are-similar-actually
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Four broken targets, one fetch failed: the reason sat in cause the whole time]]></title>
-        <id>https://dev.to/autocatsol/four-broken-targets-one-fetch-failed-the-reason-sat-in-cause-the-whole-time-326h</id>
-        <link href="https://dev.to/autocatsol/four-broken-targets-one-fetch-failed-the-reason-sat-in-cause-the-whole-time-326h"/>
+        <title type="html"><![CDATA[Retries, short text and API keys in two AI detection API clients]]></title>
+        <id>https://dev.to/jackmally/retries-short-text-and-api-keys-in-two-ai-detection-api-clients-1332</id>
+        <link href="https://dev.to/jackmally/retries-short-text-and-api-keys-in-two-ai-detection-api-clients-1332"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[From a cut-out to a soft body: Verlet lattices, shape matching and 2M point splats in raw WebGL 1]]></title>
-        <id>https://dev.to/biyikgokhan/from-a-cut-out-to-a-soft-body-verlet-lattices-shape-matching-and-2m-point-splats-in-raw-webgl-1-5hll</id>
-        <link href="https://dev.to/biyikgokhan/from-a-cut-out-to-a-soft-body-verlet-lattices-shape-matching-and-2m-point-splats-in-raw-webgl-1-5hll"/>
+        <title type="html"><![CDATA[setTimeout drift: 20 ticks of 50 ms took 1400 ms]]></title>
+        <id>https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc</id>
+        <link href="https://dev.to/yehiaalzayet/settimeout-drift-20-ticks-of-50-ms-took-1400-ms-8lc"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I Built 13 Custom Themes for a Zero-Login Spin Wheel (and How It Upgrades Classrooms, Meetings & Giveaways) published]]></title>
-        <id>https://dev.to/spinklas/why-i-built-13-custom-themes-for-a-zero-login-spin-wheel-and-how-it-upgrades-classrooms-meetings-5ap7</id>
-        <link href="https://dev.to/spinklas/why-i-built-13-custom-themes-for-a-zero-login-spin-wheel-and-how-it-upgrades-classrooms-meetings-5ap7"/>
+        <title type="html"><![CDATA[Building a Browser-Local WebP/AVIF Batch Converter: Safari WASM, EXIF Bugs, and Memory Limits]]></title>
+        <id>https://dev.to/mohamednirvana/building-a-browser-local-webpavif-batch-converter-safari-wasm-exif-bugs-and-memory-limits-45h9</id>
+        <link href="https://dev.to/mohamednirvana/building-a-browser-local-webpavif-batch-converter-safari-wasm-exif-bugs-and-memory-limits-45h9"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cutting Micro-Vending OPEX by 85%: Telemetry-Driven Restock Routing for Hospitals, Dorms & Offices]]></title>
-        <id>https://dev.to/daomauvietnam/cutting-micro-vending-opex-by-85-telemetry-driven-restock-routing-for-hospitals-dorms-offices-42pn</id>
-        <link href="https://dev.to/daomauvietnam/cutting-micro-vending-opex-by-85-telemetry-driven-restock-routing-for-hospitals-dorms-offices-42pn"/>
+        <title type="html"><![CDATA[Designing Reverse-Popularity Trivia Scoring & Live 1v1 Rooms on the Edge]]></title>
+        <id>https://dev.to/sobosuba/designing-reverse-popularity-trivia-scoring-live-1v1-rooms-on-the-edge-3fl2</id>
+        <link href="https://dev.to/sobosuba/designing-reverse-popularity-trivia-scoring-live-1v1-rooms-on-the-edge-3fl2"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fixing Rapid Diffs Navigation and Frontend Hygiene in GitLab]]></title>
-        <id>https://dev.to/mspg1456/fixing-rapid-diffs-navigation-and-frontend-hygiene-in-gitlab-1lnb</id>
-        <link href="https://dev.to/mspg1456/fixing-rapid-diffs-navigation-and-frontend-hygiene-in-gitlab-1lnb"/>
+        <title type="html"><![CDATA[Create an AI Dubbing Tool for Video Content]]></title>
+        <id>https://dev.to/voice_developer/create-an-ai-dubbing-tool-for-video-content-3apl</id>
+        <link href="https://dev.to/voice_developer/create-an-ai-dubbing-tool-for-video-content-3apl"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Skipping Satori WASM: Client-Side Canvas 2D Share Cards on Cloudflare Pages Free Tier]]></title>
-        <id>https://dev.to/fatt/skipping-satori-wasm-client-side-canvas-2d-share-cards-on-cloudflare-pages-free-tier-4dfo</id>
-        <link href="https://dev.to/fatt/skipping-satori-wasm-client-side-canvas-2d-share-cards-on-cloudflare-pages-free-tier-4dfo"/>
+        <title type="html"><![CDATA[After a Worker returns 202 with waitUntil, where do failure and completion show up?]]></title>
+        <id>https://dev.to/hirodeath/after-a-worker-returns-202-with-waituntil-where-do-failure-and-completion-show-up-4lnh</id>
+        <link href="https://dev.to/hirodeath/after-a-worker-returns-202-with-waituntil-where-do-failure-and-completion-show-up-4lnh"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[require() handed back the same object twice: what delete on the cache reloads, and what it leaves behind]]></title>
-        <id>https://dev.to/autocatsol/require-handed-back-the-same-object-twice-what-delete-on-the-cache-reloads-and-what-it-leaves-5b7n</id>
-        <link href="https://dev.to/autocatsol/require-handed-back-the-same-object-twice-what-delete-on-the-cache-reloads-and-what-it-leaves-5b7n"/>
+        <title type="html"><![CDATA[How We Built a Free Client-Side India GST Invoice Generator and Chrome Extension in JavaScript]]></title>
+        <id>https://dev.to/dvibe7ai/how-we-built-a-free-client-side-india-gst-invoice-generator-and-chrome-extension-in-javascript-1mfc</id>
+        <link href="https://dev.to/dvibe7ai/how-we-built-a-free-client-side-india-gst-invoice-generator-and-chrome-extension-in-javascript-1mfc"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hash Generator: Why One Invoice String Gave Me Three Different SHA-256 Hashes in Python 3.11 and Node 22]]></title>
-        <id>https://dev.to/meng_meng_56f17e28e55f140/hash-generator-why-one-invoice-string-gave-me-three-different-sha-256-hashes-in-python-311-and-46gd</id>
-        <link href="https://dev.to/meng_meng_56f17e28e55f140/hash-generator-why-one-invoice-string-gave-me-three-different-sha-256-hashes-in-python-311-and-46gd"/>
+        <title type="html"><![CDATA[React Questions- Part 3]]></title>
+        <id>https://dev.to/arunarivanandam/react-questions-part-3-13pn</id>
+        <link href="https://dev.to/arunarivanandam/react-questions-part-3-13pn"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Online Cat Food Calculator: kcal/kg Labels, Grams, and Why Cups Lie]]></title>
-        <id>https://dev.to/onlinecatfoodcalc/online-cat-food-calculator-kcalkg-labels-grams-and-why-cups-lie-1l1i</id>
-        <link href="https://dev.to/onlinecatfoodcalc/online-cat-food-calculator-kcalkg-labels-grams-and-why-cups-lie-1l1i"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Blurred Text in Screenshots Can Be Reversed (And How I Built a Local HTML5 Canvas Redactor)]]></title>
-        <id>https://dev.to/noureddine_driouech_ca44c/why-blurred-text-in-screenshots-can-be-reversed-and-how-i-built-a-local-html5-canvas-redactor-23b8</id>
-        <link href="https://dev.to/noureddine_driouech_ca44c/why-blurred-text-in-screenshots-can-be-reversed-and-how-i-built-a-local-html5-canvas-redactor-23b8"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[includes finds NaN, indexOf never will: same array, opposite answers]]></title>
-        <id>https://dev.to/shipstackai/includes-finds-nan-indexof-never-will-same-array-opposite-answers-4n6p</id>
-        <link href="https://dev.to/shipstackai/includes-finds-nan-indexof-never-will-same-array-opposite-answers-4n6p"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a waving flag GIF in the browser with Canvas and a 48-line GIF encoder]]></title>
-        <id>https://dev.to/flagmakerfree/building-a-waving-flag-gif-in-the-browser-with-canvas-and-a-48-line-gif-encoder-4i02</id>
-        <link href="https://dev.to/flagmakerfree/building-a-waving-flag-gif-in-the-browser-with-canvas-and-a-48-line-gif-encoder-4i02"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A tour of lupine.native.components: 200+ components for five platforms, in pictures]]></title>
-        <id>https://dev.to/uuware/a-tour-of-lupinenativecomponents-200-components-for-five-platforms-in-pictures-i9k</id>
-        <link href="https://dev.to/uuware/a-tour-of-lupinenativecomponents-200-components-for-five-platforms-in-pictures-i9k"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How much of a freelance payment to set aside for US taxes, in six lines of JavaScript]]></title>
-        <id>https://dev.to/kelvariongames/how-much-of-a-freelance-payment-to-set-aside-for-us-taxes-in-six-lines-of-javascript-2d48</id>
-        <link href="https://dev.to/kelvariongames/how-much-of-a-freelance-payment-to-set-aside-for-us-taxes-in-six-lines-of-javascript-2d48"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Progress claims for construction work in Apps Script: milestones, retention and the ledger behind them]]></title>
-        <id>https://dev.to/aibizautomation/progress-claims-for-construction-work-in-apps-script-milestones-retention-and-the-ledger-behind-2iob</id>
-        <link href="https://dev.to/aibizautomation/progress-claims-for-construction-work-in-apps-script-milestones-retention-and-the-ledger-behind-2iob"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From 79,013 dictionary entries to 400 word wheels: building a daily nine-letter puzzle with no server]]></title>
-        <id>https://dev.to/cx858888prog/from-79013-dictionary-entries-to-400-word-wheels-building-a-daily-nine-letter-puzzle-with-no-2g8o</id>
-        <link href="https://dev.to/cx858888prog/from-79013-dictionary-entries-to-400-word-wheels-building-a-daily-nine-letter-puzzle-with-no-2g8o"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An alg: none token passed four of the five verifiers I wrote]]></title>
-        <id>https://dev.to/autocatsol/an-alg-none-token-passed-four-of-the-five-verifiers-i-wrote-55d4</id>
-        <link href="https://dev.to/autocatsol/an-alg-none-token-passed-four-of-the-five-verifiers-i-wrote-55d4"/>
+        <title type="html"><![CDATA[Cron for a small SaaS: 10 schedules and a tiny Node.js preview script]]></title>
+        <id>https://dev.to/edgrows/cron-for-a-small-saas-10-schedules-and-a-tiny-nodejs-preview-script-3032</id>
+        <link href="https://dev.to/edgrows/cron-for-a-small-saas-10-schedules-and-a-tiny-nodejs-preview-script-3032"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
