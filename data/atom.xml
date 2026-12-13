@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-13T15:02:23.680Z</updated>
+    <updated>2026-12-13T22:02:05.469Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,79 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Dune vs. Avengers is a fight for the soul of blockbuster movies]]></title>
-        <id>https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend</id>
-        <link href="https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"/>
+        <title type="html"><![CDATA[Justice made more music for GTA VI than the rest of their albums combined]]></title>
+        <id>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</id>
+        <link href="https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The best apps to make new friends right now]]></title>
+        <id>https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/</id>
+        <link href="https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’]]></title>
+        <id>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/</id>
+        <link href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Real-Time Tank Arena as a Telegram Mini App on Telegram Serverless (tgcloud)]]></title>
+        <id>https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4</id>
+        <link href="https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript to TypeScript in a Weekend: A Transfer Map]]></title>
+        <id>https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai</id>
+        <link href="https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Supply Chain Attack via Fake Interview]]></title>
+        <id>https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287</id>
+        <link href="https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vitest Browser Mode vs jsdom: 209 Integration Tests in a Real Browser]]></title>
+        <id>https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963</id>
+        <link href="https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Understanding the JavaScript Runtime: Call Stack, Event Loop, and Queues]]></title>
+        <id>https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k</id>
+        <link href="https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built TinyRTE, a free rich text editor for JavaScript and React]]></title>
+        <id>https://dev.to/giridharans1729/i-built-tinyrte-a-free-rich-text-editor-for-javascript-and-react-b5p</id>
+        <link href="https://dev.to/giridharans1729/i-built-tinyrte-a-free-rich-text-editor-for-javascript-and-react-b5p"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML CSS and JavaScript Explained Simply]]></title>
+        <id>https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe</id>
+        <link href="https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Researchers derailed AI cyberattacks with video games]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -29,9 +99,9 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Researchers derailed AI cyberattacks with video games]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"/>
+        <title type="html"><![CDATA[Dune vs. Avengers is a fight for the soul of blockbuster movies]]></title>
+        <id>https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend</id>
+        <link href="https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -64,16 +134,16 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Researchers found that video games like Tetris can hinder AI cyberattacks]]></title>
-        <id>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</id>
-        <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"/>
+        <title type="html"><![CDATA[Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game]]></title>
+        <id>https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/</id>
+        <link href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game]]></title>
-        <id>https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/</id>
-        <link href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"/>
+        <title type="html"><![CDATA[Researchers found that video games like Tetris can hinder AI cyberattacks]]></title>
+        <id>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</id>
+        <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -291,76 +361,6 @@
         <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
         <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
         <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lose and Waste No More Time, Poet]]></title>
-        <id>https://mrmarket.lol/lose-and-waste-no-more-time-poet/</id>
-        <link href="https://mrmarket.lol/lose-and-waste-no-more-time-poet/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apple's password reset is offline with error 503]]></title>
-        <id>https://iforgot.apple.com/</id>
-        <link href="https://iforgot.apple.com/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Dockhold – Tell your AI tool "put this online" and the app stays on]]></title>
-        <id>https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool</id>
-        <link href="https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zap Maintaining stable context size through forgetting]]></title>
-        <id>https://timkellogg.me/blog/2026/12/10/zap</id>
-        <link href="https://timkellogg.me/blog/2026/12/10/zap"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How the Library of Babel can guide you through the Age of Slop]]></title>
-        <id>https://www.gurwinder.blog/p/the-most-enlightening-words-youll</id>
-        <link href="https://www.gurwinder.blog/p/the-most-enlightening-words-youll"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta]]></title>
-        <id>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</id>
-        <link href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: I let an AI agent submit site to startup directories]]></title>
-        <id>https://atkachenko.com/tools/directories</id>
-        <link href="https://atkachenko.com/tools/directories"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Just Discovered My $20 Google Subscription Had a 96GB GPU. Here’s Everything I Do With It.]]></title>
-        <id>https://pub.towardsai.net/i-just-discovered-my-20-google-subscription-had-a-96gb-gpu-heres-everything-i-do-with-it-06aa173af6ee?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-just-discovered-my-20-google-subscription-had-a-96gb-gpu-heres-everything-i-do-with-it-06aa173af6ee?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our Model Outran a Transformer. Then We Made the Transformer Smaller]]></title>
-        <id>https://pub.towardsai.net/our-model-outran-a-transformer-then-we-made-the-transformer-smaller-f8a45111cb09?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/our-model-outran-a-transformer-then-we-made-the-transformer-smaller-f8a45111cb09?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When AI Agents Rewrite Their Own Harnesses, What Justifies Adopting a New Version?]]></title>
-        <id>https://pub.towardsai.net/when-ai-agents-rewrite-their-own-harnesses-what-justifies-adopting-a-new-version-a1dc79d4ae3a?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/when-ai-agents-rewrite-their-own-harnesses-what-justifies-adopting-a-new-version-a1dc79d4ae3a?source=rss----98111c9905da---4"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
