@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-13T13:03:11.269Z</updated>
+    <updated>2026-12-13T15:02:23.680Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Researchers derailed AI cyberattacks with video games]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"/>
+        <title type="html"><![CDATA[Dune vs. Avengers is a fight for the soul of blockbuster movies]]></title>
+        <id>https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend</id>
+        <link href="https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -25,6 +25,13 @@
         <title type="html"><![CDATA[Ledger tells Taproot users to move funds]]></title>
         <id>https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds</id>
         <link href="https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Researchers derailed AI cyberattacks with video games]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -57,6 +64,13 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Researchers found that video games like Tetris can hinder AI cyberattacks]]></title>
+        <id>https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/</id>
+        <link href="https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game]]></title>
         <id>https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/</id>
         <link href="https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/"/>
@@ -64,212 +78,51 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: I let an AI agent submit site to startup directories]]></title>
-        <id>https://atkachenko.com/tools/directories</id>
-        <link href="https://atkachenko.com/tools/directories"/>
+        <title type="html"><![CDATA[Agentic HTML Stack]]></title>
+        <id>https://github.com/beartell/ahtml-stack</id>
+        <link href="https://github.com/beartell/ahtml-stack"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta]]></title>
-        <id>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</id>
-        <link href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"/>
+        <title type="html"><![CDATA[Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon]]></title>
+        <id>https://github.com/zach0028/oxil</id>
+        <link href="https://github.com/zach0028/oxil"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How the Library of Babel can guide you through the Age of Slop]]></title>
-        <id>https://www.gurwinder.blog/p/the-most-enlightening-words-youll</id>
-        <link href="https://www.gurwinder.blog/p/the-most-enlightening-words-youll"/>
+        <title type="html"><![CDATA[Show HN: NextVX – a Rust runtime for decades-old Business BASIC applications]]></title>
+        <id>https://nextvx.com/blog/how-we-built-a-modern-runtime-for-business-basic</id>
+        <link href="https://nextvx.com/blog/how-we-built-a-modern-runtime-for-business-basic"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zap Maintaining stable context size through forgetting]]></title>
-        <id>https://timkellogg.me/blog/2026/12/10/zap</id>
-        <link href="https://timkellogg.me/blog/2026/12/10/zap"/>
+        <title type="html"><![CDATA[Scientists Turn Ordinary Wood into a Transparent Material That Rivals Aluminum]]></title>
+        <id>https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/</id>
+        <link href="https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Dockhold – Tell your AI tool "put this online" and the app stays on]]></title>
-        <id>https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool</id>
-        <link href="https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"/>
+        <title type="html"><![CDATA[Spinning Fluid Orbs in my 3D Liquid Simulation (Ue 5.9) [video]]]></title>
+        <id>https://www.youtube.com/shorts/sD0ts1m2i_8</id>
+        <link href="https://www.youtube.com/shorts/sD0ts1m2i_8"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple's password reset is offline with error 503]]></title>
-        <id>https://iforgot.apple.com/</id>
-        <link href="https://iforgot.apple.com/"/>
+        <title type="html"><![CDATA[First Steps on a New Server]]></title>
+        <id>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</id>
+        <link href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Lose and Waste No More Time, Poet]]></title>
-        <id>https://mrmarket.lol/lose-and-waste-no-more-time-poet/</id>
-        <link href="https://mrmarket.lol/lose-and-waste-no-more-time-poet/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
-        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
-        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta to Ban Third-Party AI Agents via WhatsApp]]></title>
-        <id>https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html</id>
-        <link href="https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
-        <id>https://gmnz.xyz/motorlab/</id>
-        <link href="https://gmnz.xyz/motorlab/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SSH-only operating system for the Macintosh SE]]></title>
-        <id>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</id>
-        <link href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Local Git hook for active code review (Help needed)]]></title>
-        <id>https://afonsopaiva.github.io/kanko/</id>
-        <link href="https://afonsopaiva.github.io/kanko/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)]]></title>
-        <id>https://swarm.tips/research/kuznetsov-topological-completeness/</id>
-        <link href="https://swarm.tips/research/kuznetsov-topological-completeness/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Abliterated Models – Our Ticket to AI Freedom [video]]]></title>
-        <id>https://www.youtube.com/watch?v=BAXINBeihZ0</id>
-        <link href="https://www.youtube.com/watch?v=BAXINBeihZ0"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Astra 6.3 recognizes typing by user, hands partially blocked and keyboard hidden]]></title>
-        <id>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</id>
-        <link href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Baby Julieta received the smallest lungs in the world]]></title>
-        <id>https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html</id>
-        <link href="https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why JRR Tolkien never goes out of date]]></title>
-        <id>https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</id>
-        <link href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A slow SIM game built as an MCP with AI agent as client]]></title>
-        <id>https://eremoterra.com/</id>
-        <link href="https://eremoterra.com/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tactix: Towards a Programmable Strategy Interface for Flexible SAT Solving]]></title>
-        <id>https://arxiv.org/abs/2610.24369</id>
-        <link href="https://arxiv.org/abs/2610.24369"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: BabbleGem.app – send cypher messages to friends]]></title>
-        <id>https://babelgem.app/</id>
-        <link href="https://babelgem.app/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recover access to your User Profile with domain verification]]></title>
-        <id>https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/</id>
-        <link href="https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Faster matrix multiplication formulas verified across 17B equations]]></title>
-        <id>https://github.com/ZortexHQ/fast-matrix-multiplication-certificates</id>
-        <link href="https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Scheduling Is Just Another Async Operation]]></title>
-        <id>https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/</id>
-        <link href="https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Cadamba Flower of Rajasthan – Golden Globes of Nectar]]></title>
-        <id>https://fraterworks.com/a/library/the-cadamba-flower</id>
-        <link href="https://fraterworks.com/a/library/the-cadamba-flower"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tips for Using Cleaning Floppies]]></title>
-        <id>https://dfarq.homeip.net/tips-for-using-cleaning-floppies/</id>
-        <link href="https://dfarq.homeip.net/tips-for-using-cleaning-floppies/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Cornell Notes from YouTube Videos]]></title>
-        <id>https://news.ycombinator.com/item?id=50874266</id>
-        <link href="https://news.ycombinator.com/item?id=50874266"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rustyfiles: A file manager for Windows and macOS that never freezes]]></title>
-        <id>https://rustyfiles.com</id>
-        <link href="https://rustyfiles.com"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I'm still faster than AI (I think)]]></title>
-        <id>https://j11g.com/im-still-faster-than-an-llm-i-think</id>
-        <link href="https://j11g.com/im-still-faster-than-an-llm-i-think"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Bitter Lesson (2019)]]></title>
-        <id>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</id>
-        <link href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: NUPM – package manager with a daemon fast path and one-line installers]]></title>
-        <id>https://github.com/Invarisum/Novium-Universal-Package-Manager</id>
-        <link href="https://github.com/Invarisum/Novium-Universal-Package-Manager"/>
+        <title type="html"><![CDATA[Show HN: AI Council – Code graph and file-anchored knowledge for coding agents]]></title>
+        <id>https://github.com/ai-council-io/ai-council</id>
+        <link href="https://github.com/ai-council-io/ai-council"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -281,9 +134,212 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: AI Council – Code graph and file-anchored knowledge for coding agents]]></title>
-        <id>https://github.com/ai-council-io/ai-council</id>
-        <link href="https://github.com/ai-council-io/ai-council"/>
+        <title type="html"><![CDATA[Show HN: NUPM – package manager with a daemon fast path and one-line installers]]></title>
+        <id>https://github.com/Invarisum/Novium-Universal-Package-Manager</id>
+        <link href="https://github.com/Invarisum/Novium-Universal-Package-Manager"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Bitter Lesson (2019)]]></title>
+        <id>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</id>
+        <link href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I'm still faster than AI (I think)]]></title>
+        <id>https://j11g.com/im-still-faster-than-an-llm-i-think</id>
+        <link href="https://j11g.com/im-still-faster-than-an-llm-i-think"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rustyfiles: A file manager for Windows and macOS that never freezes]]></title>
+        <id>https://rustyfiles.com</id>
+        <link href="https://rustyfiles.com"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Cornell Notes from YouTube Videos]]></title>
+        <id>https://news.ycombinator.com/item?id=50874266</id>
+        <link href="https://news.ycombinator.com/item?id=50874266"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tips for Using Cleaning Floppies]]></title>
+        <id>https://dfarq.homeip.net/tips-for-using-cleaning-floppies/</id>
+        <link href="https://dfarq.homeip.net/tips-for-using-cleaning-floppies/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Cadamba Flower of Rajasthan – Golden Globes of Nectar]]></title>
+        <id>https://fraterworks.com/a/library/the-cadamba-flower</id>
+        <link href="https://fraterworks.com/a/library/the-cadamba-flower"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scheduling Is Just Another Async Operation]]></title>
+        <id>https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/</id>
+        <link href="https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Faster matrix multiplication formulas verified across 17B equations]]></title>
+        <id>https://github.com/ZortexHQ/fast-matrix-multiplication-certificates</id>
+        <link href="https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Recover access to your User Profile with domain verification]]></title>
+        <id>https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/</id>
+        <link href="https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: BabbleGem.app – send cypher messages to friends]]></title>
+        <id>https://babelgem.app/</id>
+        <link href="https://babelgem.app/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tactix: Towards a Programmable Strategy Interface for Flexible SAT Solving]]></title>
+        <id>https://arxiv.org/abs/2610.24369</id>
+        <link href="https://arxiv.org/abs/2610.24369"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: A slow SIM game built as an MCP with AI agent as client]]></title>
+        <id>https://eremoterra.com/</id>
+        <link href="https://eremoterra.com/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why JRR Tolkien never goes out of date]]></title>
+        <id>https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</id>
+        <link href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Baby Julieta received the smallest lungs in the world]]></title>
+        <id>https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html</id>
+        <link href="https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra 6.3 recognizes typing by user, hands partially blocked and keyboard hidden]]></title>
+        <id>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</id>
+        <link href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abliterated Models – Our Ticket to AI Freedom [video]]]></title>
+        <id>https://www.youtube.com/watch?v=BAXINBeihZ0</id>
+        <link href="https://www.youtube.com/watch?v=BAXINBeihZ0"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)]]></title>
+        <id>https://swarm.tips/research/kuznetsov-topological-completeness/</id>
+        <link href="https://swarm.tips/research/kuznetsov-topological-completeness/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Local Git hook for active code review (Help needed)]]></title>
+        <id>https://afonsopaiva.github.io/kanko/</id>
+        <link href="https://afonsopaiva.github.io/kanko/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSH-only operating system for the Macintosh SE]]></title>
+        <id>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</id>
+        <link href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
+        <id>https://gmnz.xyz/motorlab/</id>
+        <link href="https://gmnz.xyz/motorlab/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta to Ban Third-Party AI Agents via WhatsApp]]></title>
+        <id>https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html</id>
+        <link href="https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
+        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
+        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lose and Waste No More Time, Poet]]></title>
+        <id>https://mrmarket.lol/lose-and-waste-no-more-time-poet/</id>
+        <link href="https://mrmarket.lol/lose-and-waste-no-more-time-poet/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple's password reset is offline with error 503]]></title>
+        <id>https://iforgot.apple.com/</id>
+        <link href="https://iforgot.apple.com/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Dockhold – Tell your AI tool "put this online" and the app stays on]]></title>
+        <id>https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool</id>
+        <link href="https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zap Maintaining stable context size through forgetting]]></title>
+        <id>https://timkellogg.me/blog/2026/12/10/zap</id>
+        <link href="https://timkellogg.me/blog/2026/12/10/zap"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How the Library of Babel can guide you through the Age of Slop]]></title>
+        <id>https://www.gurwinder.blog/p/the-most-enlightening-words-youll</id>
+        <link href="https://www.gurwinder.blog/p/the-most-enlightening-words-youll"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta]]></title>
+        <id>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</id>
+        <link href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: I let an AI agent submit site to startup directories]]></title>
+        <id>https://atkachenko.com/tools/directories</id>
+        <link href="https://atkachenko.com/tools/directories"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -305,62 +361,6 @@
         <title type="html"><![CDATA[When AI Agents Rewrite Their Own Harnesses, What Justifies Adopting a New Version?]]></title>
         <id>https://pub.towardsai.net/when-ai-agents-rewrite-their-own-harnesses-what-justifies-adopting-a-new-version-a1dc79d4ae3a?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/when-ai-agents-rewrite-their-own-harnesses-what-justifies-adopting-a-new-version-a1dc79d4ae3a?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[France’s Largest Companies Already Run Thousands of AI Agents.]]></title>
-        <id>https://pub.towardsai.net/frances-largest-companies-already-run-thousands-of-ai-agents-a8aaa07cb290?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/frances-largest-companies-already-run-thousands-of-ai-agents-a8aaa07cb290?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Says Quantum Computers Could Crack a Bitcoin Key in 21 Seconds. Here’s the Catch.]]></title>
-        <id>https://pub.towardsai.net/google-says-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds-heres-the-catch-2cc487fb716e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/google-says-quantum-computers-could-crack-a-bitcoin-key-in-21-seconds-heres-the-catch-2cc487fb716e?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Monolith vs Microservices: What Production Experience Teaches Us]]></title>
-        <id>https://pub.towardsai.net/monolith-vs-microservices-what-production-experience-teaches-us-97439cc4acbe?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/monolith-vs-microservices-what-production-experience-teaches-us-97439cc4acbe?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Your Attention Is the Product: Inside the AI That Keeps You Scrolling on TikTok]]></title>
-        <id>https://pub.towardsai.net/your-attention-is-the-product-inside-the-ai-that-keeps-you-scrolling-on-tiktok-9abef3058755?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/your-attention-is-the-product-inside-the-ai-that-keeps-you-scrolling-on-tiktok-9abef3058755?source=rss----98111c9905da---4"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)]]></title>
-        <id>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</id>
-        <link href="https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-auth-atproto 0.1]]></title>
-        <id>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</id>
-        <link href="https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[expressjs/express]]></title>
-        <id>https://github.com/expressjs/express</id>
-        <link href="https://github.com/expressjs/express"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[neomjs/neo]]></title>
-        <id>https://github.com/neomjs/neo</id>
-        <link href="https://github.com/neomjs/neo"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
