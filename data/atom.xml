@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-13T22:02:05.469Z</updated>
+    <updated>2026-12-14T00:01:54.906Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -36,37 +36,156 @@
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Real-Time Tank Arena as a Telegram Mini App on Telegram Serverless (tgcloud)]]></title>
-        <id>https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4</id>
-        <link href="https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4"/>
+        <title type="html"><![CDATA[A Rex-Native Neovim front end built in Zig]]></title>
+        <id>https://github.com/alexrlocke/neorex</id>
+        <link href="https://github.com/alexrlocke/neorex"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[JavaScript to TypeScript in a Weekend: A Transfer Map]]></title>
-        <id>https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai</id>
-        <link href="https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai"/>
+        <title type="html"><![CDATA[Show HN: PlexCast – Self-hosted Plex radio for Tesla and smart screens]]></title>
+        <id>https://github.com/sajacy/plexcast</id>
+        <link href="https://github.com/sajacy/plexcast"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Supply Chain Attack via Fake Interview]]></title>
-        <id>https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287</id>
-        <link href="https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287"/>
+        <title type="html"><![CDATA[Build Complex Electron Interfaces with Controlled Views]]></title>
+        <id>https://axo.lotl.dev/writing/pico-electron-architecture-deep-dive</id>
+        <link href="https://axo.lotl.dev/writing/pico-electron-architecture-deep-dive"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Vitest Browser Mode vs jsdom: 209 Integration Tests in a Real Browser]]></title>
-        <id>https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963</id>
-        <link href="https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963"/>
+        <title type="html"><![CDATA[Azure Storage experiencing issues across multiple regions]]></title>
+        <id>https://azure.status.microsoft/en-gb/status/</id>
+        <link href="https://azure.status.microsoft/en-gb/status/"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Understanding the JavaScript Runtime: Call Stack, Event Loop, and Queues]]></title>
-        <id>https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k</id>
-        <link href="https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k"/>
+        <title type="html"><![CDATA[Show HN: An etcd-compatible server in Rust backed by SlateDB]]></title>
+        <id>https://github.com/slatedb/slatedb-etcd</id>
+        <link href="https://github.com/slatedb/slatedb-etcd"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Arklet – Native macOS GUI for stock restic with zero lock-in]]></title>
+        <id>https://arklet.app/</id>
+        <link href="https://arklet.app/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Comes for Quantum Field Theory, Partial Solving Yang-Mills Millennium Problem]]></title>
+        <id>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</id>
+        <link href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Is Xsync.Map Still Worth It After Go's Sync.Map Rewrite?]]></title>
+        <id>https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite</id>
+        <link href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories]]></title>
+        <id>https://superglass.dev/</id>
+        <link href="https://superglass.dev/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BBC Russia Editor Steve Rosenberg: Last Man Standing [video]]]></title>
+        <id>https://www.youtube.com/watch?v=gKmU18A89PE</id>
+        <link href="https://www.youtube.com/watch?v=gKmU18A89PE"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPT-6.3 Astra is a beast at video creation and 3D modeling]]></title>
+        <id>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</id>
+        <link href="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SLM 生成式高并发推理引擎：延迟约束下的有效吞吐优化]]></title>
+        <id>https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html</id>
+        <link href="https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FactoryOS: Building an Industrial IoT Platform with ESP32, MQTT, EdgeX Foundry & Node-RED]]></title>
+        <id>https://dev.to/protovisionlab/factoryos-building-an-industrial-iot-platform-with-esp32-mqtt-edgex-foundry-node-red-24lm</id>
+        <link href="https://dev.to/protovisionlab/factoryos-building-an-industrial-iot-platform-with-esp32-mqtt-edgex-foundry-node-red-24lm"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WHtR Calculation Inconsistencies: Why Two Waist-to-Height Ratio Calculators Disagree (and How to Fix It in JavaScript)]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/whtr-calculation-inconsistencies-why-two-waist-to-height-ratio-calculators-disagree-and-how-to-4865</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/whtr-calculation-inconsistencies-why-two-waist-to-height-ratio-calculators-disagree-and-how-to-4865"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why We Built a 16-Bit Pixel-Art RPG in Vanilla Canvas to Teach Technical SEO]]></title>
+        <id>https://dev.to/saascity/why-we-built-a-16-bit-pixel-art-rpg-in-vanilla-canvas-to-teach-technical-seo-58bn</id>
+        <link href="https://dev.to/saascity/why-we-built-a-16-bit-pixel-art-rpg-in-vanilla-canvas-to-teach-technical-seo-58bn"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Typed Central Bank Exchange Rates Client in TypeScript (with Zod Validation)]]></title>
+        <id>https://dev.to/jessica_99/a-typed-central-bank-exchange-rates-client-in-typescript-with-zod-validation-2ki4</id>
+        <link href="https://dev.to/jessica_99/a-typed-central-bank-exchange-rates-client-in-typescript-with-zod-validation-2ki4"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Browser ffmpeg.wasm vs. Cloud Workers: Lessons From Building 50+ Zero-Login Video Ad Tools]]></title>
+        <id>https://dev.to/mediaatlas/browser-ffmpegwasm-vs-cloud-workers-lessons-from-building-50-zero-login-video-ad-tools-2e26</id>
+        <link href="https://dev.to/mediaatlas/browser-ffmpegwasm-vs-cloud-workers-lessons-from-building-50-zero-login-video-ad-tools-2e26"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Saju Month Pillars and 10-Year Luck Cycles in JavaScript: Finding the Solar Terms]]></title>
+        <id>https://dev.to/saju_lucky/saju-month-pillars-and-10-year-luck-cycles-in-javascript-finding-the-solar-terms-2im6</id>
+        <link href="https://dev.to/saju_lucky/saju-month-pillars-and-10-year-luck-cycles-in-javascript-finding-the-solar-terms-2im6"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DocuSign's 100-Envelope Trap vs. SignWell, Dropbox Sign & PandaDoc (Dec 2026): Modeling E-Sign 3-Year Costs in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/docusigns-100-envelope-trap-vs-signwell-dropbox-sign-pandadoc-dec-2026-modeling-e-sign-5247</id>
+        <link href="https://dev.to/mscsupport2026lab/docusigns-100-envelope-trap-vs-signwell-dropbox-sign-pandadoc-dec-2026-modeling-e-sign-5247"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Zero-Dependency Engineering Calculators in Vanilla JS (NEC 440 HVAC Example)]]></title>
+        <id>https://dev.to/angsou34droid/building-zero-dependency-engineering-calculators-in-vanilla-js-nec-440-hvac-example-3ia0</id>
+        <link href="https://dev.to/angsou34droid/building-zero-dependency-engineering-calculators-in-vanilla-js-nec-440-hvac-example-3ia0"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scheduling a Central Bank Rate Sync: Cron, available_by_utc and Retries]]></title>
+        <id>https://dev.to/john_william_london/scheduling-a-central-bank-rate-sync-cron-availablebyutc-and-retries-144e</id>
+        <link href="https://dev.to/john_william_london/scheduling-a-central-bank-rate-sync-cron-availablebyutc-and-retries-144e"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HTML CSS and JavaScript Explained Simply]]></title>
+        <id>https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe</id>
+        <link href="https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
@@ -78,9 +197,37 @@
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[HTML CSS and JavaScript Explained Simply]]></title>
-        <id>https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe</id>
-        <link href="https://dev.to/cpntech/html-css-and-javascript-explained-simply-2khe"/>
+        <title type="html"><![CDATA[Understanding the JavaScript Runtime: Call Stack, Event Loop, and Queues]]></title>
+        <id>https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k</id>
+        <link href="https://dev.to/elite_dev/understanding-the-javascript-runtime-call-stack-event-loop-and-queues-4n7k"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vitest Browser Mode vs jsdom: 209 Integration Tests in a Real Browser]]></title>
+        <id>https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963</id>
+        <link href="https://dev.to/kevinccbsg/vitest-browser-mode-vs-jsdom-209-integration-tests-in-a-real-browser-3963"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Supply Chain Attack via Fake Interview]]></title>
+        <id>https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287</id>
+        <link href="https://dev.to/bitsabhi/supply-chain-attack-via-fake-interview-5287"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript to TypeScript in a Weekend: A Transfer Map]]></title>
+        <id>https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai</id>
+        <link href="https://dev.to/baqer/javascript-to-typescript-in-a-weekend-a-transfer-map-dai"/>
+        <updated>2026-12-13T16:00:00.000Z</updated>
+        <published>2026-12-13T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Real-Time Tank Arena as a Telegram Mini App on Telegram Serverless (tgcloud)]]></title>
+        <id>https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4</id>
+        <link href="https://dev.to/peter_franco/building-a-real-time-tank-arena-as-a-telegram-mini-app-on-telegram-serverless-tgcloud-1gj4"/>
         <updated>2026-12-13T16:00:00.000Z</updated>
         <published>2026-12-13T16:00:00.000Z</published>
     </entry>
@@ -106,16 +253,9 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rocco Essential Fridge Review: Is the New Model Worth It?]]></title>
-        <id>https://www.wired.com/review/rocco-essential-fridge/</id>
-        <link href="https://www.wired.com/review/rocco-essential-fridge/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here]]></title>
-        <id>https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/</id>
-        <link href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"/>
+        <title type="html"><![CDATA[In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question]]></title>
+        <id>https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/</id>
+        <link href="https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -127,9 +267,16 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question]]></title>
-        <id>https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/</id>
-        <link href="https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/"/>
+        <title type="html"><![CDATA[I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here]]></title>
+        <id>https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/</id>
+        <link href="https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"/>
+        <updated>2026-12-12T16:00:00.000Z</updated>
+        <published>2026-12-12T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rocco Essential Fridge Review: Is the New Model Worth It?]]></title>
+        <id>https://www.wired.com/review/rocco-essential-fridge/</id>
+        <link href="https://www.wired.com/review/rocco-essential-fridge/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -148,205 +295,58 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Agentic HTML Stack]]></title>
-        <id>https://github.com/beartell/ahtml-stack</id>
-        <link href="https://github.com/beartell/ahtml-stack"/>
+        <title type="html"><![CDATA[Show HN: I let an AI agent submit site to startup directories]]></title>
+        <id>https://atkachenko.com/tools/directories</id>
+        <link href="https://atkachenko.com/tools/directories"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon]]></title>
-        <id>https://github.com/zach0028/oxil</id>
-        <link href="https://github.com/zach0028/oxil"/>
+        <title type="html"><![CDATA[Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta]]></title>
+        <id>https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/</id>
+        <link href="https://engineering.fb.com/2026/12/10/security/oblivious-http-ohttp-raising-the-bar-for-privacy-at-meta/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: NextVX – a Rust runtime for decades-old Business BASIC applications]]></title>
-        <id>https://nextvx.com/blog/how-we-built-a-modern-runtime-for-business-basic</id>
-        <link href="https://nextvx.com/blog/how-we-built-a-modern-runtime-for-business-basic"/>
+        <title type="html"><![CDATA[How the Library of Babel can guide you through the Age of Slop]]></title>
+        <id>https://www.gurwinder.blog/p/the-most-enlightening-words-youll</id>
+        <link href="https://www.gurwinder.blog/p/the-most-enlightening-words-youll"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scientists Turn Ordinary Wood into a Transparent Material That Rivals Aluminum]]></title>
-        <id>https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/</id>
-        <link href="https://scitechdaily.com/scientists-turn-ordinary-wood-into-a-transparent-material-that-rivals-aluminum/"/>
+        <title type="html"><![CDATA[Zap Maintaining stable context size through forgetting]]></title>
+        <id>https://timkellogg.me/blog/2026/12/10/zap</id>
+        <link href="https://timkellogg.me/blog/2026/12/10/zap"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Spinning Fluid Orbs in my 3D Liquid Simulation (Ue 5.9) [video]]]></title>
-        <id>https://www.youtube.com/shorts/sD0ts1m2i_8</id>
-        <link href="https://www.youtube.com/shorts/sD0ts1m2i_8"/>
+        <title type="html"><![CDATA[Show HN: Dockhold – Tell your AI tool "put this online" and the app stays on]]></title>
+        <id>https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool</id>
+        <link href="https://dockhold.eu/docs/recipes/deploy-from-your-ai-tool"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[First Steps on a New Server]]></title>
-        <id>https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</id>
-        <link href="https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"/>
+        <title type="html"><![CDATA[Apple's password reset is offline with error 503]]></title>
+        <id>https://iforgot.apple.com/</id>
+        <link href="https://iforgot.apple.com/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: AI Council – Code graph and file-anchored knowledge for coding agents]]></title>
-        <id>https://github.com/ai-council-io/ai-council</id>
-        <link href="https://github.com/ai-council-io/ai-council"/>
+        <title type="html"><![CDATA[Lose and Waste No More Time, Poet]]></title>
+        <id>https://mrmarket.lol/lose-and-waste-no-more-time-poet/</id>
+        <link href="https://mrmarket.lol/lose-and-waste-no-more-time-poet/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[EU organizations join forces to advance a resilient open-source alternative]]></title>
-        <id>https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative</id>
-        <link href="https://www.cigref.fr/european-organizations-join-forces-to-advance-a-resilient-open-source-alternative"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: NUPM – package manager with a daemon fast path and one-line installers]]></title>
-        <id>https://github.com/Invarisum/Novium-Universal-Package-Manager</id>
-        <link href="https://github.com/Invarisum/Novium-Universal-Package-Manager"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Bitter Lesson (2019)]]></title>
-        <id>http://www.incompleteideas.net/IncIdeas/BitterLesson.html</id>
-        <link href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I'm still faster than AI (I think)]]></title>
-        <id>https://j11g.com/im-still-faster-than-an-llm-i-think</id>
-        <link href="https://j11g.com/im-still-faster-than-an-llm-i-think"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rustyfiles: A file manager for Windows and macOS that never freezes]]></title>
-        <id>https://rustyfiles.com</id>
-        <link href="https://rustyfiles.com"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Cornell Notes from YouTube Videos]]></title>
-        <id>https://news.ycombinator.com/item?id=50874266</id>
-        <link href="https://news.ycombinator.com/item?id=50874266"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tips for Using Cleaning Floppies]]></title>
-        <id>https://dfarq.homeip.net/tips-for-using-cleaning-floppies/</id>
-        <link href="https://dfarq.homeip.net/tips-for-using-cleaning-floppies/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Cadamba Flower of Rajasthan – Golden Globes of Nectar]]></title>
-        <id>https://fraterworks.com/a/library/the-cadamba-flower</id>
-        <link href="https://fraterworks.com/a/library/the-cadamba-flower"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Scheduling Is Just Another Async Operation]]></title>
-        <id>https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/</id>
-        <link href="https://ericniebler.com/2026/12/11/scheduling-is-just-another-async-operation/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Faster matrix multiplication formulas verified across 17B equations]]></title>
-        <id>https://github.com/ZortexHQ/fast-matrix-multiplication-certificates</id>
-        <link href="https://github.com/ZortexHQ/fast-matrix-multiplication-certificates"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Recover access to your User Profile with domain verification]]></title>
-        <id>https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/</id>
-        <link href="https://developers.cloudflare.com/changelog/post/2026-12-10-self-serve-recovery-domain-verification/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: BabbleGem.app – send cypher messages to friends]]></title>
-        <id>https://babelgem.app/</id>
-        <link href="https://babelgem.app/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tactix: Towards a Programmable Strategy Interface for Flexible SAT Solving]]></title>
-        <id>https://arxiv.org/abs/2610.24369</id>
-        <link href="https://arxiv.org/abs/2610.24369"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A slow SIM game built as an MCP with AI agent as client]]></title>
-        <id>https://eremoterra.com/</id>
-        <link href="https://eremoterra.com/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why JRR Tolkien never goes out of date]]></title>
-        <id>https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date</id>
-        <link href="https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Baby Julieta received the smallest lungs in the world]]></title>
-        <id>https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html</id>
-        <link href="https://english.elpais.com/science-tech/2026-12-11/how-baby-julieta-received-the-smallest-lungs-in-the-world.html"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Astra 6.3 recognizes typing by user, hands partially blocked and keyboard hidden]]></title>
-        <id>https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/</id>
-        <link href="https://www.reddit.com/r/OpenAI/comments/1yj4jm9/astra_63_can_figure_out_what_i_am_typing_from/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Abliterated Models – Our Ticket to AI Freedom [video]]]></title>
-        <id>https://www.youtube.com/watch?v=BAXINBeihZ0</id>
-        <link href="https://www.youtube.com/watch?v=BAXINBeihZ0"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Machine-verified Lean 4 disproof of Kuznetsov's Problem (1975)]]></title>
-        <id>https://swarm.tips/research/kuznetsov-topological-completeness/</id>
-        <link href="https://swarm.tips/research/kuznetsov-topological-completeness/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Local Git hook for active code review (Help needed)]]></title>
-        <id>https://afonsopaiva.github.io/kanko/</id>
-        <link href="https://afonsopaiva.github.io/kanko/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SSH-only operating system for the Macintosh SE]]></title>
-        <id>https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/</id>
-        <link href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/"/>
-        <updated>2026-12-12T16:00:00.000Z</updated>
-        <published>2026-12-12T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
-        <id>https://gmnz.xyz/motorlab/</id>
-        <link href="https://gmnz.xyz/motorlab/"/>
+        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
+        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
+        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
@@ -358,9 +358,9 @@
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GPT-6.3 Astra First model to get all of the hardest radiology images right]]></title>
-        <id>https://twitter.com/elietoubiana/status/2131530157823594789</id>
-        <link href="https://twitter.com/elietoubiana/status/2131530157823594789"/>
+        <title type="html"><![CDATA[Show HN: Interactive 3D Engine for Learning]]></title>
+        <id>https://gmnz.xyz/motorlab/</id>
+        <link href="https://gmnz.xyz/motorlab/"/>
         <updated>2026-12-12T16:00:00.000Z</updated>
         <published>2026-12-12T16:00:00.000Z</published>
     </entry>
