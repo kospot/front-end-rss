@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-14 23:03:31。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-15 06:01:48。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -9,12 +9,11 @@
 
 - [2026-12-10-Cách-khởi-động-project-Vue](https://dev.to/kimhieu-dev/cach-khoi-dong-project-vue-43m6) 
 - [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) 
-- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
+- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-11-19-Keeping-Localized-Converter-Content-and-URLs-in-Sync-in-Vue](https://dev.to/begoodtool/keeping-localized-converter-content-and-urls-in-sync-in-vue-d56) 
 - [2026-11-18-Resetting-Vue-State-When-Related-Converter-Routes-Reuse-One-Component](https://dev.to/begoodtool/resetting-vue-state-when-related-converter-routes-reuse-one-component-3hgb) 
 - [2026-11-17-Building-a-Zero-Login,-Ephemeral-Chat-App-with-Vue.js-and-Supabase-feat.-QR-Invites](https://dev.to/dixitcoder/building-a-zero-login-ephemeral-chat-app-with-vuejs-and-supabase-feat-qr-invites-o5k) 
-- [2026-11-15-Shifting-Compute-to-the-Client:-Architecture-and-Advantages-of-Zero-Backend-File-Utilities](https://dev.to/janith_madusanka_49129a13/shifting-compute-to-the-client-architecture-and-advantages-of-zero-backend-file-utilities-o86) 
 - [2026-12-14-An-Irreducible-Quantum-Advantage-in-Aligning-World-Models-with-Reality](https://arxiv.org/abs/2608.19779) 
 - [2026-12-11-LOCAL:-Local-Curvature-Advantage-Logit-Regression-for-Scalable-Policy-Optimization](https://arxiv.org/abs/2612.04462) 
 - [2026-12-10-On-a-joint-simultaneous-learning-of-relevant-feature-subsets-and-subspaces-in-regression-like-problems](https://arxiv.org/abs/2607.28080) 
@@ -28,4 +27,3 @@
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government) 
 - [2026-11-27-The-AI-labs-are-rumored-to-have-results-relevant-to-crypto](https://twitter.com/secparam/status/2126079107817787693) 
 - [2026-11-17-Quvanti-Labs](https://news.ycombinator.com/item?id=50523886) 
-- [2026-11-15-Show-HN:-Vantage-V-AI-–-2-bit-ternary-KV-cache-with-attention-sinks](https://github.com/khoadev-vn/VANTAGE-V-AI) 
