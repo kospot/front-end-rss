@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-15 23:01:55。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-16 06:01:52。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 招聘面试
 
@@ -7,9 +7,9 @@
 
 
 
-- [2026-11-16-Comparing-subscription-offers-with-a-small,-auditable-cost-function](https://dev.to/tihmlo_90/comparing-subscription-offers-with-a-small-auditable-cost-function-5c34) 
 - [2026-12-09-Westinghouse-BoD-Approves-AP1000-Indicative-Offer-for-Saudi-Arabia](https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia) 
 - [2026-11-23-Tesla-FSD-V15-offers-visualizations-that-distract-from-"25x"](https://www.forbes.com/sites/bradtempleton/2026/11/22/tesla-fsd-v15-offers-stunning-visualizations-that-distract-from-25x/) 
+- [2026-12-16-Apple-expands-the-App-Store’s-business-model-by-letting-devs-offer-group-subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/) 
 - [2026-12-15-OpenAI’s-Skydive-offers-high-speed-voice-controlled-computer-use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) 
 - [2026-12-01-Eight-Sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices](https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/) 
 - [2026-12-10-Lovehoney-Coupon-Offers:-70%-Off](https://www.wired.com/story/lovehoney-discount-code/) 
