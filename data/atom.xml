@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-15T00:01:03.490Z</updated>
+    <updated>2026-12-15T02:01:36.430Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -78,16 +78,16 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kodiak AI makes the leap to commercial driverless trucking on public highways]]></title>
-        <id>https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</id>
-        <link href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"/>
+        <title type="html"><![CDATA[Oracle said it immediately sold Microsoft’s abandoned GPUs]]></title>
+        <id>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/</id>
+        <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This iPhone app re-creates the iPod — and turns the Duo into an iTunes library]]></title>
-        <id>https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/</id>
-        <link href="https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"/>
+        <title type="html"><![CDATA[Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise]]></title>
+        <id>https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/</id>
+        <link href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
@@ -99,9 +99,16 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise]]></title>
-        <id>https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/</id>
-        <link href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"/>
+        <title type="html"><![CDATA[This iPhone app re-creates the iPod — and turns the Duo into an iTunes library]]></title>
+        <id>https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/</id>
+        <link href="https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kodiak AI makes the leap to commercial driverless trucking on public highways]]></title>
+        <id>https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</id>
+        <link href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
@@ -197,13 +204,6 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[LLM Evaluation 110: LLM Leaderboards — How to Read Them Without Getting Fooled]]></title>
-        <id>https://pub.towardsai.net/llm-evaluation-110-llm-leaderboards-how-to-read-them-without-getting-fooled-f3c46b43e016?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/llm-evaluation-110-llm-leaderboards-how-to-read-them-without-getting-fooled-f3c46b43e016?source=rss----98111c9905da---4"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Astra Costs More per Token Than Fable 5.2, and Still Wins The Bill]]></title>
         <id>https://pub.towardsai.net/astra-costs-more-per-token-than-fable-5-2-and-still-wins-the-bill-aa6726beec65?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/astra-costs-more-per-token-than-fable-5-2-and-still-wins-the-bill-aa6726beec65?source=rss----98111c9905da---4"/>
@@ -211,79 +211,86 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built a 100% Offline Bank Statement PDF Multi-Sheet Excel (.xlsx) Converter in Vanilla Browser JS]]></title>
-        <id>https://dev.to/ledgerlocal/how-i-built-a-100-offline-bank-statement-pdf-multi-sheet-excel-xlsx-converter-in-vanilla-5ek9</id>
-        <link href="https://dev.to/ledgerlocal/how-i-built-a-100-offline-bank-statement-pdf-multi-sheet-excel-xlsx-converter-in-vanilla-5ek9"/>
+        <title type="html"><![CDATA[LLM Evaluation 110: LLM Leaderboards — How to Read Them Without Getting Fooled]]></title>
+        <id>https://pub.towardsai.net/llm-evaluation-110-llm-leaderboards-how-to-read-them-without-getting-fooled-f3c46b43e016?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/llm-evaluation-110-llm-leaderboards-how-to-read-them-without-getting-fooled-f3c46b43e016?source=rss----98111c9905da---4"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Auditing n8n Workflow JSON Offline: Catching Hardcoded Keys, Unauthenticated Webhooks, and Silent Error Swallows]]></title>
-        <id>https://dev.to/loaitayem/auditing-n8n-workflow-json-offline-catching-hardcoded-keys-unauthenticated-webhooks-and-silent-1c42</id>
-        <link href="https://dev.to/loaitayem/auditing-n8n-workflow-json-offline-catching-hardcoded-keys-unauthenticated-webhooks-and-silent-1c42"/>
+        <title type="html"><![CDATA[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)]]></title>
+        <id>https://simonwillison.net/2026/Dec/14/refactoring-tables/</id>
+        <link href="https://simonwillison.net/2026/Dec/14/refactoring-tables/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gulf and Middle East Central Bank Rates: Pegs, Crosses and Weekends in Code]]></title>
-        <id>https://dev.to/jessica_99/gulf-and-middle-east-central-bank-rates-pegs-crosses-and-weekends-in-code-4inf</id>
-        <link href="https://dev.to/jessica_99/gulf-and-middle-east-central-bank-rates-pegs-crosses-and-weekends-in-code-4inf"/>
+        <title type="html"><![CDATA[Building a CO2 cylinder duration calculator in vanilla JS]]></title>
+        <id>https://dev.to/luke_9fc4c3c67a3ee14/building-a-co2-cylinder-duration-calculator-in-vanilla-js-2b07</id>
+        <link href="https://dev.to/luke_9fc4c3c67a3ee14/building-a-co2-cylinder-duration-calculator-in-vanilla-js-2b07"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bank of Canada Valet API: Daily Exchange Rates (FXUSDCAD) in JavaScript and Python]]></title>
-        <id>https://dev.to/john_william_london/bank-of-canada-valet-api-daily-exchange-rates-fxusdcad-in-javascript-and-python-cah</id>
-        <link href="https://dev.to/john_william_london/bank-of-canada-valet-api-daily-exchange-rates-fxusdcad-in-javascript-and-python-cah"/>
+        <title type="html"><![CDATA[My extension's best export couldn't be imported back. Fixing that meant deciding what to reject.]]></title>
+        <id>https://dev.to/alapha888/my-extensions-best-export-couldnt-be-imported-back-fixing-that-meant-deciding-what-to-reject-1in2</id>
+        <link href="https://dev.to/alapha888/my-extensions-best-export-couldnt-be-imported-back-fixing-that-meant-deciding-what-to-reject-1in2"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why `0 0 */2 * *` and `env.TITLE` Expansion Quietly Break GitHub Actions Workflows]]></title>
-        <id>https://dev.to/loaitayem/why-0-0-2-and-envtitle-expansion-quietly-break-github-actions-workflows-810</id>
-        <link href="https://dev.to/loaitayem/why-0-0-2-and-envtitle-expansion-quietly-break-github-actions-workflows-810"/>
+        <title type="html"><![CDATA[Zero Frameworks, 17 Custom Game Worlds: Building a 4-Language Static Site with Procedural Web Audio and First-Party Analytics]]></title>
+        <id>https://dev.to/lumiogames/zero-frameworks-17-custom-game-worlds-building-a-4-language-static-site-with-procedural-web-audio-1f2c</id>
+        <link href="https://dev.to/lumiogames/zero-frameworks-17-custom-game-worlds-building-a-4-language-static-site-with-procedural-web-audio-1f2c"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Sacred Timeline: Building an Interactive, Git-Style Map of the MCU]]></title>
-        <id>https://dev.to/kartiksabale/the-sacred-timeline-building-an-interactive-git-style-map-of-the-mcu-3i89</id>
-        <link href="https://dev.to/kartiksabale/the-sacred-timeline-building-an-interactive-git-style-map-of-the-mcu-3i89"/>
+        <title type="html"><![CDATA[How to make MP4s FastStart-ready for TikTok in the browser (no re-encoding)]]></title>
+        <id>https://dev.to/hazemethod/how-to-make-mp4s-faststart-ready-for-tiktok-in-the-browser-no-re-encoding-2750</id>
+        <link href="https://dev.to/hazemethod/how-to-make-mp4s-faststart-ready-for-tiktok-in-the-browser-no-re-encoding-2750"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Parsing US steel shape names to get tonnage: a small JavaScript function]]></title>
-        <id>https://dev.to/wayopener/parsing-us-steel-shape-names-to-get-tonnage-a-small-javascript-function-2546</id>
-        <link href="https://dev.to/wayopener/parsing-us-steel-shape-names-to-get-tonnage-a-small-javascript-function-2546"/>
+        <title type="html"><![CDATA[90-Day Part-Time Micro-Vending P&L in Vietnam: Running 3 Smart-Locker Slots in 40 Min/Week (2026)]]></title>
+        <id>https://dev.to/daomauvietnam/90-day-part-time-micro-vending-pl-in-vietnam-running-3-smart-locker-slots-in-40-minweek-2026-29gh</id>
+        <link href="https://dev.to/daomauvietnam/90-day-part-time-micro-vending-pl-in-vietnam-running-3-smart-locker-slots-in-40-minweek-2026-29gh"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your Site Ranks on Google but ChatGPT Sees an Empty Page: Lessons from 138 Saudi Websites]]></title>
-        <id>https://dev.to/askgibreel/your-site-ranks-on-google-but-chatgpt-sees-an-empty-page-lessons-from-138-saudi-websites-4a6j</id>
-        <link href="https://dev.to/askgibreel/your-site-ranks-on-google-but-chatgpt-sees-an-empty-page-lessons-from-138-saudi-websites-4a6j"/>
+        <title type="html"><![CDATA[Does CORS stop CSRF? Understanding Web Security Misconceptions]]></title>
+        <id>https://dev.to/abipasundan/does-cors-stop-csrf-understanding-web-security-misconceptions-4ogi</id>
+        <link href="https://dev.to/abipasundan/does-cors-stop-csrf-understanding-web-security-misconceptions-4ogi"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Catch hallucinated numbers in RAG answers, with no model calls]]></title>
-        <id>https://dev.to/devildev/catch-hallucinated-numbers-in-rag-answers-with-no-model-calls-13a2</id>
-        <link href="https://dev.to/devildev/catch-hallucinated-numbers-in-rag-answers-with-no-model-calls-13a2"/>
+        <title type="html"><![CDATA[I Built a Zero-Dependency CLI + MCP Server to Cure AI Coding Agent "Context Rot" and Host Machine Thrashing]]></title>
+        <id>https://dev.to/shuaigeshangba/i-built-a-zero-dependency-cli-mcp-server-to-cure-ai-coding-agent-context-rot-and-host-machine-127c</id>
+        <link href="https://dev.to/shuaigeshangba/i-built-a-zero-dependency-cli-mcp-server-to-cure-ai-coding-agent-context-rot-and-host-machine-127c"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Zero-Dependency Playwright, CSS & XPath Locator Inspector That Auto-Detects getByRole Substring Collisions]]></title>
-        <id>https://dev.to/le_ngocthanhtamapp_350/building-a-zero-dependency-playwright-css-xpath-locator-inspector-that-auto-detects-getbyrole-59</id>
-        <link href="https://dev.to/le_ngocthanhtamapp_350/building-a-zero-dependency-playwright-css-xpath-locator-inspector-that-auto-detects-getbyrole-59"/>
+        <title type="html"><![CDATA[Building a Fast Static Meta Quest VR Game Wiki with Client-Side Monster Counterplay Filters]]></title>
+        <id>https://dev.to/kanetools/building-a-fast-static-meta-quest-vr-game-wiki-with-client-side-monster-counterplay-filters-52o0</id>
+        <link href="https://dev.to/kanetools/building-a-fast-static-meta-quest-vr-game-wiki-with-client-side-monster-counterplay-filters-52o0"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Taps cost more than pixels: route-testing a 24-second lawn mowing game with a headless bot]]></title>
-        <id>https://dev.to/cx858888prog/taps-cost-more-than-pixels-route-testing-a-24-second-lawn-mowing-game-with-a-headless-bot-2dl8</id>
-        <link href="https://dev.to/cx858888prog/taps-cost-more-than-pixels-route-testing-a-24-second-lawn-mowing-game-with-a-headless-bot-2dl8"/>
+        <title type="html"><![CDATA[SatisCode: The Simple, Begginner friendly IDE]]></title>
+        <id>https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b</id>
+        <link href="https://dev.to/necoz/satiscode-the-simple-begginner-friendly-ide-4i2b"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[J'ai fait des feux d'artifice en Canvas qui remplissent le ciel à chaque ami (13 essais et chiffres mesurés)]]></title>
+        <id>https://dev.to/secretadvent/jai-fait-des-feux-dartifice-en-canvas-qui-remplissent-le-ciel-a-chaque-ami-13-essais-et-chiffres-1khl</id>
+        <link href="https://dev.to/secretadvent/jai-fait-des-feux-dartifice-en-canvas-qui-remplissent-le-ciel-a-chaque-ami-13-essais-et-chiffres-1khl"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
@@ -295,73 +302,66 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[从 iPhone Duo 到 Mac，听开发者聊 Apple 游戏体验]]></title>
-        <id>https://sspai.com/post/120661</id>
-        <link href="https://sspai.com/post/120661"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Taps cost more than pixels: route-testing a 24-second lawn mowing game with a headless bot]]></title>
+        <id>https://dev.to/cx858888prog/taps-cost-more-than-pixels-route-testing-a-24-second-lawn-mowing-game-with-a-headless-bot-2dl8</id>
+        <link href="https://dev.to/cx858888prog/taps-cost-more-than-pixels-route-testing-a-24-second-lawn-mowing-game-with-a-headless-bot-2dl8"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Justice made more music for GTA VI than the rest of their albums combined]]></title>
-        <id>https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview</id>
-        <link href="https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Building a Zero-Dependency Playwright, CSS & XPath Locator Inspector That Auto-Detects getByRole Substring Collisions]]></title>
+        <id>https://dev.to/le_ngocthanhtamapp_350/building-a-zero-dependency-playwright-css-xpath-locator-inspector-that-auto-detects-getbyrole-59</id>
+        <link href="https://dev.to/le_ngocthanhtamapp_350/building-a-zero-dependency-playwright-css-xpath-locator-inspector-that-auto-detects-getbyrole-59"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Xbox walks back profanity suspensions over GTA 6 achievement]]></title>
-        <id>https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban</id>
-        <link href="https://www.theverge.com/games/1055594/microsoft-xbox-gta-6-profanity-achievement-ban"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Catch hallucinated numbers in RAG answers, with no model calls]]></title>
+        <id>https://dev.to/devildev/catch-hallucinated-numbers-in-rag-answers-with-no-model-calls-13a2</id>
+        <link href="https://dev.to/devildev/catch-hallucinated-numbers-in-rag-answers-with-no-model-calls-13a2"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Publishers say Meta planned book-scanning operation to train AI on millions of titles]]></title>
-        <id>https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning</id>
-        <link href="https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Your Site Ranks on Google but ChatGPT Sees an Empty Page: Lessons from 138 Saudi Websites]]></title>
+        <id>https://dev.to/askgibreel/your-site-ranks-on-google-but-chatgpt-sees-an-empty-page-lessons-from-138-saudi-websites-4a6j</id>
+        <link href="https://dev.to/askgibreel/your-site-ranks-on-google-but-chatgpt-sees-an-empty-page-lessons-from-138-saudi-websites-4a6j"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Our Favorite Oakywood Office Accessories Are Up to 30 Percent Off]]></title>
-        <id>https://www.wired.com/story/best-oakywood-deals-december-2026/</id>
-        <link href="https://www.wired.com/story/best-oakywood-deals-december-2026/"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Parsing US steel shape names to get tonnage: a small JavaScript function]]></title>
+        <id>https://dev.to/wayopener/parsing-us-steel-shape-names-to-get-tonnage-a-small-javascript-function-2546</id>
+        <link href="https://dev.to/wayopener/parsing-us-steel-shape-names-to-get-tonnage-a-small-javascript-function-2546"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The best apps to make new friends right now]]></title>
-        <id>https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/</id>
-        <link href="https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[The Sacred Timeline: Building an Interactive, Git-Style Map of the MCU]]></title>
+        <id>https://dev.to/kartiksabale/the-sacred-timeline-building-an-interactive-git-style-map-of-the-mcu-3i89</id>
+        <link href="https://dev.to/kartiksabale/the-sacred-timeline-building-an-interactive-git-style-map-of-the-mcu-3i89"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’]]></title>
-        <id>https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/</id>
-        <link href="https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why `0 0 */2 * *` and `env.TITLE` Expansion Quietly Break GitHub Actions Workflows]]></title>
+        <id>https://dev.to/loaitayem/why-0-0-2-and-envtitle-expansion-quietly-break-github-actions-workflows-810</id>
+        <link href="https://dev.to/loaitayem/why-0-0-2-and-envtitle-expansion-quietly-break-github-actions-workflows-810"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rust can do better than realloc()]]></title>
-        <id>https://belkadan.com/blog/2026/12/realloc/</id>
-        <link href="https://belkadan.com/blog/2026/12/realloc/"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Bank of Canada Valet API: Daily Exchange Rates (FXUSDCAD) in JavaScript and Python]]></title>
+        <id>https://dev.to/john_william_london/bank-of-canada-valet-api-daily-exchange-rates-fxusdcad-in-javascript-and-python-cah</id>
+        <link href="https://dev.to/john_william_london/bank-of-canada-valet-api-daily-exchange-rates-fxusdcad-in-javascript-and-python-cah"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why does Reddit show negative karma for comments but not posts?]]></title>
-        <id>https://reddit.com/r/NoStupidQuestions/comments/7agkuj/why_does_reddit_show_negative_karma_for_comments/dp</id>
-        <link href="https://reddit.com/r/NoStupidQuestions/comments/7agkuj/why_does_reddit_show_negative_karma_for_comments/dp"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vite backdoor _sw_RPC steals Claude Code, Codex and Antigravity logins]]></title>
-        <id>https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity</id>
-        <link href="https://www.lupovis.io/blog/vite-sw-rpc-backdoor-claude-codex-antigravity"/>
-        <updated>2026-12-13T16:00:00.000Z</updated>
-        <published>2026-12-13T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Gulf and Middle East Central Bank Rates: Pegs, Crosses and Weekends in Code]]></title>
+        <id>https://dev.to/jessica_99/gulf-and-middle-east-central-bank-rates-pegs-crosses-and-weekends-in-code-4inf</id>
+        <link href="https://dev.to/jessica_99/gulf-and-middle-east-central-bank-rates-pegs-crosses-and-weekends-in-code-4inf"/>
+        <updated>2026-12-14T16:00:00.000Z</updated>
+        <published>2026-12-14T16:00:00.000Z</published>
     </entry>
 </feed>
