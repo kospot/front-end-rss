@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-16 21:02:35。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-16 23:02:09。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -9,11 +9,12 @@
 
 - [2026-12-10-Cách-khởi-động-project-Vue](https://dev.to/kimhieu-dev/cach-khoi-dong-project-vue-43m6) 
 - [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) 
-- [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
 - [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
+- [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
 - [2026-11-19-Keeping-Localized-Converter-Content-and-URLs-in-Sync-in-Vue](https://dev.to/begoodtool/keeping-localized-converter-content-and-urls-in-sync-in-vue-d56) 
 - [2026-11-18-Resetting-Vue-State-When-Related-Converter-Routes-Reuse-One-Component](https://dev.to/begoodtool/resetting-vue-state-when-related-converter-routes-reuse-one-component-3hgb) 
 - [2026-11-17-Building-a-Zero-Login,-Ephemeral-Chat-App-with-Vue.js-and-Supabase-feat.-QR-Invites](https://dev.to/dixitcoder/building-a-zero-login-ephemeral-chat-app-with-vuejs-and-supabase-feat-qr-invites-o5k) 
+- [2026-12-16-Making-data-security-an-advantage-in-the-AI-era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) 
 - [2026-12-16-Towards-identifying-possible-fault-tolerant-advantage-of-quantum-linear-system-algorithms-in-terms-of-space,-time-and-energy](https://arxiv.org/abs/2502.11239) 
 - [2026-12-16-HROD:-Hazard-Relevant-Out-of-Distribution-Detection-via-Semantic-Variable-Selection](https://arxiv.org/abs/2612.24829) 
 - [2026-12-15-Rescaling-Removes-Most-of-the-Rounded-Loss-Advantage-of-Training-Under-NVFP4](https://arxiv.org/abs/2612.19886) 
