@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-16T00:02:04.577Z</updated>
+    <updated>2026-12-16T02:01:59.904Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Bluesky gets an edit button]]></title>
-        <id>https://www.theverge.com/tech/1056900/bluesky-post-edit-button</id>
-        <link href="https://www.theverge.com/tech/1056900/bluesky-post-edit-button"/>
+        <title type="html"><![CDATA[Sky blue is the future of LG’s RGB LED TVs]]></title>
+        <id>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</id>
+        <link href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -25,6 +25,13 @@
         <title type="html"><![CDATA[AI is getting smarter — and better at hiding what it’s up to]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</id>
         <link href="https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bluesky gets an edit button]]></title>
+        <id>https://www.theverge.com/tech/1056900/bluesky-post-edit-button</id>
+        <link href="https://www.theverge.com/tech/1056900/bluesky-post-edit-button"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -64,16 +71,9 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
-        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
-        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog]]></title>
-        <id>https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/</id>
-        <link href="https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"/>
+        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
+        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
+        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -85,9 +85,16 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
-        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
-        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
+        <title type="html"><![CDATA[Spotify expands audiobook offerings with 30-hour add-on and unlimited listening catalog]]></title>
+        <id>https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/</id>
+        <link href="https://techcrunch.com/2026/12/15/spotify-expands-audiobook-offerings-with-30-hour-add-on-and-unlimited-listening-catalog/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
+        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
+        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -106,6 +113,34 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox-sprites 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-agent-sandbox 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-secrets 0.3a1]]></title>
+        <id>https://simonwillison.net/2026/Dec/15/datasette-secrets/</id>
+        <link href="https://simonwillison.net/2026/Dec/15/datasette-secrets/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[How GitHub Copilot Fusion can save energy on coding agent tasks]]></title>
         <id>https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/</id>
         <link href="https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"/>
@@ -120,107 +155,65 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bank of Thailand Rates: What You Get From Frankfurter and From AllRatesToday]]></title>
-        <id>https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m</id>
-        <link href="https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m"/>
+        <title type="html"><![CDATA[How I keep a printable capacitor chart in sync with a JavaScript calculator]]></title>
+        <id>https://dev.to/kagami_desu_140d3ea/how-i-keep-a-printable-capacitor-chart-in-sync-with-a-javascript-calculator-3471</id>
+        <link href="https://dev.to/kagami_desu_140d3ea/how-i-keep-a-printable-capacitor-chart-in-sync-with-a-javascript-calculator-3471"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines]]></title>
-        <id>https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8</id>
-        <link href="https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8"/>
+        <title type="html"><![CDATA[4 Browser SVG Bugs: Fixing Blank Renders, Tainted Canvas, and Broken JSX]]></title>
+        <id>https://dev.to/gabriellaandrews/4-browser-svg-bugs-fixing-blank-renders-tainted-canvas-and-broken-jsx-188a</id>
+        <link href="https://dev.to/gabriellaandrews/4-browser-svg-bugs-fixing-blank-renders-tainted-canvas-and-broken-jsx-188a"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bank of Thailand Exchange Rate API: Interbank Reference, Buy and Sell Rates in JSON]]></title>
-        <id>https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672</id>
-        <link href="https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672"/>
+        <title type="html"><![CDATA[How to compare two JSON files without getting lost in formatting noise]]></title>
+        <id>https://dev.to/xushoulin/how-to-compare-two-json-files-without-getting-lost-in-formatting-noise-bc0</id>
+        <link href="https://dev.to/xushoulin/how-to-compare-two-json-files-without-getting-lost-in-formatting-noise-bc0"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Removing Bookmaker Margin (No-Vig Math) & Kelly Criterion in Zero-Dependency JavaScript]]></title>
-        <id>https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e</id>
-        <link href="https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e"/>
+        <title type="html"><![CDATA[Your tool state belongs in the URL]]></title>
+        <id>https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o</id>
+        <link href="https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[JavaScript Private Class Fields: Secure Your Data Like a Vault]]></title>
-        <id>https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4</id>
-        <link href="https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4"/>
+        <title type="html"><![CDATA[Five 100 ms tasks: 501 ms one after another, 101 ms with Promise.all]]></title>
+        <id>https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021</id>
+        <link href="https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
-        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9</id>
-        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9"/>
+        <title type="html"><![CDATA[4 WebCodecs & Canvas Bugs Building a Frame-Accurate Video Extractor]]></title>
+        <id>https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4</id>
+        <link href="https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[If a 6ft Man and a 6ft Woman Have a Child, How Tall Will Their Child Be? Build a Mid-Parental Height Calculator in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0"/>
+        <title type="html"><![CDATA[When search results arrive out of order: a three-case JavaScript test]]></title>
+        <id>https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2</id>
+        <link href="https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Our Green Test Guarded Nothing: A Label That Promised a Feature We Never Built]]></title>
-        <id>https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep</id>
-        <link href="https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep"/>
+        <title type="html"><![CDATA[TradingView 免費版只有 2 個指標，所以我用 OKX 公開 API 自己做了一個（現在也看得到台積電 2330.TW）]]></title>
+        <id>https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l</id>
+        <link href="https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My tank bot scored exactly 0 on city maps. The culprit was Float32.]]></title>
-        <id>https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om</id>
-        <link href="https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Python or JavaScript code step? Choosing a language for custom logic]]></title>
-        <id>https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn</id>
-        <link href="https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Which JSON changes affect the bytes NULLADIT signs?]]></title>
-        <id>https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8</id>
-        <link href="https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
-        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
-        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Pasting 'Copy as cURL' Into Online Converters Leaks Bearer Tokens (And How to Redact Secrets Locally)]]></title>
-        <id>https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1</id>
-        <link href="https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
-        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
-        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
-        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
-        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
+        <title type="html"><![CDATA[First-expiry-first-out allocation in 20 lines of JavaScript]]></title>
+        <id>https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4</id>
+        <link href="https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -232,30 +225,114 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Insta360’s Toast is a pocket-sized color E Ink photo frame]]></title>
-        <id>https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame</id>
-        <link href="https://www.theverge.com/tech/1046993/insta360-toast-color-e-ink-spectra-6-digital-photo-frame"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
+        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
+        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAI claims ChatGPT will use your computer faster than you can with Skydive]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
+        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
+        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gemini AI is getting a Muse-like agentic makeover]]></title>
-        <id>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</id>
-        <link href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why Pasting 'Copy as cURL' Into Online Converters Leaks Bearer Tokens (And How to Redact Secrets Locally)]]></title>
+        <id>https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1</id>
+        <link href="https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kodiak launches daily driverless freight runs in Texas]]></title>
-        <id>https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas</id>
-        <link href="https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"/>
+        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
+        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
+        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Which JSON changes affect the bytes NULLADIT signs?]]></title>
+        <id>https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8</id>
+        <link href="https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python or JavaScript code step? Choosing a language for custom logic]]></title>
+        <id>https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn</id>
+        <link href="https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My tank bot scored exactly 0 on city maps. The culprit was Float32.]]></title>
+        <id>https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om</id>
+        <link href="https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Our Green Test Guarded Nothing: A Label That Promised a Feature We Never Built]]></title>
+        <id>https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep</id>
+        <link href="https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If a 6ft Man and a 6ft Woman Have a Child, How Tall Will Their Child Be? Build a Mid-Parental Height Calculator in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
+        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9</id>
+        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript Private Class Fields: Secure Your Data Like a Vault]]></title>
+        <id>https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4</id>
+        <link href="https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Removing Bookmaker Margin (No-Vig Math) & Kelly Criterion in Zero-Dependency JavaScript]]></title>
+        <id>https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e</id>
+        <link href="https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Thailand Exchange Rate API: Interbank Reference, Buy and Sell Rates in JSON]]></title>
+        <id>https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672</id>
+        <link href="https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines]]></title>
+        <id>https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8</id>
+        <link href="https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Thailand Rates: What You Get From Frankfurter and From AllRatesToday]]></title>
+        <id>https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m</id>
+        <link href="https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tesla gets the green light for FSD rollout in Europe]]></title>
+        <id>https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout</id>
+        <link href="https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
@@ -267,100 +344,23 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla gets the green light for FSD rollout in Europe]]></title>
-        <id>https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout</id>
-        <link href="https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"/>
+        <title type="html"><![CDATA[Kodiak launches daily driverless freight runs in Texas]]></title>
+        <id>https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas</id>
+        <link href="https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[TurboTax Full Service Coupons This December 2026]]></title>
-        <id>https://www.wired.com/story/turbotax-coupon/</id>
-        <link href="https://www.wired.com/story/turbotax-coupon/"/>
+        <title type="html"><![CDATA[Gemini AI is getting a Muse-like agentic makeover]]></title>
+        <id>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</id>
+        <link href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tru-Tone Christmas Lights Review: Vintage Glow, Modern LEDs]]></title>
-        <id>https://www.wired.com/review/tru-tone-christmas-lights/</id>
-        <link href="https://www.wired.com/review/tru-tone-christmas-lights/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The 8 Best Movies to Stream Right Now (December 2026)]]></title>
-        <id>https://www.wired.com/story/the-8-best-movies-to-stream-in-december/</id>
-        <link href="https://www.wired.com/story/the-8-best-movies-to-stream-in-december/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Child Safety Bill Would Make Using Encryption a Liability for Companies]]></title>
-        <id>https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/</id>
-        <link href="https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mexican Cattle Ranchers Are Using Kalshi to Hedge Against Screwworms]]></title>
-        <id>https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/</id>
-        <link href="https://www.wired.com/story/mexican-cattle-ranchers-are-using-kalshi-to-hedge-against-screwworms/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google Takes on Meta’s Muse With Gemini Agent]]></title>
-        <id>https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/</id>
-        <link href="https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Internet Turned on Chipotle’s New ‘Teflon’ Grill. Lots of Fast-Food Chains Use It]]></title>
-        <id>https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/</id>
-        <link href="https://www.wired.com/story/the-internet-turned-on-chipotles-new-teflon-grill-lots-of-fast-food-chains-use-it/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down]]></title>
-        <id>https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/</id>
-        <link href="https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More]]></title>
-        <id>https://www.wired.com/story/best-wireless-earbuds/</id>
-        <link href="https://www.wired.com/story/best-wireless-earbuds/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials]]></title>
-        <id>https://www.wired.com/story/gifts-for-friends/</id>
-        <link href="https://www.wired.com/story/gifts-for-friends/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Oracle said it immediately sold Microsoft’s abandoned GPUs]]></title>
-        <id>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/</id>
-        <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise]]></title>
-        <id>https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/</id>
-        <link href="https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Disney+ will soon include TikTok videos from fans and creators]]></title>
-        <id>https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/</id>
-        <link href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"/>
+        <title type="html"><![CDATA[OpenAI claims ChatGPT will use your computer faster than you can with Skydive]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
