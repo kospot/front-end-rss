@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-16T02:01:59.904Z</updated>
+    <updated>2026-12-16T04:02:34.951Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -71,16 +71,16 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
-        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
-        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
+        <title type="html"><![CDATA[Meta brings Muse to India after forcing Instinct off WhatsApp]]></title>
+        <id>https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/</id>
+        <link href="https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Will a cuter robot get physical AI into homes faster?]]></title>
-        <id>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</id>
-        <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
+        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
+        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
+        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -92,9 +92,16 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
-        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
-        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
+        <title type="html"><![CDATA[Will a cuter robot get physical AI into homes faster?]]></title>
+        <id>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</id>
+        <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
+        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
+        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -148,6 +155,19 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[
+Xec - TypeScript automation for local, SSH, Docker, and Kubernetes workflows (v0.13)
+]]></title>
+        <id>
+https://xec.sh/
+</id>
+        <link href="
+https://xec.sh/
+"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[airbnb/lottie-web]]></title>
         <id>https://github.com/airbnb/lottie-web</id>
         <link href="https://github.com/airbnb/lottie-web"/>
@@ -155,170 +175,44 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I keep a printable capacitor chart in sync with a JavaScript calculator]]></title>
-        <id>https://dev.to/kagami_desu_140d3ea/how-i-keep-a-printable-capacitor-chart-in-sync-with-a-javascript-calculator-3471</id>
-        <link href="https://dev.to/kagami_desu_140d3ea/how-i-keep-a-printable-capacitor-chart-in-sync-with-a-javascript-calculator-3471"/>
+        <title type="html"><![CDATA[How I Built a 77KB Pure-JS Cyberpunk & GTA-6 Vice City Glitch/Mockup Engine (No Dependencies)]]></title>
+        <id>https://dev.to/_a3456f97de49baa579098/how-i-built-a-77kb-pure-js-cyberpunk-gta-6-vice-city-glitchmockup-engine-no-dependencies-1kbj</id>
+        <link href="https://dev.to/_a3456f97de49baa579098/how-i-built-a-77kb-pure-js-cyberpunk-gta-6-vice-city-glitchmockup-engine-no-dependencies-1kbj"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[4 Browser SVG Bugs: Fixing Blank Renders, Tainted Canvas, and Broken JSX]]></title>
-        <id>https://dev.to/gabriellaandrews/4-browser-svg-bugs-fixing-blank-renders-tainted-canvas-and-broken-jsx-188a</id>
-        <link href="https://dev.to/gabriellaandrews/4-browser-svg-bugs-fixing-blank-renders-tainted-canvas-and-broken-jsx-188a"/>
+        <title type="html"><![CDATA[How to Set Up Run-Walk Intervals on Garmin]]></title>
+        <id>https://dev.to/d3b0c6fdf612/how-to-set-up-run-walk-intervals-on-garmin-1iig</id>
+        <link href="https://dev.to/d3b0c6fdf612/how-to-set-up-run-walk-intervals-on-garmin-1iig"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to compare two JSON files without getting lost in formatting noise]]></title>
-        <id>https://dev.to/xushoulin/how-to-compare-two-json-files-without-getting-lost-in-formatting-noise-bc0</id>
-        <link href="https://dev.to/xushoulin/how-to-compare-two-json-files-without-getting-lost-in-formatting-noise-bc0"/>
+        <title type="html"><![CDATA[Zero-Latency HTML, CSS & JS Browser Sandboxes: iframe Isolation, Console Proxying & Standalone .html Export]]></title>
+        <id>https://dev.to/uchitchakma/zero-latency-html-css-js-browser-sandboxes-iframe-isolation-console-proxying-standalone-5aed</id>
+        <link href="https://dev.to/uchitchakma/zero-latency-html-css-js-browser-sandboxes-iframe-isolation-console-proxying-standalone-5aed"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Your tool state belongs in the URL]]></title>
-        <id>https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o</id>
-        <link href="https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o"/>
+        <title type="html"><![CDATA[Attackers are using a Vite dev server bug to steal Claude Code and Codex logins. Check yours today]]></title>
+        <id>https://dev.to/amitshuklabag/attackers-are-using-a-vite-dev-server-bug-to-steal-claude-code-and-codex-logins-check-yours-today-2l2i</id>
+        <link href="https://dev.to/amitshuklabag/attackers-are-using-a-vite-dev-server-bug-to-steal-claude-code-and-codex-logins-check-yours-today-2l2i"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Five 100 ms tasks: 501 ms one after another, 101 ms with Promise.all]]></title>
-        <id>https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021</id>
-        <link href="https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021"/>
+        <title type="html"><![CDATA[Beat-Synced Animation in the Browser: BPM Math, Frame Timing, and Looping MP4 Export]]></title>
+        <id>https://dev.to/lianbo_zhou/beat-synced-animation-in-the-browser-bpm-math-frame-timing-and-looping-mp4-export-985</id>
+        <link href="https://dev.to/lianbo_zhou/beat-synced-animation-in-the-browser-bpm-math-frame-timing-and-looping-mp4-export-985"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[4 WebCodecs & Canvas Bugs Building a Frame-Accurate Video Extractor]]></title>
-        <id>https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4</id>
-        <link href="https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When search results arrive out of order: a three-case JavaScript test]]></title>
-        <id>https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2</id>
-        <link href="https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TradingView 免費版只有 2 個指標，所以我用 OKX 公開 API 自己做了一個（現在也看得到台積電 2330.TW）]]></title>
-        <id>https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l</id>
-        <link href="https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[First-expiry-first-out allocation in 20 lines of JavaScript]]></title>
-        <id>https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4</id>
-        <link href="https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Giving an endless sand puzzle a finish line: a 3-minute sprint mode in 26 lines]]></title>
-        <id>https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi</id>
-        <link href="https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
-        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
-        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
-        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
-        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Pasting 'Copy as cURL' Into Online Converters Leaks Bearer Tokens (And How to Redact Secrets Locally)]]></title>
-        <id>https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1</id>
-        <link href="https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
-        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
-        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Which JSON changes affect the bytes NULLADIT signs?]]></title>
-        <id>https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8</id>
-        <link href="https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Python or JavaScript code step? Choosing a language for custom logic]]></title>
-        <id>https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn</id>
-        <link href="https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My tank bot scored exactly 0 on city maps. The culprit was Float32.]]></title>
-        <id>https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om</id>
-        <link href="https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our Green Test Guarded Nothing: A Label That Promised a Feature We Never Built]]></title>
-        <id>https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep</id>
-        <link href="https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If a 6ft Man and a 6ft Woman Have a Child, How Tall Will Their Child Be? Build a Mid-Parental Height Calculator in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
-        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9</id>
-        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JavaScript Private Class Fields: Secure Your Data Like a Vault]]></title>
-        <id>https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4</id>
-        <link href="https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Removing Bookmaker Margin (No-Vig Math) & Kelly Criterion in Zero-Dependency JavaScript]]></title>
-        <id>https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e</id>
-        <link href="https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bank of Thailand Exchange Rate API: Interbank Reference, Buy and Sell Rates in JSON]]></title>
-        <id>https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672</id>
-        <link href="https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines]]></title>
-        <id>https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8</id>
-        <link href="https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8"/>
+        <title type="html"><![CDATA[A Browser-Only PDF Workflow for Private Documents]]></title>
+        <id>https://dev.to/guoxiaoweiy/a-browser-only-pdf-workflow-for-private-documents-4n6m</id>
+        <link href="https://dev.to/guoxiaoweiy/a-browser-only-pdf-workflow-for-private-documents-4n6m"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -330,38 +224,150 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla gets the green light for FSD rollout in Europe]]></title>
-        <id>https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout</id>
-        <link href="https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines]]></title>
+        <id>https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8</id>
+        <link href="https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Spotify announces a new Audiobooks Plus plan with an extra 30 hours of listening]]></title>
-        <id>https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening</id>
-        <link href="https://www.theverge.com/tech/1056252/spotify-premium-subscription-audiobooks-plus-30-hours-extra-listening"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Bank of Thailand Exchange Rate API: Interbank Reference, Buy and Sell Rates in JSON]]></title>
+        <id>https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672</id>
+        <link href="https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kodiak launches daily driverless freight runs in Texas]]></title>
-        <id>https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas</id>
-        <link href="https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Removing Bookmaker Margin (No-Vig Math) & Kelly Criterion in Zero-Dependency JavaScript]]></title>
+        <id>https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e</id>
+        <link href="https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gemini AI is getting a Muse-like agentic makeover]]></title>
-        <id>https://www.theverge.com/tech/1055733/google-gemini-ai-agent</id>
-        <link href="https://www.theverge.com/tech/1055733/google-gemini-ai-agent"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[JavaScript Private Class Fields: Secure Your Data Like a Vault]]></title>
+        <id>https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4</id>
+        <link href="https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAI claims ChatGPT will use your computer faster than you can with Skydive]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
+        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9</id>
+        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If a 6ft Man and a 6ft Woman Have a Child, How Tall Will Their Child Be? Build a Mid-Parental Height Calculator in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Our Green Test Guarded Nothing: A Label That Promised a Feature We Never Built]]></title>
+        <id>https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep</id>
+        <link href="https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My tank bot scored exactly 0 on city maps. The culprit was Float32.]]></title>
+        <id>https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om</id>
+        <link href="https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python or JavaScript code step? Choosing a language for custom logic]]></title>
+        <id>https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn</id>
+        <link href="https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Which JSON changes affect the bytes NULLADIT signs?]]></title>
+        <id>https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8</id>
+        <link href="https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
+        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
+        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Pasting 'Copy as cURL' Into Online Converters Leaks Bearer Tokens (And How to Redact Secrets Locally)]]></title>
+        <id>https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1</id>
+        <link href="https://dev.to/kitwharf/why-pasting-copy-as-curl-into-online-converters-leaks-bearer-tokens-and-how-to-redact-secrets-5fo1"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
+        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
+        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
+        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
+        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Giving an endless sand puzzle a finish line: a 3-minute sprint mode in 26 lines]]></title>
+        <id>https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi</id>
+        <link href="https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[First-expiry-first-out allocation in 20 lines of JavaScript]]></title>
+        <id>https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4</id>
+        <link href="https://dev.to/tidycents/first-expiry-first-out-allocation-in-20-lines-of-javascript-pi4"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TradingView 免費版只有 2 個指標，所以我用 OKX 公開 API 自己做了一個（現在也看得到台積電 2330.TW）]]></title>
+        <id>https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l</id>
+        <link href="https://dev.to/ljh5494/tradingview-mian-fei-ban-zhi-you-2-ge-zhi-biao-suo-yi-wo-yong-okx-gong-kai-api-zi-ji-zuo-liao-ge-xian-zai-ye-kan-de-dao-tai-ji-dian-2330tw-h4l"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When search results arrive out of order: a three-case JavaScript test]]></title>
+        <id>https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2</id>
+        <link href="https://dev.to/ready4sitehq/when-search-results-arrive-out-of-order-a-three-case-javascript-test-43a2"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4 WebCodecs & Canvas Bugs Building a Frame-Accurate Video Extractor]]></title>
+        <id>https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4</id>
+        <link href="https://dev.to/gabriellaandrews/4-webcodecs-canvas-bugs-building-a-frame-accurate-video-extractor-ea4"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Five 100 ms tasks: 501 ms one after another, 101 ms with Promise.all]]></title>
+        <id>https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021</id>
+        <link href="https://dev.to/shipstackai/five-100-ms-tasks-501-ms-one-after-another-101-ms-with-promiseall-2021"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Your tool state belongs in the URL]]></title>
+        <id>https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o</id>
+        <link href="https://dev.to/lordaiglitch/your-tool-state-belongs-in-the-url-4m2o"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
     </entry>
 </feed>
