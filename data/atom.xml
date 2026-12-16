@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-15T22:01:52.889Z</updated>
+    <updated>2026-12-16T00:02:04.577Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -64,16 +64,9 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
-        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
-        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Will a cuter robot get physical AI into homes faster?]]></title>
-        <id>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</id>
-        <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
+        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
+        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
+        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -85,9 +78,16 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla gets green light to sell its assisted-driving software across the EU]]></title>
-        <id>https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/</id>
-        <link href="https://techcrunch.com/2026/12/15/tesla-gets-green-light-to-sell-its-assisted-driving-software-across-the-eu/"/>
+        <title type="html"><![CDATA[Will a cuter robot get physical AI into homes faster?]]></title>
+        <id>https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/</id>
+        <link href="https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A new kind of cyberattack is targeting coding agents]]></title>
+        <id>https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/</id>
+        <link href="https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -113,23 +113,93 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Giving an endless sand puzzle a finish line: a 3-minute sprint mode in 26 lines]]></title>
-        <id>https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi</id>
-        <link href="https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi"/>
+        <title type="html"><![CDATA[airbnb/lottie-web]]></title>
+        <id>https://github.com/airbnb/lottie-web</id>
+        <link href="https://github.com/airbnb/lottie-web"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
-        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
-        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
+        <title type="html"><![CDATA[Bank of Thailand Rates: What You Get From Frankfurter and From AllRatesToday]]></title>
+        <id>https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m</id>
+        <link href="https://dev.to/john_william_london/bank-of-thailand-rates-what-you-get-from-frankfurter-and-from-allratestoday-362m"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
-        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
-        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
+        <title type="html"><![CDATA[Open 2026 JSON Dataset: Southeast Asia Visa-Free Days, Extensions & Overstay Fines]]></title>
+        <id>https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8</id>
+        <link href="https://dev.to/__9ca22bc8f/open-2026-json-dataset-southeast-asia-visa-free-days-extensions-overstay-fines-31d8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bank of Thailand Exchange Rate API: Interbank Reference, Buy and Sell Rates in JSON]]></title>
+        <id>https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672</id>
+        <link href="https://dev.to/john_william_london/bank-of-thailand-exchange-rate-api-interbank-reference-buy-and-sell-rates-in-json-3672"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Removing Bookmaker Margin (No-Vig Math) & Kelly Criterion in Zero-Dependency JavaScript]]></title>
+        <id>https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e</id>
+        <link href="https://dev.to/__9ca22bc8f/removing-bookmaker-margin-no-vig-math-kelly-criterion-in-zero-dependency-javascript-189e"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript Private Class Fields: Secure Your Data Like a Vault]]></title>
+        <id>https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4</id>
+        <link href="https://dev.to/saurav_tb_pandey/javascript-private-class-fields-secure-your-data-like-a-vault-2no4"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
+        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9</id>
+        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2bd9"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If a 6ft Man and a 6ft Woman Have a Child, How Tall Will Their Child Be? Build a Mid-Parental Height Calculator in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/if-a-6ft-man-and-a-6ft-woman-have-a-child-how-tall-will-their-child-be-build-a-mid-parental-2in0"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Our Green Test Guarded Nothing: A Label That Promised a Feature We Never Built]]></title>
+        <id>https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep</id>
+        <link href="https://dev.to/heinrichneb/our-green-test-guarded-nothing-a-label-that-promised-a-feature-we-never-built-37ep"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My tank bot scored exactly 0 on city maps. The culprit was Float32.]]></title>
+        <id>https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om</id>
+        <link href="https://dev.to/nguyet0x/my-tank-bot-scored-exactly-0-on-city-maps-the-culprit-was-float32-om"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python or JavaScript code step? Choosing a language for custom logic]]></title>
+        <id>https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn</id>
+        <link href="https://dev.to/mariasoria/python-or-javascript-code-step-choosing-a-language-for-custom-logic-10pn"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Which JSON changes affect the bytes NULLADIT signs?]]></title>
+        <id>https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8</id>
+        <link href="https://dev.to/apesoft/which-json-changes-affect-the-bytes-nulladit-signs-6k8"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
+        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
+        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -141,9 +211,23 @@
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building Open Realm: A Zero-Download 3D Multiplayer Voxel Sandbox in the Browser (WebGL + Shared Day/Night Clock)]]></title>
-        <id>https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0</id>
-        <link href="https://dev.to/uchitchakma/building-open-realm-a-zero-download-3d-multiplayer-voxel-sandbox-in-the-browser-webgl-shared-5gc0"/>
+        <title type="html"><![CDATA[Inside an AI Audiobook Maker: Attributing Speakers Without Tags, Then Stitching MP3 and SRT]]></title>
+        <id>https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7</id>
+        <link href="https://dev.to/voicesmiths/inside-an-ai-audiobook-maker-attributing-speakers-without-tags-then-stitching-mp3-and-srt-4pb7"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cómo crear y desplegar automáticamente una aplicación RAG de Ciberseguridad con JavaScript y Hugging Face Spaces]]></title>
+        <id>https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i</id>
+        <link href="https://dev.to/julio_samuelcortezmaman/como-crear-y-desplegar-automaticamente-una-aplicacion-rag-de-ciberseguridad-con-javascript-y-2a8i"/>
+        <updated>2026-12-15T16:00:00.000Z</updated>
+        <published>2026-12-15T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Giving an endless sand puzzle a finish line: a 3-minute sprint mode in 26 lines]]></title>
+        <id>https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi</id>
+        <link href="https://dev.to/cx858888prog/giving-an-endless-sand-puzzle-a-finish-line-a-3-minute-sprint-mode-in-26-lines-4fbi"/>
         <updated>2026-12-15T16:00:00.000Z</updated>
         <published>2026-12-15T16:00:00.000Z</published>
     </entry>
@@ -260,37 +344,9 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Amazon expands 30-minute delivery to 300+ cities and towns ahead of the holidays]]></title>
-        <id>https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/</id>
-        <link href="https://techcrunch.com/2026/12/15/amazon-expands-30-minute-delivery-to-300-cities-and-towns-ahead-of-the-holidays/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude now lets you create widgets on iOS and Android]]></title>
-        <id>https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/</id>
-        <link href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kodiak AI makes the leap to commercial driverless trucking on public highways]]></title>
-        <id>https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/</id>
-        <link href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This iPhone app re-creates the iPod — and turns the Duo into an iTunes library]]></title>
-        <id>https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/</id>
-        <link href="https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Disney+ will soon include TikTok videos from fans and creators]]></title>
-        <id>https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/</id>
-        <link href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"/>
+        <title type="html"><![CDATA[Oracle said it immediately sold Microsoft’s abandoned GPUs]]></title>
+        <id>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/</id>
+        <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
@@ -302,65 +358,9 @@
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oracle said it immediately sold Microsoft’s abandoned GPUs]]></title>
-        <id>https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/</id>
-        <link href="https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I mapped how busy every street is on foot, hour by hour, in more than 500 cities]]></title>
-        <id>https://streetvivo.com</id>
-        <link href="https://streetvivo.com"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[7 Godlike AI Breakthroughs of 2026 (and Why 2027 Changes Everything) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=cSunn5adu0w</id>
-        <link href="https://www.youtube.com/watch?v=cSunn5adu0w"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This Weight Does Not Spark Joy]]></title>
-        <id>https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/</id>
-        <link href="https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: CodeforcesApp Native Android app with 9 home-screen widgets for CF]]></title>
-        <id>https://github.com/tirth-patel06/CodeforcesApp</id>
-        <link href="https://github.com/tirth-patel06/CodeforcesApp"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Experience with Svelte]]></title>
-        <id>https://www.brachkow.com/notes/my-experience-with-svelte/</id>
-        <link href="https://www.brachkow.com/notes/my-experience-with-svelte/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taming TEEGRIS: A heap overflow in Samsung's fingerprint trustlet]]></title>
-        <id>https://mathewsolnik.com/writeups/taming-teegris-part1/</id>
-        <link href="https://mathewsolnik.com/writeups/taming-teegris-part1/"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Flashline – a nuclear detonation at true scale in your own sky (iOS)]]></title>
-        <id>https://apps.apple.com/us/app/flashline-nuclear-effects/id6833057757</id>
-        <link href="https://apps.apple.com/us/app/flashline-nuclear-effects/id6833057757"/>
-        <updated>2026-12-14T16:00:00.000Z</updated>
-        <published>2026-12-14T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Scientists Can't Recreate the Sound of Stradivarius Violins]]></title>
-        <id>https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html</id>
-        <link href="https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html"/>
+        <title type="html"><![CDATA[Disney+ will soon include TikTok videos from fans and creators]]></title>
+        <id>https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/</id>
+        <link href="https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/"/>
         <updated>2026-12-14T16:00:00.000Z</updated>
         <published>2026-12-14T16:00:00.000Z</published>
     </entry>
