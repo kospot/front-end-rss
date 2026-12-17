@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2026-12-17 21:02:25。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-17 23:01:37。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Smashing Magazine
 
 
 
 
+- [2026-12-17-The-Accessibility-Debt-Of-Vibe-Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/) 
 - [2026-12-15-Debugging-Mobile-Applications-On-Real-Devices](https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/) 
 - [2026-12-11-The-Secret-Of-Tomorrow:-Moving-Beyond-Flat-Design-To-Interactive-Experiences](https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/) 
 - [2026-12-09-Meet-Maturing-Design-Systems,-A-Brand-New-Smashing-Book](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/) 
