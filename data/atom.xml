@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-17T00:01:17.926Z</updated>
+    <updated>2026-12-17T02:01:11.260Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -50,37 +50,9 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google]]></title>
-        <id>https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/</id>
-        <link href="https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google will let schools switch off AI in Search after $1B FTC settlement]]></title>
-        <id>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</id>
-        <link href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Making embarrassing home videos is fun again, thanks to this mini camcorder]]></title>
-        <id>https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/</id>
-        <link href="https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Muse arrives on Meta AI glasses in the US]]></title>
-        <id>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</id>
-        <link href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[State AGs say they don’t need new laws to rein in frontier AI]]></title>
-        <id>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</id>
-        <link href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"/>
+        <title type="html"><![CDATA[Meta’s Muse can now make images and videos, so brace for holiday AI slop]]></title>
+        <id>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</id>
+        <link href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
@@ -92,51 +64,65 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Five curl requests that show whether your Supabase tables are open]]></title>
-        <id>https://tenty.dev/blog/five-curl-requests-that-show-whether-your-supabase-tables-are-open</id>
-        <link href="https://tenty.dev/blog/five-curl-requests-that-show-whether-your-supabase-tables-are-open"/>
+        <title type="html"><![CDATA[State AGs say they don’t need new laws to rein in frontier AI]]></title>
+        <id>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</id>
+        <link href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?]]></title>
-        <id>https://news.ycombinator.com/item?id=50926740</id>
-        <link href="https://news.ycombinator.com/item?id=50926740"/>
+        <title type="html"><![CDATA[Muse arrives on Meta AI glasses in the US]]></title>
+        <id>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</id>
+        <link href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Implementing Request-Response Policies in node-Redis]]></title>
-        <id>https://redis.io/blog/implementing-request-response-policies-in-node-redis/</id>
-        <link href="https://redis.io/blog/implementing-request-response-policies-in-node-redis/"/>
+        <title type="html"><![CDATA[Making embarrassing home videos is fun again, thanks to this mini camcorder]]></title>
+        <id>https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/</id>
+        <link href="https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Internet Friends]]></title>
-        <id>https://www.xkcd.com/3338/</id>
-        <link href="https://www.xkcd.com/3338/"/>
+        <title type="html"><![CDATA[Google will let schools switch off AI in Search after $1B FTC settlement]]></title>
+        <id>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</id>
+        <link href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The case of the bug that caused network cards to catch fire]]></title>
-        <id>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</id>
-        <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/"/>
+        <title type="html"><![CDATA[Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google]]></title>
+        <id>https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/</id>
+        <link href="https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Winakase – Omarchy's Linux desktop running unmodified on Windows]]></title>
-        <id>https://github.com/lipchanskiy/Winakase</id>
-        <link href="https://github.com/lipchanskiy/Winakase"/>
+        <title type="html"><![CDATA[A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts]]></title>
+        <id>https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</id>
+        <link href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Elizbar Nadaraya (Tbilisi, 1964) and Transformer Softmax Attention]]></title>
-        <id>https://hiddensovietai.com/nadaraya-transformer-math</id>
-        <link href="https://hiddensovietai.com/nadaraya-transformer-math"/>
+        <title type="html"><![CDATA[Upcoming Critical PHP Security Release – Dec 16]]></title>
+        <id>https://www.php.net/archive/2026.php</id>
+        <link href="https://www.php.net/archive/2026.php"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Former prime ministers simulate a loss of control over advanced AI [video]]]></title>
+        <id>https://www.youtube.com/watch?v=XR3lM6oUnjk</id>
+        <link href="https://www.youtube.com/watch?v=XR3lM6oUnjk"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-Quantum Threshold Public-Key Encryption to Counter Quantum Computer Attacks]]></title>
+        <id>https://en.snu.ac.kr/research/highlights?md=v&amp;bbsidx=181070</id>
+        <link href="https://en.snu.ac.kr/research/highlights?md=v&amp;bbsidx=181070"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
@@ -148,16 +134,65 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Tried Building an App With AI. Here’s What Happened]]></title>
-        <id>https://pub.towardsai.net/i-tried-building-an-app-with-ai-heres-what-happened-23c34f301ae6?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-tried-building-an-app-with-ai-heres-what-happened-23c34f301ae6?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Elizbar Nadaraya (Tbilisi, 1964) and Transformer Softmax Attention]]></title>
+        <id>https://hiddensovietai.com/nadaraya-transformer-math</id>
+        <link href="https://hiddensovietai.com/nadaraya-transformer-math"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Two Scientists Predicted the Memory Wall in 1994 — Then Said They Were Probably Wrong]]></title>
-        <id>https://pub.towardsai.net/two-scientists-predicted-the-memory-wall-in-1994-then-said-they-were-probably-wrong-efbc4d3738d3?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/two-scientists-predicted-the-memory-wall-in-1994-then-said-they-were-probably-wrong-efbc4d3738d3?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Winakase – Omarchy's Linux desktop running unmodified on Windows]]></title>
+        <id>https://github.com/lipchanskiy/Winakase</id>
+        <link href="https://github.com/lipchanskiy/Winakase"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The case of the bug that caused network cards to catch fire]]></title>
+        <id>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</id>
+        <link href="https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Internet Friends]]></title>
+        <id>https://www.xkcd.com/3338/</id>
+        <link href="https://www.xkcd.com/3338/"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Implementing Request-Response Policies in node-Redis]]></title>
+        <id>https://redis.io/blog/implementing-request-response-policies-in-node-redis/</id>
+        <link href="https://redis.io/blog/implementing-request-response-policies-in-node-redis/"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Canadian Bill C-22 (Lawful Access Act): Is Tailscale at Risk?]]></title>
+        <id>https://news.ycombinator.com/item?id=50926740</id>
+        <link href="https://news.ycombinator.com/item?id=50926740"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Five curl requests that show whether your Supabase tables are open]]></title>
+        <id>https://tenty.dev/blog/five-curl-requests-that-show-whether-your-supabase-tables-are-open</id>
+        <link href="https://tenty.dev/blog/five-curl-requests-that-show-whether-your-supabase-tables-are-open"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally]]></title>
+        <id>https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8?source=rss----98111c9905da---4"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude vs GPT vs Gemini: The Cheapest Way to Summarize 1,000 Documents]]></title>
+        <id>https://pub.towardsai.net/claude-vs-gpt-vs-gemini-the-cheapest-way-to-summarize-1-000-documents-084b43ccd553?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/claude-vs-gpt-vs-gemini-the-cheapest-way-to-summarize-1-000-documents-084b43ccd553?source=rss----98111c9905da---4"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
@@ -169,9 +204,30 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude vs GPT vs Gemini: The Cheapest Way to Summarize 1,000 Documents]]></title>
-        <id>https://pub.towardsai.net/claude-vs-gpt-vs-gemini-the-cheapest-way-to-summarize-1-000-documents-084b43ccd553?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/claude-vs-gpt-vs-gemini-the-cheapest-way-to-summarize-1-000-documents-084b43ccd553?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Two Scientists Predicted the Memory Wall in 1994 — Then Said They Were Probably Wrong]]></title>
+        <id>https://pub.towardsai.net/two-scientists-predicted-the-memory-wall-in-1994-then-said-they-were-probably-wrong-efbc4d3738d3?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/two-scientists-predicted-the-memory-wall-in-1994-then-said-they-were-probably-wrong-efbc4d3738d3?source=rss----98111c9905da---4"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Tried Building an App With AI. Here’s What Happened]]></title>
+        <id>https://pub.towardsai.net/i-tried-building-an-app-with-ai-heres-what-happened-23c34f301ae6?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-tried-building-an-app-with-ai-heres-what-happened-23c34f301ae6?source=rss----98111c9905da---4"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Datasette Enrichments (Datasette Advent Day 16)]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-enrichments 0.7a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</id>
+        <link href="https://simonwillison.net/2026/Dec/16/datasette-enrichments/"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
@@ -197,86 +253,65 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zero-Dependency PDF Text Extraction in the Browser with Native DecompressionStream + Custom ToUnicode CMap Parser (Zero Server Upload)]]></title>
-        <id>https://dev.to/arukun_lab/zero-dependency-pdf-text-extraction-in-the-browser-with-native-decompressionstream-custom-p5k</id>
-        <link href="https://dev.to/arukun_lab/zero-dependency-pdf-text-extraction-in-the-browser-with-native-decompressionstream-custom-p5k"/>
+        <title type="html"><![CDATA[Parsing an FBA Label PDF Without Chrome, Ghostscript or Tears]]></title>
+        <id>https://dev.to/fancy39_9841cbc02f99f729c/parsing-an-fba-label-pdf-without-chrome-ghostscript-or-tears-4c8f</id>
+        <link href="https://dev.to/fancy39_9841cbc02f99f729c/parsing-an-fba-label-pdf-without-chrome-ghostscript-or-tears-4c8f"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Zero-Backend Developer Workbench: JSON Diff, Cron, Regex, SQL DDL and Config Conversion in Single HTML Files]]></title>
-        <id>https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h</id>
-        <link href="https://dev.to/allcalc/building-a-zero-backend-developer-workbench-json-diff-cron-regex-sql-ddl-and-config-conversion-5c8h"/>
+        <title type="html"><![CDATA[How I Built a Zero-Tracking Manifest V3 Chrome Extension to Fix YouTube Music Autoplay Repeats]]></title>
+        <id>https://dev.to/yuandevlabs/how-i-built-a-zero-tracking-manifest-v3-chrome-extension-to-fix-youtube-music-autoplay-repeats-3abb</id>
+        <link href="https://dev.to/yuandevlabs/how-i-built-a-zero-tracking-manifest-v3-chrome-extension-to-fix-youtube-music-autoplay-repeats-3abb"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I Built a 100% Client-Side PDF Editor, Resume Builder & ENC Converter (Zero Server Uploads)]]></title>
-        <id>https://dev.to/weluvtools/why-i-built-a-100-client-side-pdf-editor-resume-builder-enc-converter-zero-server-uploads-17ed</id>
-        <link href="https://dev.to/weluvtools/why-i-built-a-100-client-side-pdf-editor-resume-builder-enc-converter-zero-server-uploads-17ed"/>
+        <title type="html"><![CDATA[Cutting Astro + Cloudflare Workers SSR TTFB From 1.92s to ~20ms (and a workerd Promise Trap)]]></title>
+        <id>https://dev.to/gmvdev/cutting-astro-cloudflare-workers-ssr-ttfb-from-192s-to-20ms-and-a-workerd-promise-trap-140c</id>
+        <link href="https://dev.to/gmvdev/cutting-astro-cloudflare-workers-ssr-ttfb-from-192s-to-20ms-and-a-workerd-promise-trap-140c"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Kalshi's Parabolic Fee Formula Breaks Naive JS Math.ceil (and Eats Your Edge at 10¢–50¢)]]></title>
-        <id>https://dev.to/wwang/why-kalshis-parabolic-fee-formula-breaks-naive-js-mathceil-and-eats-your-edge-at-10c-50c-56h4</id>
-        <link href="https://dev.to/wwang/why-kalshis-parabolic-fee-formula-breaks-naive-js-mathceil-and-eats-your-edge-at-10c-50c-56h4"/>
+        <title type="html"><![CDATA[I Built a 100% Offline Browser CSV Anomaly Scrubber to Catch Hidden Duplicate Invoices (0 Bytes Uploaded)]]></title>
+        <id>https://dev.to/ledgerandloom/i-built-a-100-offline-browser-csv-anomaly-scrubber-to-catch-hidden-duplicate-invoices-0-bytes-4gfn</id>
+        <link href="https://dev.to/ledgerandloom/i-built-a-100-offline-browser-csv-anomaly-scrubber-to-catch-hidden-duplicate-invoices-0-bytes-4gfn"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Add AI Voice to Your Django App]]></title>
-        <id>https://dev.to/voice_developer/how-to-add-ai-voice-to-your-django-app-1h97</id>
-        <link href="https://dev.to/voice_developer/how-to-add-ai-voice-to-your-django-app-1h97"/>
+        <title type="html"><![CDATA[One emoji, two UTF-16 code units: what JavaScript actually counts]]></title>
+        <id>https://dev.to/shipstackai/one-emoji-two-utf-16-code-units-what-javascript-actually-counts-3nl5</id>
+        <link href="https://dev.to/shipstackai/one-emoji-two-utf-16-code-units-what-javascript-actually-counts-3nl5"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A missing JSON key and null are different update requests]]></title>
-        <id>https://dev.to/ready4sitehq/a-missing-json-key-and-null-are-different-update-requests-30cj</id>
-        <link href="https://dev.to/ready4sitehq/a-missing-json-key-and-null-are-different-update-requests-30cj"/>
+        <title type="html"><![CDATA[🚀 OrinIDE 1.3.1 is here: better 3D games, swipe camera, and it still runs on your phone]]></title>
+        <id>https://dev.to/nandan_das_369/orinide-131-is-here-better-3d-games-swipe-camera-and-it-still-runs-on-your-phone-4l3</id>
+        <link href="https://dev.to/nandan_das_369/orinide-131-is-here-better-3d-games-swipe-camera-and-it-still-runs-on-your-phone-4l3"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[forEach with await finished in 0 ms, for...of took 300 ms, Promise.all took 100 ms]]></title>
-        <id>https://dev.to/shipstackai/foreach-with-await-finished-in-0-ms-forof-took-300-ms-promiseall-took-100-ms-2l94</id>
-        <link href="https://dev.to/shipstackai/foreach-with-await-finished-in-0-ms-forof-took-300-ms-promiseall-took-100-ms-2l94"/>
+        <title type="html"><![CDATA[What Happens Inside a Float32Array When You Flip a Song Backwards]]></title>
+        <id>https://dev.to/dtneil/what-happens-inside-a-float32array-when-you-flip-a-song-backwards-4lcn</id>
+        <link href="https://dev.to/dtneil/what-happens-inside-a-float32array-when-you-flip-a-song-backwards-4lcn"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I built and verified 64 free online tools without a backend for most of them]]></title>
-        <id>https://dev.to/hassan_khalid_0475f20c002/how-i-built-and-verified-64-free-online-tools-without-a-backend-for-most-of-them-5b02</id>
-        <link href="https://dev.to/hassan_khalid_0475f20c002/how-i-built-and-verified-64-free-online-tools-without-a-backend-for-most-of-them-5b02"/>
+        <title type="html"><![CDATA[How to Stream New Solana Pools and Pump.fun Launches Over WebSocket]]></title>
+        <id>https://dev.to/dexploit/how-to-stream-new-solana-pools-and-pumpfun-launches-over-websocket-3oae</id>
+        <link href="https://dev.to/dexploit/how-to-stream-new-solana-pools-and-pumpfun-launches-over-websocket-3oae"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How We Built 43 Zero-Upload Offline Browser Tools (PDF Redaction, Signing & HEIC) Without a Backend Server]]></title>
-        <id>https://dev.to/toolverdicts/how-we-built-43-zero-upload-offline-browser-tools-pdf-redaction-signing-heic-without-a-backend-4bfj</id>
-        <link href="https://dev.to/toolverdicts/how-we-built-43-zero-upload-offline-browser-tools-pdf-redaction-signing-heic-without-a-backend-4bfj"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Biased nonces, public signatures: checking a Taproot address after Ledger's RNG bug]]></title>
-        <id>https://dev.to/hupexchange/biased-nonces-public-signatures-checking-a-taproot-address-after-ledgers-rng-bug-cnl</id>
-        <link href="https://dev.to/hupexchange/biased-nonces-public-signatures-checking-a-taproot-address-after-ledgers-rng-bug-cnl"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cutting Polygons in Half with Vanilla JS (No Pixel Counting, No Triangulation)]]></title>
-        <id>https://dev.to/placidomakes/cutting-polygons-in-half-with-vanilla-js-no-pixel-counting-no-triangulation-3aao</id>
-        <link href="https://dev.to/placidomakes/cutting-polygons-in-half-with-vanilla-js-no-pixel-counting-no-triangulation-3aao"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Modelling Questions to Ask Your Girlfriend: Packs, a Daily Question, and Streaks Across Time Zones]]></title>
-        <id>https://dev.to/jay_askmypartner/modelling-questions-to-ask-your-girlfriend-packs-a-daily-question-and-streaks-across-time-zones-347b</id>
-        <link href="https://dev.to/jay_askmypartner/modelling-questions-to-ask-your-girlfriend-packs-a-daily-question-and-streaks-across-time-zones-347b"/>
+        <title type="html"><![CDATA[The Red Star Looked Right. Did the Rest of the Photo Change?]]></title>
+        <id>https://dev.to/albert_li_999b80265d8da95/the-red-star-looked-right-did-the-rest-of-the-photo-change-48hl</id>
+        <link href="https://dev.to/albert_li_999b80265d8da95/the-red-star-looked-right-did-the-rest-of-the-photo-change-48hl"/>
         <updated>2026-12-16T16:00:00.000Z</updated>
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
@@ -288,80 +323,45 @@
         <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[用好 AI 的第一步：折腾提示词之前，先搞懂数据安全]]></title>
-        <id>https://sspai.com/post/118379</id>
-        <link href="https://sspai.com/post/118379"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Modelling Questions to Ask Your Girlfriend: Packs, a Daily Question, and Streaks Across Time Zones]]></title>
+        <id>https://dev.to/jay_askmypartner/modelling-questions-to-ask-your-girlfriend-packs-a-daily-question-and-streaks-across-time-zones-347b</id>
+        <link href="https://dev.to/jay_askmypartner/modelling-questions-to-ask-your-girlfriend-packs-a-daily-question-and-streaks-across-time-zones-347b"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Avengers: Doomsday’s post-credits scene is exclusive to ‘Infinity Vision’]]></title>
-        <id>https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision</id>
-        <link href="https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Cutting Polygons in Half with Vanilla JS (No Pixel Counting, No Triangulation)]]></title>
+        <id>https://dev.to/placidomakes/cutting-polygons-in-half-with-vanilla-js-no-pixel-counting-no-triangulation-3aao</id>
+        <link href="https://dev.to/placidomakes/cutting-polygons-in-half-with-vanilla-js-no-pixel-counting-no-triangulation-3aao"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bluesky gets an edit button]]></title>
-        <id>https://www.theverge.com/tech/1056900/bluesky-post-edit-button</id>
-        <link href="https://www.theverge.com/tech/1056900/bluesky-post-edit-button"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Biased nonces, public signatures: checking a Taproot address after Ledger's RNG bug]]></title>
+        <id>https://dev.to/hupexchange/biased-nonces-public-signatures-checking-a-taproot-address-after-ledgers-rng-bug-cnl</id>
+        <link href="https://dev.to/hupexchange/biased-nonces-public-signatures-checking-a-taproot-address-after-ledgers-rng-bug-cnl"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI is getting smarter — and better at hiding what it’s up to]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How We Built 43 Zero-Upload Offline Browser Tools (PDF Redaction, Signing & HEIC) Without a Backend Server]]></title>
+        <id>https://dev.to/toolverdicts/how-we-built-43-zero-upload-offline-browser-tools-pdf-redaction-signing-heic-without-a-backend-4bfj</id>
+        <link href="https://dev.to/toolverdicts/how-we-built-43-zero-upload-offline-browser-tools-pdf-redaction-signing-heic-without-a-backend-4bfj"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sky blue is the future of LG’s RGB LED TVs]]></title>
-        <id>https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027</id>
-        <link href="https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How I built and verified 64 free online tools without a backend for most of them]]></title>
+        <id>https://dev.to/hassan_khalid_0475f20c002/how-i-built-and-verified-64-free-online-tools-without-a-backend-for-most-of-them-5b02</id>
+        <link href="https://dev.to/hassan_khalid_0475f20c002/how-i-built-and-verified-64-free-online-tools-without-a-backend-for-most-of-them-5b02"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school]]></title>
-        <id>https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens</id>
-        <link href="https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Playdate is getting a $30 price cut]]></title>
-        <id>https://www.theverge.com/games/1057147/panic-playdate-price-cut</id>
-        <link href="https://www.theverge.com/games/1057147/panic-playdate-price-cut"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo]]></title>
-        <id>https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak</id>
-        <link href="https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta’s Big Data Center Push Is Off to a Rocky Start]]></title>
-        <id>https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/</id>
-        <link href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)]]></title>
-        <id>https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/</id>
-        <link href="https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lectric XP Lite3 Review: Beginner-First]]></title>
-        <id>https://www.wired.com/review/lectric-xp-lite-3/</id>
-        <link href="https://www.wired.com/review/lectric-xp-lite-3/"/>
-        <updated>2026-12-15T16:00:00.000Z</updated>
-        <published>2026-12-15T16:00:00.000Z</published>
+        <title type="html"><![CDATA[forEach with await finished in 0 ms, for...of took 300 ms, Promise.all took 100 ms]]></title>
+        <id>https://dev.to/shipstackai/foreach-with-await-finished-in-0-ms-forof-took-300-ms-promiseall-took-100-ms-2l94</id>
+        <link href="https://dev.to/shipstackai/foreach-with-await-finished-in-0-ms-forof-took-300-ms-promiseall-took-100-ms-2l94"/>
+        <updated>2026-12-16T16:00:00.000Z</updated>
+        <published>2026-12-16T16:00:00.000Z</published>
     </entry>
 </feed>
