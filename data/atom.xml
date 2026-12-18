@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-17T22:01:52.721Z</updated>
+    <updated>2026-12-18T00:01:27.754Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
-        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
-        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
+        <title type="html"><![CDATA[NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries]]></title>
+        <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
+        <link href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -36,16 +29,16 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
-        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
-        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
+        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI]]></title>
-        <id>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</id>
-        <link href="https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"/>
+        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
+        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
+        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -57,23 +50,16 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mercor acknowledges customers paused projects after security incident]]></title>
-        <id>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</id>
-        <link href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"/>
+        <title type="html"><![CDATA[AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI]]></title>
+        <id>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</id>
+        <link href="https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
-        <id>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</id>
-        <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
-        <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</id>
-        <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
+        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
+        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
+        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -85,37 +71,93 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[macOS securityd hands the System keychain master key to any process]]></title>
-        <id>https://seriot.ch/security/macos_securityd_system.html</id>
-        <link href="https://seriot.ch/security/macos_securityd_system.html"/>
+        <title type="html"><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
+        <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</id>
+        <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Industrial USB Duplicator [video]]]></title>
-        <id>https://www.youtube.com/watch?v=jA5wcHCIo5U</id>
-        <link href="https://www.youtube.com/watch?v=jA5wcHCIo5U"/>
+        <title type="html"><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
+        <id>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</id>
+        <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scratee – Deterministic technical term and error extraction in Rust]]></title>
-        <id>https://github.com/scrapydev20/scratee</id>
-        <link href="https://github.com/scrapydev20/scratee"/>
+        <title type="html"><![CDATA[Mercor acknowledges customers paused projects after security incident]]></title>
+        <id>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</id>
+        <link href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Astra Games]]></title>
-        <id>https://astra-games.ycombinator.com/?submit=1</id>
-        <link href="https://astra-games.ycombinator.com/?submit=1"/>
+        <title type="html"><![CDATA[The year AI blindsided math [video]]]></title>
+        <id>https://www.youtube.com/watch?v=-cc1C_UGvjU</id>
+        <link href="https://www.youtube.com/watch?v=-cc1C_UGvjU"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI companies said the quiet part out loud]]></title>
-        <id>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</id>
-        <link href="https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"/>
+        <title type="html"><![CDATA[Joli OS (born 2010, died 2011)]]></title>
+        <id>https://en.wikipedia.org/wiki/Joli_OS</id>
+        <link href="https://en.wikipedia.org/wiki/Joli_OS"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Dashboard in a URL]]></title>
+        <id>https://dbtcharts.com/blog/post-yaml-get-a-chart/</id>
+        <link href="https://dbtcharts.com/blog/post-yaml-get-a-chart/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 fixes critical severity vulnerability in JSON.parse()]]></title>
+        <id>https://twitter.com/nodejs/status/2133636197192810696</id>
+        <link href="https://twitter.com/nodejs/status/2133636197192810696"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference]]></title>
+        <id>https://arxiv.org/abs/2612.18018</id>
+        <link href="https://arxiv.org/abs/2612.18018"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Realistic 3D Free Surface Flip Liquid Simuation in Realtime, Raytraced [video]]]></title>
+        <id>https://www.youtube.com/shorts/0JHCpzhH6Zs</id>
+        <link href="https://www.youtube.com/shorts/0JHCpzhH6Zs"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The internet didn't get worse, you just got old]]></title>
+        <id>https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</id>
+        <link href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra 6.3: The System Card]]></title>
+        <id>https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/</id>
+        <link href="https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compilers considered harmful unless they come with proofs]]></title>
+        <id>https://blog.zksecurity.xyz/posts/compiler/</id>
+        <link href="https://blog.zksecurity.xyz/posts/compiler/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jolt for Postgres Managed Disks]]></title>
+        <id>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</id>
+        <link href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -127,9 +169,37 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Jolt for Postgres Managed Disks]]></title>
-        <id>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</id>
-        <link href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"/>
+        <title type="html"><![CDATA[AI companies said the quiet part out loud]]></title>
+        <id>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</id>
+        <link href="https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra Games]]></title>
+        <id>https://astra-games.ycombinator.com/?submit=1</id>
+        <link href="https://astra-games.ycombinator.com/?submit=1"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scratee – Deterministic technical term and error extraction in Rust]]></title>
+        <id>https://github.com/scrapydev20/scratee</id>
+        <link href="https://github.com/scrapydev20/scratee"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Industrial USB Duplicator [video]]]></title>
+        <id>https://www.youtube.com/watch?v=jA5wcHCIo5U</id>
+        <link href="https://www.youtube.com/watch?v=jA5wcHCIo5U"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[macOS securityd hands the System keychain master key to any process]]></title>
+        <id>https://seriot.ch/security/macos_securityd_system.html</id>
+        <link href="https://seriot.ch/security/macos_securityd_system.html"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -169,58 +239,65 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Realistic fake users, orders and addresses for your tests in one HTTP call (seeded, 70+ locales, CSV or JSON)]]></title>
-        <id>https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n</id>
-        <link href="https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n"/>
+        <title type="html"><![CDATA[How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day]]></title>
+        <id>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</id>
+        <link href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Undo in 15 snapshots: adding an eraser, fine line and undo to a canvas drawing game]]></title>
-        <id>https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h</id>
-        <link href="https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h"/>
+        <title type="html"><![CDATA[Can Your Marketing Automation Reimport an Unsubscribed Contact?]]></title>
+        <id>https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1</id>
+        <link href="https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cut a caption preview at 125 characters without breaking an emoji]]></title>
-        <id>https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8</id>
-        <link href="https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8"/>
+        <title type="html"><![CDATA[Calculating Commercial Lease Option Windows, CPI-U Caps, and .ics Alerts in Zero-Dep TypeScript]]></title>
+        <id>https://dev.to/techrelis/calculating-commercial-lease-option-windows-cpi-u-caps-and-ics-alerts-in-zero-dep-typescript-35dg</id>
+        <link href="https://dev.to/techrelis/calculating-commercial-lease-option-windows-cpi-u-caps-and-ics-alerts-in-zero-dep-typescript-35dg"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I wait a tick before resetting a combobox in Astro]]></title>
-        <id>https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8</id>
-        <link href="https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8"/>
+        <title type="html"><![CDATA[Do BMI Calculators Break Down With Taller Heights? Classic BMI vs. Trefethen's "New BMI" in JavaScript]]></title>
+        <id>https://dev.to/charlotte_nelson_9aadde70/do-bmi-calculators-break-down-with-taller-heights-classic-bmi-vs-trefethens-new-bmi-in-2nf0</id>
+        <link href="https://dev.to/charlotte_nelson_9aadde70/do-bmi-calculators-break-down-with-taller-heights-classic-bmi-vs-trefethens-new-bmi-in-2nf0"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The JSONL behind your agent bill: cache accounting for Claude Code and Codex transcripts]]></title>
-        <id>https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2</id>
-        <link href="https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2"/>
+        <title type="html"><![CDATA[Parsing PNG tEXt Character Cards (V2/V3), Recursive Lorebook Triggers & Offline AI Chat Exports in Pure JS]]></title>
+        <id>https://dev.to/oubastudio/parsing-png-text-character-cards-v2v3-recursive-lorebook-triggers-offline-ai-chat-exports-in-2bkh</id>
+        <link href="https://dev.to/oubastudio/parsing-png-text-character-cards-v2v3-recursive-lorebook-triggers-offline-ai-chat-exports-in-2bkh"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tailing JSONL at 60fps: A Zero-Token Live Monitor in Python stdlib]]></title>
-        <id>https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h</id>
-        <link href="https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h"/>
+        <title type="html"><![CDATA[Why Gumroad, Patreon & Etsy CSVs Break in Excel and QuickBooks (and How to Fix Them Offline in Pure JS)]]></title>
+        <id>https://dev.to/mscsupport2026lab/why-gumroad-patreon-etsy-csvs-break-in-excel-and-quickbooks-and-how-to-fix-them-offline-in-pure-2md4</id>
+        <link href="https://dev.to/mscsupport2026lab/why-gumroad-patreon-etsy-csvs-break-in-excel-and-quickbooks-and-how-to-fix-them-offline-in-pure-2md4"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Create an AI Podcast Generator with ElevenLabs]]></title>
-        <id>https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5</id>
-        <link href="https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5"/>
+        <title type="html"><![CDATA[Password entropy, computed honestly: why a 16-character password is 103 bits (and why strength meters lie)]]></title>
+        <id>https://dev.to/pablo_infante/password-entropy-computed-honestly-why-a-16-character-password-is-103-bits-and-why-strength-2m64</id>
+        <link href="https://dev.to/pablo_infante/password-entropy-computed-honestly-why-a-16-character-password-is-103-bits-and-why-strength-2m64"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Critical security flaw in Node.js: Immediate upgrade required for administrators]]></title>
-        <id>https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd</id>
-        <link href="https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd"/>
+        <title type="html"><![CDATA[2026 US Freelance Quarterly Tax & Hourly Rate Math: Exact Formulas Without a Backend]]></title>
+        <id>https://dev.to/tesserapaper/2026-us-freelance-quarterly-tax-hourly-rate-math-exact-formulas-without-a-backend-39g</id>
+        <link href="https://dev.to/tesserapaper/2026-us-freelance-quarterly-tax-hourly-rate-math-exact-formulas-without-a-backend-39g"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[String += vs join in Node: what changed when I timed 200,000 pieces]]></title>
+        <id>https://dev.to/shipstackai/string-vs-join-in-node-what-changed-when-i-timed-200000-pieces-3m5d</id>
+        <link href="https://dev.to/shipstackai/string-vs-join-in-node-what-changed-when-i-timed-200000-pieces-3m5d"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -232,136 +309,59 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Halide camera app is now faster at capturing photos]]></title>
-        <id>https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora</id>
-        <link href="https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Critical security flaw in Node.js: Immediate upgrade required for administrators]]></title>
+        <id>https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd</id>
+        <link href="https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Tesla spent 2026 quietly quitting the car business]]></title>
-        <id>https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab</id>
-        <link href="https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Create an AI Podcast Generator with ElevenLabs]]></title>
+        <id>https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5</id>
+        <link href="https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAI thinks AI agents need to get simpler]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Tailing JSONL at 60fps: A Zero-Token Live Monitor in Python stdlib]]></title>
+        <id>https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h</id>
+        <link href="https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Google scraps plan to force schools to allow AI summaries to use search]]></title>
-        <id>https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc</id>
-        <link href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[The JSONL behind your agent bill: cache accounting for Claude Code and Codex transcripts]]></title>
+        <id>https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2</id>
+        <link href="https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[You can talk to Muse on Meta’s AI smart glasses now]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why I wait a tick before resetting a combobox in Astro]]></title>
+        <id>https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8</id>
+        <link href="https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple Vision Pro availability has reportedly dried up at most of Apple’s stores]]></title>
-        <id>https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply</id>
-        <link href="https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Cut a caption preview at 125 characters without breaking an emoji]]></title>
+        <id>https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8</id>
+        <link href="https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This compact 45W power bank with two built-in cables is down to $30]]></title>
-        <id>https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Undo in 15 snapshots: adding an eraser, fine line and undo to a canvas drawing game]]></title>
+        <id>https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h</id>
+        <link href="https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat]]></title>
-        <id>https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/</id>
-        <link href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks]]></title>
-        <id>https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/</id>
-        <link href="https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form]]></title>
-        <id>https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/</id>
-        <link href="https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Frontier labs aren’t opening up AI chatbots for user safety testing]]></title>
-        <id>https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/</id>
-        <link href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Higgsfield built a fast-growing business around AI video]]></title>
-        <id>https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/</id>
-        <link href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google]]></title>
-        <id>https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/</id>
-        <link href="https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google will let schools switch off AI in Search after $1B FTC settlement]]></title>
-        <id>https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/</id>
-        <link href="https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Making embarrassing home videos is fun again, thanks to this mini camcorder]]></title>
-        <id>https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/</id>
-        <link href="https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Muse arrives on Meta AI glasses in the US]]></title>
-        <id>https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/</id>
-        <link href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[State AGs say they don’t need new laws to rein in frontier AI]]></title>
-        <id>https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/</id>
-        <link href="https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google launches Titanium, its first dedicated frontier cyber model]]></title>
-        <id>https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/</id>
-        <link href="https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta’s Muse can now make images and videos, so brace for holiday AI slop]]></title>
-        <id>https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/</id>
-        <link href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"/>
-        <updated>2026-12-16T16:00:00.000Z</updated>
-        <published>2026-12-16T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Realistic fake users, orders and addresses for your tests in one HTTP call (seeded, 70+ locales, CSV or JSON)]]></title>
+        <id>https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n</id>
+        <link href="https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
     </entry>
 </feed>
