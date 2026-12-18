@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-18T02:01:26.488Z</updated>
+    <updated>2026-12-18T04:02:12.350Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,16 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries]]></title>
-        <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
-        <link href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
+        <title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
-        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
-        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
+        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
+        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
+        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -36,9 +36,16 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
-        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
-        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
+        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
+        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
+        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries]]></title>
+        <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
+        <link href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -288,9 +295,23 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[3D Geometry: How Computers Represent Shapes and what AI Can Learn from Them]]></title>
-        <id>https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How to Build Your First AI Agent Without Coding (Step-by-Step Beginner Guide)]]></title>
+        <id>https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Measuring a Classifier: Why the Percentage of Correct Answers Misleads]]></title>
+        <id>https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built a Voice Note Q&A App with GPT-6.3 Astra, FastAPI and the OpenAI Responses API]]></title>
+        <id>https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -302,9 +323,9 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built a Voice Note Q&A App with GPT-6.3 Astra, FastAPI and the OpenAI Responses API]]></title>
-        <id>https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[3D Geometry: How Computers Represent Shapes and what AI Can Learn from Them]]></title>
+        <id>https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -323,44 +344,23 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built 114 Zero-Backend Calculators in Pure HTML/JS — and the Real Math Behind Two of Them]]></title>
-        <id>https://dev.to/allcalc/how-i-built-114-zero-backend-calculators-in-pure-htmljs-and-the-real-math-behind-two-of-them-m4e</id>
-        <link href="https://dev.to/allcalc/how-i-built-114-zero-backend-calculators-in-pure-htmljs-and-the-real-math-behind-two-of-them-m4e"/>
+        <title type="html"><![CDATA[The preview tab is not the page your reader gets]]></title>
+        <id>https://dev.to/petix_pleasure_2bbaae7ce9/the-preview-tab-is-not-the-page-your-reader-gets-3al8</id>
+        <link href="https://dev.to/petix_pleasure_2bbaae7ce9/the-preview-tab-is-not-the-page-your-reader-gets-3al8"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Add prices in cents: what a million JavaScript sums showed]]></title>
-        <id>https://dev.to/shipstackai/add-prices-in-cents-what-a-million-javascript-sums-showed-1o88</id>
-        <link href="https://dev.to/shipstackai/add-prices-in-cents-what-a-million-javascript-sums-showed-1o88"/>
+        <title type="html"><![CDATA[Python ve Node.js'te Karışık Proxy Formatlarını Tek Satırda Dönüştürme ve Tarayıcı WebRTC Koruması]]></title>
+        <id>https://dev.to/hasproxy/python-ve-nodejste-karisik-proxy-formatlarini-tek-satirda-donusturme-ve-tarayici-webrtc-korumasi-57cl</id>
+        <link href="https://dev.to/hasproxy/python-ve-nodejste-karisik-proxy-formatlarini-tek-satirda-donusturme-ve-tarayici-webrtc-korumasi-57cl"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A free 3-minute saju and tarot self-reading for 2027 (and why it asks questions instead of predicting)]]></title>
-        <id>https://dev.to/dampoostudio/a-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-2dp3</id>
-        <link href="https://dev.to/dampoostudio/a-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-2dp3"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Linked List in JavaScript]]></title>
-        <id>https://dev.to/codingbootcampguides/how-to-build-a-linked-list-in-javascript-45gb</id>
-        <link href="https://dev.to/codingbootcampguides/how-to-build-a-linked-list-in-javascript-45gb"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MCP Booking Agents: Why approved.json Still Passes a Scope Check]]></title>
-        <id>https://dev.to/suirindo/mcp-booking-agents-why-approvedjson-still-passes-a-scope-check-2iab</id>
-        <link href="https://dev.to/suirindo/mcp-booking-agents-why-approvedjson-still-passes-a-scope-check-2iab"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Copy-Pasting HTML Tables & CSS Grids Into Excel Breaks — And How to Parse Them Locally in Vanilla JS]]></title>
-        <id>https://dev.to/angsou34droid/why-copy-pasting-html-tables-css-grids-into-excel-breaks-and-how-to-parse-them-locally-in-8ni</id>
-        <link href="https://dev.to/angsou34droid/why-copy-pasting-html-tables-css-grids-into-excel-breaks-and-how-to-parse-them-locally-in-8ni"/>
+        <title type="html"><![CDATA[Building a free 300 DPI 4 6 passport photo print sheet in the browser with HTML5 Canvas]]></title>
+        <id>https://dev.to/seanshi2025/building-a-free-300-dpi-4x6-passport-photo-print-sheet-in-the-browser-with-html5-canvas-5hh5</id>
+        <link href="https://dev.to/seanshi2025/building-a-free-300-dpi-4x6-passport-photo-print-sheet-in-the-browser-with-html5-canvas-5hh5"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
