@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-18T00:01:27.754Z</updated>
+    <updated>2026-12-18T02:01:26.488Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -64,23 +64,9 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta’s Muse wants to be the voice of your app]]></title>
-        <id>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</id>
-        <link href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
-        <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</id>
-        <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
-        <id>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</id>
-        <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
+        <title type="html"><![CDATA[Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it]]></title>
+        <id>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</id>
+        <link href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -92,100 +78,100 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The year AI blindsided math [video]]]></title>
-        <id>https://www.youtube.com/watch?v=-cc1C_UGvjU</id>
-        <link href="https://www.youtube.com/watch?v=-cc1C_UGvjU"/>
+        <title type="html"><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
+        <id>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</id>
+        <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Joli OS (born 2010, died 2011)]]></title>
-        <id>https://en.wikipedia.org/wiki/Joli_OS</id>
-        <link href="https://en.wikipedia.org/wiki/Joli_OS"/>
+        <title type="html"><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
+        <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</id>
+        <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Dashboard in a URL]]></title>
-        <id>https://dbtcharts.com/blog/post-yaml-get-a-chart/</id>
-        <link href="https://dbtcharts.com/blog/post-yaml-get-a-chart/"/>
+        <title type="html"><![CDATA[Meta’s Muse wants to be the voice of your app]]></title>
+        <id>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</id>
+        <link href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Node.js 26.15.1 fixes critical severity vulnerability in JSON.parse()]]></title>
-        <id>https://twitter.com/nodejs/status/2133636197192810696</id>
-        <link href="https://twitter.com/nodejs/status/2133636197192810696"/>
+        <title type="html"><![CDATA[FlashFix: Hot-swapping a standby node instead of restarting the training job]]></title>
+        <id>https://arxiv.org/abs/2612.24905</id>
+        <link href="https://arxiv.org/abs/2612.24905"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference]]></title>
-        <id>https://arxiv.org/abs/2612.18018</id>
-        <link href="https://arxiv.org/abs/2612.18018"/>
+        <title type="html"><![CDATA[Flame: Forecast's modifications to the LAME MP3 encoder]]></title>
+        <id>https://github.com/marcoarment/flame</id>
+        <link href="https://github.com/marcoarment/flame"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Realistic 3D Free Surface Flip Liquid Simuation in Realtime, Raytraced [video]]]></title>
-        <id>https://www.youtube.com/shorts/0JHCpzhH6Zs</id>
-        <link href="https://www.youtube.com/shorts/0JHCpzhH6Zs"/>
+        <title type="html"><![CDATA[Chinese cars banned in the US until at least 2042]]></title>
+        <id>https://michaelwest.com.au/chinese-cars-banned-in-the-us-until-at-least-2042-aap/</id>
+        <link href="https://michaelwest.com.au/chinese-cars-banned-in-the-us-until-at-least-2042-aap/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The internet didn't get worse, you just got old]]></title>
-        <id>https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</id>
-        <link href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"/>
+        <title type="html"><![CDATA[Stripping extra dependencies in .NET NativeAOT apps using linker substitutions]]></title>
+        <id>https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/</id>
+        <link href="https://andrewlock.net/stripping-extra-dependencies-in-.net-nativeaot-apps-using-linker-substitutions/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Astra 6.3: The System Card]]></title>
-        <id>https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/</id>
-        <link href="https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"/>
+        <title type="html"><![CDATA[Meta Muse Charm described as "Pointless" by WIRED]]></title>
+        <id>https://www.wired.com/review/meta-muse-charm/</id>
+        <link href="https://www.wired.com/review/meta-muse-charm/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Compilers considered harmful unless they come with proofs]]></title>
-        <id>https://blog.zksecurity.xyz/posts/compiler/</id>
-        <link href="https://blog.zksecurity.xyz/posts/compiler/"/>
+        <title type="html"><![CDATA[Re: Functorial HMS for Acyclic Cluster Varieties (or professor/AI scoop postdoc)]]></title>
+        <id>https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&amp;authuser=0</id>
+        <link href="https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&amp;authuser=0"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Jolt for Postgres Managed Disks]]></title>
-        <id>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</id>
-        <link href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"/>
+        <title type="html"><![CDATA[Blackstone's Most Secret Deal of the Year Isn't a Buyout. It's a Holiday Video]]></title>
+        <id>https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85</id>
+        <link href="https://www.wsj.com/lifestyle/workplace/blackstone-holiday-video-steve-schwarzman-jon-gray-a8c51f85"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Witchcraft and Magic (2009) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=1rHSu2oDZXE</id>
-        <link href="https://www.youtube.com/watch?v=1rHSu2oDZXE"/>
+        <title type="html"><![CDATA[I Became an Audiophile Benchmark]]></title>
+        <id>https://www.slowhandsound.com/blog/that-time-i-became-an-audiophile-benchmark</id>
+        <link href="https://www.slowhandsound.com/blog/that-time-i-became-an-audiophile-benchmark"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI companies said the quiet part out loud]]></title>
-        <id>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</id>
-        <link href="https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"/>
+        <title type="html"><![CDATA[Formal Verification in the Age of LLMs: Trust, Scale, and Kraken]]></title>
+        <id>https://bughunters.google.com/blog/formal-verification-in-the-age-of-llms</id>
+        <link href="https://bughunters.google.com/blog/formal-verification-in-the-age-of-llms"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Astra Games]]></title>
-        <id>https://astra-games.ycombinator.com/?submit=1</id>
-        <link href="https://astra-games.ycombinator.com/?submit=1"/>
+        <title type="html"><![CDATA[New York City approves safety bill regulating Amazon package deliveries]]></title>
+        <id>https://www.reuters.com/legal/government/new-york-city-due-pass-safety-bill-regulating-amazon-package-deliveries-2026-12-17/</id>
+        <link href="https://www.reuters.com/legal/government/new-york-city-due-pass-safety-bill-regulating-amazon-package-deliveries-2026-12-17/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scratee – Deterministic technical term and error extraction in Rust]]></title>
-        <id>https://github.com/scrapydev20/scratee</id>
-        <link href="https://github.com/scrapydev20/scratee"/>
+        <title type="html"><![CDATA[macOS securityd hands the System keychain master key to any process]]></title>
+        <id>https://seriot.ch/security/macos_securityd_system.html</id>
+        <link href="https://seriot.ch/security/macos_securityd_system.html"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -197,9 +183,100 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[macOS securityd hands the System keychain master key to any process]]></title>
-        <id>https://seriot.ch/security/macos_securityd_system.html</id>
-        <link href="https://seriot.ch/security/macos_securityd_system.html"/>
+        <title type="html"><![CDATA[Scratee – Deterministic technical term and error extraction in Rust]]></title>
+        <id>https://github.com/scrapydev20/scratee</id>
+        <link href="https://github.com/scrapydev20/scratee"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra Games]]></title>
+        <id>https://astra-games.ycombinator.com/?submit=1</id>
+        <link href="https://astra-games.ycombinator.com/?submit=1"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI companies said the quiet part out loud]]></title>
+        <id>https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</id>
+        <link href="https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Witchcraft and Magic (2009) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=1rHSu2oDZXE</id>
+        <link href="https://www.youtube.com/watch?v=1rHSu2oDZXE"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jolt for Postgres Managed Disks]]></title>
+        <id>https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks</id>
+        <link href="https://clickhouse.com/blog/introducing-jolt-for-postgres-managed-disks"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compilers considered harmful unless they come with proofs]]></title>
+        <id>https://blog.zksecurity.xyz/posts/compiler/</id>
+        <link href="https://blog.zksecurity.xyz/posts/compiler/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Astra 6.3: The System Card]]></title>
+        <id>https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/</id>
+        <link href="https://thezvi.wordpress.com/2026/12/14/astra-6-3-the-system-card/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The internet didn't get worse, you just got old]]></title>
+        <id>https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</id>
+        <link href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Realistic 3D Free Surface Flip Liquid Simuation in Realtime, Raytraced [video]]]></title>
+        <id>https://www.youtube.com/shorts/0JHCpzhH6Zs</id>
+        <link href="https://www.youtube.com/shorts/0JHCpzhH6Zs"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference]]></title>
+        <id>https://arxiv.org/abs/2612.18018</id>
+        <link href="https://arxiv.org/abs/2612.18018"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node.js 26.15.1 fixes critical severity vulnerability in JSON.parse()]]></title>
+        <id>https://twitter.com/nodejs/status/2133636197192810696</id>
+        <link href="https://twitter.com/nodejs/status/2133636197192810696"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Dashboard in a URL]]></title>
+        <id>https://dbtcharts.com/blog/post-yaml-get-a-chart/</id>
+        <link href="https://dbtcharts.com/blog/post-yaml-get-a-chart/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Joli OS (born 2010, died 2011)]]></title>
+        <id>https://en.wikipedia.org/wiki/Joli_OS</id>
+        <link href="https://en.wikipedia.org/wiki/Joli_OS"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The year AI blindsided math [video]]]></title>
+        <id>https://www.youtube.com/watch?v=-cc1C_UGvjU</id>
+        <link href="https://www.youtube.com/watch?v=-cc1C_UGvjU"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -246,121 +323,44 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Can Your Marketing Automation Reimport an Unsubscribed Contact?]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1"/>
+        <title type="html"><![CDATA[How I Built 114 Zero-Backend Calculators in Pure HTML/JS — and the Real Math Behind Two of Them]]></title>
+        <id>https://dev.to/allcalc/how-i-built-114-zero-backend-calculators-in-pure-htmljs-and-the-real-math-behind-two-of-them-m4e</id>
+        <link href="https://dev.to/allcalc/how-i-built-114-zero-backend-calculators-in-pure-htmljs-and-the-real-math-behind-two-of-them-m4e"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Calculating Commercial Lease Option Windows, CPI-U Caps, and .ics Alerts in Zero-Dep TypeScript]]></title>
-        <id>https://dev.to/techrelis/calculating-commercial-lease-option-windows-cpi-u-caps-and-ics-alerts-in-zero-dep-typescript-35dg</id>
-        <link href="https://dev.to/techrelis/calculating-commercial-lease-option-windows-cpi-u-caps-and-ics-alerts-in-zero-dep-typescript-35dg"/>
+        <title type="html"><![CDATA[Add prices in cents: what a million JavaScript sums showed]]></title>
+        <id>https://dev.to/shipstackai/add-prices-in-cents-what-a-million-javascript-sums-showed-1o88</id>
+        <link href="https://dev.to/shipstackai/add-prices-in-cents-what-a-million-javascript-sums-showed-1o88"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Do BMI Calculators Break Down With Taller Heights? Classic BMI vs. Trefethen's "New BMI" in JavaScript]]></title>
-        <id>https://dev.to/charlotte_nelson_9aadde70/do-bmi-calculators-break-down-with-taller-heights-classic-bmi-vs-trefethens-new-bmi-in-2nf0</id>
-        <link href="https://dev.to/charlotte_nelson_9aadde70/do-bmi-calculators-break-down-with-taller-heights-classic-bmi-vs-trefethens-new-bmi-in-2nf0"/>
+        <title type="html"><![CDATA[A free 3-minute saju and tarot self-reading for 2027 (and why it asks questions instead of predicting)]]></title>
+        <id>https://dev.to/dampoostudio/a-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-2dp3</id>
+        <link href="https://dev.to/dampoostudio/a-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-2dp3"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Parsing PNG tEXt Character Cards (V2/V3), Recursive Lorebook Triggers & Offline AI Chat Exports in Pure JS]]></title>
-        <id>https://dev.to/oubastudio/parsing-png-text-character-cards-v2v3-recursive-lorebook-triggers-offline-ai-chat-exports-in-2bkh</id>
-        <link href="https://dev.to/oubastudio/parsing-png-text-character-cards-v2v3-recursive-lorebook-triggers-offline-ai-chat-exports-in-2bkh"/>
+        <title type="html"><![CDATA[How to Build a Linked List in JavaScript]]></title>
+        <id>https://dev.to/codingbootcampguides/how-to-build-a-linked-list-in-javascript-45gb</id>
+        <link href="https://dev.to/codingbootcampguides/how-to-build-a-linked-list-in-javascript-45gb"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Gumroad, Patreon & Etsy CSVs Break in Excel and QuickBooks (and How to Fix Them Offline in Pure JS)]]></title>
-        <id>https://dev.to/mscsupport2026lab/why-gumroad-patreon-etsy-csvs-break-in-excel-and-quickbooks-and-how-to-fix-them-offline-in-pure-2md4</id>
-        <link href="https://dev.to/mscsupport2026lab/why-gumroad-patreon-etsy-csvs-break-in-excel-and-quickbooks-and-how-to-fix-them-offline-in-pure-2md4"/>
+        <title type="html"><![CDATA[MCP Booking Agents: Why approved.json Still Passes a Scope Check]]></title>
+        <id>https://dev.to/suirindo/mcp-booking-agents-why-approvedjson-still-passes-a-scope-check-2iab</id>
+        <link href="https://dev.to/suirindo/mcp-booking-agents-why-approvedjson-still-passes-a-scope-check-2iab"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Password entropy, computed honestly: why a 16-character password is 103 bits (and why strength meters lie)]]></title>
-        <id>https://dev.to/pablo_infante/password-entropy-computed-honestly-why-a-16-character-password-is-103-bits-and-why-strength-2m64</id>
-        <link href="https://dev.to/pablo_infante/password-entropy-computed-honestly-why-a-16-character-password-is-103-bits-and-why-strength-2m64"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2026 US Freelance Quarterly Tax & Hourly Rate Math: Exact Formulas Without a Backend]]></title>
-        <id>https://dev.to/tesserapaper/2026-us-freelance-quarterly-tax-hourly-rate-math-exact-formulas-without-a-backend-39g</id>
-        <link href="https://dev.to/tesserapaper/2026-us-freelance-quarterly-tax-hourly-rate-math-exact-formulas-without-a-backend-39g"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[String += vs join in Node: what changed when I timed 200,000 pieces]]></title>
-        <id>https://dev.to/shipstackai/string-vs-join-in-node-what-changed-when-i-timed-200000-pieces-3m5d</id>
-        <link href="https://dev.to/shipstackai/string-vs-join-in-node-what-changed-when-i-timed-200000-pieces-3m5d"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We built 5 free word games you can play with friends in the browser (no sign-up)]]></title>
-        <id>https://dev.to/kota_buddies/we-built-5-free-word-games-you-can-play-with-friends-in-the-browser-no-sign-up-ji8</id>
-        <link href="https://dev.to/kota_buddies/we-built-5-free-word-games-you-can-play-with-friends-in-the-browser-no-sign-up-ji8"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Critical security flaw in Node.js: Immediate upgrade required for administrators]]></title>
-        <id>https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd</id>
-        <link href="https://dev.to/hacksgr/critical-security-flaw-in-nodejs-immediate-upgrade-required-for-administrators-kjd"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Create an AI Podcast Generator with ElevenLabs]]></title>
-        <id>https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5</id>
-        <link href="https://dev.to/voice_developer/create-an-ai-podcast-generator-with-elevenlabs-2lj5"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tailing JSONL at 60fps: A Zero-Token Live Monitor in Python stdlib]]></title>
-        <id>https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h</id>
-        <link href="https://dev.to/omergever/tailing-jsonl-at-60fps-a-zero-token-live-monitor-in-python-stdlib-4i8h"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The JSONL behind your agent bill: cache accounting for Claude Code and Codex transcripts]]></title>
-        <id>https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2</id>
-        <link href="https://dev.to/agentacc12345web/the-jsonl-behind-your-agent-bill-cache-accounting-for-claude-code-and-codex-transcripts-3d2"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why I wait a tick before resetting a combobox in Astro]]></title>
-        <id>https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8</id>
-        <link href="https://dev.to/ravinath_akalanka/why-i-wait-a-tick-before-resetting-a-combobox-in-astro-2ep8"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cut a caption preview at 125 characters without breaking an emoji]]></title>
-        <id>https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8</id>
-        <link href="https://dev.to/profilescan/cut-a-caption-preview-at-125-characters-without-breaking-an-emoji-46a8"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Undo in 15 snapshots: adding an eraser, fine line and undo to a canvas drawing game]]></title>
-        <id>https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h</id>
-        <link href="https://dev.to/cx858888prog/undo-in-15-snapshots-adding-an-eraser-fine-line-and-undo-to-a-canvas-drawing-game-3i6h"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Realistic fake users, orders and addresses for your tests in one HTTP call (seeded, 70+ locales, CSV or JSON)]]></title>
-        <id>https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n</id>
-        <link href="https://dev.to/dealerstealer/realistic-fake-users-orders-and-addresses-for-your-tests-in-one-http-call-seeded-70-locales-336n"/>
+        <title type="html"><![CDATA[Why Copy-Pasting HTML Tables & CSS Grids Into Excel Breaks — And How to Parse Them Locally in Vanilla JS]]></title>
+        <id>https://dev.to/angsou34droid/why-copy-pasting-html-tables-css-grids-into-excel-breaks-and-how-to-parse-them-locally-in-8ni</id>
+        <link href="https://dev.to/angsou34droid/why-copy-pasting-html-tables-css-grids-into-excel-breaks-and-how-to-parse-them-locally-in-8ni"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
