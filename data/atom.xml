@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-18T10:02:07.787Z</updated>
+    <updated>2026-12-18T13:02:10.569Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,30 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
-        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
-        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
-        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
-        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
+        <title type="html"><![CDATA[Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -50,9 +29,51 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anthropic Wants to Solve Biology. It Needs Scientists’ Help]]></title>
-        <id>https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/</id>
-        <link href="https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"/>
+        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
+        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
+        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
+        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
+        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What to Watch: The 20 Best Movies About Technology, AI, and Surveillance]]></title>
+        <id>https://www.wired.com/story/the-20-most-wired-movies-of-all-time/</id>
+        <link href="https://www.wired.com/story/the-20-most-wired-movies-of-all-time/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Fusion Company Put Its Power Plant Design Through Peer Review]]></title>
+        <id>https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/</id>
+        <link href="https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
+        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
+        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -64,9 +85,9 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
-        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
-        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
+        <title type="html"><![CDATA[Anthropic Wants to Solve Biology. It Needs Scientists’ Help]]></title>
+        <id>https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/</id>
+        <link href="https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -295,23 +316,9 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build Your First AI Agent Without Coding (Step-by-Step Beginner Guide)]]></title>
-        <id>https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Measuring a Classifier: Why the Percentage of Correct Answers Misleads]]></title>
-        <id>https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Built a Voice Note Q&A App with GPT-6.3 Astra, FastAPI and the OpenAI Responses API]]></title>
-        <id>https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[3D Geometry: How Computers Represent Shapes and what AI Can Learn from Them]]></title>
+        <id>https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -323,9 +330,23 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[3D Geometry: How Computers Represent Shapes and what AI Can Learn from Them]]></title>
-        <id>https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[I Built a Voice Note Q&A App with GPT-6.3 Astra, FastAPI and the OpenAI Responses API]]></title>
+        <id>https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-built-a-voice-note-q-a-app-with-gpt-6-3-astra-fastapi-and-the-openai-responses-api-e9a81fad52c0?source=rss----98111c9905da---4"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Measuring a Classifier: Why the Percentage of Correct Answers Misleads]]></title>
+        <id>https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/measuring-a-classifier-why-the-percentage-of-correct-answers-misleads-24e3a84aca00?source=rss----98111c9905da---4"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build Your First AI Agent Without Coding (Step-by-Step Beginner Guide)]]></title>
+        <id>https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -340,27 +361,6 @@
         <title type="html"><![CDATA[How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day]]></title>
         <id>https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/</id>
         <link href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Peticiones Ajax modernas con fetch() y async/await]]></title>
-        <id>https://dev.to/kamilore/peticiones-ajax-modernas-con-fetch-y-asyncawait-b2a</id>
-        <link href="https://dev.to/kamilore/peticiones-ajax-modernas-con-fetch-y-asyncawait-b2a"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
-        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2lp5</id>
-        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-2lp5"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a free monthly income, cost and subscription tracker for solo creators — one HTML file, saved in your browser]]></title>
-        <id>https://dev.to/dampoostudio/i-built-a-free-monthly-income-cost-and-subscription-tracker-for-solo-creators-one-html-file-3pf7</id>
-        <link href="https://dev.to/dampoostudio/i-built-a-free-monthly-income-cost-and-subscription-tracker-for-solo-creators-one-html-file-3pf7"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
