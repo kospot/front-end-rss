@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-18T22:01:11.136Z</updated>
+    <updated>2026-12-19T00:02:25.392Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,23 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
+        <title type="html"><![CDATA[FTC and DOJ say that reverse acquihires need to go through antitrust review]]></title>
+        <id>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</id>
+        <link href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday]]></title>
         <id>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</id>
         <link href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case]]></title>
+        <id>https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/</id>
+        <link href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -99,9 +113,9 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Best AI Certification for Product Managers and Consultants in 2026: Applied GenAI Without Code]]></title>
-        <id>https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[The Mathematics Behind How Google Maps Finds Your Fastest Route]]></title>
+        <id>https://pub.towardsai.net/the-mathematics-behind-how-google-maps-finds-your-fastest-route-c616b727a421?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/the-mathematics-behind-how-google-maps-finds-your-fastest-route-c616b727a421?source=rss----98111c9905da---4"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -109,6 +123,34 @@
         <title type="html"><![CDATA[OpenAI Astra 6.3 Is Predicting Your Hidden Handwriting]]></title>
         <id>https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best AI Certification for Product Managers and Consultants in 2026: Applied GenAI Without Code]]></title>
+        <id>https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-import-from-url 0.1a1]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[datasette-open-data-search 0.1a0]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ijson-pyodide 3.6.0.post1]]></title>
+        <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
+        <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -127,51 +169,76 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The JSON error position is where the parser gave up, not where the bug is]]></title>
-        <id>https://dev.to/jsoneditorfree/the-json-error-position-is-where-the-parser-gave-up-not-where-the-bug-is-k6l</id>
-        <link href="https://dev.to/jsoneditorfree/the-json-error-position-is-where-the-parser-gave-up-not-where-the-bug-is-k6l"/>
+        <title type="html"><![CDATA[
+From Singletons to Dependency Injection in React
+]]></title>
+        <id>
+https://reactdevelopment.substack.com/p/from-singletons-to-dependency-injection
+</id>
+        <link href="
+https://reactdevelopment.substack.com/p/from-singletons-to-dependency-injection
+"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A countdown that survives background tabs: adding a 5-minute mode to a word wheel game]]></title>
-        <id>https://dev.to/cx858888prog/a-countdown-that-survives-background-tabs-adding-a-5-minute-mode-to-a-word-wheel-game-2gj6</id>
-        <link href="https://dev.to/cx858888prog/a-countdown-that-survives-background-tabs-adding-a-5-minute-mode-to-a-word-wheel-game-2gj6"/>
+        <title type="html"><![CDATA[
+kafka-harbor: the Kafka layer every Node.js team rebuilds by hand, done once
+]]></title>
+        <id>
+https://dev.to/pinceladasdaweb/kafka-harbor-the-kafka-layer-every-nodejs-team-rebuilds-by-hand-done-once-35id
+</id>
+        <link href="
+https://dev.to/pinceladasdaweb/kafka-harbor-the-kafka-layer-every-nodejs-team-rebuilds-by-hand-done-once-35id
+"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A free content calendar & hook title / hashtag generator for shorts and card news (single HTML file)]]></title>
-        <id>https://dev.to/dampoostudio/a-free-content-calendar-hook-title-hashtag-generator-for-shorts-and-card-news-single-html-file-4oh3</id>
-        <link href="https://dev.to/dampoostudio/a-free-content-calendar-hook-title-hashtag-generator-for-shorts-and-card-news-single-html-file-4oh3"/>
+        <title type="html"><![CDATA[
+Croft: Typed data pipeline – in TypeScript and DuckDB
+]]></title>
+        <id>
+https://croft.zabaca.com/
+</id>
+        <link href="
+https://croft.zabaca.com/
+"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Speed Up a Video in the Browser with ffmpeg.wasm (No Server Upload)]]></title>
-        <id>https://dev.to/alihaider0315/speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload-4eab</id>
-        <link href="https://dev.to/alihaider0315/speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload-4eab"/>
+        <title type="html"><![CDATA[A free subscription & fixed-cost audit calculator for solopreneurs (single HTML file)]]></title>
+        <id>https://dev.to/dampoostudio/a-free-subscription-fixed-cost-audit-calculator-for-solopreneurs-single-html-file-257g</id>
+        <link href="https://dev.to/dampoostudio/a-free-subscription-fixed-cost-audit-calculator-for-solopreneurs-single-html-file-257g"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Flagship WebGL & .io Games Block Third-Party Iframes (COOP/COEP, CSP frame-ancestors & Asymmetric Bento CSS)]]></title>
-        <id>https://dev.to/_1632d47f08cb745f873df/why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors--362g</id>
-        <link href="https://dev.to/_1632d47f08cb745f873df/why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors--362g"/>
+        <title type="html"><![CDATA[Add a talking 3D avatar to your web page with plain Node (no dependencies)]]></title>
+        <id>https://dev.to/abhigyan_singh_bc1f543385/add-a-talking-3d-avatar-to-your-web-page-with-plain-node-no-dependencies-4603</id>
+        <link href="https://dev.to/abhigyan_singh_bc1f543385/add-a-talking-3d-avatar-to-your-web-page-with-plain-node-no-dependencies-4603"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Validating IMEIs: Luhn catches 135/135 typos, but the free TAC database stops at the iPhone 13]]></title>
-        <id>https://dev.to/dealerstealer/validating-imeis-luhn-catches-135135-typos-but-the-free-tac-database-stops-at-the-iphone-13-d8i</id>
-        <link href="https://dev.to/dealerstealer/validating-imeis-luhn-catches-135135-typos-but-the-free-tac-database-stops-at-the-iphone-13-d8i"/>
+        <title type="html"><![CDATA[Amazon 2000x2000 White Product Photos & Transparent PNG to WebP in Browser Canvas — a 60-File Batch, No Upload]]></title>
+        <id>https://dev.to/snapshrinktools/amazon-2000x2000-white-product-photos-transparent-png-to-webp-in-browser-canvas-a-60-file-343j</id>
+        <link href="https://dev.to/snapshrinktools/amazon-2000x2000-white-product-photos-transparent-png-to-webp-in-browser-canvas-a-60-file-343j"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Check Your Google Review Count and Rating With the Places API (New) in 2027]]></title>
-        <id>https://dev.to/heroreviewsca/check-your-google-review-count-and-rating-with-the-places-api-new-in-2027-p6m</id>
-        <link href="https://dev.to/heroreviewsca/check-your-google-review-count-and-rating-with-the-places-api-new-in-2027-p6m"/>
+        <title type="html"><![CDATA[Building a DOCX Editor in a JavaScript Framework]]></title>
+        <id>https://dev.to/hanna_miller_apryse/building-a-docx-editor-in-a-javascript-framework-2cpa</id>
+        <link href="https://dev.to/hanna_miller_apryse/building-a-docx-editor-in-a-javascript-framework-2cpa"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A free freelance time tracker & billing time-sheet calculator (single HTML file)]]></title>
+        <id>https://dev.to/dampoostudio/a-free-freelance-time-tracker-billing-time-sheet-calculator-single-html-file-5hh3</id>
+        <link href="https://dev.to/dampoostudio/a-free-freelance-time-tracker-billing-time-sheet-calculator-single-html-file-5hh3"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -183,51 +250,58 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[007 First Light is getting a sequel]]></title>
-        <id>https://www.theverge.com/entertainment/1059072/007-first-light-sequel</id>
-        <link href="https://www.theverge.com/entertainment/1059072/007-first-light-sequel"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Check Your Google Review Count and Rating With the Places API (New) in 2027]]></title>
+        <id>https://dev.to/heroreviewsca/check-your-google-review-count-and-rating-with-the-places-api-new-in-2027-p6m</id>
+        <link href="https://dev.to/heroreviewsca/check-your-google-review-count-and-rating-with-the-places-api-new-in-2027-p6m"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Validating IMEIs: Luhn catches 135/135 typos, but the free TAC database stops at the iPhone 13]]></title>
+        <id>https://dev.to/dealerstealer/validating-imeis-luhn-catches-135135-typos-but-the-free-tac-database-stops-at-the-iphone-13-d8i</id>
+        <link href="https://dev.to/dealerstealer/validating-imeis-luhn-catches-135135-typos-but-the-free-tac-database-stops-at-the-iphone-13-d8i"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries]]></title>
-        <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
-        <link href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why Flagship WebGL & .io Games Block Third-Party Iframes (COOP/COEP, CSP frame-ancestors & Asymmetric Bento CSS)]]></title>
+        <id>https://dev.to/_1632d47f08cb745f873df/why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors--362g</id>
+        <link href="https://dev.to/_1632d47f08cb745f873df/why-flagship-webgl-io-games-block-third-party-iframes-coopcoep-csp-frame-ancestors--362g"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
-        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
-        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Speed Up a Video in the Browser with ffmpeg.wasm (No Server Upload)]]></title>
+        <id>https://dev.to/alihaider0315/speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload-4eab</id>
+        <link href="https://dev.to/alihaider0315/speed-up-a-video-in-the-browser-with-ffmpegwasm-no-server-upload-4eab"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A free content calendar & hook title / hashtag generator for shorts and card news (single HTML file)]]></title>
+        <id>https://dev.to/dampoostudio/a-free-content-calendar-hook-title-hashtag-generator-for-shorts-and-card-news-single-html-file-4oh3</id>
+        <link href="https://dev.to/dampoostudio/a-free-content-calendar-hook-title-hashtag-generator-for-shorts-and-card-news-single-html-file-4oh3"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
-        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
-        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A countdown that survives background tabs: adding a 5-minute mode to a word wheel game]]></title>
+        <id>https://dev.to/cx858888prog/a-countdown-that-survives-background-tabs-adding-a-5-minute-mode-to-a-word-wheel-game-2gj6</id>
+        <link href="https://dev.to/cx858888prog/a-countdown-that-survives-background-tabs-adding-a-5-minute-mode-to-a-word-wheel-game-2gj6"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"/>
+        <title type="html"><![CDATA[The JSON error position is where the parser gave up, not where the bug is]]></title>
+        <id>https://dev.to/jsoneditorfree/the-json-error-position-is-where-the-parser-gave-up-not-where-the-bug-is-k6l</id>
+        <link href="https://dev.to/jsoneditorfree/the-json-error-position-is-where-the-parser-gave-up-not-where-the-bug-is-k6l"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Snap Specs are a disaster]]></title>
+        <id>https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses</id>
+        <link href="https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -239,37 +313,51 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Snap Specs are a disaster]]></title>
-        <id>https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses</id>
-        <link href="https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses"/>
+        <title type="html"><![CDATA[Meta’s massive AI data center is putting Congress’ new permitting law to the test]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What to Watch: The 20 Best Movies About Technology, AI, and Surveillance]]></title>
-        <id>https://www.wired.com/story/the-20-most-wired-movies-of-all-time/</id>
-        <link href="https://www.wired.com/story/the-20-most-wired-movies-of-all-time/"/>
+        <title type="html"><![CDATA[Googlebooks are getting a new Apps Lab for running Linux apps]]></title>
+        <id>https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab</id>
+        <link href="https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Fusion Company Put Its Power Plant Design Through Peer Review]]></title>
-        <id>https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/</id>
-        <link href="https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/"/>
+        <title type="html"><![CDATA[People are going viral turning GPT-6.3 Astra into a surveillance machine]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
-        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
-        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
+        <title type="html"><![CDATA[The Fitbit Air and Fitbit Edge are both on sale for the first time]]></title>
+        <id>https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals</id>
+        <link href="https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI]]></title>
-        <id>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</id>
-        <link href="https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"/>
+        <title type="html"><![CDATA[NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries]]></title>
+        <id>https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon</id>
+        <link href="https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"/>
+        <updated>2026-12-17T16:00:00.000Z</updated>
+        <published>2026-12-17T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[007 First Light is getting a sequel]]></title>
+        <id>https://www.theverge.com/entertainment/1059072/007-first-light-sequel</id>
+        <link href="https://www.theverge.com/entertainment/1059072/007-first-light-sequel"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
@@ -281,86 +369,16 @@
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta’s Muse wants to be the voice of your app]]></title>
-        <id>https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/</id>
-        <link href="https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/"/>
+        <title type="html"><![CDATA[AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI]]></title>
+        <id>https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/</id>
+        <link href="https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mistral takes aim at China’s open AI dominance with two new models]]></title>
-        <id>https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/</id>
-        <link href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China]]></title>
-        <id>https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/</id>
-        <link href="https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mercor acknowledges customers paused projects after security incident]]></title>
-        <id>https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/</id>
-        <link href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it]]></title>
-        <id>https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/</id>
-        <link href="https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The year AI blindsided math [video]]]></title>
-        <id>https://www.youtube.com/watch?v=-cc1C_UGvjU</id>
-        <link href="https://www.youtube.com/watch?v=-cc1C_UGvjU"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Joli OS (born 2010, died 2011)]]></title>
-        <id>https://en.wikipedia.org/wiki/Joli_OS</id>
-        <link href="https://en.wikipedia.org/wiki/Joli_OS"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Dashboard in a URL]]></title>
-        <id>https://dbtcharts.com/blog/post-yaml-get-a-chart/</id>
-        <link href="https://dbtcharts.com/blog/post-yaml-get-a-chart/"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Node.js 26.15.1 fixes critical severity vulnerability in JSON.parse()]]></title>
-        <id>https://twitter.com/nodejs/status/2133636197192810696</id>
-        <link href="https://twitter.com/nodejs/status/2133636197192810696"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[No More Engine Support: Turning Any PyTorch Model into Fast LLM Inference]]></title>
-        <id>https://arxiv.org/abs/2612.18018</id>
-        <link href="https://arxiv.org/abs/2612.18018"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Realistic 3D Free Surface Flip Liquid Simuation in Realtime, Raytraced [video]]]></title>
-        <id>https://www.youtube.com/shorts/0JHCpzhH6Zs</id>
-        <link href="https://www.youtube.com/shorts/0JHCpzhH6Zs"/>
-        <updated>2026-12-17T16:00:00.000Z</updated>
-        <published>2026-12-17T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The internet didn't get worse, you just got old]]></title>
-        <id>https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</id>
-        <link href="https://www.seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/"/>
+        <title type="html"><![CDATA[Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years]]></title>
+        <id>https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/</id>
+        <link href="https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"/>
         <updated>2026-12-17T16:00:00.000Z</updated>
         <published>2026-12-17T16:00:00.000Z</published>
     </entry>
