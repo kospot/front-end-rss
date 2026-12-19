@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-19 08:02:24。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-19 10:02:09。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -9,8 +9,8 @@
 
 - [2026-12-10-Cách-khởi-động-project-Vue](https://dev.to/kimhieu-dev/cach-khoi-dong-project-vue-43m6) 
 - [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) 
-- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
+- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
 - [2026-12-16-Making-data-security-an-advantage-in-the-AI-era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) 
 - [2026-12-17-Rethinking-Latent-Reasoning-Methods:-Latent-Reasoning-LLMs-Have-Not-Taken-Advantage-of-Token-Continuity](https://arxiv.org/abs/2612.26220) 
 - [2026-12-16-HROD:-Hazard-Relevant-Out-of-Distribution-Detection-via-Semantic-Variable-Selection](https://arxiv.org/abs/2612.24829) 
