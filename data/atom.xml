@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-19T07:03:22.822Z</updated>
+    <updated>2026-12-19T10:03:39.708Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -50,128 +50,37 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bun 1.5 (AOT compilation for JavaScript)]]></title>
-        <id>https://bun.com/blog/bun-v1.5</id>
-        <link href="https://bun.com/blog/bun-v1.5"/>
+        <title type="html"><![CDATA[WebRTC vs. RTMP: Which Protocol Should You Use?]]></title>
+        <id>https://www.red5.net/blog/rtmp-webrtc-which-protocol-live-streaming-app/</id>
+        <link href="https://www.red5.net/blog/rtmp-webrtc-which-protocol-live-streaming-app/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A mischievous mathematician creates physical objects that defy intuition]]></title>
-        <id>https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition</id>
-        <link href="https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition"/>
+        <title type="html"><![CDATA[Free Datasets for Social Science and Economics Research]]></title>
+        <id>https://github.com/toddrjones/datasets</id>
+        <link href="https://github.com/toddrjones/datasets"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Repoweight Context Diff – which files made your repo heavier in tokens]]></title>
-        <id>https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html</id>
-        <link href="https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html"/>
+        <title type="html"><![CDATA[India's SIM binding rule: what WhatsApp now checks, and what it can't]]></title>
+        <id>https://www.joinmorse.com/blog/whatsapp-sim-binding-india</id>
+        <link href="https://www.joinmorse.com/blog/whatsapp-sim-binding-india"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models]]></title>
-        <id>https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/</id>
-        <link href="https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/"/>
+        <title type="html"><![CDATA[Google GNM – The blueprint of digital humans]]></title>
+        <id>https://google.github.io/GNM/</id>
+        <link href="https://google.github.io/GNM/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Prototype This]]></title>
-        <id>https://en.wikipedia.org/wiki/Prototype_This!</id>
-        <link href="https://en.wikipedia.org/wiki/Prototype_This!"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Nobody asked for it, but I built it nevertherless]]></title>
-        <id>https://github.com/grandimam/fang</id>
-        <link href="https://github.com/grandimam/fang"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Assert – A new way to review software]]></title>
-        <id>https://news.ycombinator.com/item?id=50957838</id>
-        <link href="https://news.ycombinator.com/item?id=50957838"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PostgreSQL 18: More performance with index skip scans]]></title>
-        <id>https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/</id>
-        <link href="https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Left My Full Time Job 2 Weeks Ago and I Launched This]]></title>
-        <id>https://adoptmyapp.com</id>
-        <link href="https://adoptmyapp.com"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Metarank – metacritic for electronic goods, with search driven by Jev]]></title>
-        <id>https://metarank.co/</id>
-        <link href="https://metarank.co/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Rumio Assets, the physics layer for SIM-ready objects]]></title>
-        <id>https://tryrumio.com/assets</id>
-        <link href="https://tryrumio.com/assets"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Once You Understand Economics, You Can't Be Fooled Again [video]]]></title>
-        <id>https://www.youtube.com/watch?v=3xXlGYwuqpo</id>
-        <link href="https://www.youtube.com/watch?v=3xXlGYwuqpo"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Raycast Agents]]></title>
-        <id>https://www.raycast.com/blog/introducing-raycast-agents</id>
-        <link href="https://www.raycast.com/blog/introducing-raycast-agents"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PostgreSQL Documentation: COMMENT]]></title>
-        <id>https://www.postgresql.org/docs/current/sql-comment.html</id>
-        <link href="https://www.postgresql.org/docs/current/sql-comment.html"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[May I Watch at Least?]]></title>
-        <id>https://honey-webtoon.org/2dkGCyTN?cost=0.00001&amp;currency=usd&amp;external_id=otc45c3Vy10W02umpsnmrsmtdK5000rqZnUutmdM6d08tlLpqJ3VTT210WuqmntqtmdK6Z0rpXSuldO6V0rpnWRaTT2UT77a2bV58b711bWb6T10zy72ZzZu4n1oolporlr33pomnrsm40ro1u0ll010dVPZZVTZNc7rcBs.yqj1D.6ieVVVdrnTWuldK6V0rpXTVSuldK6ay6yum2q2xznSuldK6V0rpXSuldK6V0zpXSuLH_nyUiI9Q_uc53W4DZ9lVHqH91DpXRTOldrRZpdxLnPtXvrnLTvbdRNTndvrZtLxnLbvbpTNRLnppTrZPXLZtLvvbTVpdVLnRu4PsA--&amp;ad_id=147216718&amp;campaign=8537464&amp;placement_id=hentaisx.com&amp;utm_source=exoclick</id>
-        <link href="https://honey-webtoon.org/2dkGCyTN?cost=0.00001&amp;currency=usd&amp;external_id=otc45c3Vy10W02umpsnmrsmtdK5000rqZnUutmdM6d08tlLpqJ3VTT210WuqmntqtmdK6Z0rpXSuldO6V0rpnWRaTT2UT77a2bV58b711bWb6T10zy72ZzZu4n1oolporlr33pomnrsm40ro1u0ll010dVPZZVTZNc7rcBs.yqj1D.6ieVVVdrnTWuldK6V0rpXTVSuldK6ay6yum2q2xznSuldK6V0rpXSuldK6V0zpXSuLH_nyUiI9Q_uc53W4DZ9lVHqH91DpXRTOldrRZpdxLnPtXvrnLTvbdRNTndvrZtLxnLbvbpTNRLnppTrZPXLZtLvvbTVpdVLnRu4PsA--&amp;ad_id=147216718&amp;campaign=8537464&amp;placement_id=hentaisx.com&amp;utm_source=exoclick"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gitlab.com now supports post-quantum SSH keys]]></title>
-        <id>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</id>
-        <link href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA["Birdbrain" Insult Proven Unfair as Crows Process Visual Data 2X Fast as Humans]]></title>
-        <id>https://www.dongascience.com/en/news/80898</id>
-        <link href="https://www.dongascience.com/en/news/80898"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[9.8 Node.js Cve]]></title>
-        <id>https://www.cve.org/CVERecord?id=CVE-2026-143945</id>
-        <link href="https://www.cve.org/CVERecord?id=CVE-2026-143945"/>
+        <title type="html"><![CDATA[Show HN: Mcpgate Cloud – hosted MCP gateway with console and metering]]></title>
+        <id>https://mcpgate-cloud.fly.dev/login</id>
+        <link href="https://mcpgate-cloud.fly.dev/login"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -183,9 +92,128 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Mcpgate Cloud – hosted MCP gateway with console and metering]]></title>
-        <id>https://mcpgate-cloud.fly.dev/login</id>
-        <link href="https://mcpgate-cloud.fly.dev/login"/>
+        <title type="html"><![CDATA[9.8 Node.js Cve]]></title>
+        <id>https://www.cve.org/CVERecord?id=CVE-2026-143945</id>
+        <link href="https://www.cve.org/CVERecord?id=CVE-2026-143945"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA["Birdbrain" Insult Proven Unfair as Crows Process Visual Data 2X Fast as Humans]]></title>
+        <id>https://www.dongascience.com/en/news/80898</id>
+        <link href="https://www.dongascience.com/en/news/80898"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gitlab.com now supports post-quantum SSH keys]]></title>
+        <id>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/</id>
+        <link href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[May I Watch at Least?]]></title>
+        <id>https://honey-webtoon.org/2dkGCyTN?cost=0.00001&amp;currency=usd&amp;external_id=otc45c3Vy10W02umpsnmrsmtdK5000rqZnUutmdM6d08tlLpqJ3VTT210WuqmntqtmdK6Z0rpXSuldO6V0rpnWRaTT2UT77a2bV58b711bWb6T10zy72ZzZu4n1oolporlr33pomnrsm40ro1u0ll010dVPZZVTZNc7rcBs.yqj1D.6ieVVVdrnTWuldK6V0rpXTVSuldK6ay6yum2q2xznSuldK6V0rpXSuldK6V0zpXSuLH_nyUiI9Q_uc53W4DZ9lVHqH91DpXRTOldrRZpdxLnPtXvrnLTvbdRNTndvrZtLxnLbvbpTNRLnppTrZPXLZtLvvbTVpdVLnRu4PsA--&amp;ad_id=147216718&amp;campaign=8537464&amp;placement_id=hentaisx.com&amp;utm_source=exoclick</id>
+        <link href="https://honey-webtoon.org/2dkGCyTN?cost=0.00001&amp;currency=usd&amp;external_id=otc45c3Vy10W02umpsnmrsmtdK5000rqZnUutmdM6d08tlLpqJ3VTT210WuqmntqtmdK6Z0rpXSuldO6V0rpnWRaTT2UT77a2bV58b711bWb6T10zy72ZzZu4n1oolporlr33pomnrsm40ro1u0ll010dVPZZVTZNc7rcBs.yqj1D.6ieVVVdrnTWuldK6V0rpXTVSuldK6ay6yum2q2xznSuldK6V0rpXSuldK6V0zpXSuLH_nyUiI9Q_uc53W4DZ9lVHqH91DpXRTOldrRZpdxLnPtXvrnLTvbdRNTndvrZtLxnLbvbpTNRLnppTrZPXLZtLvvbTVpdVLnRu4PsA--&amp;ad_id=147216718&amp;campaign=8537464&amp;placement_id=hentaisx.com&amp;utm_source=exoclick"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostgreSQL Documentation: COMMENT]]></title>
+        <id>https://www.postgresql.org/docs/current/sql-comment.html</id>
+        <link href="https://www.postgresql.org/docs/current/sql-comment.html"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Raycast Agents]]></title>
+        <id>https://www.raycast.com/blog/introducing-raycast-agents</id>
+        <link href="https://www.raycast.com/blog/introducing-raycast-agents"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Once You Understand Economics, You Can't Be Fooled Again [video]]]></title>
+        <id>https://www.youtube.com/watch?v=3xXlGYwuqpo</id>
+        <link href="https://www.youtube.com/watch?v=3xXlGYwuqpo"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Rumio Assets, the physics layer for SIM-ready objects]]></title>
+        <id>https://tryrumio.com/assets</id>
+        <link href="https://tryrumio.com/assets"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Metarank – metacritic for electronic goods, with search driven by Jev]]></title>
+        <id>https://metarank.co/</id>
+        <link href="https://metarank.co/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Left My Full Time Job 2 Weeks Ago and I Launched This]]></title>
+        <id>https://adoptmyapp.com</id>
+        <link href="https://adoptmyapp.com"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostgreSQL 18: More performance with index skip scans]]></title>
+        <id>https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/</id>
+        <link href="https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Assert – A new way to review software]]></title>
+        <id>https://news.ycombinator.com/item?id=50957838</id>
+        <link href="https://news.ycombinator.com/item?id=50957838"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Nobody asked for it, but I built it nevertherless]]></title>
+        <id>https://github.com/grandimam/fang</id>
+        <link href="https://github.com/grandimam/fang"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prototype This]]></title>
+        <id>https://en.wikipedia.org/wiki/Prototype_This!</id>
+        <link href="https://en.wikipedia.org/wiki/Prototype_This!"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models]]></title>
+        <id>https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/</id>
+        <link href="https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Repoweight Context Diff – which files made your repo heavier in tokens]]></title>
+        <id>https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html</id>
+        <link href="https://metraflaxtech-png.github.io/repoweight/examples/context-diff.html"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A mischievous mathematician creates physical objects that defy intuition]]></title>
+        <id>https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition</id>
+        <link href="https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bun 1.5 (AOT compilation for JavaScript)]]></title>
+        <id>https://bun.com/blog/bun-v1.5</id>
+        <link href="https://bun.com/blog/bun-v1.5"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -292,93 +320,65 @@ https://croft.zabaca.com/
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Animating nine bites of a sandwich in Three.js]]></title>
-        <id>https://dev.to/apoorvdarshan/animating-nine-bites-of-a-sandwich-in-threejs-1fhc</id>
-        <link href="https://dev.to/apoorvdarshan/animating-nine-bites-of-a-sandwich-in-threejs-1fhc"/>
+        <title type="html"><![CDATA[Shipping Two Local-First MV3 Extensions to Edge & Firefox with Offline ECDSA P-256 Licensing]]></title>
+        <id>https://dev.to/swarajt2/shipping-two-local-first-mv3-extensions-to-edge-firefox-with-offline-ecdsa-p-256-licensing-1c7f</id>
+        <link href="https://dev.to/swarajt2/shipping-two-local-first-mv3-extensions-to-edge-firefox-with-offline-ecdsa-p-256-licensing-1c7f"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A free sponsorship rate & production profit calculator for creators, bloggers and influencers (single HTML file)]]></title>
-        <id>https://dev.to/dampoostudio/a-free-sponsorship-rate-production-profit-calculator-for-creators-bloggers-and-influencers-32h5</id>
-        <link href="https://dev.to/dampoostudio/a-free-sponsorship-rate-production-profit-calculator-for-creators-bloggers-and-influencers-32h5"/>
+        <title type="html"><![CDATA[I built a Chrome extension that redacts screenshots locally with regex]]></title>
+        <id>https://dev.to/noritaka1166/i-built-a-chrome-extension-that-redacts-screenshots-locally-with-regex-5fko</id>
+        <link href="https://dev.to/noritaka1166/i-built-a-chrome-extension-that-redacts-screenshots-locally-with-regex-5fko"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Printful 300 DPI Print Files (4500x5400 PNG), Etsy Digital Prints (8x10, 11x14, 16x20) & Webflow/Framer 1920 px WebP Hero — Browser Canvas]]></title>
-        <id>https://dev.to/snapshrinktools/printful-300-dpi-files-4500x5400-png-etsy-digital-prints-8x10-16x20-webflowframer-1920-px-43b4</id>
-        <link href="https://dev.to/snapshrinktools/printful-300-dpi-files-4500x5400-png-etsy-digital-prints-8x10-16x20-webflowframer-1920-px-43b4"/>
+        <title type="html"><![CDATA[Review an OAuth scope expansion before merging a PR]]></title>
+        <id>https://dev.to/sinz/review-an-oauth-scope-expansion-before-merging-a-pr-46ge</id>
+        <link href="https://dev.to/sinz/review-an-oauth-scope-expansion-before-merging-a-pr-46ge"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Browser-Local 300 DPI Wall Art Resizer & Auto-Splitting ZIP Packager in Pure JavaScript]]></title>
-        <id>https://dev.to/_cfe1a931bfc889c84f7d5/building-a-browser-local-300-dpi-wall-art-resizer-auto-splitting-zip-packager-in-pure-javascript-m6p</id>
-        <link href="https://dev.to/_cfe1a931bfc889c84f7d5/building-a-browser-local-300-dpi-wall-art-resizer-auto-splitting-zip-packager-in-pure-javascript-m6p"/>
+        <title type="html"><![CDATA[Object.freeze is shallow, and it fails silently outside strict mode]]></title>
+        <id>https://dev.to/yehiaalzayet/objectfreeze-is-shallow-and-it-fails-silently-outside-strict-mode-2k3d</id>
+        <link href="https://dev.to/yehiaalzayet/objectfreeze-is-shallow-and-it-fails-silently-outside-strict-mode-2k3d"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zero-Upload Browser Photo Merge with Canvas, OffscreenCanvas & OpenCV.js]]></title>
-        <id>https://dev.to/loklok5/zero-upload-browser-photo-merge-with-canvas-offscreencanvas-opencvjs-120a</id>
-        <link href="https://dev.to/loklok5/zero-upload-browser-photo-merge-with-canvas-offscreencanvas-opencvjs-120a"/>
+        <title type="html"><![CDATA[Cómo probar una calculadora de descuentos con céntimos enteros en JavaScript]]></title>
+        <id>https://dev.to/mapalocal/como-probar-una-calculadora-de-descuentos-con-centimos-enteros-en-javascript-3ibc</id>
+        <link href="https://dev.to/mapalocal/como-probar-una-calculadora-de-descuentos-con-centimos-enteros-en-javascript-3ibc"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Free AI Voice Preview Is Not a Client License: Build an Audio Release Manifest]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/a-free-ai-voice-preview-is-not-a-client-license-build-an-audio-release-manifest-168f</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/a-free-ai-voice-preview-is-not-a-client-license-build-an-audio-release-manifest-168f"/>
+        <title type="html"><![CDATA[How I Built a Lightning-Fast Weather Web App Using]]></title>
+        <id>https://dev.to/thoitiethomnay/how-i-built-a-lightning-fast-weather-web-app-using-4mbk</id>
+        <link href="https://dev.to/thoitiethomnay/how-i-built-a-lightning-fast-weather-web-app-using-4mbk"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Add AI Narration to Your Blog Posts]]></title>
-        <id>https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j</id>
-        <link href="https://dev.to/voice_developer/how-to-add-ai-narration-to-your-blog-posts-302j"/>
+        <title type="html"><![CDATA[Newsletter, Publication & Event Banner Specs: Kit 600x200, Medium 1400x788 & Eventbrite/Meetup 2160x1080 — Zero-Upload Canvas]]></title>
+        <id>https://dev.to/snapshrinktools/newsletter-publication-event-banner-specs-kit-600x200-medium-1400x788-eventbritemeetup-2h49</id>
+        <link href="https://dev.to/snapshrinktools/newsletter-publication-event-banner-specs-kit-600x200-medium-1400x788-eventbritemeetup-2h49"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A leaked stream token from another network should not work. antiRea 3.7.0 binds it to the bucket - and says where that stops]]></title>
-        <id>https://dev.to/dng_phan_8c867d76caa8185/a-leaked-stream-token-from-another-network-should-not-work-antirea-370-binds-it-to-the-bucket--517g</id>
-        <link href="https://dev.to/dng_phan_8c867d76caa8185/a-leaked-stream-token-from-another-network-should-not-work-antirea-370-binds-it-to-the-bucket--517g"/>
+        <title type="html"><![CDATA[I built a personality quiz with plain JavaScript — here's what I learned about instant-result UX]]></title>
+        <id>https://dev.to/quivora/i-built-a-personality-quiz-with-plain-javascript-heres-what-i-learned-about-instant-result-ux-28ka</id>
+        <link href="https://dev.to/quivora/i-built-a-personality-quiz-with-plain-javascript-heres-what-i-learned-about-instant-result-ux-28ka"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Did Claude’s SEO Edit Work? Compare the Same Search Console Queries]]></title>
-        <id>https://dev.to/isabelle_dubuis_d858453d7/did-claudes-seo-edit-work-compare-the-same-search-console-queries-53eh</id>
-        <link href="https://dev.to/isabelle_dubuis_d858453d7/did-claudes-seo-edit-work-compare-the-same-search-console-queries-53eh"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We Scanned 60 Shopify Plus Agency Client Storefronts Ahead of March 1, 2027: 81.7% Still Load Legacy ScriptTags]]></title>
-        <id>https://dev.to/kittenlabs/we-scanned-60-shopify-plus-agency-client-storefronts-ahead-of-march-1-2027-817-still-load-21gg</id>
-        <link href="https://dev.to/kittenlabs/we-scanned-60-shopify-plus-agency-client-storefronts-ahead-of-march-1-2027-817-still-load-21gg"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a zero-signup, browser-only Startup Pitch Roaster in one HTML file]]></title>
-        <id>https://dev.to/theaimillion/i-built-a-zero-signup-browser-only-startup-pitch-roaster-in-one-html-file-5b9n</id>
-        <link href="https://dev.to/theaimillion/i-built-a-zero-signup-browser-only-startup-pitch-roaster-in-one-html-file-5b9n"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exact Mortgage Amortization Math in JavaScript (Why Month 1 at 7.15% Is 88% Interest)]]></title>
-        <id>https://dev.to/pennygrade/exact-mortgage-amortization-math-in-javascript-why-month-1-at-715-is-88-interest-5174</id>
-        <link href="https://dev.to/pennygrade/exact-mortgage-amortization-math-in-javascript-why-month-1-at-715-is-88-interest-5174"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A free 3.3% withholding & net pay calculator for Korean freelancers (single HTML file)]]></title>
-        <id>https://dev.to/dampoostudio/a-free-33-withholding-net-pay-calculator-for-korean-freelancers-single-html-file-20ie</id>
-        <link href="https://dev.to/dampoostudio/a-free-33-withholding-net-pay-calculator-for-korean-freelancers-single-html-file-20ie"/>
+        <title type="html"><![CDATA[Parsing the New Chrome Web Store Without Puppeteer: AF_initDataCallback, Manifest V2/V3, Developer Emails & batchexecute Reviews]]></title>
+        <id>https://dev.to/kesar_chen/parsing-the-new-chrome-web-store-without-puppeteer-afinitdatacallback-manifest-v2v3-developer-16h4</id>
+        <link href="https://dev.to/kesar_chen/parsing-the-new-chrome-web-store-without-puppeteer-afinitdatacallback-manifest-v2v3-developer-16h4"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
