@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-19 10:02:09。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-19 12:02:27。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 小程序
 
@@ -9,4 +9,5 @@
 
 - [2026-12-18-A-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-predicting](https://dev.to/dampoostudio/a-free-3-minute-saju-and-tarot-self-reading-for-2027-and-why-it-asks-questions-instead-of-2dp3) 
 - [2026-12-16-How-many-Major-Arcana-should-a-12-card-year-ahead-tarot-spread-have?-The-math,-then-a-free-tool](https://dev.to/ricco020/how-many-major-arcana-should-a-12-card-year-ahead-tarot-spread-have-the-math-then-a-free-tool-3jhm) 
+- [2026-12-18-Iditarod:-What-Makes-a-Good-Distributed-Trace-Representation?](https://arxiv.org/abs/2612.29133) 
 - [2026-11-20-Chameleon:-Dynamic-Format-Adapter-for-Efficient-Diffusion](https://arxiv.org/abs/2609.33496) 
