@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-19T13:03:01.566Z</updated>
+    <updated>2026-12-19T15:03:11.423Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,9 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday]]></title>
-        <id>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</id>
-        <link href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"/>
+        <title type="html"><![CDATA[It sure looks like LG tried to cheat on TV benchmarks earlier this year]]></title>
+        <id>https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware</id>
+        <link href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -25,6 +25,13 @@
         <title type="html"><![CDATA[FTC and DOJ say that reverse acquihires need to go through antitrust review]]></title>
         <id>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</id>
         <link href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday]]></title>
+        <id>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</id>
+        <link href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -316,23 +323,9 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ranking on Google Rarely Gets You Cited by ChatGPT]]></title>
-        <id>https://pub.towardsai.net/ranking-on-google-rarely-gets-you-cited-by-chatgpt-015682600381?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ranking-on-google-rarely-gets-you-cited-by-chatgpt-015682600381?source=rss----98111c9905da---4"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Best AI Certification for Product Managers and Consultants in 2026: Applied GenAI Without Code]]></title>
-        <id>https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Astra 6.3 Is Predicting Your Hidden Handwriting]]></title>
-        <id>https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Build Your Own Chatbot with Python and LangChain: Introduction]]></title>
+        <id>https://pub.towardsai.net/build-your-own-chatbot-with-python-and-langchain-introduction-98826163dafa?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/build-your-own-chatbot-with-python-and-langchain-introduction-98826163dafa?source=rss----98111c9905da---4"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
@@ -344,23 +337,30 @@
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[OpenAI Astra 6.3 Is Predicting Your Hidden Handwriting]]></title>
+        <id>https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/openai-astra-6-3-is-predicting-your-hidden-handwriting-af56d32c737b?source=rss----98111c9905da---4"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best AI Certification for Product Managers and Consultants in 2026: Applied GenAI Without Code]]></title>
+        <id>https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/the-best-ai-certification-for-product-managers-and-consultants-in-2026-applied-genai-without-code-34f68f70805b?source=rss----98111c9905da---4"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ranking on Google Rarely Gets You Cited by ChatGPT]]></title>
+        <id>https://pub.towardsai.net/ranking-on-google-rarely-gets-you-cited-by-chatgpt-015682600381?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ranking-on-google-rarely-gets-you-cited-by-chatgpt-015682600381?source=rss----98111c9905da---4"/>
+        <updated>2026-12-18T16:00:00.000Z</updated>
+        <published>2026-12-18T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[datasette-import-from-url 0.1a1]]></title>
         <id>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</id>
         <link href="https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[datasette-open-data-search 0.1a0]]></title>
-        <id>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</id>
-        <link href="https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ijson-pyodide 3.6.0.post1]]></title>
-        <id>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</id>
-        <link href="https://simonwillison.net/2026/Dec/18/ijson-pyodide/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
