@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-19T22:01:53.526Z</updated>
+    <updated>2026-12-20T00:02:13.706Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -106,37 +106,58 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots]]></title>
-        <id>https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b</id>
-        <link href="https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b"/>
+        <title type="html"><![CDATA[Promise.all can reject while the other work is still running]]></title>
+        <id>https://dev.to/meikuio/promiseall-can-reject-while-the-other-work-is-still-running-42op</id>
+        <link href="https://dev.to/meikuio/promiseall-can-reject-while-the-other-work-is-still-running-42op"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Indonesia CPNS/KTP, Brazil e-Gov/RG, Philippines PRC, Vietnam CCCD & Malaysia MyKad Photo Rules (10-200 KB JPEG, 300 DPI)]]></title>
-        <id>https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai</id>
-        <link href="https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai"/>
+        <title type="html"><![CDATA[Our Next.js site hit Cloudflare's Worker size limit, so we exported it to static files and put a 17 KiB Worker in front]]></title>
+        <id>https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a</id>
+        <link href="https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Caption QA in the browser: the 5 rules that decide whether viewers can actually read your subtitles]]></title>
-        <id>https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn</id>
-        <link href="https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn"/>
+        <title type="html"><![CDATA[How to look up an Indian PIN code from code (JavaScript and Python)]]></title>
+        <id>https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b</id>
+        <link href="https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A ticker tape with the S&P 500 and Bitcoin, an AMD stock chart and a market heatmap: 3 free widgets for your blog]]></title>
-        <id>https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj</id>
-        <link href="https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj"/>
+        <title type="html"><![CDATA[Compressing an Image to Exactly 100KB: Search Quality First, Shrink Dimensions Last]]></title>
+        <id>https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937</id>
+        <link href="https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Keeping HTML5 Canvas Previews and 1:1 Vector PDFs in Sync on the Client]]></title>
-        <id>https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4</id>
-        <link href="https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4"/>
+        <title type="html"><![CDATA[Same values, different array: why a JavaScript cache misses]]></title>
+        <id>https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m</id>
+        <link href="https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11 Days to 2027: 4 Tricky Edge Cases Building a Browser Time Capsule (Voice Notes, Timezones & In-App WebViews)]]></title>
+        <id>https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl</id>
+        <link href="https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Client-Side EXIF/GPS Stripping, Lossless Metadata Audit & a WebP/JPEG/PNG Size Ladder in Pure JS (+ Free $0+ v1.1.0)]]></title>
+        <id>https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a</id>
+        <link href="https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Find the pages behind a Google Search traffic drop with JavaScript]]></title>
+        <id>https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h</id>
+        <link href="https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -148,9 +169,37 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Find the pages behind a Google Search traffic drop with JavaScript]]></title>
-        <id>https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h</id>
-        <link href="https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h"/>
+        <title type="html"><![CDATA[Keeping HTML5 Canvas Previews and 1:1 Vector PDFs in Sync on the Client]]></title>
+        <id>https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4</id>
+        <link href="https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A ticker tape with the S&P 500 and Bitcoin, an AMD stock chart and a market heatmap: 3 free widgets for your blog]]></title>
+        <id>https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj</id>
+        <link href="https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Caption QA in the browser: the 5 rules that decide whether viewers can actually read your subtitles]]></title>
+        <id>https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn</id>
+        <link href="https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Indonesia CPNS/KTP, Brazil e-Gov/RG, Philippines PRC, Vietnam CCCD & Malaysia MyKad Photo Rules (10-200 KB JPEG, 300 DPI)]]></title>
+        <id>https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai</id>
+        <link href="https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots]]></title>
+        <id>https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b</id>
+        <link href="https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -312,55 +361,6 @@
         <title type="html"><![CDATA[Show HN: Rumio Assets, the physics layer for SIM-ready objects]]></title>
         <id>https://tryrumio.com/assets</id>
         <link href="https://tryrumio.com/assets"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Metarank – metacritic for electronic goods, with search driven by Jev]]></title>
-        <id>https://metarank.co/</id>
-        <link href="https://metarank.co/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Left My Full Time Job 2 Weeks Ago and I Launched This]]></title>
-        <id>https://adoptmyapp.com</id>
-        <link href="https://adoptmyapp.com"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PostgreSQL 18: More performance with index skip scans]]></title>
-        <id>https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/</id>
-        <link href="https://www.cybertec-postgresql.com/en/postgresql-18-more-performance-with-index-skip-scans/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Assert – A new way to review software]]></title>
-        <id>https://news.ycombinator.com/item?id=50957838</id>
-        <link href="https://news.ycombinator.com/item?id=50957838"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Nobody asked for it, but I built it nevertherless]]></title>
-        <id>https://github.com/grandimam/fang</id>
-        <link href="https://github.com/grandimam/fang"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Prototype This]]></title>
-        <id>https://en.wikipedia.org/wiki/Prototype_This!</id>
-        <link href="https://en.wikipedia.org/wiki/Prototype_This!"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Turnstile Guidance: Steering the Arrow of Time in Video Diffusion Models]]></title>
-        <id>https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/</id>
-        <link href="https://ighoshsubho.bearblog.dev/turnstile-guidance-steering-the-arrow-of-time-in-video-diffusion-models/"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
