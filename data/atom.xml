@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-20T15:02:03.586Z</updated>
+    <updated>2026-12-20T22:00:56.309Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,62 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[TechCrunch Mobility: From a beer run to a driverless truck business]]></title>
+        <id>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</id>
+        <link href="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Is Finding Its Own Mysteries Now. Can It Crack Them by Itself?]]></title>
+        <id>https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When On-Prem AI Beats the Cloud: A Simple Cost Model for GPUs]]></title>
+        <id>https://pub.towardsai.net/when-on-prem-ai-beats-the-cloud-a-simple-cost-model-for-gpus-e8cf5672189f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/when-on-prem-ai-beats-the-cloud-a-simple-cost-model-for-gpus-e8cf5672189f?source=rss----98111c9905da---4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states]]></title>
+        <id>https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1</id>
+        <link href="https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)]]></title>
+        <id>https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</id>
+        <link href="https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PetLabel — Building a Vanilla JS Parser, 803-Ingredient Dictionary, and 2028 Annex 15-2 Diff Engine for Korean Pet Food Labels]]></title>
+        <id>https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc</id>
+        <link href="https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I open-sourced a Google review link + QR code generator for small businesses]]></title>
+        <id>https://dev.to/arman_ameerali/i-open-sourced-a-google-review-link-qr-code-generator-for-small-businesses-2764</id>
+        <link href="https://dev.to/arman_ameerali/i-open-sourced-a-google-review-link-qr-code-generator-for-small-businesses-2764"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Running OCR Entirely in the Browser with Tesseract.js and WebAssembly]]></title>
+        <id>https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge</id>
+        <link href="https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem</id>
@@ -29,9 +85,9 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’]]></title>
-        <id>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</id>
-        <link href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"/>
+        <title type="html"><![CDATA[The best gadgets to make traveling easier this holiday season]]></title>
+        <id>https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/</id>
+        <link href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -43,9 +99,9 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The best gadgets to make traveling easier this holiday season]]></title>
-        <id>https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/</id>
-        <link href="https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"/>
+        <title type="html"><![CDATA[FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’]]></title>
+        <id>https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/</id>
+        <link href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -260,30 +316,9 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building RAG with Next.js and Supabase That Survives Real Users]]></title>
-        <id>https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How a Zapier ML Engineer Plans His Day With Claude Code]]></title>
-        <id>https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[10 MCP Servers That Do Things I Didn’t Know Were Possible]]></title>
-        <id>https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Testing and Deploying AI Agents to Production: Pytest, Strands Evals, FastAPI & AWS Bedrock…]]></title>
-        <id>https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[I Loaded 30% of Simple English Wikipedia and Rebuilt the Index 2x Faster using Qdrant PiPNN]]></title>
+        <id>https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -295,9 +330,30 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Loaded 30% of Simple English Wikipedia and Rebuilt the Index 2x Faster using Qdrant PiPNN]]></title>
-        <id>https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Testing and Deploying AI Agents to Production: Pytest, Strands Evals, FastAPI & AWS Bedrock…]]></title>
+        <id>https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[10 MCP Servers That Do Things I Didn’t Know Were Possible]]></title>
+        <id>https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How a Zapier ML Engineer Plans His Day With Claude Code]]></title>
+        <id>https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building RAG with Next.js and Supabase That Survives Real Users]]></title>
+        <id>https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -305,80 +361,6 @@
         <title type="html"><![CDATA[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]]></title>
         <id>https://simonwillison.net/2026/Dec/19/datasette-io/</id>
         <link href="https://simonwillison.net/2026/Dec/19/datasette-io/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Quoting Maciej Cegłowski]]></title>
-        <id>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</id>
-        <link href="https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[aston314/hongguo-tv-releases]]></title>
-        <id>https://github.com/aston314/hongguo-tv-releases</id>
-        <link href="https://github.com/aston314/hongguo-tv-releases"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-Full port of CossUI components to Svelte
-]]></title>
-        <id>
-https://cossui-svelte.com/
-</id>
-        <link href="
-https://cossui-svelte.com/
-"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-Vovk.ts – Turn Next.js route handlers into MCP tools and typed clients
-]]></title>
-        <id>
-https://vovk.dev
-</id>
-        <link href="
-https://vovk.dev
-"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[
-SVAR Gantt v2.8 for React, Svelte, Vue: upgraded scheduling engine & live updates
-]]></title>
-        <id>
-https://svar.dev/blog/svar-gantt-2-8-released/
-</id>
-        <link href="
-https://svar.dev/blog/svar-gantt-2-8-released/
-"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A cover letter in three blocks, and the six checks that fit in one JS function]]></title>
-        <id>https://dev.to/ricco020/a-cover-letter-in-three-blocks-and-the-six-checks-that-fit-in-one-js-function-2ea0</id>
-        <link href="https://dev.to/ricco020/a-cover-letter-in-three-blocks-and-the-six-checks-that-fit-in-one-js-function-2ea0"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exchange-Rate Risk in a Study-Abroad Budget: A Small Sensitivity Function]]></title>
-        <id>https://dev.to/admissionarena/exchange-rate-risk-in-a-study-abroad-budget-a-small-sensitivity-function-1hk7</id>
-        <link href="https://dev.to/admissionarena/exchange-rate-risk-in-a-study-abroad-budget-a-small-sensitivity-function-1hk7"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every Track Record Screenshot Is a Lie - Build a Tamper-Evident Signal Ledger Instead]]></title>
-        <id>https://dev.to/buckquant/every-track-record-screenshot-is-a-lie-build-a-tamper-evident-signal-ledger-instead-2bm</id>
-        <link href="https://dev.to/buckquant/every-track-record-screenshot-is-a-lie-build-a-tamper-evident-signal-ledger-instead-2bm"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
