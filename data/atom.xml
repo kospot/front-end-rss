@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-20T07:02:43.808Z</updated>
+    <updated>2026-12-20T10:02:05.456Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -222,149 +222,142 @@ https://cossui-svelte.com/
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Clipboard on iOS Safari: when writeText and readText actually work]]></title>
-        <id>https://dev.to/driftstack/clipboard-on-ios-safari-when-writetext-and-readtext-actually-work-1bl7</id>
-        <link href="https://dev.to/driftstack/clipboard-on-ios-safari-when-writetext-and-readtext-actually-work-1bl7"/>
+        <title type="html"><![CDATA[getUserMedia on iOS Safari: what blocks the camera and microphone prompt]]></title>
+        <id>https://dev.to/driftstack/getusermedia-on-ios-safari-what-blocks-the-camera-and-microphone-prompt-2png</id>
+        <link href="https://dev.to/driftstack/getusermedia-on-ios-safari-what-blocks-the-camera-and-microphone-prompt-2png"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building Secure Web Mini Apps with JavaScript: Init Data Validation, APIs, and Mobile Back Navigation]]></title>
-        <id>https://dev.to/amirali_karimi/building-secure-web-mini-apps-with-javascript-init-data-validation-apis-and-mobile-back-5fbp</id>
-        <link href="https://dev.to/amirali_karimi/building-secure-web-mini-apps-with-javascript-init-data-validation-apis-and-mobile-back-5fbp"/>
+        <title type="html"><![CDATA[Preparing for MERN Stack + Next.js interviews? I'm starting a series covering JavaScript, React, Node.js, Express, MongoDB, and Next.js with interview questions, tricky MCQs, coding challenges, and practical explanations. Let's learn together! 🚀]]></title>
+        <id>https://dev.to/kalpesh_lad_95/preparing-for-mern-stack-nextjs-interviews-im-starting-a-series-covering-javascript-react-1df0</id>
+        <link href="https://dev.to/kalpesh_lad_95/preparing-for-mern-stack-nextjs-interviews-im-starting-a-series-covering-javascript-react-1df0"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built a URL Shortener That Doesn't Know Where Your Links Go]]></title>
-        <id>https://dev.to/n2xto/i-built-a-url-shortener-that-doesnt-know-where-your-links-go-465l</id>
-        <link href="https://dev.to/n2xto/i-built-a-url-shortener-that-doesnt-know-where-your-links-go-465l"/>
+        <title type="html"><![CDATA[Lifting State Up in React: A Complete Guide to Shared Component Data]]></title>
+        <id>https://dev.to/saurav_tb_pandey/lifting-state-up-in-react-a-complete-guide-to-shared-component-data-34hh</id>
+        <link href="https://dev.to/saurav_tb_pandey/lifting-state-up-in-react-a-complete-guide-to-shared-component-data-34hh"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Build a Wi-Fi QR Code Generator in ~50 Lines of JavaScript (and How Phones Read It)]]></title>
-        <id>https://dev.to/aliegotha/build-a-wi-fi-qr-code-generator-in-50-lines-of-javascript-and-how-phones-read-it-3kp8</id>
-        <link href="https://dev.to/aliegotha/build-a-wi-fi-qr-code-generator-in-50-lines-of-javascript-and-how-phones-read-it-3kp8"/>
+        <title type="html"><![CDATA[I built 59 free browser-based dev tools in vanilla JS — here's what I learned]]></title>
+        <id>https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-25mc</id>
+        <link href="https://dev.to/yuvaraj_radhakrishnan_224/i-built-59-free-browser-based-dev-tools-in-vanilla-js-heres-what-i-learned-25mc"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Shorten follower counts in JavaScript with Intl.NumberFormat]]></title>
-        <id>https://dev.to/profilescan/shorten-follower-counts-in-javascript-with-intlnumberformat-2mm1</id>
-        <link href="https://dev.to/profilescan/shorten-follower-counts-in-javascript-with-intlnumberformat-2mm1"/>
+        <title type="html"><![CDATA[How I Built a Zero-Storage Audio & Video Transcription Workspace with Cloudflare Workers and Whisper Large v3 Turbo]]></title>
+        <id>https://dev.to/jindongchen/how-i-built-a-zero-storage-audio-video-transcription-workspace-with-cloudflare-workers-and-343l</id>
+        <link href="https://dev.to/jindongchen/how-i-built-a-zero-storage-audio-video-transcription-workspace-with-cloudflare-workers-and-343l"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[var vs. let vs. const in JavaScript]]></title>
-        <id>https://dev.to/codingbootcampguides/var-vs-let-vs-const-in-javascript-1aga</id>
-        <link href="https://dev.to/codingbootcampguides/var-vs-let-vs-const-in-javascript-1aga"/>
+        <title type="html"><![CDATA[Parsing DWG, STEP, and 3MF 100% Client-Side: Lazy WASM vs. Server Rendering]]></title>
+        <id>https://dev.to/ethancoledev/parsing-dwg-step-and-3mf-100-client-side-lazy-wasm-vs-server-rendering-455p</id>
+        <link href="https://dev.to/ethancoledev/parsing-dwg-step-and-3mf-100-client-side-lazy-wasm-vs-server-rendering-455p"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zero-Dependency STL & 3MF Parsing in a Browser Web Worker (No JSZip, No Server Uploads)]]></title>
-        <id>https://dev.to/cooper_cooo_842e83bb8f672/zero-dependency-stl-3mf-parsing-in-a-browser-web-worker-no-jszip-no-server-uploads-51ki</id>
-        <link href="https://dev.to/cooper_cooo_842e83bb8f672/zero-dependency-stl-3mf-parsing-in-a-browser-web-worker-no-jszip-no-server-uploads-51ki"/>
+        <title type="html"><![CDATA[Our support reference is the last 6 characters of a ULID, so I simulated it: 4.5 per cent chance of a repeat at 10,000 tickets]]></title>
+        <id>https://dev.to/daniel_pertu/our-support-reference-is-the-last-6-characters-of-a-ulid-so-i-simulated-it-45-per-cent-chance-of-5gpk</id>
+        <link href="https://dev.to/daniel_pertu/our-support-reference-is-the-last-6-characters-of-a-ulid-so-i-simulated-it-45-per-cent-chance-of-5gpk"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I Built 0-Frame DOM Redaction in a Manifest V3 Chrome Extension (Without <all_urls>)]]></title>
-        <id>https://dev.to/modamer/how-i-built-0-frame-dom-redaction-in-a-manifest-v3-chrome-extension-without--419g</id>
-        <link href="https://dev.to/modamer/how-i-built-0-frame-dom-redaction-in-a-manifest-v3-chrome-extension-without--419g"/>
+        <title type="html"><![CDATA[WordPress Interactivity API vs jQuery & Alpine.js]]></title>
+        <id>https://dev.to/istiakahamed/wordpress-interactivity-api-vs-jquery-alpinejs-ebj</id>
+        <link href="https://dev.to/istiakahamed/wordpress-interactivity-api-vs-jquery-alpinejs-ebj"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I built a browser-based Video-to-Image extractor without a backend]]></title>
-        <id>https://dev.to/modosnap/how-i-built-a-browser-based-video-to-image-extractor-without-a-backend-oc9</id>
-        <link href="https://dev.to/modosnap/how-i-built-a-browser-based-video-to-image-extractor-without-a-backend-oc9"/>
+        <title type="html"><![CDATA[Pino Tutorial: Fast JSON Logging for Node.js Services]]></title>
+        <id>https://dev.to/practicaldevblog/pino-tutorial-fast-json-logging-for-nodejs-services-1f99</id>
+        <link href="https://dev.to/practicaldevblog/pino-tutorial-fast-json-logging-for-nodejs-services-1f99"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What is actually inside a JWT, and why decoding is not verifying]]></title>
-        <id>https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j</id>
-        <link href="https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j"/>
+        <title type="html"><![CDATA[Day.js Tutorial: Dates and Timezones Without Moment Bloat]]></title>
+        <id>https://dev.to/practicaldevblog/dayjs-tutorial-dates-and-timezones-without-moment-bloat-4l3h</id>
+        <link href="https://dev.to/practicaldevblog/dayjs-tutorial-dates-and-timezones-without-moment-bloat-4l3h"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[iOS Safari file uploads: accept, capture, HEIC and the cases that break]]></title>
-        <id>https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk</id>
-        <link href="https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk"/>
+        <title type="html"><![CDATA[The State of Form Validation in React Native (It’s Rough)]]></title>
+        <id>https://dev.to/oluwawunmiadesewa/the-state-of-form-validation-in-react-native-its-rough-390g</id>
+        <link href="https://dev.to/oluwawunmiadesewa/the-state-of-form-validation-in-react-native-its-rough-390g"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Obsidian Canvas embeds show as a blank box, and a static SVG snapshot workaround]]></title>
-        <id>https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8</id>
-        <link href="https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8"/>
+        <title type="html"><![CDATA[Fetching ClinicalTrials.gov, openFDA Recalls, Product Hunt & Chrome Web Store via Zero-Proxy Edge APIs]]></title>
+        <id>https://dev.to/nguyen_huy_5aede44ac3fdc4/fetching-clinicaltrialsgov-openfda-recalls-product-hunt-chrome-web-store-via-zero-proxy-edge-17ca</id>
+        <link href="https://dev.to/nguyen_huy_5aede44ac3fdc4/fetching-clinicaltrialsgov-openfda-recalls-product-hunt-chrome-web-store-via-zero-proxy-edge-17ca"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots]]></title>
-        <id>https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b</id>
-        <link href="https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b"/>
+        <title type="html"><![CDATA[Free promotion breakeven & AOV simulator — coupon, points & gift net profit, breakeven orders and bundle recovery (HTML)]]></title>
+        <id>https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18</id>
+        <link href="https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Indonesia CPNS/KTP, Brazil e-Gov/RG, Philippines PRC, Vietnam CCCD & Malaysia MyKad Photo Rules (10-200 KB JPEG, 300 DPI)]]></title>
-        <id>https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai</id>
-        <link href="https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai"/>
+        <title type="html"><![CDATA[WebRTC Perfect Negotiation & Adaptive 4K Screen Sharing in Browser JS: Zero-Limit P2P Video Meetings]]></title>
+        <id>https://dev.to/uchitchakma/webrtc-perfect-negotiation-adaptive-4k-screen-sharing-in-browser-js-zero-limit-p2p-video-meetings-1nhc</id>
+        <link href="https://dev.to/uchitchakma/webrtc-perfect-negotiation-adaptive-4k-screen-sharing-in-browser-js-zero-limit-p2p-video-meetings-1nhc"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Caption QA in the browser: the 5 rules that decide whether viewers can actually read your subtitles]]></title>
-        <id>https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn</id>
-        <link href="https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn"/>
+        <title type="html"><![CDATA[How Software Can Triple Its API Usage Without Getting Noticeably Slower]]></title>
+        <id>https://dev.to/cicidacroc/how-software-can-triple-its-api-usage-without-getting-noticeably-slower-32al</id>
+        <link href="https://dev.to/cicidacroc/how-software-can-triple-its-api-usage-without-getting-noticeably-slower-32al"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A ticker tape with the S&P 500 and Bitcoin, an AMD stock chart and a market heatmap: 3 free widgets for your blog]]></title>
-        <id>https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj</id>
-        <link href="https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj"/>
+        <title type="html"><![CDATA[Modelling a price-cap reset as a monthly-budget shock]]></title>
+        <id>https://dev.to/livworthy/modelling-a-price-cap-reset-as-a-monthly-budget-shock-a92</id>
+        <link href="https://dev.to/livworthy/modelling-a-price-cap-reset-as-a-monthly-budget-shock-a92"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Keeping HTML5 Canvas Previews and 1:1 Vector PDFs in Sync on the Client]]></title>
-        <id>https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4</id>
-        <link href="https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4"/>
+        <title type="html"><![CDATA[Promise.all can reject while the other work is still running]]></title>
+        <id>https://dev.to/meikuio/promiseall-can-reject-while-the-other-work-is-still-running-42op</id>
+        <link href="https://dev.to/meikuio/promiseall-can-reject-while-the-other-work-is-still-running-42op"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Exam Photo Name+Date Strip, Signature White-Background Cleaner & Pass/Fail KB Validator (+ Free $0 Batch ZIP Extension v1.1.0)]]></title>
-        <id>https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf</id>
-        <link href="https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf"/>
+        <title type="html"><![CDATA[Our Next.js site hit Cloudflare's Worker size limit, so we exported it to static files and put a 17 KiB Worker in front]]></title>
+        <id>https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a</id>
+        <link href="https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Find the pages behind a Google Search traffic drop with JavaScript]]></title>
-        <id>https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h</id>
-        <link href="https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h"/>
+        <title type="html"><![CDATA[How to look up an Indian PIN code from code (JavaScript and Python)]]></title>
+        <id>https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b</id>
+        <link href="https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Client-Side EXIF/GPS Stripping, Lossless Metadata Audit & a WebP/JPEG/PNG Size Ladder in Pure JS (+ Free $0+ v1.1.0)]]></title>
-        <id>https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a</id>
-        <link href="https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[11 Days to 2027: 4 Tricky Edge Cases Building a Browser Time Capsule (Voice Notes, Timezones & In-App WebViews)]]></title>
-        <id>https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl</id>
-        <link href="https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl"/>
+        <title type="html"><![CDATA[Compressing an Image to Exactly 100KB: Search Quality First, Shrink Dimensions Last]]></title>
+        <id>https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937</id>
+        <link href="https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -376,9 +369,16 @@ https://cossui-svelte.com/
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Compressing an Image to Exactly 100KB: Search Quality First, Shrink Dimensions Last]]></title>
-        <id>https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937</id>
-        <link href="https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937"/>
+        <title type="html"><![CDATA[11 Days to 2027: 4 Tricky Edge Cases Building a Browser Time Capsule (Voice Notes, Timezones & In-App WebViews)]]></title>
+        <id>https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl</id>
+        <link href="https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Client-Side EXIF/GPS Stripping, Lossless Metadata Audit & a WebP/JPEG/PNG Size Ladder in Pure JS (+ Free $0+ v1.1.0)]]></title>
+        <id>https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a</id>
+        <link href="https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
