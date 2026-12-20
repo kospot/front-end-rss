@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-20 12:01:47，:rocket: 更新条数: +2971， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-20 15:02:42，:rocket: 更新条数: +2956， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -33,7 +33,7 @@
 - [阮一峰](#阮一峰)  
 - [Anthony-Fu](#anthony-fu)![](/assets/dot.png)   
 - [Randy's-Blog](#randy's-blog)![](/assets/dot.png)   
-- [GitHub-Trending-JS](#github-trending-js)  
+- [GitHub-Trending-JS](#github-trending-js)![](/assets/dot.png)   
 - [美团技术团队](#美团技术团队)  
 - [InfoQ](#infoq)  
 - [GitHub-Engineering](#github-engineering)  
@@ -46,7 +46,7 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
 - [Engadget](#engadget)  
@@ -257,26 +257,26 @@
 </summary>
 
 
-- [2026-12-20-Multi-SKU-Label-Sheets-Are-a-Packing-Problem,-Not-a-UI-Feature](https://dev.to/fancy39_9841cbc02f99f729c/multi-sku-label-sheets-are-a-packing-problem-not-a-ui-feature-4gjj)  
-- [2026-12-20-Why-six-impacts-from-a-mech’s-hammer-only-cost-one-charge](https://dev.to/mechafrontier/why-six-impacts-from-a-mechs-hammer-only-cost-one-charge-2gp5)  
-- [2026-12-20-What-is-actually-inside-a-JWT,-and-why-decoding-is-not-verifying](https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j)  
-- [2026-12-20-iOS-Safari-file-uploads:-accept,-capture,-HEIC-and-the-cases-that-break](https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk)  
-- [2026-12-20-Your-i18n-bugs-don't-crash.-They-just-look-broken-in-one-language.](https://dev.to/shortline/your-i18n-bugs-dont-crash-they-just-look-broken-in-one-language-3ig6)  
-- [2026-12-20-What-building-a-Google-Trends-extension-taught-me-about-augmenting-someone-else's-SPA](https://dev.to/freeourdays/what-building-a-google-trends-extension-taught-me-about-augmenting-someone-elses-spa-4ckc)  
-- [2026-12-20-Let-AI-Decide-What-Happens-in-Your-App](https://dev.to/nuxodin/let-ai-decide-what-happens-in-your-app-10ik)  
-- [2026-12-20-Why-Obsidian-Canvas-embeds-show-as-a-blank-box,-and-a-static-SVG-snapshot-workaround](https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8)  
-- [2026-12-20-When-a-touch-disappears:-five-regression-tests-for-browser-games](https://dev.to/_ed179994b6c24a61b5e3db/when-a-touch-disappears-five-regression-tests-for-browser-games-59d7)  
-- [2026-12-20-Updraft:-a-paper-plane-you-fly-with-your-breath](https://dev.to/parkhaeyong78/updraft-a-paper-plane-you-fly-with-your-breath-4d2l)  
-- [2026-12-20-58-free-browser-tools-that-never-upload-your-files---what's-new-and-what-I-learned](https://dev.to/sesfgaw12re/58-free-browser-tools-that-never-upload-your-files-whats-new-and-what-i-learned-ld)  
-- [2026-12-20-A-CSV-column-that-says-false-passes-an-if-check](https://dev.to/onepassapps_42c45928e2170/a-csv-column-that-says-false-passes-an-if-check-582h)  
-- [2026-12-20-Create-Multilingual-Voice-Content-with-ElevenLabs](https://dev.to/voice_developer/create-multilingual-voice-content-with-elevenlabs-11bh)  
-- [2026-12-20-Shopee,-Tokopedia,-Lazada,-TikTok-Shop,-Mercado-Libre,-Amazon-&amp;-Etsy:-1:1-Product-Photo-Specs-White-Pad-+-Under-200-KB-JPEG](https://dev.to/snapshrinktools/shopee-tokopedia-lazada-tiktok-shop-mercado-libre-amazon-etsy-11-product-photo-specs-589n)  
-- [2026-12-20-No-SGP4-on-purpose:-a-hand-written-Kepler-+-J2-solver-for-satellites-that-are-physics-bodies,-not-tracking-dots](https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b)  
-- [2026-12-20-One-puzzle-per-date:-seeding-a-daily-Christmas-tree-board-from-the-calendar,-checked-by-a-solver](https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a)  
-- [2026-12-20-Indonesia-CPNS/KTP,-Brazil-e-Gov/RG,-Philippines-PRC,-Vietnam-CCCD-&amp;-Malaysia-MyKad-Photo-Rules-10-200-KB-JPEG,-300-DPI](https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai)  
-- [2026-12-20-Caption-QA-in-the-browser:-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles](https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn)  
-- [2026-12-20-What-It-Takes-to-Ship-a-WooCommerce-Plugin-in-76-Languages](https://dev.to/gtbogoengine/what-it-takes-to-ship-a-woocommerce-plugin-in-76-languages-ekb)  
-- [2026-12-20-What-it-took-to-export-NotebookLM-tables,-math-and-citations-locally](https://dev.to/nanikastudio/what-it-took-to-export-notebooklm-tables-math-and-citations-locally-147)  
+- [2026-12-20-100,000-Unique-IDs,-Zero-Duplicates,-and-Every-Single-ID-Was-Wrong](https://dev.to/snapkitlab/100000-unique-ids-zero-duplicates-and-every-single-id-was-wrong-4fp5)  
+- [2026-12-20-Pino-Tutorial:-Fast-JSON-Logging-for-Node.js-Services](https://dev.to/practicaldevblog/pino-tutorial-fast-json-logging-for-nodejs-services-1f99)  
+- [2026-12-20-Day.js-Tutorial:-Dates-and-Timezones-Without-Moment-Bloat](https://dev.to/practicaldevblog/dayjs-tutorial-dates-and-timezones-without-moment-bloat-4l3h)  
+- [2026-12-20-The-State-of-Form-Validation-in-React-Native-It’s-Rough](https://dev.to/oluwawunmiadesewa/the-state-of-form-validation-in-react-native-its-rough-390g)  
+- [2026-12-20-Fetching-ClinicalTrials.gov,-openFDA-Recalls,-Product-Hunt-&amp;-Chrome-Web-Store-via-Zero-Proxy-Edge-APIs](https://dev.to/nguyen_huy_5aede44ac3fdc4/fetching-clinicaltrialsgov-openfda-recalls-product-hunt-chrome-web-store-via-zero-proxy-edge-17ca)  
+- [2026-12-20-Free-promotion-breakeven-&amp;-AOV-simulator-—-coupon,-points-&amp;-gift-net-profit,-breakeven-orders-and-bundle-recovery-HTML](https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18)  
+- [2026-12-20-Naming-dev.to-dropped-three-drafts-from-my-dedup-comparison](https://dev.to/petix_pleasure_2bbaae7ce9/naming-devto-dropped-three-drafts-from-my-dedup-comparison-2d6j)  
+- [2026-12-20-WebRTC-Perfect-Negotiation-&amp;-Adaptive-4K-Screen-Sharing-in-Browser-JS:-Zero-Limit-P2P-Video-Meetings](https://dev.to/uchitchakma/webrtc-perfect-negotiation-adaptive-4k-screen-sharing-in-browser-js-zero-limit-p2p-video-meetings-1nhc)  
+- [2026-12-20-I-compared-4-speech-to-text-models-in-the-browser:-Whisper-vs-Cohere-Transcribe](https://dev.to/jack_e2a413ec5d0bba216/our-silence-check-threw-away-6-minutes-of-a-9-minute-meeting-2l51)  
+- [2026-12-20-How-Software-Can-Triple-Its-API-Usage-Without-Getting-Noticeably-Slower](https://dev.to/cicidacroc/how-software-can-triple-its-api-usage-without-getting-noticeably-slower-32al)  
+- [2026-12-20-Modelling-a-price-cap-reset-as-a-monthly-budget-shock](https://dev.to/livworthy/modelling-a-price-cap-reset-as-a-monthly-budget-shock-a92)  
+- [2026-12-20-K-Beauty-Sunstick,-Body-Mist-&amp;-Perfume-Export-Label-Pre-check:-30-Rules,-16-vs-11-US-OTC-UV-Filters,-EU-81-Allergens,-1,049-INCI](https://dev.to/ongyeollab/k-beauty-sunstick-body-mist-perfume-export-label-pre-check-30-rules-16-vs-11-us-otc-uv-3bn)  
+- [2026-12-20-Promise.all-can-reject-while-the-other-work-is-still-running](https://dev.to/meikuio/promiseall-can-reject-while-the-other-work-is-still-running-42op)  
+- [2026-12-20-Our-Next.js-site-hit-Cloudflare's-Worker-size-limit,-so-we-exported-it-to-static-files-and-put-a-17-KiB-Worker-in-front](https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a)  
+- [2026-12-20-How-to-look-up-an-Indian-PIN-code-from-code-JavaScript-and-Python](https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b)  
+- [2026-12-20-A-free-price,-discount,-coupon-&amp;-bundle-calculator-for-online-sellers-—-net-profit,-real-margin,-optimal-bundle-discount](https://dev.to/dampoostudio/a-free-price-discount-coupon-bundle-calculator-for-online-sellers-net-profit-real-margin-1pha)  
+- [2026-12-20-Compressing-an-Image-to-Exactly-100KB:-Search-Quality-First,-Shrink-Dimensions-Last](https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937)  
+- [2026-12-20-Same-values,-different-array:-why-a-JavaScript-cache-misses](https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m)  
+- [2026-12-20-11-Days-to-2027:-4-Tricky-Edge-Cases-Building-a-Browser-Time-Capsule-Voice-Notes,-Timezones-&amp;-In-App-WebViews](https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl)  
+- [2026-12-20-Client-Side-EXIF/GPS-Stripping,-Lossless-Metadata-Audit-&amp;-a-WebP/JPEG/PNG-Size-Ladder-in-Pure-JS-+-Free-$0+-v1.1.0](https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -350,36 +350,44 @@
 </summary>
 
 
-- [2026-12-19--Auto-Agent-Protocol-MCP,-A2A,-PAP-are-under-the-hood-](
-https://github.com/auto-agent-protocol/auto-agent-protocol
-)  
-- [2026-12-19--From-Singletons-to-Dependency-Injection-in-React-](
-https://reactdevelopment.substack.com/p/from-singletons-to-dependency-injection
+- [2026-12-20--Full-port-of-CossUI-components-to-Svelte-](
+https://cossui-svelte.com/
+) ![](/assets/new.png)  
+- [2026-12-20--Vovk.ts-–-Turn-Next.js-route-handlers-into-MCP-tools-and-typed-clients-](
+https://vovk.dev
+) ![](/assets/new.png)  
+- [2026-12-20--SVAR-Gantt-v2.8-for-React,-Svelte,-Vue:-upgraded-scheduling-engine-&amp;-live-updates-](
+https://svar.dev/blog/svar-gantt-2-8-released/
+) ![](/assets/new.png)  
+- [2026-12-19-Neet-Nestor/Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader)  
+- [2026-12-19-Javis603/token-monitor](https://github.com/Javis603/token-monitor)  
+- [2026-12-19-helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass)  
+- [2026-12-19-asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)  
+- [2026-12-19--Croft:-Typed-data-pipeline-–-in-TypeScript-and-DuckDB-](
+https://croft.zabaca.com/
 )  
 - [2026-12-19--kafka-harbor:-the-Kafka-layer-every-Node.js-team-rebuilds-by-hand,-done-once-](
 https://dev.to/pinceladasdaweb/kafka-harbor-the-kafka-layer-every-nodejs-team-rebuilds-by-hand-done-once-35id
 )  
-- [2026-12-19--Croft:-Typed-data-pipeline-–-in-TypeScript-and-DuckDB-](
-https://croft.zabaca.com/
+- [2026-12-19--From-Singletons-to-Dependency-Injection-in-React-](
+https://reactdevelopment.substack.com/p/from-singletons-to-dependency-injection
 )  
-- [2026-12-19-asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks)  
-- [2026-12-19-helloyanis/age-verification-bypass](https://github.com/helloyanis/age-verification-bypass)  
-- [2026-12-19-Javis603/token-monitor](https://github.com/Javis603/token-monitor)  
-- [2026-12-19-Neet-Nestor/Telegram-Media-Downloader](https://github.com/Neet-Nestor/Telegram-Media-Downloader)  
-- [2026-12-18-chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)  
+- [2026-12-19--Auto-Agent-Protocol-MCP,-A2A,-PAP-are-under-the-hood-](
+https://github.com/auto-agent-protocol/auto-agent-protocol
+)  
 - [2026-12-18-Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill)  
-- [2026-12-17-openai/community-plugins](https://github.com/openai/community-plugins)  
-- [2026-12-17-poteto/hiring-without-whiteboards](https://github.com/poteto/hiring-without-whiteboards)  
-- [2026-12-17-soumatheusgomes/vibe-coding-toolkit](https://github.com/soumatheusgomes/vibe-coding-toolkit)  
-- [2026-12-17-gaotianliuyun/gao](https://github.com/gaotianliuyun/gao)  
-- [2026-12-17-jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)  
-- [2026-12-17-PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill)  
-- [2026-12-17-vercel/next.js](https://github.com/vercel/next.js)  
-- [2026-12-17-FB208/OpenBidKit_Yibiao](https://github.com/FB208/OpenBidKit_Yibiao)  
-- [2026-12-17-HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)  
+- [2026-12-18-chinese-poetry/chinese-poetry](https://github.com/chinese-poetry/chinese-poetry)  
+- [2026-12-17--JavaScript-Geometry-Orthogonalize-library-](
+https://github.com/stefanocudini/orthogonalize-js
+)  
 - [2026-12-17--Sometimes-three-boring-statements-beats-one-clever-expression-](
 https://allthingssmitty.com/2026/11/16/sometimes-three-boring-statements-beat-one-clever-expression/
 )  
+- [2026-12-17-HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)  
+- [2026-12-17-FB208/OpenBidKit_Yibiao](https://github.com/FB208/OpenBidKit_Yibiao)  
+- [2026-12-17-vercel/next.js](https://github.com/vercel/next.js)  
+- [2026-12-17-PenglongHuang/chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill)  
+- [2026-12-17-jaisurya-dev-art/rigby2d](https://github.com/jaisurya-dev-art/rigby2d)  
 - [......【查看更多】......](/details/GitHub Trending JS.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -629,26 +637,26 @@ https://allthingssmitty.com/2026/11/16/sometimes-three-boring-statements-beat-on
 </summary>
 
 
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
-- [2026-12-16-How-Deutsche-Telekom-turns-conversation-into-connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)  
-- [2026-12-16-The-judgement-bubble](https://openai.com/index/the-judgement-bubble)  
 - [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
-- [2026-12-15-How-Meesho-lets-AI-clear-low-risk-pull-requests](https://openai.com/business/customer-stories/meesho-code-review-codex)  
-- [2026-12-15-OpenAI-and-NORAD-bring-more-holiday-magic-to-“NORAD-Tracks-Santa”](https://openai.com/index/norad-tracks-santa-2026)  
-- [2026-12-15-Meet-Skydive](https://openai.com/index/meet-skydive)  
-- [2026-12-15-Is-insurance-the-answer?](https://openai.com/index/is-insurance-the-answer)  
+- [2026-12-16-The-judgement-bubble](https://openai.com/index/the-judgement-bubble)  
+- [2026-12-16-How-Deutsche-Telekom-turns-conversation-into-connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)  
+- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
 - [2026-12-15-AI-use-is-accelerating.-So-is-the-gap-between-companies.](https://openai.com/index/enterprise-ai-in-2027)  
-- [2026-12-14-How-teams-across-MIXI-build-software-with-Codex](https://openai.com/business/customer-stories/mixi-codex)  
-- [2026-12-14-Ollive-AI-keeps-agents-in-check-with-the-Decisions-API-and-Codex](https://openai.com/business/customer-stories/ollive-ai-decisions-api)  
+- [2026-12-15-Is-insurance-the-answer?](https://openai.com/index/is-insurance-the-answer)  
+- [2026-12-15-Meet-Skydive](https://openai.com/index/meet-skydive)  
+- [2026-12-15-OpenAI-and-NORAD-bring-more-holiday-magic-to-“NORAD-Tracks-Santa”](https://openai.com/index/norad-tracks-santa-2026)  
+- [2026-12-15-How-Meesho-lets-AI-clear-low-risk-pull-requests](https://openai.com/business/customer-stories/meesho-code-review-codex)  
+- [2026-12-14-Preserving-human-understanding-in-the-age-of-superintelligence](https://openai.com/index/preserving-human-understanding)  
+- [2026-12-14-At-CodeRabbit,-a-designer-turns-ideas-into-software-with-Codex](https://openai.com/business/customer-stories/coderabbit-design-production-codex)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
