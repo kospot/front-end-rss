@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-20T02:01:16.190Z</updated>
+    <updated>2026-12-20T04:01:48.937Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -36,72 +36,37 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New Mario Kart Wii Ultra Longcut on SNES Mario Circuit 3 [TAS] [video]]]></title>
-        <id>https://www.youtube.com/watch?v=aN1hp3S9wXM</id>
-        <link href="https://www.youtube.com/watch?v=aN1hp3S9wXM"/>
+        <title type="html"><![CDATA[Show HN: Z5 CODE – UI components and templates for front-end developers]]></title>
+        <id>https://www.z5code.com</id>
+        <link href="https://www.z5code.com"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[New programming language that beats Python and C]]></title>
-        <id>https://news.ycombinator.com/item?id=50972402</id>
-        <link href="https://news.ycombinator.com/item?id=50972402"/>
+        <title type="html"><![CDATA[Adobe Must Die]]></title>
+        <id>https://www.youtube.com/watch?v=5Xhs11FMI0w</id>
+        <link href="https://www.youtube.com/watch?v=5Xhs11FMI0w"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Alibaba's HappyWan model drives AI revenue past growth target]]></title>
-        <id>https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target</id>
-        <link href="https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"/>
+        <title type="html"><![CDATA[Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)]]></title>
+        <id>https://github.com/Nadyuksystems/The-Economic-Mycelium</id>
+        <link href="https://github.com/Nadyuksystems/The-Economic-Mycelium"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fishing Guide Services Legalities]]></title>
-        <id>https://news.ycombinator.com/item?id=50972305</id>
-        <link href="https://news.ycombinator.com/item?id=50972305"/>
+        <title type="html"><![CDATA[Alternative DNS Servers: The Book as PDF]]></title>
+        <id>https://jpmens.net/2010/10/29/alternative-dns-servers-the-book-as-pdf/</id>
+        <link href="https://jpmens.net/2010/10/29/alternative-dns-servers-the-book-as-pdf/"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post-quantum JWT and HTTP headers]]></title>
-        <id>https://00f.net/2026/12/09/post-quantum-jwt/</id>
-        <link href="https://00f.net/2026/12/09/post-quantum-jwt/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Largest Sandbox Game Ever: Digging into Billions of Grains of Sand [video]]]></title>
-        <id>https://www.youtube.com/shorts/QapJWrhRbm0</id>
-        <link href="https://www.youtube.com/shorts/QapJWrhRbm0"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GeoFC – Daily map-based trivia for 42 football clubs]]></title>
-        <id>https://www.playgeofc.com/</id>
-        <link href="https://www.playgeofc.com/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If coding is solved, why is everyone getting hacked?]]></title>
-        <id>https://twitter.com/buildwrangler/status/2134398274262245663</id>
-        <link href="https://twitter.com/buildwrangler/status/2134398274262245663"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Human babies are better than AI at learning language]]></title>
-        <id>https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507</id>
-        <link href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Support online freedom in our 2026 Proton Lifetime Account Fundraiser]]></title>
-        <id>https://proton.me/blog/2026-lifetime-account-charity-fundraiser</id>
-        <link href="https://proton.me/blog/2026-lifetime-account-charity-fundraiser"/>
+        <title type="html"><![CDATA[bliss 600dpi: lossless, high-resolution version of the original bliss photo]]></title>
+        <id>https://archive.org/details/bliss-600dpi</id>
+        <link href="https://archive.org/details/bliss-600dpi"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -113,9 +78,72 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[bliss 600dpi: lossless, high-resolution version of the original bliss photo]]></title>
-        <id>https://archive.org/details/bliss-600dpi</id>
-        <link href="https://archive.org/details/bliss-600dpi"/>
+        <title type="html"><![CDATA[Support online freedom in our 2026 Proton Lifetime Account Fundraiser]]></title>
+        <id>https://proton.me/blog/2026-lifetime-account-charity-fundraiser</id>
+        <link href="https://proton.me/blog/2026-lifetime-account-charity-fundraiser"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Human babies are better than AI at learning language]]></title>
+        <id>https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507</id>
+        <link href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If coding is solved, why is everyone getting hacked?]]></title>
+        <id>https://twitter.com/buildwrangler/status/2134398274262245663</id>
+        <link href="https://twitter.com/buildwrangler/status/2134398274262245663"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: GeoFC – Daily map-based trivia for 42 football clubs]]></title>
+        <id>https://www.playgeofc.com/</id>
+        <link href="https://www.playgeofc.com/"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Largest Sandbox Game Ever: Digging into Billions of Grains of Sand [video]]]></title>
+        <id>https://www.youtube.com/shorts/QapJWrhRbm0</id>
+        <link href="https://www.youtube.com/shorts/QapJWrhRbm0"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum JWT and HTTP headers]]></title>
+        <id>https://00f.net/2026/12/09/post-quantum-jwt/</id>
+        <link href="https://00f.net/2026/12/09/post-quantum-jwt/"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fishing Guide Services Legalities]]></title>
+        <id>https://news.ycombinator.com/item?id=50972305</id>
+        <link href="https://news.ycombinator.com/item?id=50972305"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alibaba's HappyWan model drives AI revenue past growth target]]></title>
+        <id>https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target</id>
+        <link href="https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New programming language that beats Python and C]]></title>
+        <id>https://news.ycombinator.com/item?id=50972402</id>
+        <link href="https://news.ycombinator.com/item?id=50972402"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New Mario Kart Wii Ultra Longcut on SNES Mario Circuit 3 [TAS] [video]]]></title>
+        <id>https://www.youtube.com/watch?v=aN1hp3S9wXM</id>
+        <link href="https://www.youtube.com/watch?v=aN1hp3S9wXM"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -155,114 +183,58 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What is actually inside a JWT, and why decoding is not verifying]]></title>
-        <id>https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j</id>
-        <link href="https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j"/>
+        <title type="html"><![CDATA[Pino Tutorial: Fast JSON Logging for Node.js Services]]></title>
+        <id>https://dev.to/practicaldevblog/pino-tutorial-fast-json-logging-for-nodejs-services-1f99</id>
+        <link href="https://dev.to/practicaldevblog/pino-tutorial-fast-json-logging-for-nodejs-services-1f99"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[iOS Safari file uploads: accept, capture, HEIC and the cases that break]]></title>
-        <id>https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk</id>
-        <link href="https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk"/>
+        <title type="html"><![CDATA[Day.js Tutorial: Dates and Timezones Without Moment Bloat]]></title>
+        <id>https://dev.to/practicaldevblog/dayjs-tutorial-dates-and-timezones-without-moment-bloat-4l3h</id>
+        <link href="https://dev.to/practicaldevblog/dayjs-tutorial-dates-and-timezones-without-moment-bloat-4l3h"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Obsidian Canvas embeds show as a blank box, and a static SVG snapshot workaround]]></title>
-        <id>https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8</id>
-        <link href="https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8"/>
+        <title type="html"><![CDATA[The State of Form Validation in React Native (It’s Rough)]]></title>
+        <id>https://dev.to/oluwawunmiadesewa/the-state-of-form-validation-in-react-native-its-rough-390g</id>
+        <link href="https://dev.to/oluwawunmiadesewa/the-state-of-form-validation-in-react-native-its-rough-390g"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots]]></title>
-        <id>https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b</id>
-        <link href="https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b"/>
+        <title type="html"><![CDATA[Fetching ClinicalTrials.gov, openFDA Recalls, Product Hunt & Chrome Web Store via Zero-Proxy Edge APIs]]></title>
+        <id>https://dev.to/nguyen_huy_5aede44ac3fdc4/fetching-clinicaltrialsgov-openfda-recalls-product-hunt-chrome-web-store-via-zero-proxy-edge-17ca</id>
+        <link href="https://dev.to/nguyen_huy_5aede44ac3fdc4/fetching-clinicaltrialsgov-openfda-recalls-product-hunt-chrome-web-store-via-zero-proxy-edge-17ca"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Indonesia CPNS/KTP, Brazil e-Gov/RG, Philippines PRC, Vietnam CCCD & Malaysia MyKad Photo Rules (10-200 KB JPEG, 300 DPI)]]></title>
-        <id>https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai</id>
-        <link href="https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai"/>
+        <title type="html"><![CDATA[Free promotion breakeven & AOV simulator — coupon, points & gift net profit, breakeven orders and bundle recovery (HTML)]]></title>
+        <id>https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18</id>
+        <link href="https://dev.to/dampoostudio/free-promotion-breakeven-aov-simulator-coupon-points-gift-net-profit-breakeven-orders-and-3d18"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Caption QA in the browser: the 5 rules that decide whether viewers can actually read your subtitles]]></title>
-        <id>https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn</id>
-        <link href="https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn"/>
+        <title type="html"><![CDATA[WebRTC Perfect Negotiation & Adaptive 4K Screen Sharing in Browser JS: Zero-Limit P2P Video Meetings]]></title>
+        <id>https://dev.to/uchitchakma/webrtc-perfect-negotiation-adaptive-4k-screen-sharing-in-browser-js-zero-limit-p2p-video-meetings-1nhc</id>
+        <link href="https://dev.to/uchitchakma/webrtc-perfect-negotiation-adaptive-4k-screen-sharing-in-browser-js-zero-limit-p2p-video-meetings-1nhc"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A ticker tape with the S&P 500 and Bitcoin, an AMD stock chart and a market heatmap: 3 free widgets for your blog]]></title>
-        <id>https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj</id>
-        <link href="https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj"/>
+        <title type="html"><![CDATA[How Software Can Triple Its API Usage Without Getting Noticeably Slower]]></title>
+        <id>https://dev.to/cicidacroc/how-software-can-triple-its-api-usage-without-getting-noticeably-slower-32al</id>
+        <link href="https://dev.to/cicidacroc/how-software-can-triple-its-api-usage-without-getting-noticeably-slower-32al"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Keeping HTML5 Canvas Previews and 1:1 Vector PDFs in Sync on the Client]]></title>
-        <id>https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4</id>
-        <link href="https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exam Photo Name+Date Strip, Signature White-Background Cleaner & Pass/Fail KB Validator (+ Free $0 Batch ZIP Extension v1.1.0)]]></title>
-        <id>https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf</id>
-        <link href="https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Find the pages behind a Google Search traffic drop with JavaScript]]></title>
-        <id>https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h</id>
-        <link href="https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Client-Side EXIF/GPS Stripping, Lossless Metadata Audit & a WebP/JPEG/PNG Size Ladder in Pure JS (+ Free $0+ v1.1.0)]]></title>
-        <id>https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a</id>
-        <link href="https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[11 Days to 2027: 4 Tricky Edge Cases Building a Browser Time Capsule (Voice Notes, Timezones & In-App WebViews)]]></title>
-        <id>https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl</id>
-        <link href="https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Same values, different array: why a JavaScript cache misses]]></title>
-        <id>https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m</id>
-        <link href="https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Compressing an Image to Exactly 100KB: Search Quality First, Shrink Dimensions Last]]></title>
-        <id>https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937</id>
-        <link href="https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to look up an Indian PIN code from code (JavaScript and Python)]]></title>
-        <id>https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b</id>
-        <link href="https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our Next.js site hit Cloudflare's Worker size limit, so we exported it to static files and put a 17 KiB Worker in front]]></title>
-        <id>https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a</id>
-        <link href="https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a"/>
+        <title type="html"><![CDATA[Modelling a price-cap reset as a monthly-budget shock]]></title>
+        <id>https://dev.to/livworthy/modelling-a-price-cap-reset-as-a-monthly-budget-shock-a92</id>
+        <link href="https://dev.to/livworthy/modelling-a-price-cap-reset-as-a-monthly-budget-shock-a92"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -274,93 +246,121 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Our Next.js site hit Cloudflare's Worker size limit, so we exported it to static files and put a 17 KiB Worker in front]]></title>
+        <id>https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a</id>
+        <link href="https://dev.to/otteric/our-nextjs-site-hit-cloudflares-worker-size-limit-so-we-exported-it-to-static-files-and-put-a-17-a4a"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to look up an Indian PIN code from code (JavaScript and Python)]]></title>
+        <id>https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b</id>
+        <link href="https://dev.to/balakumaaranbharathiyar/how-to-look-up-an-indian-pin-code-from-code-javascript-and-python-352b"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Compressing an Image to Exactly 100KB: Search Quality First, Shrink Dimensions Last]]></title>
+        <id>https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937</id>
+        <link href="https://dev.to/irshad_malik_422e679173d7/compressing-an-image-to-exactly-100kb-search-quality-first-shrink-dimensions-last-3937"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Same values, different array: why a JavaScript cache misses]]></title>
+        <id>https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m</id>
+        <link href="https://dev.to/shipstackai/same-values-different-array-why-a-javascript-cache-misses-2k7m"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[11 Days to 2027: 4 Tricky Edge Cases Building a Browser Time Capsule (Voice Notes, Timezones & In-App WebViews)]]></title>
+        <id>https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl</id>
+        <link href="https://dev.to/paidaxing/11-days-to-2027-4-tricky-edge-cases-building-a-browser-time-capsule-voice-notes-timezones--3mbl"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Client-Side EXIF/GPS Stripping, Lossless Metadata Audit & a WebP/JPEG/PNG Size Ladder in Pure JS (+ Free $0+ v1.1.0)]]></title>
+        <id>https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a</id>
+        <link href="https://dev.to/snapshrinktools/client-side-exifgps-stripping-lossless-metadata-audit-a-webpjpegpng-size-ladder-in-pure-js--177a"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Find the pages behind a Google Search traffic drop with JavaScript]]></title>
+        <id>https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h</id>
+        <link href="https://dev.to/modo-digital-solutions/find-the-pages-behind-a-google-search-traffic-drop-with-javascript-197h"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Exam Photo Name+Date Strip, Signature White-Background Cleaner & Pass/Fail KB Validator (+ Free $0 Batch ZIP Extension v1.1.0)]]></title>
+        <id>https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf</id>
+        <link href="https://dev.to/snapshrinktools/exam-photo-namedate-strip-signature-white-background-cleaner-passfail-kb-validator-free-0-24pf"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Keeping HTML5 Canvas Previews and 1:1 Vector PDFs in Sync on the Client]]></title>
+        <id>https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4</id>
+        <link href="https://dev.to/maria_lise_c703a0ac28a32c/keeping-html5-canvas-previews-and-11-vector-pdfs-in-sync-on-the-client-5dm4"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A ticker tape with the S&P 500 and Bitcoin, an AMD stock chart and a market heatmap: 3 free widgets for your blog]]></title>
+        <id>https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj</id>
+        <link href="https://dev.to/quotelinks/a-ticker-tape-with-the-sp-500-and-bitcoin-an-amd-stock-chart-and-a-market-heatmap-3-free-widgets-3cmj"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Caption QA in the browser: the 5 rules that decide whether viewers can actually read your subtitles]]></title>
+        <id>https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn</id>
+        <link href="https://dev.to/dodamyofficial/caption-qa-in-the-browser-the-5-rules-that-decide-whether-viewers-can-actually-read-your-subtitles-35bn"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Indonesia CPNS/KTP, Brazil e-Gov/RG, Philippines PRC, Vietnam CCCD & Malaysia MyKad Photo Rules (10-200 KB JPEG, 300 DPI)]]></title>
+        <id>https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai</id>
+        <link href="https://dev.to/snapshrinktools/indonesia-cpnsktp-brazil-e-govrg-philippines-prc-vietnam-cccd-malaysia-mykad-photo-rules-12ai"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[No SGP4 on purpose: a hand-written Kepler + J2 solver for satellites that are physics bodies, not tracking dots]]></title>
+        <id>https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b</id>
+        <link href="https://dev.to/biyikgokhan/no-sgp4-on-purpose-a-hand-written-kepler-j2-solver-for-satellites-that-are-physics-bodies-not-5b8b"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Obsidian Canvas embeds show as a blank box, and a static SVG snapshot workaround]]></title>
+        <id>https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8</id>
+        <link href="https://dev.to/nanikastudio/why-obsidian-canvas-embeds-show-as-a-blank-box-and-a-static-svg-snapshot-workaround-2mi8"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[iOS Safari file uploads: accept, capture, HEIC and the cases that break]]></title>
+        <id>https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk</id>
+        <link href="https://dev.to/driftstack/ios-safari-file-uploads-accept-capture-heic-and-the-cases-that-break-12kk"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What is actually inside a JWT, and why decoding is not verifying]]></title>
+        <id>https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j</id>
+        <link href="https://dev.to/toolguava/what-is-actually-inside-a-jwt-and-why-decoding-is-not-verifying-5h5j"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The Verge’s 2026 holiday gift guide for kids]]></title>
         <id>https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026</id>
         <link href="https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday]]></title>
-        <id>https://www.theverge.com/games/1059335/vampire-survivors-party-poncle</id>
-        <link href="https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[FTC and DOJ say that reverse acquihires need to go through antitrust review]]></title>
-        <id>https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust</id>
-        <link href="https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It sure looks like LG tried to cheat on TV benchmarks earlier this year]]></title>
-        <id>https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware</id>
-        <link href="https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Celebrities Aren’t the Worst Part of the Border Control Data Exposures]]></title>
-        <id>https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/</id>
-        <link href="https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[‘Dune: Part Three’ Review: Stunning Spectacle, Shallow Story]]></title>
-        <id>https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/</id>
-        <link href="https://www.wired.com/story/dune-part-three-review-plenty-of-vibes-and-not-much-else/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Soldier Acquitted of Insider Trading Charges in Landmark Polymarket Case]]></title>
-        <id>https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/</id>
-        <link href="https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DAZN Promo Code & Deals: Get an 8-Day Free Trial January 2027]]></title>
-        <id>https://www.wired.com/story/dazn-promo-code/</id>
-        <link href="https://www.wired.com/story/dazn-promo-code/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI adds live video chat to ChatGPT]]></title>
-        <id>https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/</id>
-        <link href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality]]></title>
-        <id>https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/</id>
-        <link href="https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Finding communities in a token graph speeds up long-context LLM inference]]></title>
-        <id>https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference</id>
-        <link href="https://www.amazon.science/blog/finding-communities-in-a-token-graph-speeds-up-long-context-llm-inference"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How much is your GitHub worth?]]></title>
-        <id>https://my.gitworth.workers.dev/</id>
-        <link href="https://my.gitworth.workers.dev/"/>
-        <updated>2026-12-18T16:00:00.000Z</updated>
-        <published>2026-12-18T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Let OpenAI Skydive Run My Mac for 4 Days. We're Making This a Regular Thing]]></title>
-        <id>https://karozieminski.substack.com/p/openai-skydive-for-mac-review</id>
-        <link href="https://karozieminski.substack.com/p/openai-skydive-for-mac-review"/>
         <updated>2026-12-18T16:00:00.000Z</updated>
         <published>2026-12-18T16:00:00.000Z</published>
     </entry>
