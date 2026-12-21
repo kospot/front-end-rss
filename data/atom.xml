@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-20T22:00:56.309Z</updated>
+    <updated>2026-12-21T00:02:22.044Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -22,9 +22,79 @@
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Is Finding Its Own Mysteries Now. Can It Crack Them by Itself?]]></title>
-        <id>https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Reducing Insider Risk at Frontier AI Labs]]></title>
+        <id>https://www.rand.org/pubs/research_reports/RRA5162-1.html</id>
+        <link href="https://www.rand.org/pubs/research_reports/RRA5162-1.html"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Siyaj – Arab brand-impersonation shield (TAQLID AUC 0.998)]]></title>
+        <id>https://github.com/sharifalmahmodi/siyaj-shield</id>
+        <link href="https://github.com/sharifalmahmodi/siyaj-shield"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: The cylindrical x hexmap sliding puzzle]]></title>
+        <id>https://pj-corridor.net/side-six/side-six.html?type=normal</id>
+        <link href="https://pj-corridor.net/side-six/side-six.html?type=normal"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tarasque, the mythical beast from France that inspired a D&D monster]]></title>
+        <id>https://en.wikipedia.org/wiki/Tarasque</id>
+        <link href="https://en.wikipedia.org/wiki/Tarasque"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lex F.: Anthropic, Claude, Claude Code, AI Agents and the Future of Programming [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Ghu6Od2nCuA</id>
+        <link href="https://www.youtube.com/watch?v=Ghu6Od2nCuA"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[M4: Gravity Linux faster than MacOS 27]]></title>
+        <id>https://www.phoronix.com/review/macos-gravity-linux-m4</id>
+        <link href="https://www.phoronix.com/review/macos-gravity-linux-m4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Iron5G – Rust 5G Network Simulation]]></title>
+        <id>https://github.com/miolini/iron5g</id>
+        <link href="https://github.com/miolini/iron5g"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Did AI Just Read Trump and Epstein's Lips from 1992? [video]]]></title>
+        <id>https://www.youtube.com/watch?v=es0ezExKniE</id>
+        <link href="https://www.youtube.com/watch?v=es0ezExKniE"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ontology for RAG: The Expert’s Knowledge as Tables]]></title>
+        <id>https://pub.towardsai.net/ontology-for-rag-the-experts-knowledge-as-tables-fb7302b6b8d5?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ontology-for-rag-the-experts-knowledge-as-tables-fb7302b6b8d5?source=rss----98111c9905da---4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Access Control and Validity Dates in RAG Retrieval]]></title>
+        <id>https://pub.towardsai.net/access-control-and-validity-dates-in-rag-retrieval-8c067314f659?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/access-control-and-validity-dates-in-rag-retrieval-8c067314f659?source=rss----98111c9905da---4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LLM Document Pipeline: Translate, Summarize, Compare, Redact]]></title>
+        <id>https://pub.towardsai.net/llm-document-pipeline-translate-summarize-compare-redact-4c8f87406ea4?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/llm-document-pipeline-translate-summarize-compare-redact-4c8f87406ea4?source=rss----98111c9905da---4"/>
         <updated>2026-12-20T16:00:00.000Z</updated>
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
@@ -36,23 +106,93 @@
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states]]></title>
-        <id>https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1</id>
-        <link href="https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1"/>
+        <title type="html"><![CDATA[AI Is Finding Its Own Mysteries Now. Can It Crack Them by Itself?]]></title>
+        <id>https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-is-finding-its-own-mysteries-now-can-it-crack-them-by-itself-6850a4c4e94f?source=rss----98111c9905da---4"/>
         <updated>2026-12-20T16:00:00.000Z</updated>
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)]]></title>
-        <id>https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</id>
-        <link href="https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail"/>
+        <title type="html"><![CDATA[The <datasette-lite> Web Component (Datasette Advent Day 20)]]></title>
+        <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
+        <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"/>
         <updated>2026-12-20T16:00:00.000Z</updated>
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PetLabel — Building a Vanilla JS Parser, 803-Ingredient Dictionary, and 2028 Annex 15-2 Diff Engine for Korean Pet Food Labels]]></title>
-        <id>https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc</id>
-        <link href="https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc"/>
+        <title type="html"><![CDATA[从 LOOP 到图探索 —— 算法模型的 AutoResearch 自进化系统架构演进之路]]></title>
+        <id>https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html</id>
+        <link href="https://tech.meituan.com/2026/10/22/LOOP-AutoResearch.html"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Calculating Natal Chart Dominant Planets Client-Side with J2000 Ephemeris Math]]></title>
+        <id>https://dev.to/kanetools/calculating-natal-chart-dominant-planets-client-side-with-j2000-ephemeris-math-4gpp</id>
+        <link href="https://dev.to/kanetools/calculating-natal-chart-dominant-planets-client-side-with-j2000-ephemeris-math-4gpp"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Zero-Upload Dual-Track Song Mashup Studio with the Web Audio API]]></title>
+        <id>https://dev.to/kanetools/building-a-zero-upload-dual-track-song-mashup-studio-with-the-web-audio-api-2id4</id>
+        <link href="https://dev.to/kanetools/building-a-zero-upload-dual-track-song-mashup-studio-with-the-web-audio-api-2id4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Turning a long video into vertical clips without uploading it: Whisper, MediaPipe and WebCodecs in the browser]]></title>
+        <id>https://dev.to/wangxiaoxiang5599_57/turning-a-long-video-into-vertical-clips-without-uploading-it-whisper-mediapipe-and-webcodecs-in-52kp</id>
+        <link href="https://dev.to/wangxiaoxiang5599_57/turning-a-long-video-into-vertical-clips-without-uploading-it-whisper-mediapipe-and-webcodecs-in-52kp"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Zero-Upload 3D Custom Packaging Box Designer & Volumetric Freight Calculator in the Browser]]></title>
+        <id>https://dev.to/foldcustom/building-a-zero-upload-3d-custom-packaging-box-designer-volumetric-freight-calculator-in-the-21a8</id>
+        <link href="https://dev.to/foldcustom/building-a-zero-upload-3d-custom-packaging-box-designer-volumetric-freight-calculator-in-the-21a8"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DocuSign's 100-Envelope & Auto-Renew Trap (39% of Complaints): Modeling Un-Signed Quota Burn in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/docusigns-100-envelope-auto-renew-trap-39-of-complaints-modeling-un-signed-quota-burn-in-4ak7</id>
+        <link href="https://dev.to/mscsupport2026lab/docusigns-100-envelope-auto-renew-trap-39-of-complaints-modeling-un-signed-quota-burn-in-4ak7"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pretext.js on 10 to 10,000 paragraphs: where it beats DOM, and where Canvas still wins]]></title>
+        <id>https://dev.to/axvc/pretextjs-on-10-to-10000-paragraphs-where-it-beats-dom-and-where-canvas-still-wins-5hm4</id>
+        <link href="https://dev.to/axvc/pretextjs-on-10-to-10000-paragraphs-where-it-beats-dom-and-where-canvas-still-wins-5hm4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How LessonKit builds a 4-page A4 Korean lesson kit twice — teacher's answer key and Student copy from one data bank]]></title>
+        <id>https://dev.to/ongyeollab/how-lessonkit-builds-a-4-page-a4-korean-lesson-kit-twice-teachers-answer-key-and-student-copy-2kl4</id>
+        <link href="https://dev.to/ongyeollab/how-lessonkit-builds-a-4-page-a4-korean-lesson-kit-twice-teachers-answer-key-and-student-copy-2kl4"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Debugging CORS Preflights, Credentialed Fetches, and HAR Captures Without Leaking Tokens]]></title>
+        <id>https://dev.to/dev_in_the_fog/debugging-cors-preflights-credentialed-fetches-and-har-captures-without-leaking-tokens-5612</id>
+        <link href="https://dev.to/dev_in_the_fog/debugging-cors-preflights-credentialed-fetches-and-har-captures-without-leaking-tokens-5612"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Built 27 Privacy-First PDF & Developer Tools That Run 100% in the Browser (Next.js 16 + pdf-lib + WASM)]]></title>
+        <id>https://dev.to/nijamhamy/i-built-27-privacy-first-pdf-developer-tools-that-run-100-in-the-browser-nextjs-16-pdf-lib--19gg</id>
+        <link href="https://dev.to/nijamhamy/i-built-27-privacy-first-pdf-developer-tools-that-run-100-in-the-browser-nextjs-16-pdf-lib--19gg"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Running OCR Entirely in the Browser with Tesseract.js and WebAssembly]]></title>
+        <id>https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge</id>
+        <link href="https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge"/>
         <updated>2026-12-20T16:00:00.000Z</updated>
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
@@ -64,9 +204,23 @@
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Running OCR Entirely in the Browser with Tesseract.js and WebAssembly]]></title>
-        <id>https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge</id>
-        <link href="https://dev.to/elijah72626byte/running-ocr-entirely-in-the-browser-with-tesseractjs-and-webassembly-34ge"/>
+        <title type="html"><![CDATA[PetLabel — Building a Vanilla JS Parser, 803-Ingredient Dictionary, and 2028 Annex 15-2 Diff Engine for Korean Pet Food Labels]]></title>
+        <id>https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc</id>
+        <link href="https://dev.to/ongyeollab/petlabel-building-a-vanilla-js-parser-803-ingredient-dictionary-and-2028-annex-15-2-diff-engine-45fc"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Real-Time Cross-Venue Crypto Perp Funding Arbitrage Matrix in Vanilla JS (Hyperliquid, Bybit, Lighter, dYdX v4)]]></title>
+        <id>https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail</id>
+        <link href="https://dev.to/starksystems/building-a-real-time-cross-venue-crypto-perp-funding-arbitrage-matrix-in-vanilla-js-hyperliquid-1ail"/>
+        <updated>2026-12-20T16:00:00.000Z</updated>
+        <published>2026-12-20T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Exactly one true claim: brute-forcing a truth-and-lies lamp puzzle in 128 states]]></title>
+        <id>https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1</id>
+        <link href="https://dev.to/cx858888prog/exactly-one-true-claim-brute-forcing-a-truth-and-lies-lamp-puzzle-in-128-states-32a1"/>
         <updated>2026-12-20T16:00:00.000Z</updated>
         <published>2026-12-20T16:00:00.000Z</published>
     </entry>
@@ -106,198 +260,9 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I'm worried about AI safety]]></title>
-        <id>https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/</id>
-        <link href="https://kevinlondon.com/2026/12/18/why-im-worried-about-ai-safety/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alvion AI – brief-to-result AI workspace (no prompt writing)]]></title>
-        <id>https://alvionai.app/</id>
-        <link href="https://alvionai.app/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bihaba-Serve – Native Apple Metal LLM Server Without PyTorch or MLX]]></title>
-        <id>https://github.com/boybarley/bihaba-serve</id>
-        <link href="https://github.com/boybarley/bihaba-serve"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPU – a Gnutella client that allows users to share CPU-resources]]></title>
-        <id>https://gpu.sourceforge.net/screenshots.php.html</id>
-        <link href="https://gpu.sourceforge.net/screenshots.php.html"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chan Zuckerberg's Biohub went from disbelief to scientific discoveries]]></title>
-        <id>https://www.fastcompany.com/91659687/chan-zuckerberg-biohub</id>
-        <link href="https://www.fastcompany.com/91659687/chan-zuckerberg-biohub"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It Could Be Otherwise: Science in the Age of Uncertainty]]></title>
-        <id>https://blue-continuum.com/it-could-have-been-otherwise</id>
-        <link href="https://blue-continuum.com/it-could-have-been-otherwise"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I made a film in Excel [video]]]></title>
-        <id>https://www.youtube.com/watch?v=sz_vI8V_k1E</id>
-        <link href="https://www.youtube.com/watch?v=sz_vI8V_k1E"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fake RIAA and BPI Takedown Notices Target X Video Downloaders on Google]]></title>
-        <id>https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/</id>
-        <link href="https://torrentfreak.com/fake-riaa-and-bpi-takedown-notices-target-x-video-downloaders-on-google/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Z5 CODE – UI components and templates for front-end developers]]></title>
-        <id>https://www.z5code.com</id>
-        <link href="https://www.z5code.com"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Adobe Must Die]]></title>
-        <id>https://www.youtube.com/watch?v=5Xhs11FMI0w</id>
-        <link href="https://www.youtube.com/watch?v=5Xhs11FMI0w"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Look at HN:Economic Mycelium Macro and supply-chain shock propagation(Rust/WASM)]]></title>
-        <id>https://github.com/Nadyuksystems/The-Economic-Mycelium</id>
-        <link href="https://github.com/Nadyuksystems/The-Economic-Mycelium"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alternative DNS Servers: The Book as PDF]]></title>
-        <id>https://jpmens.net/2010/10/29/alternative-dns-servers-the-book-as-pdf/</id>
-        <link href="https://jpmens.net/2010/10/29/alternative-dns-servers-the-book-as-pdf/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[bliss 600dpi: lossless, high-resolution version of the original bliss photo]]></title>
-        <id>https://archive.org/details/bliss-600dpi</id>
-        <link href="https://archive.org/details/bliss-600dpi"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA["The Joy of the Public Domain" Contest with the Internet Archive]]></title>
-        <id>https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/</id>
-        <link href="https://blog.archive.org/2026/12/09/celebrate-the-joy-of-the-public-domain-with-the-internet-archive-in-january/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Support online freedom in our 2026 Proton Lifetime Account Fundraiser]]></title>
-        <id>https://proton.me/blog/2026-lifetime-account-charity-fundraiser</id>
-        <link href="https://proton.me/blog/2026-lifetime-account-charity-fundraiser"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Human babies are better than AI at learning language]]></title>
-        <id>https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507</id>
-        <link href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[If coding is solved, why is everyone getting hacked?]]></title>
-        <id>https://twitter.com/buildwrangler/status/2134398274262245663</id>
-        <link href="https://twitter.com/buildwrangler/status/2134398274262245663"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GeoFC – Daily map-based trivia for 42 football clubs]]></title>
-        <id>https://www.playgeofc.com/</id>
-        <link href="https://www.playgeofc.com/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Largest Sandbox Game Ever: Digging into Billions of Grains of Sand [video]]]></title>
-        <id>https://www.youtube.com/shorts/QapJWrhRbm0</id>
-        <link href="https://www.youtube.com/shorts/QapJWrhRbm0"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post-quantum JWT and HTTP headers]]></title>
-        <id>https://00f.net/2026/12/09/post-quantum-jwt/</id>
-        <link href="https://00f.net/2026/12/09/post-quantum-jwt/"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fishing Guide Services Legalities]]></title>
-        <id>https://news.ycombinator.com/item?id=50972305</id>
-        <link href="https://news.ycombinator.com/item?id=50972305"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Alibaba's HappyWan model drives AI revenue past growth target]]></title>
-        <id>https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target</id>
-        <link href="https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New programming language that beats Python and C]]></title>
-        <id>https://news.ycombinator.com/item?id=50972402</id>
-        <link href="https://news.ycombinator.com/item?id=50972402"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New Mario Kart Wii Ultra Longcut on SNES Mario Circuit 3 [TAS] [video]]]></title>
-        <id>https://www.youtube.com/watch?v=aN1hp3S9wXM</id>
-        <link href="https://www.youtube.com/watch?v=aN1hp3S9wXM"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What are the most pressing scientific issues facing the world today?]]></title>
-        <id>https://news.ycombinator.com/item?id=50976013</id>
-        <link href="https://news.ycombinator.com/item?id=50976013"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Get paid for the best videos shared]]></title>
-        <id>https://4dlab.xyz/get</id>
-        <link href="https://4dlab.xyz/get"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Kanon – the Oberon for algorithmic composition of symbolic music]]></title>
-        <id>https://news.ycombinator.com/item?id=50976084</id>
-        <link href="https://news.ycombinator.com/item?id=50976084"/>
-        <updated>2026-12-19T16:00:00.000Z</updated>
-        <published>2026-12-19T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Getting coding agents to do a performance audit]]></title>
-        <id>https://chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about/</id>
-        <link href="https://chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about/"/>
+        <title type="html"><![CDATA[Show HN: Memoria – An agent-native second brain, stored in Git]]></title>
+        <id>https://news.ycombinator.com/item?id=50976393</id>
+        <link href="https://news.ycombinator.com/item?id=50976393"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
@@ -309,58 +274,93 @@
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Memoria – An agent-native second brain, stored in Git]]></title>
-        <id>https://news.ycombinator.com/item?id=50976393</id>
-        <link href="https://news.ycombinator.com/item?id=50976393"/>
+        <title type="html"><![CDATA[Getting coding agents to do a performance audit]]></title>
+        <id>https://chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about/</id>
+        <link href="https://chabot.dev/blog/benchmarking-the-performance-fixes-agents-were-sure-about/"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Loaded 30% of Simple English Wikipedia and Rebuilt the Index 2x Faster using Qdrant PiPNN]]></title>
-        <id>https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/i-loaded-30-of-simple-english-wikipedia-into-an-ai-app-one-qdrant-flag-rebuilt-its-index-twice-804b93805edf?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Kanon – the Oberon for algorithmic composition of symbolic music]]></title>
+        <id>https://news.ycombinator.com/item?id=50976084</id>
+        <link href="https://news.ycombinator.com/item?id=50976084"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This AI Thinks It’s Still 1999. That’s Exactly Why It’s Useful]]></title>
-        <id>https://pub.towardsai.net/this-ai-thinks-its-still-1999-that-s-exactly-why-it-s-useful-b153ebdd712f?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-ai-thinks-its-still-1999-that-s-exactly-why-it-s-useful-b153ebdd712f?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Get paid for the best videos shared]]></title>
+        <id>https://4dlab.xyz/get</id>
+        <link href="https://4dlab.xyz/get"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Testing and Deploying AI Agents to Production: Pytest, Strands Evals, FastAPI & AWS Bedrock…]]></title>
-        <id>https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/testing-and-deploying-ai-agents-to-production-pytest-strands-evals-fastapi-aws-bedrock-bd418bd99462?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Ask HN: What are the most pressing scientific issues facing the world today?]]></title>
+        <id>https://news.ycombinator.com/item?id=50976013</id>
+        <link href="https://news.ycombinator.com/item?id=50976013"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 MCP Servers That Do Things I Didn’t Know Were Possible]]></title>
-        <id>https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/10-mcp-servers-that-do-things-i-didnt-know-were-possible-ca9e2c85355c?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[New Mario Kart Wii Ultra Longcut on SNES Mario Circuit 3 [TAS] [video]]]></title>
+        <id>https://www.youtube.com/watch?v=aN1hp3S9wXM</id>
+        <link href="https://www.youtube.com/watch?v=aN1hp3S9wXM"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How a Zapier ML Engineer Plans His Day With Claude Code]]></title>
-        <id>https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-a-zapier-ml-engineer-plans-his-day-with-claude-code-7a20761d5279?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[New programming language that beats Python and C]]></title>
+        <id>https://news.ycombinator.com/item?id=50972402</id>
+        <link href="https://news.ycombinator.com/item?id=50972402"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building RAG with Next.js and Supabase That Survives Real Users]]></title>
-        <id>https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/building-rag-with-next-js-and-supabase-that-survives-real-users-24974e137888?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Alibaba's HappyWan model drives AI revenue past growth target]]></title>
+        <id>https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target</id>
+        <link href="https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)]]></title>
-        <id>https://simonwillison.net/2026/Dec/19/datasette-io/</id>
-        <link href="https://simonwillison.net/2026/Dec/19/datasette-io/"/>
+        <title type="html"><![CDATA[Fishing Guide Services Legalities]]></title>
+        <id>https://news.ycombinator.com/item?id=50972305</id>
+        <link href="https://news.ycombinator.com/item?id=50972305"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum JWT and HTTP headers]]></title>
+        <id>https://00f.net/2026/12/09/post-quantum-jwt/</id>
+        <link href="https://00f.net/2026/12/09/post-quantum-jwt/"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Largest Sandbox Game Ever: Digging into Billions of Grains of Sand [video]]]></title>
+        <id>https://www.youtube.com/shorts/QapJWrhRbm0</id>
+        <link href="https://www.youtube.com/shorts/QapJWrhRbm0"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: GeoFC – Daily map-based trivia for 42 football clubs]]></title>
+        <id>https://www.playgeofc.com/</id>
+        <link href="https://www.playgeofc.com/"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[If coding is solved, why is everyone getting hacked?]]></title>
+        <id>https://twitter.com/buildwrangler/status/2134398274262245663</id>
+        <link href="https://twitter.com/buildwrangler/status/2134398274262245663"/>
+        <updated>2026-12-19T16:00:00.000Z</updated>
+        <published>2026-12-19T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Human babies are better than AI at learning language]]></title>
+        <id>https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507</id>
+        <link href="https://theconversation.com/human-babies-are-better-than-ai-at-learning-language-297507"/>
         <updated>2026-12-19T16:00:00.000Z</updated>
         <published>2026-12-19T16:00:00.000Z</published>
     </entry>
