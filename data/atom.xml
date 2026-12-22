@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-22T02:01:19.805Z</updated>
+    <updated>2026-12-22T04:02:01.432Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -267,6 +267,13 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap]]></title>
+        <id>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</id>
+        <link href="https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[A Digest Is Not Trust: Skills Over MCP Shipped Two Days Before a Malicious Skill Showed Three PASS…]]></title>
         <id>https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4"/>
@@ -316,51 +323,44 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why btoa() Crashes on Hindi & Emoji Strings in JavaScript (UTF-8 Safe Fix)]]></title>
-        <id>https://dev.to/dj_tillu_09fd336cf8e0ad68/why-btoa-crashes-on-hindi-emoji-strings-in-javascript-utf-8-safe-fix-58d1</id>
-        <link href="https://dev.to/dj_tillu_09fd336cf8e0ad68/why-btoa-crashes-on-hindi-emoji-strings-in-javascript-utf-8-safe-fix-58d1"/>
+        <title type="html"><![CDATA[Modeling 2026 PayPal (3.49% + $0.49) vs Stripe (2.9% + $0.30) Domestic, Cross-Border FX & Reverse Gross-Up Fees in JavaScript]]></title>
+        <id>https://dev.to/toolspraktis/modeling-2026-paypal-349-049-vs-stripe-29-030-domestic-cross-border-fx-reverse-2elp</id>
+        <link href="https://dev.to/toolspraktis/modeling-2026-paypal-349-049-vs-stripe-29-030-domestic-cross-border-fx-reverse-2elp"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why JavaScript JSON.parse() Silently Corrupts 64-Bit Snowflake IDs (and How to Inspect Them Safely)]]></title>
-        <id>https://dev.to/dj_tillu_09fd336cf8e0ad68/why-javascript-jsonparse-silently-corrupts-64-bit-snowflake-ids-and-how-to-inspect-them-safely-58dc</id>
-        <link href="https://dev.to/dj_tillu_09fd336cf8e0ad68/why-javascript-jsonparse-silently-corrupts-64-bit-snowflake-ids-and-how-to-inspect-them-safely-58dc"/>
+        <title type="html"><![CDATA[Building a DST-Proof Date Difference & Working Business-Days Engine in Pure JavaScript (Zero Dependencies)]]></title>
+        <id>https://dev.to/ali_awanofficial_c867fce/building-a-dst-proof-date-difference-working-business-days-engine-in-pure-javascript-zero-47e0</id>
+        <link href="https://dev.to/ali_awanofficial_c867fce/building-a-dst-proof-date-difference-working-business-days-engine-in-pure-javascript-zero-47e0"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Contractor bid math: markup vs margin, deposits, retainage and change orders in one offline HTML file]]></title>
-        <id>https://dev.to/ellootools/contractor-bid-math-markup-vs-margin-deposits-retainage-and-change-orders-in-one-offline-html-30f6</id>
-        <link href="https://dev.to/ellootools/contractor-bid-math-markup-vs-margin-deposits-retainage-and-change-orders-in-one-offline-html-30f6"/>
+        <title type="html"><![CDATA[We tested all 523 ways to finish a boss fight. The safest move can’t set the record]]></title>
+        <id>https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8</id>
+        <link href="https://dev.to/mechafrontier/we-tested-all-523-ways-to-finish-a-boss-fight-the-safest-move-cant-set-the-record-24a8"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Card-snatching code on about 290 restaurant websites via ArrowPOS]]></title>
-        <id>https://dev.to/hacksgr/card-snatching-code-on-about-290-restaurant-websites-via-arrowpos-44hj</id>
-        <link href="https://dev.to/hacksgr/card-snatching-code-on-about-290-restaurant-websites-via-arrowpos-44hj"/>
+        <title type="html"><![CDATA[Find the real size of an SVG and trim its blank space in the browser, no library]]></title>
+        <id>https://dev.to/rel8ble/find-the-real-size-of-an-svg-and-trim-its-blank-space-in-the-browser-no-library-1imn</id>
+        <link href="https://dev.to/rel8ble/find-the-real-size-of-an-svg-and-trim-its-blank-space-in-the-browser-no-library-1imn"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Menu costing in one HTML file: plate cost, food cost %, suggested price and a Star/Plowhorse/Puzzle/Dog matrix]]></title>
-        <id>https://dev.to/ellootools/menu-costing-in-one-html-file-plate-cost-food-cost-suggested-price-and-a-3elg</id>
-        <link href="https://dev.to/ellootools/menu-costing-in-one-html-file-plate-cost-food-cost-suggested-price-and-a-3elg"/>
+        <title type="html"><![CDATA[Designing Pure-JS State Machines & Deck Filters for Indian Social Card Games: Bluff, 3-2-5, and 28]]></title>
+        <id>https://dev.to/cira_graham_1adeab423a75e/designing-pure-js-state-machines-deck-filters-for-indian-social-card-games-bluff-3-2-5-and-28-21gk</id>
+        <link href="https://dev.to/cira_graham_1adeab423a75e/designing-pure-js-state-machines-deck-filters-for-indian-social-card-games-bluff-3-2-5-and-28-21gk"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[First-hire math: employer cost, break-even added revenue, owner-time ROI and a 12-month option comparison (free HTML tool)]]></title>
-        <id>https://dev.to/dampoostudio/first-hire-math-employer-cost-break-even-added-revenue-owner-time-roi-and-a-12-month-option-29e4</id>
-        <link href="https://dev.to/dampoostudio/first-hire-math-employer-cost-break-even-added-revenue-owner-time-roi-and-a-12-month-option-29e4"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JavaScript Is a Compression Format]]></title>
-        <id>https://dev.to/andriytyurnikov/javascript-is-a-compression-format-17kg</id>
-        <link href="https://dev.to/andriytyurnikov/javascript-is-a-compression-format-17kg"/>
+        <title type="html"><![CDATA[Create an AI Voice Assistant with ElevenLabs and Node.js]]></title>
+        <id>https://dev.to/voice_developer/create-an-ai-voice-assistant-with-elevenlabs-and-nodejs-47c2</id>
+        <link href="https://dev.to/voice_developer/create-an-ai-voice-assistant-with-elevenlabs-and-nodejs-47c2"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>

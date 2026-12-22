@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-22 10:01:18，:rocket: 更新条数: +2975， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-22 12:02:00，:rocket: 更新条数: +2953， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -46,11 +46,11 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
-- [Engadget](#engadget)![](/assets/dot.png)   
-- [少数派](#少数派)![](/assets/dot.png)   
+- [Engadget](#engadget)  
+- [少数派](#少数派)  
 
 ## 文章链接
 
@@ -256,26 +256,26 @@
 </summary>
 
 
-- [2026-12-22-Spot-Price-Is-Not-Cash:-Building-a-Payout-Grader-for-Long-Tail-Solana-Tokens](https://dev.to/vinonimous/spot-price-is-not-cash-building-a-payout-grader-for-long-tail-solana-tokens-2a73)  
-- [2026-12-22-Test-the-retry-that-creates-two-bookings-with-one-confirmation](https://dev.to/applitank/test-the-retry-that-creates-two-bookings-with-one-confirmation-o2o)  
-- [2026-12-22-From-96-A-and-57-C-to-98-A:-scoring-our-own-GEO-audit-site-with-its-own-32-check-engine](https://dev.to/ongyeollab/from-96-a-and-57-c-to-98-a-scoring-our-own-geo-audit-site-with-its-own-32-check-engine-3lnm)  
-- [2026-12-22-Offline-Workflows-in-a-PWA-for-Field-Teams](https://dev.to/ordelk/offline-workflows-in-a-pwa-for-field-teams-4gnf)  
-- [2026-12-22-Ship-Your-AI-Made-Browser-Game-for-Free:-A-Pre-Upload-Check,-itch.io-and-GitHub-Pages](https://dev.to/kelyx/ship-your-ai-made-browser-game-for-free-a-pre-upload-check-itchio-and-github-pages-2anh)  
-- [2026-12-22-5-Offline-&amp;-Browser-Contract-Diff-Tools-Compared-Dec-2026-Verified-+-a-Pure-JS-Silent-Edit-Guard](https://dev.to/mscsupport2026lab/5-offline-browser-contract-diff-tools-compared-dec-2026-verified-a-pure-js-silent-edit-guard-4jjj)  
-- [2026-12-22-Redacting-PII-locally-before-pasting-into-an-LLM:-patterns-for-emails,-phones,-cards-and-KR/JP-numbers](https://dev.to/ellootools/redacting-pii-locally-before-pasting-into-an-llm-patterns-for-emails-phones-cards-and-krjp-3aog)  
-- [2026-12-22-What-actually-happens-on-chain-when-you-create-a-Solana-token](https://dev.to/solanamaker/what-actually-happens-on-chain-when-you-create-a-solana-token-jb8)  
-- [2026-12-22-A-USDC-worth-$5,931-with-$9-behind-it:-building-a-pay-with-any-token-checkout-on-Solana](https://dev.to/itsblimbo/a-usdc-worth-5931-with-9-behind-it-building-a-pay-with-any-token-checkout-on-solana-46h)  
-- [2026-12-22-How-to-test-a-4x-pixel-art-export,-one-RGBA-block-at-a-time](https://dev.to/framesprite-team/how-to-test-a-4x-pixel-art-export-one-rgba-block-at-a-time-311p)  
-- [2026-12-22-How-to-price-a-brand-deal:-CPM,-usage-rights,-exclusivity-and-rush-with-a-simple-formula](https://dev.to/ellootools/how-to-price-a-brand-deal-cpm-usage-rights-exclusivity-and-rush-with-a-simple-formula-1pmk)  
-- [2026-12-22-Pop-up-booth-math:-break-even-units,-stock-sell-through-and-conversion-multiples-in-one-HTML-file-vanilla-JS,-free](https://dev.to/dampoostudio/pop-up-booth-math-break-even-units-stock-sell-through-and-conversion-multiples-in-one-html-file-26ai)  
-- [2026-12-22-Crowdfunding-reward-tiers,-fees-and-break-even-raise-in-one-HTML-file-vanilla-JS,-free](https://dev.to/dampoostudio/crowdfunding-reward-tiers-fees-and-break-even-raise-in-one-html-file-vanilla-js-free-27i5)  
-- [2026-12-22-The-Best-Online-Party-Game-for-Group-Chats-Is-a-Spectrum,-Not-a-Quiz](https://dev.to/mujahidwork/the-best-online-party-game-for-group-chats-is-a-spectrum-not-a-quiz-bb2)  
-- [2026-12-22-How-to-Play-Wavelength-Online-With-Friends:-A-Spectrum-Guessing-Game-Guide](https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206)  
-- [2026-12-22-4-Layout-Traps-When-Exporting-True-to-Scale-Printable-Grids-to-PDF,-SVG,-and-300-DPI-PNG](https://dev.to/lucas_jr_87480f1c9840280c/4-layout-traps-when-exporting-true-to-scale-printable-grids-to-pdf-svg-and-300-dpi-png-5h2n)  
-- [2026-12-22-How-I-turn-a-phone-photo-of-a-signature-into-a-transparent-PNG-in-the-browser](https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng)  
-- [2026-12-22-How-to-Build-a-Voice-Over-Tool-for-YouTube-Videos](https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo)  
-- [2026-12-22-From-61-unknowns-to-9:-LabelReady-Batch-10-on-hand-cream,-hair-treatment,-lip,-eye-and-nail-labels](https://dev.to/ongyeollab/from-61-unknowns-to-9-labelready-batch-10-on-hand-cream-hair-treatment-lip-eye-and-nail-labels-5b56)  
+- [2026-12-22-I-built-a-read-only-Solana-token-radar-with-no-backend-and-one-rule:-never-fake-live-data](https://dev.to/agentraman21/i-built-a-read-only-solana-token-radar-with-no-backend-and-one-rule-never-fake-live-data-4n85)  
+- [2026-12-22-Why-btoa-Crashes-on-Hindi-&amp;-Emoji-Strings-in-JavaScript-UTF-8-Safe-Fix](https://dev.to/dj_tillu_09fd336cf8e0ad68/why-btoa-crashes-on-hindi-emoji-strings-in-javascript-utf-8-safe-fix-58d1)  
+- [2026-12-22-Why-JavaScript-JSON.parse-Silently-Corrupts-64-Bit-Snowflake-IDs-and-How-to-Inspect-Them-Safely](https://dev.to/dj_tillu_09fd336cf8e0ad68/why-javascript-jsonparse-silently-corrupts-64-bit-snowflake-ids-and-how-to-inspect-them-safely-58dc)  
+- [2026-12-22-Contractor-bid-math:-markup-vs-margin,-deposits,-retainage-and-change-orders-in-one-offline-HTML-file](https://dev.to/ellootools/contractor-bid-math-markup-vs-margin-deposits-retainage-and-change-orders-in-one-offline-html-30f6)  
+- [2026-12-22-Card-snatching-code-on-about-290-restaurant-websites-via-ArrowPOS](https://dev.to/hacksgr/card-snatching-code-on-about-290-restaurant-websites-via-arrowpos-44hj)  
+- [2026-12-22-Menu-costing-in-one-HTML-file:-plate-cost,-food-cost-%,-suggested-price-and-a-Star/Plowhorse/Puzzle/Dog-matrix](https://dev.to/ellootools/menu-costing-in-one-html-file-plate-cost-food-cost-suggested-price-and-a-3elg)  
+- [2026-12-22-First-hire-math:-employer-cost,-break-even-added-revenue,-owner-time-ROI-and-a-12-month-option-comparison-free-HTML-tool](https://dev.to/dampoostudio/first-hire-math-employer-cost-break-even-added-revenue-owner-time-roi-and-a-12-month-option-29e4)  
+- [2026-12-22-JavaScript-Is-a-Compression-Format](https://dev.to/andriytyurnikov/javascript-is-a-compression-format-17kg)  
+- [2026-12-22-ابزارم-HTML-را-به-طرح-قابل-ویرایش-فیگما-تبدیل-می‌کند.-این‌ها-کارهایی-است-که-بد-انجام-می‌دهد](https://dev.to/figmaforgehq/bzrm-html-r-bh-trh-qbl-wyrysh-fygm-tbdyl-mykhnd-ynh-khrhyy-st-khh-bd-njm-mydhd-1p4m)  
+- [2026-12-22-Imperative-vs.-Declarative-Programming-in-JavaScript](https://dev.to/codingbootcampguides/imperative-vs-declarative-programming-in-javascript-14pe)  
+- [2026-12-22-Your-proxy-verified-the-token.-Your-handler-trusts-a-header.-Three-ways-a-verified-identity-turns-back-into-user-input](https://dev.to/manhminno/your-proxy-verified-the-token-your-handler-trusts-a-header-three-ways-a-verified-identity-turns-1mef)  
+- [2026-12-22-How-I-Built-3-Zero-Server-Canvas-Dev-Tools-OG-Images,-Mockups-&amp;-Code-Diffs-With-Pure-JS-ZIP-&amp;-$0-Backend-Cost](https://dev.to/meet9400boop/how-i-built-3-zero-server-canvas-dev-tools-og-images-mockups-code-diffs-with-pure-js-zip-0-4km1)  
+- [2026-12-22-One-Frame-for-Every-Product-Photo:-Crop,-Scale-and-Centre-a-Folder-of-Images-With-Node-and-sharp](https://dev.to/abidali671/one-frame-for-every-product-photo-crop-scale-and-centre-a-folder-of-images-with-node-and-sharp-3al3)  
+- [2026-12-22-Par-by-breadth-first-search:-why-a-daily-pouring-puzzle-throws-away-13-deals-for-every-one-it-keeps](https://dev.to/cx858888prog/par-by-breadth-first-search-why-a-daily-pouring-puzzle-throws-away-13-deals-for-every-one-it-keeps-584k)  
+- [2026-12-22-How-I-run-782-file-tools-entirely-in-the-browser-pdf-lib,-PDF.js-and-ffmpeg.wasm](https://dev.to/shubham_a8eb2e1d8b36b943a/how-i-run-782-file-tools-entirely-in-the-browser-pdf-lib-pdfjs-and-ffmpegwasm-3le3)  
+- [2026-12-22-Check-a-supplier-before-you-pay-it:-a-pre-payment-check-in-Node.js-against-official-tax-registers](https://dev.to/vendorcheck/check-a-supplier-before-you-pay-it-a-pre-payment-check-in-nodejs-against-official-tax-registers-24pp)  
 - [2026-12-22-A-10-Minute-Pre-Launch-Check-for-AI-Built-Web-Apps-Using-curl-and-DevTools](https://dev.to/hochaak/a-10-minute-pre-launch-check-for-ai-built-web-apps-using-curl-and-devtools-5am0)  
+- [2026-12-22-From-61-unknowns-to-9:-LabelReady-Batch-10-on-hand-cream,-hair-treatment,-lip,-eye-and-nail-labels](https://dev.to/ongyeollab/from-61-unknowns-to-9-labelready-batch-10-on-hand-cream-hair-treatment-lip-eye-and-nail-labels-5b56)  
+- [2026-12-22-How-to-Build-a-Voice-Over-Tool-for-YouTube-Videos](https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo)  
+- [2026-12-22-How-I-turn-a-phone-photo-of-a-signature-into-a-transparent-PNG-in-the-browser](https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -608,6 +608,8 @@ https://croft.zabaca.com/
 </summary>
 
 
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) ![](/assets/new.png)  
+- [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) ![](/assets/new.png)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -632,26 +634,26 @@ https://croft.zabaca.com/
 </summary>
 
 
-- [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) ![](/assets/new.png)  
-- [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
 - [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
-- [2026-12-16-The-judgement-bubble](https://openai.com/index/the-judgement-bubble)  
-- [2026-12-16-How-Deutsche-Telekom-turns-conversation-into-connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)  
 - [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
-- [2026-12-15-AI-use-is-accelerating.-So-is-the-gap-between-companies.](https://openai.com/index/enterprise-ai-in-2027)  
-- [2026-12-15-Is-insurance-the-answer?](https://openai.com/index/is-insurance-the-answer)  
+- [2026-12-16-How-Deutsche-Telekom-turns-conversation-into-connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)  
+- [2026-12-16-The-judgement-bubble](https://openai.com/index/the-judgement-bubble)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
+- [2026-12-15-How-Meesho-lets-AI-clear-low-risk-pull-requests](https://openai.com/business/customer-stories/meesho-code-review-codex)  
+- [2026-12-15-OpenAI-and-NORAD-bring-more-holiday-magic-to-“NORAD-Tracks-Santa”](https://openai.com/index/norad-tracks-santa-2026)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -762,7 +764,7 @@ https://croft.zabaca.com/
 - [2026-12-22-Anthropic-debuts-new-models-with-controversial-restrictions-on-AI-research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)  
 - [2026-12-22-The-final-images-from-NASA’s-Mars-Odyssey-orbiter-include-the-crater-Curiosity-explored](https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended)  
 - [2026-12-22-Linux-7.4-launches-with-HDMI-2.1-support-for-AMD-graphics-cards](https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1)  
-- [2026-12-22-Nvidia-scandal-propels-Congress-to-crack-down-on-chip-exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia) ![](/assets/new.png)  
+- [2026-12-22-Nvidia-scandal-propels-Congress-to-crack-down-on-chip-exports](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia)  
 - [2026-12-21-Instinct-is-the-first-AI-agent-given-access-to-Amazon-listings](https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration)  
 - [2026-12-21-OpenAI-says-an-experimental-AI-model-unexpectedly-trained-a-‘daughter’-and-wrote-poetry](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)  
 - [2026-12-21-We’re-getting-a-Halo-movie-and-Warcraft-TV-series](https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series)  
@@ -787,7 +789,7 @@ https://croft.zabaca.com/
 </summary>
 
 
-- [2026-12-22-派早报：OpenAI-推出-Voyager-计划与-GPT-Ada-等](https://sspai.com/post/121210) ![](/assets/new.png)  
+- [2026-12-22-派早报：OpenAI-推出-Voyager-计划与-GPT-Ada-等](https://sspai.com/post/121210)  
 - [2026-12-21-派评-|-近期值得关注的-App](https://sspai.com/post/121178)  
 - [2026-12-21-一起盘算盘算，2026-到底哪家盘划算？](https://sspai.com/post/121117)  
 - [2026-12-21-派早报：Anthropic-宣布扩大-Claude-安全限制](https://sspai.com/post/121121)  
