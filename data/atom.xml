@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-21T22:01:50.675Z</updated>
+    <updated>2026-12-22T00:02:22.571Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Congress approves warrantless surveillance — but swears change is coming]]></title>
+        <id>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</id>
+        <link href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic debuts new models with controversial restrictions on AI research]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</id>
@@ -92,51 +99,58 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Congress Passes New Export Restrictions on A.I. Chips]]></title>
-        <id>https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html</id>
-        <link href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"/>
+        <title type="html"><![CDATA[Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm]]></title>
+        <id>https://github.com/lordamdal/davinci3d</id>
+        <link href="https://github.com/lordamdal/davinci3d"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Measuring and Improving Agent Experiences(AX)]]></title>
-        <id>https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html</id>
-        <link href="https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html"/>
+        <title type="html"><![CDATA[ATC: Coding agent with statically tracked Scala 3 capabilities]]></title>
+        <id>https://lampepfl.github.io/atc/</id>
+        <link href="https://lampepfl.github.io/atc/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The #1 model is statistically tied with another on 14 of 27 AI benchmarks]]></title>
-        <id>https://orridian.github.io/osel/docs/leaderboard-ties/</id>
-        <link href="https://orridian.github.io/osel/docs/leaderboard-ties/"/>
+        <title type="html"><![CDATA[Rex: The First Non-Terminal Blocks [video]]]></title>
+        <id>https://www.youtube.com/watch?v=0alUVbKHQbw</id>
+        <link href="https://www.youtube.com/watch?v=0alUVbKHQbw"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[JavaScript Engine and Runtime in Rust]]></title>
-        <id>https://lumenjs.org/</id>
-        <link href="https://lumenjs.org/"/>
+        <title type="html"><![CDATA[The <Datasette-Lite> Web Component (Datasette Advent Day 20)]]></title>
+        <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
+        <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Slovenia tops The Economist's ranking of best-performing economies in 2026]]></title>
-        <id>https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026</id>
-        <link href="https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"/>
+        <title type="html"><![CDATA[All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis]]></title>
+        <id>https://artificialanalysis.ai/#intelligence-efficiency-tabs</id>
+        <link href="https://artificialanalysis.ai/#intelligence-efficiency-tabs"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Redux Waypoint]]></title>
-        <id>https://waypoint.reduxjs.org/blog/introducing-redux-waypoint</id>
-        <link href="https://waypoint.reduxjs.org/blog/introducing-redux-waypoint"/>
+        <title type="html"><![CDATA[We tested our own breakout scanner on 15,709 breakouts. It lost to random stocks]]></title>
+        <id>https://raspberrytrades.com/learn/our-scanners-against-random</id>
+        <link href="https://raspberrytrades.com/learn/our-scanners-against-random"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RAM-Only Paired Web: Avoiding IndexedDB and LocalStorage Forensic Traces]]></title>
-        <id>https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/</id>
-        <link href="https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/"/>
+        <title type="html"><![CDATA[My Thoughts on the Rust Rewrite of Postgres]]></title>
+        <id>https://twitter.com/philippemnoel/status/2133989499386593295</id>
+        <link href="https://twitter.com/philippemnoel/status/2133989499386593295"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Curling Particles – Procedural GPU Patterns]]></title>
+        <id>https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/</id>
+        <link href="https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
@@ -148,9 +162,65 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One 128K-Token Conversation Needs as Much GPU Memory as Llama 3.1 8B]]></title>
-        <id>https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[RAM-Only Paired Web: Avoiding IndexedDB and LocalStorage Forensic Traces]]></title>
+        <id>https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/</id>
+        <link href="https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Redux Waypoint]]></title>
+        <id>https://waypoint.reduxjs.org/blog/introducing-redux-waypoint</id>
+        <link href="https://waypoint.reduxjs.org/blog/introducing-redux-waypoint"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Slovenia tops The Economist's ranking of best-performing economies in 2026]]></title>
+        <id>https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026</id>
+        <link href="https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript Engine and Runtime in Rust]]></title>
+        <id>https://lumenjs.org/</id>
+        <link href="https://lumenjs.org/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The #1 model is statistically tied with another on 14 of 27 AI benchmarks]]></title>
+        <id>https://orridian.github.io/osel/docs/leaderboard-ties/</id>
+        <link href="https://orridian.github.io/osel/docs/leaderboard-ties/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Measuring and Improving Agent Experiences(AX)]]></title>
+        <id>https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html</id>
+        <link href="https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Congress Passes New Export Restrictions on A.I. Chips]]></title>
+        <id>https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html</id>
+        <link href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Digest Is Not Trust: Skills Over MCP Shipped Two Days Before a Malicious Skill Showed Three PASS…]]></title>
+        <id>https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why 99.6% of Your GPU Sits Idle During LLM Inference]]></title>
+        <id>https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
@@ -162,9 +232,9 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why 99.6% of Your GPU Sits Idle During LLM Inference]]></title>
-        <id>https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[One 128K-Token Conversation Needs as Much GPU Memory as Llama 3.1 8B]]></title>
+        <id>https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
@@ -190,58 +260,44 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One Frame for Every Product Photo: Crop, Scale and Centre a Folder of Images With Node and sharp]]></title>
-        <id>https://dev.to/abidali671/one-frame-for-every-product-photo-crop-scale-and-centre-a-folder-of-images-with-node-and-sharp-3al3</id>
-        <link href="https://dev.to/abidali671/one-frame-for-every-product-photo-crop-scale-and-centre-a-folder-of-images-with-node-and-sharp-3al3"/>
+        <title type="html"><![CDATA[Offline Workflows in a PWA for Field Teams]]></title>
+        <id>https://dev.to/ordelk/offline-workflows-in-a-pwa-for-field-teams-4gnf</id>
+        <link href="https://dev.to/ordelk/offline-workflows-in-a-pwa-for-field-teams-4gnf"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I run 782 file tools entirely in the browser (pdf-lib, PDF.js and ffmpeg.wasm)]]></title>
-        <id>https://dev.to/shubham_a8eb2e1d8b36b943a/how-i-run-782-file-tools-entirely-in-the-browser-pdf-lib-pdfjs-and-ffmpegwasm-3le3</id>
-        <link href="https://dev.to/shubham_a8eb2e1d8b36b943a/how-i-run-782-file-tools-entirely-in-the-browser-pdf-lib-pdfjs-and-ffmpegwasm-3le3"/>
+        <title type="html"><![CDATA[Ship Your AI-Made Browser Game for Free: A Pre-Upload Check, itch.io and GitHub Pages]]></title>
+        <id>https://dev.to/kelyx/ship-your-ai-made-browser-game-for-free-a-pre-upload-check-itchio-and-github-pages-2anh</id>
+        <link href="https://dev.to/kelyx/ship-your-ai-made-browser-game-for-free-a-pre-upload-check-itchio-and-github-pages-2anh"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Check a supplier before you pay it: a pre-payment check in Node.js against official tax registers]]></title>
-        <id>https://dev.to/vendorcheck/check-a-supplier-before-you-pay-it-a-pre-payment-check-in-nodejs-against-official-tax-registers-24pp</id>
-        <link href="https://dev.to/vendorcheck/check-a-supplier-before-you-pay-it-a-pre-payment-check-in-nodejs-against-official-tax-registers-24pp"/>
+        <title type="html"><![CDATA[5 Offline & Browser Contract Diff Tools Compared (Dec 2026 Verified) + a Pure JS Silent-Edit Guard]]></title>
+        <id>https://dev.to/mscsupport2026lab/5-offline-browser-contract-diff-tools-compared-dec-2026-verified-a-pure-js-silent-edit-guard-4jjj</id>
+        <link href="https://dev.to/mscsupport2026lab/5-offline-browser-contract-diff-tools-compared-dec-2026-verified-a-pure-js-silent-edit-guard-4jjj"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A 10-Minute Pre-Launch Check for AI-Built Web Apps (Using curl and DevTools)]]></title>
-        <id>https://dev.to/hochaak/a-10-minute-pre-launch-check-for-ai-built-web-apps-using-curl-and-devtools-5am0</id>
-        <link href="https://dev.to/hochaak/a-10-minute-pre-launch-check-for-ai-built-web-apps-using-curl-and-devtools-5am0"/>
+        <title type="html"><![CDATA[Redacting PII locally before pasting into an LLM: patterns for emails, phones, cards and KR/JP numbers]]></title>
+        <id>https://dev.to/ellootools/redacting-pii-locally-before-pasting-into-an-llm-patterns-for-emails-phones-cards-and-krjp-3aog</id>
+        <link href="https://dev.to/ellootools/redacting-pii-locally-before-pasting-into-an-llm-patterns-for-emails-phones-cards-and-krjp-3aog"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Voice-Over Tool for YouTube Videos]]></title>
-        <id>https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo</id>
-        <link href="https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo"/>
+        <title type="html"><![CDATA[How to test a 4x pixel art export, one RGBA block at a time]]></title>
+        <id>https://dev.to/framesprite-team/how-to-test-a-4x-pixel-art-export-one-rgba-block-at-a-time-311p</id>
+        <link href="https://dev.to/framesprite-team/how-to-test-a-4x-pixel-art-export-one-rgba-block-at-a-time-311p"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I turn a phone photo of a signature into a transparent PNG in the browser]]></title>
-        <id>https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng</id>
-        <link href="https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4 Layout Traps When Exporting True-to-Scale Printable Grids to PDF, SVG, and 300 DPI PNG]]></title>
-        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-layout-traps-when-exporting-true-to-scale-printable-grids-to-pdf-svg-and-300-dpi-png-5h2n</id>
-        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-layout-traps-when-exporting-true-to-scale-printable-grids-to-pdf-svg-and-300-dpi-png-5h2n"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Play Wavelength Online With Friends: A Spectrum Guessing Game Guide]]></title>
-        <id>https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206</id>
-        <link href="https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206"/>
+        <title type="html"><![CDATA[Pop-up booth math: break-even units, stock sell-through and conversion multiples in one HTML file (vanilla JS, free)]]></title>
+        <id>https://dev.to/dampoostudio/pop-up-booth-math-break-even-units-stock-sell-through-and-conversion-multiples-in-one-html-file-26ai</id>
+        <link href="https://dev.to/dampoostudio/pop-up-booth-math-break-even-units-stock-sell-through-and-conversion-multiples-in-one-html-file-26ai"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
@@ -253,115 +309,59 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[派早报：Anthropic 宣布扩大 Claude 安全限制]]></title>
-        <id>https://sspai.com/post/121121</id>
-        <link href="https://sspai.com/post/121121"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How to Play Wavelength Online With Friends: A Spectrum Guessing Game Guide]]></title>
+        <id>https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206</id>
+        <link href="https://dev.to/mujahidwork/how-to-play-wavelength-online-with-friends-a-spectrum-guessing-game-guide-206"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We’re getting a Halo movie and Warcraft TV series]]></title>
-        <id>https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series</id>
-        <link href="https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[4 Layout Traps When Exporting True-to-Scale Printable Grids to PDF, SVG, and 300 DPI PNG]]></title>
+        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-layout-traps-when-exporting-true-to-scale-printable-grids-to-pdf-svg-and-300-dpi-png-5h2n</id>
+        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-layout-traps-when-exporting-true-to-scale-printable-grids-to-pdf-svg-and-300-dpi-png-5h2n"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Get the Best AT&T Trade-In Deal]]></title>
-        <id>https://www.wired.com/story/best-att-trade-in-deals/</id>
-        <link href="https://www.wired.com/story/best-att-trade-in-deals/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How I turn a phone photo of a signature into a transparent PNG in the browser]]></title>
+        <id>https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng</id>
+        <link href="https://dev.to/ayush_sondhi/how-i-turn-a-phone-photo-of-a-signature-into-a-transparent-png-in-the-browser-25ng"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Klipsch Flexus Core 300 Soundbar Review: Great Bass, Clear Dialog]]></title>
-        <id>https://www.wired.com/review/klipsch-flexus-core-300/</id>
-        <link href="https://www.wired.com/review/klipsch-flexus-core-300/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How to Build a Voice-Over Tool for YouTube Videos]]></title>
+        <id>https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo</id>
+        <link href="https://dev.to/voice_developer/how-to-build-a-voice-over-tool-for-youtube-videos-eoo"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why People Hate Data Centers This Time Around]]></title>
-        <id>https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A 10-Minute Pre-Launch Check for AI-Built Web Apps (Using curl and DevTools)]]></title>
+        <id>https://dev.to/hochaak/a-10-minute-pre-launch-check-for-ai-built-web-apps-using-curl-and-devtools-5am0</id>
+        <link href="https://dev.to/hochaak/a-10-minute-pre-launch-check-for-ai-built-web-apps-using-curl-and-devtools-5am0"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What’s the Winter Solstice? Celebrations, Science, Livestream]]></title>
-        <id>https://www.wired.com/story/winter-solstice/</id>
-        <link href="https://www.wired.com/story/winter-solstice/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Check a supplier before you pay it: a pre-payment check in Node.js against official tax registers]]></title>
+        <id>https://dev.to/vendorcheck/check-a-supplier-before-you-pay-it-a-pre-payment-check-in-nodejs-against-official-tax-registers-24pp</id>
+        <link href="https://dev.to/vendorcheck/check-a-supplier-before-you-pay-it-a-pre-payment-check-in-nodejs-against-official-tax-registers-24pp"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers]]></title>
-        <id>https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/</id>
-        <link href="https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How I run 782 file tools entirely in the browser (pdf-lib, PDF.js and ffmpeg.wasm)]]></title>
+        <id>https://dev.to/shubham_a8eb2e1d8b36b943a/how-i-run-782-file-tools-entirely-in-the-browser-pdf-lib-pdfjs-and-ffmpegwasm-3le3</id>
+        <link href="https://dev.to/shubham_a8eb2e1d8b36b943a/how-i-run-782-file-tools-entirely-in-the-browser-pdf-lib-pdfjs-and-ffmpegwasm-3le3"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[In India, astrology apps have overtaken dating apps, with a boost from AI]]></title>
-        <id>https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/</id>
-        <link href="https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[TechCrunch Mobility: From a beer run to a driverless truck business]]></title>
-        <id>https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/</id>
-        <link href="https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Everything Old in SEO Is New Again]]></title>
-        <id>https://ahrefs.com/blog/everything-old-in-seo-is-new-again/</id>
-        <link href="https://ahrefs.com/blog/everything-old-in-seo-is-new-again/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What's the craziest thing you've seen on Polymarket?]]></title>
-        <id>https://news.ycombinator.com/item?id=50989873</id>
-        <link href="https://news.ycombinator.com/item?id=50989873"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A system design interview practice platform]]></title>
-        <id>https://scalecraft.opendev.co.in/</id>
-        <link href="https://scalecraft.opendev.co.in/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[No one sees how bad this is about to get]]></title>
-        <id>https://www.youtube.com/watch?v=IH68Qi0nZb8</id>
-        <link href="https://www.youtube.com/watch?v=IH68Qi0nZb8"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Voynich Manuscript: What we tried so far]]></title>
-        <id>https://science.caseyhandmer.com/voynich/</id>
-        <link href="https://science.caseyhandmer.com/voynich/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Artificial Deficiency]]></title>
-        <id>https://www.artificialdeficiency.com/en</id>
-        <link href="https://www.artificialdeficiency.com/en"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Ivory – Self-hosted web UI and MCP server for database clusters]]></title>
-        <id>https://ivory.veegres.com/</id>
-        <link href="https://ivory.veegres.com/"/>
-        <updated>2026-12-20T16:00:00.000Z</updated>
-        <published>2026-12-20T16:00:00.000Z</published>
+        <title type="html"><![CDATA[One Frame for Every Product Photo: Crop, Scale and Centre a Folder of Images With Node and sharp]]></title>
+        <id>https://dev.to/abidali671/one-frame-for-every-product-photo-crop-scale-and-centre-a-folder-of-images-with-node-and-sharp-3al3</id>
+        <link href="https://dev.to/abidali671/one-frame-for-every-product-photo-crop-scale-and-centre-a-folder-of-images-with-node-and-sharp-3al3"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
     </entry>
 </feed>
