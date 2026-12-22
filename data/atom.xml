@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-22T07:02:12.422Z</updated>
+    <updated>2026-12-22T10:01:53.016Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔]]></title>
+        <id>https://sspai.com/post/120416</id>
+        <link href="https://sspai.com/post/120416"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Anthropic debuts new models with controversial restrictions on AI research]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions</id>
@@ -99,191 +106,72 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why choose between Caddy's simplicity and Nginx's performance?]]></title>
-        <id>https://caphserver.com/</id>
-        <link href="https://caphserver.com/"/>
+        <title type="html"><![CDATA[Show HN: Recovering your data from an undocumented file format using only vizbin]]></title>
+        <id>https://github.com/scottvr/vizbin</id>
+        <link href="https://github.com/scottvr/vizbin"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Braid – remotely access tmux agents]]></title>
-        <id>https://iambraid.com/</id>
-        <link href="https://iambraid.com/"/>
+        <title type="html"><![CDATA[Show HN: Dirigo - A fast and small Clojure HTTP request router engine]]></title>
+        <id>https://www.alexvear.com/blog/dirigo/</id>
+        <link href="https://www.alexvear.com/blog/dirigo/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fermat's Last Theorem and Claude]]></title>
-        <id>https://news.ycombinator.com/item?id=51002584</id>
-        <link href="https://news.ycombinator.com/item?id=51002584"/>
+        <title type="html"><![CDATA[Rice Krispies had to change recipe because of weather events]]></title>
+        <id>https://www.bbc.com/news/articles/cqvg0y44ym7vo</id>
+        <link href="https://www.bbc.com/news/articles/cqvg0y44ym7vo"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Rattle-guard, a static checker for catching weak specs in Rattle code]]></title>
-        <id>https://github.com/Krshs90/rattle-guard</id>
-        <link href="https://github.com/Krshs90/rattle-guard"/>
+        <title type="html"><![CDATA[Astra Refuses to Write Code]]></title>
+        <id>https://news.ycombinator.com/item?id=51004152</id>
+        <link href="https://news.ycombinator.com/item?id=51004152"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm]]></title>
-        <id>https://github.com/lordamdal/davinci3d</id>
-        <link href="https://github.com/lordamdal/davinci3d"/>
+        <title type="html"><![CDATA[German Car Reviewer Thomas Majchrzak Reviews a Chinese SUV, the Li Auto L8 Livis [video]]]></title>
+        <id>https://www.youtube.com/watch?v=-xCzo-8sPpE</id>
+        <link href="https://www.youtube.com/watch?v=-xCzo-8sPpE"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[ATC: Coding agent with statically tracked Scala 3 capabilities]]></title>
-        <id>https://lampepfl.github.io/atc/</id>
-        <link href="https://lampepfl.github.io/atc/"/>
+        <title type="html"><![CDATA[Smart Ledger POS – Single-File Cloud POS and WhatsApp Credit Book]]></title>
+        <id>https://smart-ledger-pos.web.app</id>
+        <link href="https://smart-ledger-pos.web.app"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Rex: The First Non-Terminal Blocks [video]]]></title>
-        <id>https://www.youtube.com/watch?v=0alUVbKHQbw</id>
-        <link href="https://www.youtube.com/watch?v=0alUVbKHQbw"/>
+        <title type="html"><![CDATA[House Votes 331-0 to Restrict Chip Exports After Nvidia Scandal]]></title>
+        <id>https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310</id>
+        <link href="https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The <Datasette-Lite> Web Component (Datasette Advent Day 20)]]></title>
-        <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
-        <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"/>
+        <title type="html"><![CDATA["LLM-unassisted development for PostgreSQL is no longer viable"]]></title>
+        <id>https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20</id>
+        <link href="https://www.postgresql.org/message-id/flat/CA%2BTgmoaX%3D51j7nyJkLpoy%2BnggcK%3DxP31v8Om9Ff_Pxo-Pzt7Lw%40mail.gmail.com#b377a445ba0f0ba791c1caa610fd1b20"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis]]></title>
-        <id>https://artificialanalysis.ai/#intelligence-efficiency-tabs</id>
-        <link href="https://artificialanalysis.ai/#intelligence-efficiency-tabs"/>
+        <title type="html"><![CDATA[AI learns to fly a car (Deep Reinforcement Learning) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=jnKVe2eIlGo</id>
+        <link href="https://www.youtube.com/watch?v=jnKVe2eIlGo"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We tested our own breakout scanner on 15,709 breakouts. It lost to random stocks]]></title>
-        <id>https://raspberrytrades.com/learn/our-scanners-against-random</id>
-        <link href="https://raspberrytrades.com/learn/our-scanners-against-random"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My Thoughts on the Rust Rewrite of Postgres]]></title>
-        <id>https://twitter.com/philippemnoel/status/2133989499386593295</id>
-        <link href="https://twitter.com/philippemnoel/status/2133989499386593295"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Curling Particles – Procedural GPU Patterns]]></title>
-        <id>https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/</id>
-        <link href="https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[New chip stacking method could deliver faster, denser memory for AI]]></title>
-        <id>https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html</id>
-        <link href="https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RAM-Only Paired Web: Avoiding IndexedDB and LocalStorage Forensic Traces]]></title>
-        <id>https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/</id>
-        <link href="https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Redux Waypoint]]></title>
-        <id>https://waypoint.reduxjs.org/blog/introducing-redux-waypoint</id>
-        <link href="https://waypoint.reduxjs.org/blog/introducing-redux-waypoint"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Slovenia tops The Economist's ranking of best-performing economies in 2026]]></title>
-        <id>https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026</id>
-        <link href="https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JavaScript Engine and Runtime in Rust]]></title>
-        <id>https://lumenjs.org/</id>
-        <link href="https://lumenjs.org/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The #1 model is statistically tied with another on 14 of 27 AI benchmarks]]></title>
-        <id>https://orridian.github.io/osel/docs/leaderboard-ties/</id>
-        <link href="https://orridian.github.io/osel/docs/leaderboard-ties/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Measuring and Improving Agent Experiences(AX)]]></title>
-        <id>https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html</id>
-        <link href="https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Congress Passes New Export Restrictions on A.I. Chips]]></title>
-        <id>https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html</id>
-        <link href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post-quantum crypto JWT library for Java]]></title>
-        <id>https://lattejava.org/jwt/</id>
-        <link href="https://lattejava.org/jwt/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What does Anthropic think the world will be like post-singularity?]]></title>
-        <id>https://news.ycombinator.com/item?id=51000157</id>
-        <link href="https://news.ycombinator.com/item?id=51000157"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032]]></title>
-        <id>https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/</id>
-        <link href="https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to monitor competitor prices on WooCommerce with a short Node script]]></title>
-        <id>https://kiln.bboonstra.dev/guides/monitor-woocommerce-competitor-prices/</id>
-        <link href="https://kiln.bboonstra.dev/guides/monitor-woocommerce-competitor-prices/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: 3D Time Zones]]></title>
-        <id>https://3dtz.world/</id>
-        <link href="https://3dtz.world/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Curl 2026 Unwrapped with Graphs]]></title>
-        <id>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</id>
-        <link href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[An open-source, local-first infinite-canvas design tool]]></title>
-        <id>https://github.com/DeepanshuMishraa/sheet</id>
-        <link href="https://github.com/DeepanshuMishraa/sheet"/>
+        <title type="html"><![CDATA[Why do French men pee on the street? [video]]]></title>
+        <id>https://www.bbc.com/reel/video/p0fg8f6z/watch</id>
+        <link href="https://www.bbc.com/reel/video/p0fg8f6z/watch"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
@@ -295,72 +183,184 @@
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap]]></title>
-        <id>https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3</id>
-        <link href="https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"/>
+        <title type="html"><![CDATA[An open-source, local-first infinite-canvas design tool]]></title>
+        <id>https://github.com/DeepanshuMishraa/sheet</id>
+        <link href="https://github.com/DeepanshuMishraa/sheet"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gemini in Chrome Can Now Auto-Apply Saved Skills, and the Real Work Starts Now]]></title>
-        <id>https://pub.towardsai.net/gemini-in-chrome-can-now-auto-apply-saved-skills-and-the-real-work-starts-now-0f342b8f201d?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/gemini-in-chrome-can-now-auto-apply-saved-skills-and-the-real-work-starts-now-0f342b8f201d?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Curl 2026 Unwrapped with Graphs]]></title>
+        <id>https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/</id>
+        <link href="https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One 128K-Token Conversation Needs as Much GPU Memory as Llama 3.1 8B]]></title>
-        <id>https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/one-128k-token-conversation-needs-as-much-gpu-memory-as-llama-3-1-8b-3ec940e11876?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: 3D Time Zones]]></title>
+        <id>https://3dtz.world/</id>
+        <link href="https://3dtz.world/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Putting Google’s MedGemma 2 E4B to Work: Lessons From Building a Local Healthcare AI Application]]></title>
-        <id>https://pub.towardsai.net/putting-googles-medgemma-2-e4b-to-work-lessons-from-building-a-local-healthcare-ai-application-7ac19a80995b?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/putting-googles-medgemma-2-e4b-to-work-lessons-from-building-a-local-healthcare-ai-application-7ac19a80995b?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How to monitor competitor prices on WooCommerce with a short Node script]]></title>
+        <id>https://kiln.bboonstra.dev/guides/monitor-woocommerce-competitor-prices/</id>
+        <link href="https://kiln.bboonstra.dev/guides/monitor-woocommerce-competitor-prices/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why 99.6% of Your GPU Sits Idle During LLM Inference]]></title>
-        <id>https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/why-99-6-of-your-gpu-sits-idle-during-llm-inference-722461fe3ad9?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[IMO Sets Course for Mandatory Autonomous Shipping Rules by 2032]]></title>
+        <id>https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/</id>
+        <link href="https://gcaptain.com/imo-sets-course-for-mandatory-autonomous-shipping-rules-by-2032/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Digest Is Not Trust: Skills Over MCP Shipped Two Days Before a Malicious Skill Showed Three PASS…]]></title>
-        <id>https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/a-digest-is-not-trust-skills-over-mcp-shipped-two-days-before-a-malicious-skill-showed-three-pass-69ebb32f4665?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Ask HN: What does Anthropic think the world will be like post-singularity?]]></title>
+        <id>https://news.ycombinator.com/item?id=51000157</id>
+        <link href="https://news.ycombinator.com/item?id=51000157"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Datasette Files (Datasette Advent Day 21)]]></title>
-        <id>https://simonwillison.net/2026/Dec/21/datasette-files/</id>
-        <link href="https://simonwillison.net/2026/Dec/21/datasette-files/"/>
+        <title type="html"><![CDATA[Post-quantum crypto JWT library for Java]]></title>
+        <id>https://lattejava.org/jwt/</id>
+        <link href="https://lattejava.org/jwt/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Highlights from Git 2.98]]></title>
-        <id>https://blog.github.com/open-source/git/highlights-from-git-2-98/</id>
-        <link href="https://blog.github.com/open-source/git/highlights-from-git-2-98/"/>
+        <title type="html"><![CDATA[Congress Passes New Export Restrictions on A.I. Chips]]></title>
+        <id>https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html</id>
+        <link href="https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[These are the Copilot skills GitHub employees use every day]]></title>
-        <id>https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/</id>
-        <link href="https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"/>
+        <title type="html"><![CDATA[Measuring and Improving Agent Experiences(AX)]]></title>
+        <id>https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html</id>
+        <link href="https://databyjp.github.io/weaviate-visual-explainers/measuring-ax/index.html"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[npm EBADENGINE: Find Out Which Node Version the Package Requires]]></title>
-        <id>https://dev.to/configcrate/npm-ebadengine-find-out-which-node-version-the-package-requires-3c39</id>
-        <link href="https://dev.to/configcrate/npm-ebadengine-find-out-which-node-version-the-package-requires-3c39"/>
+        <title type="html"><![CDATA[The #1 model is statistically tied with another on 14 of 27 AI benchmarks]]></title>
+        <id>https://orridian.github.io/osel/docs/leaderboard-ties/</id>
+        <link href="https://orridian.github.io/osel/docs/leaderboard-ties/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript Engine and Runtime in Rust]]></title>
+        <id>https://lumenjs.org/</id>
+        <link href="https://lumenjs.org/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Slovenia tops The Economist's ranking of best-performing economies in 2026]]></title>
+        <id>https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026</id>
+        <link href="https://www.euronews.com/2026/12/21/slovenia-tops-the-economists-ranking-of-best-performing-economies-in-2026"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Redux Waypoint]]></title>
+        <id>https://waypoint.reduxjs.org/blog/introducing-redux-waypoint</id>
+        <link href="https://waypoint.reduxjs.org/blog/introducing-redux-waypoint"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RAM-Only Paired Web: Avoiding IndexedDB and LocalStorage Forensic Traces]]></title>
+        <id>https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/</id>
+        <link href="https://hadalzone.io/blog/ram-only-paired-web-vs-browser-storage/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[New chip stacking method could deliver faster, denser memory for AI]]></title>
+        <id>https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html</id>
+        <link href="https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Curling Particles – Procedural GPU Patterns]]></title>
+        <id>https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/</id>
+        <link href="https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My Thoughts on the Rust Rewrite of Postgres]]></title>
+        <id>https://twitter.com/philippemnoel/status/2133989499386593295</id>
+        <link href="https://twitter.com/philippemnoel/status/2133989499386593295"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[We tested our own breakout scanner on 15,709 breakouts. It lost to random stocks]]></title>
+        <id>https://raspberrytrades.com/learn/our-scanners-against-random</id>
+        <link href="https://raspberrytrades.com/learn/our-scanners-against-random"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[All Opus 5.6 Effort Levels Are on the Pareto Frontier on Artifical Analysis]]></title>
+        <id>https://artificialanalysis.ai/#intelligence-efficiency-tabs</id>
+        <link href="https://artificialanalysis.ai/#intelligence-efficiency-tabs"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The <Datasette-Lite> Web Component (Datasette Advent Day 20)]]></title>
+        <id>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</id>
+        <link href="https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rex: The First Non-Terminal Blocks [video]]]></title>
+        <id>https://www.youtube.com/watch?v=0alUVbKHQbw</id>
+        <link href="https://www.youtube.com/watch?v=0alUVbKHQbw"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ATC: Coding agent with statically tracked Scala 3 capabilities]]></title>
+        <id>https://lampepfl.github.io/atc/</id>
+        <link href="https://lampepfl.github.io/atc/"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm]]></title>
+        <id>https://github.com/lordamdal/davinci3d</id>
+        <link href="https://github.com/lordamdal/davinci3d"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Rattle-guard, a static checker for catching weak specs in Rattle code]]></title>
+        <id>https://github.com/Krshs90/rattle-guard</id>
+        <link href="https://github.com/Krshs90/rattle-guard"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fermat's Last Theorem and Claude]]></title>
+        <id>https://news.ycombinator.com/item?id=51002584</id>
+        <link href="https://news.ycombinator.com/item?id=51002584"/>
+        <updated>2026-12-21T16:00:00.000Z</updated>
+        <published>2026-12-21T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Braid – remotely access tmux agents]]></title>
+        <id>https://iambraid.com/</id>
+        <link href="https://iambraid.com/"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
