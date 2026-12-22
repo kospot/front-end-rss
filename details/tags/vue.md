@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-22 23:02:32。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-23 06:01:28。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -9,8 +9,6 @@
 
 - [2026-12-10-Cách-khởi-động-project-Vue](https://dev.to/kimhieu-dev/cach-khoi-dong-project-vue-43m6) 
 - [2026-12-06-O-modal-abriu.-Cadê-o-botão?-Uma-sessão-de-debug-com-Vue-Teleport](https://dev.to/knowvore/o-modal-abriu-cade-o-botao-uma-sessao-de-debug-com-vue-teleport-2h6) 
-- [2026-11-23-Vue.js-2.8:-the-framework-Vue-3-could-have-been](https://dev.to/fyodorio/vuejs-28-the-framework-vue-3-could-have-been-1b1d) 
-- [2026-11-23-Address-Autocomplete-in-Vue-3-Without-a-Wrapper-Package-and-Without-Leaks](https://dev.to/geoapify-maps-api/address-autocomplete-in-vue-3-without-a-wrapper-package-and-without-leaks-hlh) 
 - [2026-12-16-Making-data-security-an-advantage-in-the-AI-era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) 
 - [2026-12-22-APO2CS:-Advantage-Aware-Preference-Optimization-for-Two-Level-Constructive-Search-in-Combinatorial-Optimization](https://arxiv.org/abs/2611.11792) 
 - [2026-12-22-Diffusion-Policy-with-Behavioral-Advantage-Correction-for-Offline-Reinforcement-Learning](https://arxiv.org/abs/2608.02332) 
@@ -28,7 +26,6 @@
 - [2026-12-10-Geometric-Deformation-Does-Not-Imply-Task-Relevant-Information-Degradation-in-Neural-Representations](https://arxiv.org/abs/2612.11737) 
 - [2026-12-07-Assessing-Quantum-Advantage-for-Gaussian-Process-Regression](https://arxiv.org/abs/2505.22502) 
 - [2026-12-03-A-Federated,-Segmentation-First-Pipeline-for-Predicting-Response-to-Neoadjuvant-Chemotherapy-in-Breast-Cancer-Across-Spanish-Hospitals](https://arxiv.org/abs/2612.04033) 
-- [2026-11-23-SUAF:-Spectral-Universal-Advantage-Features-for-Zero-Shot-Policy-Improvement](https://arxiv.org/abs/2611.27919) 
 - [2026-12-01-5-Claude-Tricks-That-Give-You-an-Unfair-Advantage-Most-People-Still-Use-the-Old-Way](https://pub.towardsai.net/5-claude-tricks-that-give-you-an-unfair-advantage-most-people-still-use-the-old-way-ac03ad2657ea?source=rss----98111c9905da---4) 
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted) 
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government) 
