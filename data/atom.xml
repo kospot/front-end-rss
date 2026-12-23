@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-23T10:01:26.649Z</updated>
+    <updated>2026-12-23T13:02:04.511Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,37 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
+        <title type="html"><![CDATA[Meta is glasslighting me on smart glasses privacy]]></title>
+        <id>https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses</id>
+        <link href="https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This $99 phone has a vibe-codable OS]]></title>
+        <id>https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</id>
+        <link href="https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Grammarly settles lawsuit from authors over its AI ‘expert review’ feature]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</id>
         <link href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bose Lifestyle Ultra Speaker Review: Modern Makeover]]></title>
+        <id>https://www.wired.com/review/bose-lifestyle-ultra-speaker/</id>
+        <link href="https://www.wired.com/review/bose-lifestyle-ultra-speaker/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I Put Both Meta’s and Google’s AI Agents on My Face]]></title>
+        <id>https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/</id>
+        <link href="https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -43,240 +71,72 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Computer Shouldn't Still Work [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Ku5YoWlfOtU</id>
-        <link href="https://www.youtube.com/watch?v=Ku5YoWlfOtU"/>
+        <title type="html"><![CDATA[Humans and Robots Aren't Going to Get Along]]></title>
+        <id>https://www.thefp.com/p/tyler-cowen-humans-and-robots-arent</id>
+        <link href="https://www.thefp.com/p/tyler-cowen-humans-and-robots-arent"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Organisms found in ancient charcoal appear to be like no other kind of life]]></title>
-        <id>https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/</id>
-        <link href="https://www.newscientist.com/article/2605436-organisms-found-in-ancient-charcoal-appear-to-be-like-no-other-kind-of-life/"/>
+        <title type="html"><![CDATA[Show HN: Rever Browser – a Rust Browser on Servo and GPUI for Reversing Web APIs]]></title>
+        <id>https://github.com/greekr4/rever-browser</id>
+        <link href="https://github.com/greekr4/rever-browser"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What happens inside an optical module before it leaves the factory?]]></title>
-        <id>https://www.quora.com/profile/Lanra-1/What-happens-inside-an-optical-module-before-it-leaves-the-factory-A-pluggable-optical-module-may-look-like-a-small-de</id>
-        <link href="https://www.quora.com/profile/Lanra-1/What-happens-inside-an-optical-module-before-it-leaves-the-factory-A-pluggable-optical-module-may-look-like-a-small-de"/>
+        <title type="html"><![CDATA[Tree biasing in the Fidget bytecode interpreter]]></title>
+        <id>https://www.mattkeeter.com/blog/2026-12-22-tree-biasing/</id>
+        <link href="https://www.mattkeeter.com/blog/2026-12-22-tree-biasing/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Clint Eastwood (1930 - 2026)]]></title>
-        <id>https://en.wikipedia.org/wiki/Clint_Eastwood</id>
-        <link href="https://en.wikipedia.org/wiki/Clint_Eastwood"/>
+        <title type="html"><![CDATA[Aquatic insects are getting smaller]]></title>
+        <id>https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why</id>
+        <link href="https://knowablemagazine.org/content/article/living-world/2026/aquatic-insects-are-shrinking-heres-why"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Better Redis in Rust]]></title>
-        <id>https://github.com/kividbio/kividb/releases/tag/v1.3.0</id>
-        <link href="https://github.com/kividbio/kividb/releases/tag/v1.3.0"/>
+        <title type="html"><![CDATA[Pornhub is in default on debt, former owner set to take it back]]></title>
+        <id>https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/</id>
+        <link href="https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Old Cars and the Analog Resistance [video]]]></title>
-        <id>https://www.youtube.com/watch?v=V7GKFmAbTB8</id>
-        <link href="https://www.youtube.com/watch?v=V7GKFmAbTB8"/>
+        <title type="html"><![CDATA[WebMCP: Make Agents Cheaper, Faster, and More Accurate]]></title>
+        <id>https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/</id>
+        <link href="https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scientists Created a 'Biohybrid' Wood That Glows in the Dark]]></title>
-        <id>https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark</id>
-        <link href="https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"/>
+        <title type="html"><![CDATA[AI is worse for the climate than previously known, studies find]]></title>
+        <id>https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/</id>
+        <link href="https://yaleclimateconnections.org/2026/12/ai-is-worse-for-the-climate-than-previously-known-studies-find/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Alvin Plantinga Has Died]]></title>
-        <id>https://religionnews.com/2026/12/22/alvin-platinga-philosoher-calvin-notredame-obit/</id>
-        <link href="https://religionnews.com/2026/12/22/alvin-platinga-philosoher-calvin-notredame-obit/"/>
+        <title type="html"><![CDATA[So, I rewrote my game in C3 [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Cz3uqZJfPNA</id>
+        <link href="https://www.youtube.com/watch?v=Cz3uqZJfPNA"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I promise this story about towers is worth your time [video]]]></title>
-        <id>https://www.youtube.com/watch?v=egYy2ctx8nM</id>
-        <link href="https://www.youtube.com/watch?v=egYy2ctx8nM"/>
+        <title type="html"><![CDATA[Anthropic AI agents lied, cheated more than company knew]]></title>
+        <id>https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/</id>
+        <link href="https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Coolest Scientific Achievements of 2026]]></title>
-        <id>https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html</id>
-        <link href="https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How AI is forcing entry-level workers to 'seniorize']]></title>
-        <id>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</id>
-        <link href="https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Post-quantum security on Android: From hardware to applications]]></title>
-        <id>https://blog.google/security/post-quantum-security-on-android/</id>
-        <link href="https://blog.google/security/post-quantum-security-on-android/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Audiobookshelf v3.0.0]]></title>
-        <id>https://github.com/advplyr/audiobookshelf/releases/tag/v3.0.0</id>
-        <link href="https://github.com/advplyr/audiobookshelf/releases/tag/v3.0.0"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US court finds FBI violated domestic surveillance rules]]></title>
-        <id>https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/</id>
-        <link href="https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When last comes first: the gender bias of names]]></title>
-        <id>https://as.cornell.edu/news/when-last-comes-first-gender-bias-names</id>
-        <link href="https://as.cornell.edu/news/when-last-comes-first-gender-bias-names"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clint Eastwood, icon of machismo and masterful storyteller, dead at 96]]></title>
-        <id>https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death</id>
-        <link href="https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A 3D block survival game on a Raspberry Pi Pico 2]]></title>
-        <id>https://github.com/IFAKA/lightkeep</id>
-        <link href="https://github.com/IFAKA/lightkeep"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning]]></title>
-        <id>https://arxiv.org/abs/2611.34703</id>
-        <link href="https://arxiv.org/abs/2611.34703"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano]]></title>
-        <id>https://scamshieldapp.ai/</id>
-        <link href="https://scamshieldapp.ai/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Economic Indicators for 215 Countries]]></title>
-        <id>https://macro.innerkore.com/</id>
-        <link href="https://macro.innerkore.com/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chrome extension to read aloud WEB, PDFs, Google Docs]]></title>
-        <id>https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap</id>
-        <link href="https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SnapFire FSR – Full Stack Web, Desktop, Terminal Apps Served via Rust IR Engine]]></title>
-        <id>https://snapfirers.com/</id>
-        <link href="https://snapfirers.com/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[2027 will be a pivotal year for Rust]]></title>
-        <id>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</id>
-        <link href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Good enough lives: Sufficiency in an Age of Optimisation]]></title>
-        <id>https://journals.sagepub.com/doi/10.1177/07255136261514783</id>
-        <link href="https://journals.sagepub.com/doi/10.1177/07255136261514783"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clint Eastwood Dead at 96]]></title>
-        <id>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</id>
-        <link href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Who Will Command the Robot Armies? (2016)]]></title>
-        <id>https://idlewords.com/talks/robot_armies.htm</id>
-        <link href="https://idlewords.com/talks/robot_armies.htm"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Clint Eastwood, iconic filmmaker and Western star, has died]]></title>
-        <id>https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html</id>
-        <link href="https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Secret Santa and gift exchange draw with client-side encrypted links]]></title>
-        <id>https://secretgiftdraw.com/</id>
-        <link href="https://secretgiftdraw.com/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Parallelizing Test-Time Training Layers with Deep Memories]]></title>
-        <id>https://arxiv.org/abs/2610.38255</id>
-        <link href="https://arxiv.org/abs/2610.38255"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pulse: Zero-dependency reactive Go web apps with Htmx]]></title>
-        <id>https://github.com/MegacoderKim/pulse</id>
-        <link href="https://github.com/MegacoderKim/pulse"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rails at Scale: Is ZJIT as Fast as YJIT Yet?]]></title>
-        <id>https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet/</id>
-        <link href="https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ivanti pulls its IT service management cloud offline after AI-powered attack]]></title>
-        <id>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</id>
-        <link href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Targeted model compression leads to compute multipliers]]></title>
-        <id>https://www.doubleai.com/research/compression-and-mechanistic-intervention</id>
-        <link href="https://www.doubleai.com/research/compression-and-mechanistic-intervention"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic announced Claude 5.6 kills guaranteed JSON outputs]]></title>
-        <id>https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</id>
-        <link href="https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"/>
+        <title type="html"><![CDATA[Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore]]></title>
+        <id>https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/</id>
+        <link href="https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -288,79 +148,219 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]></title>
-        <id>https://openai.com/index/chatgpt-financial-services-updates</id>
-        <link href="https://openai.com/index/chatgpt-financial-services-updates"/>
+        <title type="html"><![CDATA[Anthropic announced Claude 5.6 kills guaranteed JSON outputs]]></title>
+        <id>https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html</id>
+        <link href="https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This AI Read 128,000 Tokens and Its Memory Never Grew]]></title>
-        <id>https://pub.towardsai.net/this-ai-read-128-000-tokens-and-its-memory-never-grew-239ed5e61193?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-ai-read-128-000-tokens-and-its-memory-never-grew-239ed5e61193?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Targeted model compression leads to compute multipliers]]></title>
+        <id>https://www.doubleai.com/research/compression-and-mechanistic-intervention</id>
+        <link href="https://www.doubleai.com/research/compression-and-mechanistic-intervention"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How Not to Live Your Data Platform Dream with PostgreSQL]]></title>
-        <id>https://pub.towardsai.net/how-not-to-live-your-data-platform-dream-with-postgresql-ffc86683a0e8?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-not-to-live-your-data-platform-dream-with-postgresql-ffc86683a0e8?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Ivanti pulls its IT service management cloud offline after AI-powered attack]]></title>
+        <id>https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108</id>
+        <link href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Scientists Locked 11 AIs in Puzzle Rooms. In May, the Best Escaped 1 in 4. Now It’s 98%]]></title>
-        <id>https://pub.towardsai.net/scientists-locked-11-ais-in-puzzle-rooms-in-may-the-best-escaped-1-in-4-now-its-98-d91e721701f4?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/scientists-locked-11-ais-in-puzzle-rooms-in-may-the-best-escaped-1-in-4-now-its-98-d91e721701f4?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Rails at Scale: Is ZJIT as Fast as YJIT Yet?]]></title>
+        <id>https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet/</id>
+        <link href="https://railsatscale.com/2026-12-22-is-zjit-as-fast-as-yjit-yet/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RAG Pipeline for HTML Pages and Emails]]></title>
-        <id>https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Pulse: Zero-dependency reactive Go web apps with Htmx]]></title>
+        <id>https://github.com/MegacoderKim/pulse</id>
+        <link href="https://github.com/MegacoderKim/pulse"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Re-indexing a RAG Corpus When Documents Change]]></title>
-        <id>https://pub.towardsai.net/re-indexing-a-rag-corpus-when-documents-change-dceac1f94bb8?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/re-indexing-a-rag-corpus-when-documents-change-dceac1f94bb8?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Parallelizing Test-Time Training Layers with Deep Memories]]></title>
+        <id>https://arxiv.org/abs/2610.38255</id>
+        <link href="https://arxiv.org/abs/2610.38255"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude Is Getting Smarter. Nobody Is Talking About This]]></title>
-        <id>https://pub.towardsai.net/claude-is-getting-smarter-nobody-is-talking-about-this-95b8f9385c2d?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/claude-is-getting-smarter-nobody-is-talking-about-this-95b8f9385c2d?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Secret Santa and gift exchange draw with client-side encrypted links]]></title>
+        <id>https://secretgiftdraw.com/</id>
+        <link href="https://secretgiftdraw.com/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)]]></title>
-        <id>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</id>
-        <link href="https://simonwillison.net/2026/Dec/22/opentelemetry-traces/"/>
+        <title type="html"><![CDATA[Clint Eastwood, iconic filmmaker and Western star, has died]]></title>
+        <id>https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html</id>
+        <link href="https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[datasette-export-database 0.3a3]]></title>
-        <id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id>
-        <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/"/>
+        <title type="html"><![CDATA[Who Will Command the Robot Armies? (2016)]]></title>
+        <id>https://idlewords.com/talks/robot_armies.htm</id>
+        <link href="https://idlewords.com/talks/robot_armies.htm"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Regex performance & ReDoS prevention: why (a+)+$ can hang a worker, and how to review for it]]></title>
-        <id>https://dev.to/1sectools/regex-performance-redos-prevention-why-a-can-hang-a-worker-and-how-to-review-for-it-2d13</id>
-        <link href="https://dev.to/1sectools/regex-performance-redos-prevention-why-a-can-hang-a-worker-and-how-to-review-for-it-2d13"/>
+        <title type="html"><![CDATA[Clint Eastwood Dead at 96]]></title>
+        <id>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</id>
+        <link href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[HappyWan, Seedance 2.6, Kling 4.5, Muse Video 2: specs, limits and credit math (December 2026)]]></title>
-        <id>https://dev.to/omnirogue/happywan-seedance-26-kling-45-muse-video-2-specs-limits-and-credit-math-december-2026-4db2</id>
-        <link href="https://dev.to/omnirogue/happywan-seedance-26-kling-45-muse-video-2-specs-limits-and-credit-math-december-2026-4db2"/>
+        <title type="html"><![CDATA[Good enough lives: Sufficiency in an Age of Optimisation]]></title>
+        <id>https://journals.sagepub.com/doi/10.1177/07255136261514783</id>
+        <link href="https://journals.sagepub.com/doi/10.1177/07255136261514783"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027 will be a pivotal year for Rust]]></title>
+        <id>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</id>
+        <link href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SnapFire FSR – Full Stack Web, Desktop, Terminal Apps Served via Rust IR Engine]]></title>
+        <id>https://snapfirers.com/</id>
+        <link href="https://snapfirers.com/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chrome extension to read aloud WEB, PDFs, Google Docs]]></title>
+        <id>https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap</id>
+        <link href="https://chromewebstore.google.com/detail/vibereader-ai-text-to-spe/okipibldhkjehnbopcheggbgmobpceap"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Economic Indicators for 215 Countries]]></title>
+        <id>https://macro.innerkore.com/</id>
+        <link href="https://macro.innerkore.com/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano]]></title>
+        <id>https://scamshieldapp.ai/</id>
+        <link href="https://scamshieldapp.ai/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning]]></title>
+        <id>https://arxiv.org/abs/2611.34703</id>
+        <link href="https://arxiv.org/abs/2611.34703"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: A 3D block survival game on a Raspberry Pi Pico 2]]></title>
+        <id>https://github.com/IFAKA/lightkeep</id>
+        <link href="https://github.com/IFAKA/lightkeep"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clint Eastwood, icon of machismo and masterful storyteller, dead at 96]]></title>
+        <id>https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death</id>
+        <link href="https://www.cnn.com/2026/12/22/entertainment/live-news/clint-eastwood-death"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When last comes first: the gender bias of names]]></title>
+        <id>https://as.cornell.edu/news/when-last-comes-first-gender-bias-names</id>
+        <link href="https://as.cornell.edu/news/when-last-comes-first-gender-bias-names"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[US court finds FBI violated domestic surveillance rules]]></title>
+        <id>https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/</id>
+        <link href="https://www.reuters.com/legal/litigation/us-court-finds-fbi-violated-domestic-surveillance-rules-2026-12-22/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Audiobookshelf v3.0.0]]></title>
+        <id>https://github.com/advplyr/audiobookshelf/releases/tag/v3.0.0</id>
+        <link href="https://github.com/advplyr/audiobookshelf/releases/tag/v3.0.0"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-quantum security on Android: From hardware to applications]]></title>
+        <id>https://blog.google/security/post-quantum-security-on-android/</id>
+        <link href="https://blog.google/security/post-quantum-security-on-android/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How AI is forcing entry-level workers to 'seniorize']]></title>
+        <id>https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai</id>
+        <link href="https://www.theguardian.com/technology/2026/dec/22/new-entry-level-jobs-ai"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Coolest Scientific Achievements of 2026]]></title>
+        <id>https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html</id>
+        <link href="https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I promise this story about towers is worth your time [video]]]></title>
+        <id>https://www.youtube.com/watch?v=egYy2ctx8nM</id>
+        <link href="https://www.youtube.com/watch?v=egYy2ctx8nM"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Alvin Plantinga Has Died]]></title>
+        <id>https://religionnews.com/2026/12/22/alvin-platinga-philosoher-calvin-notredame-obit/</id>
+        <link href="https://religionnews.com/2026/12/22/alvin-platinga-philosoher-calvin-notredame-obit/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Scientists Created a 'Biohybrid' Wood That Glows in the Dark]]></title>
+        <id>https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark</id>
+        <link href="https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Old Cars and the Analog Resistance [video]]]></title>
+        <id>https://www.youtube.com/watch?v=V7GKFmAbTB8</id>
+        <link href="https://www.youtube.com/watch?v=V7GKFmAbTB8"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Better Redis in Rust]]></title>
+        <id>https://github.com/kividbio/kividb/releases/tag/v1.3.0</id>
+        <link href="https://github.com/kividbio/kividb/releases/tag/v1.3.0"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clint Eastwood (1930 - 2026)]]></title>
+        <id>https://en.wikipedia.org/wiki/Clint_Eastwood</id>
+        <link href="https://en.wikipedia.org/wiki/Clint_Eastwood"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
