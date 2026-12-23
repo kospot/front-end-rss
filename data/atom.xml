@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-23T00:01:32.450Z</updated>
+    <updated>2026-12-23T02:01:04.161Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -36,30 +36,58 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: A 3D block survival game on a Raspberry Pi Pico 2]]></title>
-        <id>https://github.com/IFAKA/lightkeep</id>
-        <link href="https://github.com/IFAKA/lightkeep"/>
+        <title type="html"><![CDATA[Parallelizing Test-Time Training Layers with Deep Memories]]></title>
+        <id>https://arxiv.org/abs/2610.38255</id>
+        <link href="https://arxiv.org/abs/2610.38255"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning]]></title>
-        <id>https://arxiv.org/abs/2611.34703</id>
-        <link href="https://arxiv.org/abs/2611.34703"/>
+        <title type="html"><![CDATA[Secret Santa and gift exchange draw with client-side encrypted links]]></title>
+        <id>https://secretgiftdraw.com/</id>
+        <link href="https://secretgiftdraw.com/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano]]></title>
-        <id>https://scamshieldapp.ai/</id>
-        <link href="https://scamshieldapp.ai/"/>
+        <title type="html"><![CDATA[Clint Eastwood, iconic filmmaker and Western star, has died]]></title>
+        <id>https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html</id>
+        <link href="https://www.the-independent.com/arts-entertainment/films/news/clint-eastwood-death-age-cause-b2424645.html"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Economic Indicators for 215 Countries]]></title>
-        <id>https://macro.innerkore.com/</id>
-        <link href="https://macro.innerkore.com/"/>
+        <title type="html"><![CDATA[Who Will Command the Robot Armies? (2016)]]></title>
+        <id>https://idlewords.com/talks/robot_armies.htm</id>
+        <link href="https://idlewords.com/talks/robot_armies.htm"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Clint Eastwood Dead at 96]]></title>
+        <id>https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</id>
+        <link href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Good enough lives: Sufficiency in an Age of Optimisation]]></title>
+        <id>https://journals.sagepub.com/doi/10.1177/07255136261514783</id>
+        <link href="https://journals.sagepub.com/doi/10.1177/07255136261514783"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027 will be a pivotal year for Rust]]></title>
+        <id>https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</id>
+        <link href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SnapFire FSR – Full Stack Web, Desktop, Terminal Apps Served via Rust IR Engine]]></title>
+        <id>https://snapfirers.com/</id>
+        <link href="https://snapfirers.com/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -71,6 +99,34 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Economic Indicators for 215 Countries]]></title>
+        <id>https://macro.innerkore.com/</id>
+        <link href="https://macro.innerkore.com/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Scam Shield – a Chrome scam detector running on built-in Gemini Nano]]></title>
+        <id>https://scamshieldapp.ai/</id>
+        <link href="https://scamshieldapp.ai/"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning]]></title>
+        <id>https://arxiv.org/abs/2611.34703</id>
+        <link href="https://arxiv.org/abs/2611.34703"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: A 3D block survival game on a Raspberry Pi Pico 2]]></title>
+        <id>https://github.com/IFAKA/lightkeep</id>
+        <link href="https://github.com/IFAKA/lightkeep"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]]></title>
         <id>https://openai.com/index/chatgpt-financial-services-updates</id>
         <link href="https://openai.com/index/chatgpt-financial-services-updates"/>
@@ -78,9 +134,9 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RAG Pipeline for HTML Pages and Emails]]></title>
-        <id>https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Claude Is Getting Smarter. Nobody Is Talking About This]]></title>
+        <id>https://pub.towardsai.net/claude-is-getting-smarter-nobody-is-talking-about-this-95b8f9385c2d?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/claude-is-getting-smarter-nobody-is-talking-about-this-95b8f9385c2d?source=rss----98111c9905da---4"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -92,93 +148,93 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why We Built a 100% In-Browser Bank Statement PDF to CSV/QBO Converter (Zero Server Uploads)]]></title>
-        <id>https://dev.to/shortformlabs/why-we-built-a-100-in-browser-bank-statement-pdf-to-csvqbo-converter-zero-server-uploads-4mj7</id>
-        <link href="https://dev.to/shortformlabs/why-we-built-a-100-in-browser-bank-statement-pdf-to-csvqbo-converter-zero-server-uploads-4mj7"/>
+        <title type="html"><![CDATA[RAG Pipeline for HTML Pages and Emails]]></title>
+        <id>https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/rag-pipeline-for-html-pages-and-emails-504a473209b1?source=rss----98111c9905da---4"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to compare two heights side by side (and get the exact difference)]]></title>
-        <id>https://dev.to/li_luo_27d57e013b52e2cc4e/how-to-compare-two-heights-side-by-side-and-get-the-exact-difference-4j7m</id>
-        <link href="https://dev.to/li_luo_27d57e013b52e2cc4e/how-to-compare-two-heights-side-by-side-and-get-the-exact-difference-4j7m"/>
+        <title type="html"><![CDATA[datasette-export-database 0.3a3]]></title>
+        <id>https://simonwillison.net/2026/Dec/22/datasette-export-database/</id>
+        <link href="https://simonwillison.net/2026/Dec/22/datasette-export-database/"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Xero's 80% Off (3 Months) & QuickBooks' 50% Off Promo Trap: Modeling 3-Year Bookkeeping Lock-In in Pure JS]]></title>
-        <id>https://dev.to/mscsupport2026lab/xeros-80-off-3-months-quickbooks-50-off-promo-trap-modeling-3-year-bookkeeping-lock-in-in-2l11</id>
-        <link href="https://dev.to/mscsupport2026lab/xeros-80-off-3-months-quickbooks-50-off-promo-trap-modeling-3-year-bookkeeping-lock-in-in-2l11"/>
+        <title type="html"><![CDATA[I planted 1,596 bugs in Hono and Vue. 363 got past the tests.]]></title>
+        <id>https://dev.to/maulik176/i-planted-1596-bugs-in-hono-and-vue-363-got-past-the-tests-40dg</id>
+        <link href="https://dev.to/maulik176/i-planted-1596-bugs-in-hono-and-vue-363-got-past-the-tests-40dg"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Crawlee for Python: one crawler, two engines]]></title>
-        <id>https://dev.to/bright_coding/crawlee-for-python-one-crawler-two-engines-378o</id>
-        <link href="https://dev.to/bright_coding/crawlee-for-python-one-crawler-two-engines-378o"/>
+        <title type="html"><![CDATA[Snap Thermal Barcodes to 203-DPI Dots, Not to CSS Pixels]]></title>
+        <id>https://dev.to/fancy39_9841cbc02f99f729c/snap-thermal-barcodes-to-203-dpi-dots-not-to-css-pixels-2khl</id>
+        <link href="https://dev.to/fancy39_9841cbc02f99f729c/snap-thermal-barcodes-to-203-dpi-dots-not-to-css-pixels-2khl"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Transactional email, marketing broadcasts, SMS, and MCP without four separate meters (Dec 2026 cost breakdown)]]></title>
-        <id>https://dev.to/jerry_abrahamson/transactional-email-marketing-broadcasts-sms-and-mcp-without-four-separate-meters-dec-2026-cost-2k25</id>
-        <link href="https://dev.to/jerry_abrahamson/transactional-email-marketing-broadcasts-sms-and-mcp-without-four-separate-meters-dec-2026-cost-2k25"/>
+        <title type="html"><![CDATA[Cohort retention, CAC payback and LTV: modelling a subscription box in plain JavaScript]]></title>
+        <id>https://dev.to/dampoostudio/cohort-retention-cac-payback-and-ltv-modelling-a-subscription-box-in-plain-javascript-3chi</id>
+        <link href="https://dev.to/dampoostudio/cohort-retention-cac-payback-and-ltv-modelling-a-subscription-box-in-plain-javascript-3chi"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building Deterministic Browser Logic Puzzles (Arrow Puzzle, Lights Out & Peg Solitaire) in Vanilla JS]]></title>
-        <id>https://dev.to/kanetools/building-deterministic-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-in-vanilla-2c6f</id>
-        <link href="https://dev.to/kanetools/building-deterministic-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-in-vanilla-2c6f"/>
+        <title type="html"><![CDATA[A Yard Camera's 10-Day Limit Became 2 and the Garage's Became NaN: map(parseInt) Uses the Position as the Base]]></title>
+        <id>https://dev.to/superfunicular/a-yard-cameras-10-day-limit-became-2-and-the-garages-became-nan-mapparseint-uses-the-position-3ljc</id>
+        <link href="https://dev.to/superfunicular/a-yard-cameras-10-day-limit-became-2-and-the-garages-became-nan-mapparseint-uses-the-position-3ljc"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building an Offline-First POS System for Real-World Retail (Lessons from SellFast)]]></title>
-        <id>https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99</id>
-        <link href="https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99"/>
+        <title type="html"><![CDATA[Building a Zero-Login 24-Contender Browser Survival Game & Seeded Arena Simulator in Vanilla JavaScript]]></title>
+        <id>https://dev.to/shandian_feng/building-a-zero-login-24-contender-browser-survival-game-seeded-arena-simulator-in-vanilla-1gc1</id>
+        <link href="https://dev.to/shandian_feng/building-a-zero-login-24-contender-browser-survival-game-seeded-arena-simulator-in-vanilla-1gc1"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[React Calendar with Drag & Drop: A Lightweight Open-Source Alternative]]></title>
-        <id>https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j</id>
-        <link href="https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j"/>
+        <title type="html"><![CDATA[Let people use their own AI in your app, with no server in between]]></title>
+        <id>https://dev.to/zehua_zhang/let-people-use-their-own-ai-in-your-app-with-no-server-in-between-48kk</id>
+        <link href="https://dev.to/zehua_zhang/let-people-use-their-own-ai-in-your-app-with-no-server-in-between-48kk"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Local-First Head-Bob Sketch Loops with HTML5 Canvas and Web Audio]]></title>
-        <id>https://dev.to/xjtumj/local-first-head-bob-sketch-loops-with-html5-canvas-and-web-audio-2mdc</id>
-        <link href="https://dev.to/xjtumj/local-first-head-bob-sketch-loops-with-html5-canvas-and-web-audio-2mdc"/>
+        <title type="html"><![CDATA[A 5-Step Audit Before You Trust a Revolut Statement PDF Export]]></title>
+        <id>https://dev.to/statementdrop/a-5-step-audit-before-you-trust-a-revolut-statement-pdf-export-47kl</id>
+        <link href="https://dev.to/statementdrop/a-5-step-audit-before-you-trust-a-revolut-statement-pdf-export-47kl"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Web Search for AI Agents in TypeScript: Introducing serpapi-search-tools]]></title>
-        <id>https://dev.to/serpapi/web-search-for-ai-agents-in-typescript-introducing-serpapi-search-tools-2om5</id>
-        <link href="https://dev.to/serpapi/web-search-for-ai-agents-in-typescript-introducing-serpapi-search-tools-2om5"/>
+        <title type="html"><![CDATA[Roast yield, closing waste and the retail-wholesale mix: modelling a bakery or roastery in plain JavaScript]]></title>
+        <id>https://dev.to/dampoostudio/roast-yield-closing-waste-and-the-retail-wholesale-mix-modelling-a-bakery-or-roastery-in-plain-3jef</id>
+        <link href="https://dev.to/dampoostudio/roast-yield-closing-waste-and-the-retail-wholesale-mix-modelling-a-bakery-or-roastery-in-plain-3jef"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a plant quantity calculator for planted shrimp tanks in vanilla JS]]></title>
-        <id>https://dev.to/luke_9fc4c3c67a3ee14/building-a-plant-quantity-calculator-for-planted-shrimp-tanks-in-vanilla-js-2mjm</id>
-        <link href="https://dev.to/luke_9fc4c3c67a3ee14/building-a-plant-quantity-calculator-for-planted-shrimp-tanks-in-vanilla-js-2mjm"/>
+        <title type="html"><![CDATA[Don't trust the extracted invoice yet: a check layer in Node]]></title>
+        <id>https://dev.to/dariustran/dont-trust-the-extracted-invoice-yet-a-check-layer-in-node-18kg</id>
+        <link href="https://dev.to/dariustran/dont-trust-the-extracted-invoice-yet-a-check-layer-in-node-18kg"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[4 Math & Geometry Traps in Client-Side FPS Mouse Sensitivity Calculators (TypeScript)]]></title>
-        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8</id>
-        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8"/>
+        <title type="html"><![CDATA[Zero-Backend Interactive Christmas Gift Box in One URL (# Hash Privacy + Mobile Safari Touch Lessons)]]></title>
+        <id>https://dev.to/alex_ybuild/zero-backend-interactive-christmas-gift-box-in-one-url-hash-privacy-mobile-safari-touch-3e0p</id>
+        <link href="https://dev.to/alex_ybuild/zero-backend-interactive-christmas-gift-box-in-one-url-hash-privacy-mobile-safari-touch-3e0p"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Drop webflow.js After a Webflow to Astro Migration: Audit It, Then Replace It Piece by Piece]]></title>
-        <id>https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599</id>
-        <link href="https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599"/>
+        <title type="html"><![CDATA[I scanned 250 npm packages with install hooks locally. Here is what runs before your code ever does.]]></title>
+        <id>https://dev.to/900_bytes/i-scanned-250-npm-packages-with-install-hooks-locally-here-is-what-runs-before-your-code-ever-does-5f2m</id>
+        <link href="https://dev.to/900_bytes/i-scanned-250-npm-packages-with-install-hooks-locally-here-is-what-runs-before-your-code-ever-does-5f2m"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -190,9 +246,93 @@
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I scanned 250 npm packages with install hooks locally. Here is what runs before your code ever does.]]></title>
-        <id>https://dev.to/900_bytes/i-scanned-250-npm-packages-with-install-hooks-locally-here-is-what-runs-before-your-code-ever-does-5f2m</id>
-        <link href="https://dev.to/900_bytes/i-scanned-250-npm-packages-with-install-hooks-locally-here-is-what-runs-before-your-code-ever-does-5f2m"/>
+        <title type="html"><![CDATA[Drop webflow.js After a Webflow to Astro Migration: Audit It, Then Replace It Piece by Piece]]></title>
+        <id>https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599</id>
+        <link href="https://dev.to/bohdantsiupka/drop-webflowjs-after-a-webflow-to-astro-migration-audit-it-then-replace-it-piece-by-piece-599"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4 Math & Geometry Traps in Client-Side FPS Mouse Sensitivity Calculators (TypeScript)]]></title>
+        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8</id>
+        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-math-geometry-traps-in-client-side-fps-mouse-sensitivity-calculators-typescript-2in8"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a plant quantity calculator for planted shrimp tanks in vanilla JS]]></title>
+        <id>https://dev.to/luke_9fc4c3c67a3ee14/building-a-plant-quantity-calculator-for-planted-shrimp-tanks-in-vanilla-js-2mjm</id>
+        <link href="https://dev.to/luke_9fc4c3c67a3ee14/building-a-plant-quantity-calculator-for-planted-shrimp-tanks-in-vanilla-js-2mjm"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Web Search for AI Agents in TypeScript: Introducing serpapi-search-tools]]></title>
+        <id>https://dev.to/serpapi/web-search-for-ai-agents-in-typescript-introducing-serpapi-search-tools-2om5</id>
+        <link href="https://dev.to/serpapi/web-search-for-ai-agents-in-typescript-introducing-serpapi-search-tools-2om5"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Local-First Head-Bob Sketch Loops with HTML5 Canvas and Web Audio]]></title>
+        <id>https://dev.to/xjtumj/local-first-head-bob-sketch-loops-with-html5-canvas-and-web-audio-2mdc</id>
+        <link href="https://dev.to/xjtumj/local-first-head-bob-sketch-loops-with-html5-canvas-and-web-audio-2mdc"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[React Calendar with Drag & Drop: A Lightweight Open-Source Alternative]]></title>
+        <id>https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j</id>
+        <link href="https://dev.to/__d6f11e2a085e2/i-built-a-react-calendar-library-to-visualize-more-than-just-dates-548j"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building an Offline-First POS System for Real-World Retail (Lessons from SellFast)]]></title>
+        <id>https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99</id>
+        <link href="https://dev.to/magixatech/building-an-offline-first-pos-system-for-real-world-retail-lessons-from-sellfast-d99"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Deterministic Browser Logic Puzzles (Arrow Puzzle, Lights Out & Peg Solitaire) in Vanilla JS]]></title>
+        <id>https://dev.to/kanetools/building-deterministic-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-in-vanilla-2c6f</id>
+        <link href="https://dev.to/kanetools/building-deterministic-browser-logic-puzzles-arrow-puzzle-lights-out-peg-solitaire-in-vanilla-2c6f"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Transactional email, marketing broadcasts, SMS, and MCP without four separate meters (Dec 2026 cost breakdown)]]></title>
+        <id>https://dev.to/jerry_abrahamson/transactional-email-marketing-broadcasts-sms-and-mcp-without-four-separate-meters-dec-2026-cost-2k25</id>
+        <link href="https://dev.to/jerry_abrahamson/transactional-email-marketing-broadcasts-sms-and-mcp-without-four-separate-meters-dec-2026-cost-2k25"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Crawlee for Python: one crawler, two engines]]></title>
+        <id>https://dev.to/bright_coding/crawlee-for-python-one-crawler-two-engines-378o</id>
+        <link href="https://dev.to/bright_coding/crawlee-for-python-one-crawler-two-engines-378o"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Xero's 80% Off (3 Months) & QuickBooks' 50% Off Promo Trap: Modeling 3-Year Bookkeeping Lock-In in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/xeros-80-off-3-months-quickbooks-50-off-promo-trap-modeling-3-year-bookkeeping-lock-in-in-2l11</id>
+        <link href="https://dev.to/mscsupport2026lab/xeros-80-off-3-months-quickbooks-50-off-promo-trap-modeling-3-year-bookkeeping-lock-in-in-2l11"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to compare two heights side by side (and get the exact difference)]]></title>
+        <id>https://dev.to/li_luo_27d57e013b52e2cc4e/how-to-compare-two-heights-side-by-side-and-get-the-exact-difference-4j7m</id>
+        <link href="https://dev.to/li_luo_27d57e013b52e2cc4e/how-to-compare-two-heights-side-by-side-and-get-the-exact-difference-4j7m"/>
+        <updated>2026-12-22T16:00:00.000Z</updated>
+        <published>2026-12-22T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why We Built a 100% In-Browser Bank Statement PDF to CSV/QBO Converter (Zero Server Uploads)]]></title>
+        <id>https://dev.to/shortformlabs/why-we-built-a-100-in-browser-bank-statement-pdf-to-csvqbo-converter-zero-server-uploads-4mj7</id>
+        <link href="https://dev.to/shortformlabs/why-we-built-a-100-in-browser-bank-statement-pdf-to-csvqbo-converter-zero-server-uploads-4mj7"/>
         <updated>2026-12-22T16:00:00.000Z</updated>
         <published>2026-12-22T16:00:00.000Z</published>
     </entry>
@@ -221,146 +361,6 @@
         <title type="html"><![CDATA[Congress approves warrantless surveillance — but swears change is coming]]></title>
         <id>https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed</id>
         <link href="https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta Muses can now talk to each other]]></title>
-        <id>https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces</id>
-        <link href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The 13 Best Gifts for the Techie in Your Life (2026)]]></title>
-        <id>https://www.wired.com/story/best-tech-gifts-2026/</id>
-        <link href="https://www.wired.com/story/best-tech-gifts-2026/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed]]></title>
-        <id>https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/</id>
-        <link href="https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pebble Time 2 Review: Long Battery Life and Open-Source Fun]]></title>
-        <id>https://www.wired.com/review/pebble-time-2/</id>
-        <link href="https://www.wired.com/review/pebble-time-2/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame]]></title>
-        <id>https://www.wired.com/story/best-multi-use-air-purifier/</id>
-        <link href="https://www.wired.com/story/best-multi-use-air-purifier/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Amflow TL Carbon Electric Mountain Bike Review: A Do-It-All Unicorn]]></title>
-        <id>https://www.wired.com/review/amflow-tl-carbon/</id>
-        <link href="https://www.wired.com/review/amflow-tl-carbon/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Audiences Don’t Want AI. Hollywood Should Listen to Them]]></title>
-        <id>https://www.wired.com/story/expired-tired-wired-hollywood-ai/</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-hollywood-ai/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Have your Muse talk to my Muse, and we’ll get something on the calendar]]></title>
-        <id>https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/</id>
-        <link href="https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it]]></title>
-        <id>https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/</id>
-        <link href="https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory]]></title>
-        <id>https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/</id>
-        <link href="https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Less diligence, smaller stakes — how VC has changed in the last decade]]></title>
-        <id>https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/</id>
-        <link href="https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI is loosening restrictions on its models for cybersecurity pros]]></title>
-        <id>https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/</id>
-        <link href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines]]></title>
-        <id>https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/</id>
-        <link href="https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic releases new Sonnet and Opus models with enhanced 3D skills]]></title>
-        <id>https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/</id>
-        <link href="https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Another AI employee leaves Google over frontier pacing concerns]]></title>
-        <id>https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/</id>
-        <link href="https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence]]></title>
-        <id>https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/</id>
-        <link href="https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed]]></title>
-        <id>https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/</id>
-        <link href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Re-checking famous quant finance papers in Python]]></title>
-        <id>https://github.com/wondersome/quant-paper-checks</id>
-        <link href="https://github.com/wondersome/quant-paper-checks"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: What do you believe is true even though you can't prove it?]]></title>
-        <id>https://news.ycombinator.com/item?id=51005919</id>
-        <link href="https://news.ycombinator.com/item?id=51005919"/>
-        <updated>2026-12-21T16:00:00.000Z</updated>
-        <published>2026-12-21T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: RPi e-ink frame generating random Mandelbrot and Julia fractals in C++]]></title>
-        <id>https://github.com/giuliomagnifico/PiArtFrame-CPP</id>
-        <link href="https://github.com/giuliomagnifico/PiArtFrame-CPP"/>
         <updated>2026-12-21T16:00:00.000Z</updated>
         <published>2026-12-21T16:00:00.000Z</published>
     </entry>
