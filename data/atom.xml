@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-24T02:02:26.045Z</updated>
+    <updated>2026-12-24T04:01:56.305Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -36,23 +36,58 @@
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[StarfallCSS – Twig-inspired CSS templates compiled to layer]]></title>
-        <id>https://github.com/WilliamSmithEdward/StarfallCSS</id>
-        <link href="https://github.com/WilliamSmithEdward/StarfallCSS"/>
+        <title type="html"><![CDATA[Simplify GPU Programming with Nvidia CUDA Tile in Python]]></title>
+        <id>https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/</id>
+        <link href="https://developer.nvidia.com/blog/simplify-gpu-programming-with-nvidia-cuda-tile-in-python/"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ironies of Automation [pdf]]]></title>
-        <id>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</id>
-        <link href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf"/>
+        <title type="html"><![CDATA[An astonishing year in AI (Welch Labs) [video]]]></title>
+        <id>https://www.youtube.com/watch?v=CPYJvyDx9QE</id>
+        <link href="https://www.youtube.com/watch?v=CPYJvyDx9QE"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ford used AI for its bronco safety testing. 2 people died]]></title>
-        <id>https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/</id>
-        <link href="https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/"/>
+        <title type="html"><![CDATA[BgGPT 4: Free, powerful and cost-efficient AI models for Bulgaria]]></title>
+        <id>https://models.bggpt.ai/blog/bggpt-4-release-en/</id>
+        <link href="https://models.bggpt.ai/blog/bggpt-4-release-en/"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cost-efficient inference for background agents with Flex and Spot]]></title>
+        <id>https://fireworks.ai/blog/flex-spot-generally-available</id>
+        <link href="https://fireworks.ai/blog/flex-spot-generally-available"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ex-employees testify that Meta, Anthropic, & OpenAI move their safety goalposts]]></title>
+        <id>https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit</id>
+        <link href="https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A taste of sweet yogurt led to a rash of lawsuits]]></title>
+        <id>https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html</id>
+        <link href="https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: PostHistory – On-device X view history via iOS Safari Web Extension]]></title>
+        <id>https://apps.apple.com/us/app/x-view-history-posthistory/id6822289290</id>
+        <link href="https://apps.apple.com/us/app/x-view-history-posthistory/id6822289290"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fast Tokenization in Raw Assembly]]></title>
+        <id>https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly</id>
+        <link href="https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
@@ -64,9 +99,23 @@
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Fast Tokenization in Raw Assembly]]></title>
-        <id>https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly</id>
-        <link href="https://gimletlabs.ai/blog/fast-tokenization-in-raw-assembly"/>
+        <title type="html"><![CDATA[Ford used AI for its bronco safety testing. 2 people died]]></title>
+        <id>https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/</id>
+        <link href="https://www.reuters.com/legal/litigation/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-2026-12-02/"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ironies of Automation [pdf]]]></title>
+        <id>https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</id>
+        <link href="https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[StarfallCSS – Twig-inspired CSS templates compiled to layer]]></title>
+        <id>https://github.com/WilliamSmithEdward/StarfallCSS</id>
+        <link href="https://github.com/WilliamSmithEdward/StarfallCSS"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
@@ -134,163 +183,58 @@
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a tiny dice-refill calculator for a mobile game (vanilla JS, no framework)]]></title>
-        <id>https://dev.to/thakkellapadu/building-a-tiny-dice-refill-calculator-for-a-mobile-game-vanilla-js-no-framework-1936</id>
-        <link href="https://dev.to/thakkellapadu/building-a-tiny-dice-refill-calculator-for-a-mobile-game-vanilla-js-no-framework-1936"/>
+        <title type="html"><![CDATA[Two annoying mobile bugs in our 3D browser game: blank WebGL canvases and thumb occlusion]]></title>
+        <id>https://dev.to/_6113e847c27e588598b50/two-annoying-mobile-bugs-in-our-3d-browser-game-blank-webgl-canvases-and-thumb-occlusion-1326</id>
+        <link href="https://dev.to/_6113e847c27e588598b50/two-annoying-mobile-bugs-in-our-3d-browser-game-blank-webgl-canvases-and-thumb-occlusion-1326"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Three pieces in a 385-character link: what SlabQuote's calculator hands the studio, and the price it cannot carry]]></title>
-        <id>https://dev.to/gjsdly1star/three-pieces-in-a-385-character-link-what-slabquotes-calculator-hands-the-studio-and-the-price-8nf</id>
-        <link href="https://dev.to/gjsdly1star/three-pieces-in-a-385-character-link-what-slabquotes-calculator-hands-the-studio-and-the-price-8nf"/>
+        <title type="html"><![CDATA[A #b91c1c quote sheet: only #abc and #aabbcc get through, and when the header text turns white]]></title>
+        <id>https://dev.to/gjsdly1star/a-b91c1c-quote-sheet-only-abc-and-aabbcc-get-through-and-when-the-header-text-turns-white-1eb1</id>
+        <link href="https://dev.to/gjsdly1star/a-b91c1c-quote-sheet-only-abc-and-aabbcc-get-through-and-when-the-header-text-turns-white-1eb1"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA["We Don't Calculate This Yet" Is a Feature in a Food Safety Tool]]></title>
-        <id>https://dev.to/suman_pandit/we-dont-calculate-this-yet-is-a-feature-in-a-food-safety-tool-3n77</id>
-        <link href="https://dev.to/suman_pandit/we-dont-calculate-this-yet-is-a-feature-in-a-food-safety-tool-3n77"/>
+        <title type="html"><![CDATA[Why Wave Accounting Has No Bulk PDF Export — And How I Built a 100% Local Read-Only Chrome Extension]]></title>
+        <id>https://dev.to/alexwangjg/why-wave-accounting-has-no-bulk-pdf-export-and-how-i-built-a-100-local-read-only-chrome-extension-22al</id>
+        <link href="https://dev.to/alexwangjg/why-wave-accounting-has-no-bulk-pdf-export-and-how-i-built-a-100-local-read-only-chrome-extension-22al"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Shopify Buy X Get Y: why the free gift never lands in the cart (and how to fix it without an app)]]></title>
-        <id>https://dev.to/longzenn/shopify-buy-x-get-y-why-the-free-gift-never-lands-in-the-cart-and-how-to-fix-it-without-an-app-1m2p</id>
-        <link href="https://dev.to/longzenn/shopify-buy-x-get-y-why-the-free-gift-never-lands-in-the-cart-and-how-to-fix-it-without-an-app-1m2p"/>
+        <title type="html"><![CDATA[Testing Flutter chart geometry without launching Flutter]]></title>
+        <id>https://dev.to/tsukuyomi_jp/testing-flutter-chart-geometry-without-launching-flutter-2e6g</id>
+        <link href="https://dev.to/tsukuyomi_jp/testing-flutter-chart-geometry-without-launching-flutter-2e6g"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Depreciation x utilization x damage reserve: a plain-JS equipment rental payback & BEP model]]></title>
-        <id>https://dev.to/dampoostudio/depreciation-x-utilization-x-damage-reserve-a-plain-js-equipment-rental-payback-bep-model-45</id>
-        <link href="https://dev.to/dampoostudio/depreciation-x-utilization-x-damage-reserve-a-plain-js-equipment-rental-payback-bep-model-45"/>
+        <title type="html"><![CDATA[Building a Video Compressor That Hits a Target Size, and Knowing When It Cannot]]></title>
+        <id>https://dev.to/jay_videopudding/building-a-video-compressor-that-hits-a-target-size-and-knowing-when-it-cannot-oo0</id>
+        <link href="https://dev.to/jay_videopudding/building-a-video-compressor-that-hits-a-target-size-and-knowing-when-it-cannot-oo0"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Passing IT InfoSec Review for Local AI Tools: Body-Free OWASP Audit CSV & AES-256-GCM Mapping in Pure JS]]></title>
-        <id>https://dev.to/mscsupport2026lab/passing-it-infosec-review-for-local-ai-tools-body-free-owasp-audit-csv-aes-256-gcm-mapping-in-4o5n</id>
-        <link href="https://dev.to/mscsupport2026lab/passing-it-infosec-review-for-local-ai-tools-body-free-owasp-audit-csv-aes-256-gcm-mapping-in-4o5n"/>
+        <title type="html"><![CDATA[Ditch $39-$72/Year Cloud Image Compressors — Own This 42KB Offline Batch WebP/JPG/PNG Compressor & Resizer for $1]]></title>
+        <id>https://dev.to/_a3456f97de49baa579098/ditch-39-72year-cloud-image-compressors-own-this-42kb-offline-batch-webpjpgpng-compressor--194d</id>
+        <link href="https://dev.to/_a3456f97de49baa579098/ditch-39-72year-cloud-image-compressors-own-this-42kb-offline-batch-webpjpgpng-compressor--194d"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I let bots play 2048. The corner rule never won, but imagining one random tile did]]></title>
-        <id>https://dev.to/codelong888/i-let-bots-play-2048-the-corner-rule-never-won-but-imagining-one-random-tile-did-1e3j</id>
-        <link href="https://dev.to/codelong888/i-let-bots-play-2048-the-corner-rule-never-won-but-imagining-one-random-tile-did-1e3j"/>
+        <title type="html"><![CDATA[Why Your Emoji Combo Breaks on Copy-Paste: ZWJ, Variation Selectors & Grapheme Clusters Explained]]></title>
+        <id>https://dev.to/easy28/why-your-emoji-combo-breaks-on-copy-paste-zwj-variation-selectors-grapheme-clusters-explained-776</id>
+        <link href="https://dev.to/easy28/why-your-emoji-combo-breaks-on-copy-paste-zwj-variation-selectors-grapheme-clusters-explained-776"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Browser Print Dialogs Silently Shrink Multi-Page Posters (And How We Fixed It Client-Side)]]></title>
-        <id>https://dev.to/eric_4178ab304bc7c6df6c97/why-browser-print-dialogs-silently-shrink-multi-page-posters-and-how-we-fixed-it-client-side-4i86</id>
-        <link href="https://dev.to/eric_4178ab304bc7c6df6c97/why-browser-print-dialogs-silently-shrink-multi-page-posters-and-how-we-fixed-it-client-side-4i86"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Our 3D website took three tries: live physics, a film, then baked 3D]]></title>
-        <id>https://dev.to/dylemofficial/our-3d-website-took-three-tries-live-physics-a-film-then-baked-3d-264o</id>
-        <link href="https://dev.to/dylemofficial/our-3d-website-took-three-tries-live-physics-a-film-then-baked-3d-264o"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[JavaScript fetch() and async/await Explained: How to Load JSON Data from an API]]></title>
-        <id>https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f</id>
-        <link href="https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MOQ tooling amortization cash trough: a plain-JS private-brand OEM BEP model]]></title>
-        <id>https://dev.to/dampoostudio/moq-x-tooling-amortization-x-cash-trough-a-plain-js-private-brand-oem-bep-model-1fdb</id>
-        <link href="https://dev.to/dampoostudio/moq-x-tooling-amortization-x-cash-trough-a-plain-js-private-brand-oem-bep-model-1fdb"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Check what a list of websites runs on, from Node]]></title>
-        <id>https://dev.to/realdatahq/check-what-a-list-of-websites-runs-on-from-node-3ep7</id>
-        <link href="https://dev.to/realdatahq/check-what-a-list-of-websites-runs-on-from-node-3ep7"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hardening JWT Verification in Express Against Algorithm Confusion Attacks]]></title>
-        <id>https://dev.to/commander7x404/hardening-jwt-verification-in-express-against-algorithm-confusion-attacks-cke</id>
-        <link href="https://dev.to/commander7x404/hardening-jwt-verification-in-express-against-algorithm-confusion-attacks-cke"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Beyond Removing Nulls: Building a Safer Deep Cleaning Library for JavaScript and TypeScript]]></title>
-        <id>https://dev.to/mohammad_rostami_/beyond-removing-nulls-building-a-safer-deep-cleaning-library-for-javascript-and-typescript-1hoe</id>
-        <link href="https://dev.to/mohammad_rostami_/beyond-removing-nulls-building-a-safer-deep-cleaning-library-for-javascript-and-typescript-1hoe"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I Gave My Coding Agent a Tank Squad. 269 Ranked Sets Later, Here Is What the Ladder Taught Me]]></title>
-        <id>https://dev.to/godwin178/i-gave-my-coding-agent-a-tank-squad-269-ranked-sets-later-here-is-what-the-ladder-taught-me-2ndd</id>
-        <link href="https://dev.to/godwin178/i-gave-my-coding-agent-a-tank-squad-269-ranked-sets-later-here-is-what-the-ladder-taught-me-2ndd"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Buffer.concat silently corrupts data past 2^32 bytes (nodejs/node#55422)]]></title>
-        <id>https://dev.to/digitopia376sketch/bufferconcat-silently-corrupts-data-past-232-bytes-nodejsnode55422-313p</id>
-        <link href="https://dev.to/digitopia376sketch/bufferconcat-silently-corrupts-data-past-232-bytes-nodejsnode55422-313p"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build & Publish a Zero-Auth Remote MCP Server on Cloudflare Workers (Streamable HTTP + GitHub OIDC Official Registry)]]></title>
-        <id>https://dev.to/sanfeng666/build-publish-a-zero-auth-remote-mcp-server-on-cloudflare-workers-streamable-http-github-oidc-32h6</id>
-        <link href="https://dev.to/sanfeng666/build-publish-a-zero-auth-remote-mcp-server-on-cloudflare-workers-streamable-http-github-oidc-32h6"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Exact Integer-Cent Parity in Python & JavaScript for Browser-Local CPG Deduction Reconciliation]]></title>
-        <id>https://dev.to/redpeaksoftware/exact-integer-cent-parity-in-python-javascript-for-browser-local-cpg-deduction-reconciliation-hac</id>
-        <link href="https://dev.to/redpeaksoftware/exact-integer-cent-parity-in-python-javascript-for-browser-local-cpg-deduction-reconciliation-hac"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[IRS Form 1099-K 2026 ($20,000 & 200 Txns) + FreshBooks' 80% Off Promo Trap: Gross vs Net & 3-Year TCO in Pure JS]]></title>
-        <id>https://dev.to/mscsupport2026lab/irs-form-1099-k-2026-20000-200-txns-freshbooks-80-off-promo-trap-gross-vs-net-3-year-3k9g</id>
-        <link href="https://dev.to/mscsupport2026lab/irs-form-1099-k-2026-20000-200-txns-freshbooks-80-off-promo-trap-gross-vs-net-3-year-3k9g"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XRechnung in the browser, part 6: the last 16 rules (14 Peppol + 2 checks) and the complete 241-rule verification guide]]></title>
-        <id>https://dev.to/ongyeollab/xrechnung-in-the-browser-part-6-the-last-16-rules-14-peppol-2-checks-and-the-complete-48e0</id>
-        <link href="https://dev.to/ongyeollab/xrechnung-in-the-browser-part-6-the-last-16-rules-14-peppol-2-checks-and-the-complete-48e0"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How In-Place Webpage Translation Breaks HTML Tables (And How 1-Click Show Original Fixes It)]]></title>
-        <id>https://dev.to/raidenkai/how-in-place-webpage-translation-breaks-html-tables-and-how-1-click-show-original-fixes-it-5078</id>
-        <link href="https://dev.to/raidenkai/how-in-place-webpage-translation-breaks-html-tables-and-how-1-click-show-original-fixes-it-5078"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Print cost x bookstore fee x return reserve: a plain-JS indie publishing break-even model]]></title>
-        <id>https://dev.to/dampoostudio/print-cost-x-bookstore-fee-x-return-reserve-a-plain-js-indie-publishing-break-even-model-16eo</id>
-        <link href="https://dev.to/dampoostudio/print-cost-x-bookstore-fee-x-return-reserve-a-plain-js-indie-publishing-break-even-model-16eo"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Fancy Text Generators Work Using Unicode and JavaScript]]></title>
-        <id>https://dev.to/fontowl/how-fancy-text-generators-work-using-unicode-and-javascript-1384</id>
-        <link href="https://dev.to/fontowl/how-fancy-text-generators-work-using-unicode-and-javascript-1384"/>
+        <title type="html"><![CDATA[Pre-Flight Checking Meta Ads Geo Transparency Rules (TW, SG, EU, AU & IN) in Zero-Dependency Node.js]]></title>
+        <id>https://dev.to/jian_thomas_3306d5266f6f5/pre-flight-checking-meta-ads-geo-transparency-rules-tw-sg-eu-au-in-in-zero-dependency-nodejs-1b54</id>
+        <link href="https://dev.to/jian_thomas_3306d5266f6f5/pre-flight-checking-meta-ads-geo-transparency-rules-tw-sg-eu-au-in-in-zero-dependency-nodejs-1b54"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
@@ -302,66 +246,122 @@
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meta is glasslighting me on smart glasses privacy]]></title>
-        <id>https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses</id>
-        <link href="https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How Fancy Text Generators Work Using Unicode and JavaScript]]></title>
+        <id>https://dev.to/fontowl/how-fancy-text-generators-work-using-unicode-and-javascript-1384</id>
+        <link href="https://dev.to/fontowl/how-fancy-text-generators-work-using-unicode-and-javascript-1384"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This $99 phone has a vibe-codable OS]]></title>
-        <id>https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os</id>
-        <link href="https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Print cost x bookstore fee x return reserve: a plain-JS indie publishing break-even model]]></title>
+        <id>https://dev.to/dampoostudio/print-cost-x-bookstore-fee-x-return-reserve-a-plain-js-indie-publishing-break-even-model-16eo</id>
+        <link href="https://dev.to/dampoostudio/print-cost-x-bookstore-fee-x-return-reserve-a-plain-js-indie-publishing-break-even-model-16eo"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Grammarly settles lawsuit from authors over its AI ‘expert review’ feature]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How In-Place Webpage Translation Breaks HTML Tables (And How 1-Click Show Original Fixes It)]]></title>
+        <id>https://dev.to/raidenkai/how-in-place-webpage-translation-breaks-html-tables-and-how-1-click-show-original-fixes-it-5078</id>
+        <link href="https://dev.to/raidenkai/how-in-place-webpage-translation-breaks-html-tables-and-how-1-click-show-original-fixes-it-5078"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Friend’s AI pendant is now $999 per month]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[XRechnung in the browser, part 6: the last 16 rules (14 Peppol + 2 checks) and the complete 241-rule verification guide]]></title>
+        <id>https://dev.to/ongyeollab/xrechnung-in-the-browser-part-6-the-last-16-rules-14-peppol-2-checks-and-the-complete-48e0</id>
+        <link href="https://dev.to/ongyeollab/xrechnung-in-the-browser-part-6-the-last-16-rules-14-peppol-2-checks-and-the-complete-48e0"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Werwulf is Robert Eggers’ nastiest nightmare yet]]></title>
-        <id>https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers</id>
-        <link href="https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[IRS Form 1099-K 2026 ($20,000 & 200 Txns) + FreshBooks' 80% Off Promo Trap: Gross vs Net & 3-Year TCO in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/irs-form-1099-k-2026-20000-200-txns-freshbooks-80-off-promo-trap-gross-vs-net-3-year-3k9g</id>
+        <link href="https://dev.to/mscsupport2026lab/irs-form-1099-k-2026-20000-200-txns-freshbooks-80-off-promo-trap-gross-vs-net-3-year-3k9g"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bose Lifestyle Ultra Speaker Review: Modern Makeover]]></title>
-        <id>https://www.wired.com/review/bose-lifestyle-ultra-speaker/</id>
-        <link href="https://www.wired.com/review/bose-lifestyle-ultra-speaker/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Exact Integer-Cent Parity in Python & JavaScript for Browser-Local CPG Deduction Reconciliation]]></title>
+        <id>https://dev.to/redpeaksoftware/exact-integer-cent-parity-in-python-javascript-for-browser-local-cpg-deduction-reconciliation-hac</id>
+        <link href="https://dev.to/redpeaksoftware/exact-integer-cent-parity-in-python-javascript-for-browser-local-cpg-deduction-reconciliation-hac"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Put Both Meta’s and Google’s AI Agents on My Face]]></title>
-        <id>https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/</id>
-        <link href="https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Build & Publish a Zero-Auth Remote MCP Server on Cloudflare Workers (Streamable HTTP + GitHub OIDC Official Registry)]]></title>
+        <id>https://dev.to/sanfeng666/build-publish-a-zero-auth-remote-mcp-server-on-cloudflare-workers-streamable-http-github-oidc-32h6</id>
+        <link href="https://dev.to/sanfeng666/build-publish-a-zero-auth-remote-mcp-server-on-cloudflare-workers-streamable-http-github-oidc-32h6"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place]]></title>
-        <id>https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/</id>
-        <link href="https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Buffer.concat silently corrupts data past 2^32 bytes (nodejs/node#55422)]]></title>
+        <id>https://dev.to/digitopia376sketch/bufferconcat-silently-corrupts-data-past-232-bytes-nodejsnode55422-313p</id>
+        <link href="https://dev.to/digitopia376sketch/bufferconcat-silently-corrupts-data-past-232-bytes-nodejsnode55422-313p"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SpaceX recovered Starship and its booster together for the first time]]></title>
-        <id>https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/</id>
-        <link href="https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/"/>
-        <updated>2026-12-22T16:00:00.000Z</updated>
-        <published>2026-12-22T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I Gave My Coding Agent a Tank Squad. 269 Ranked Sets Later, Here Is What the Ladder Taught Me]]></title>
+        <id>https://dev.to/godwin178/i-gave-my-coding-agent-a-tank-squad-269-ranked-sets-later-here-is-what-the-ladder-taught-me-2ndd</id>
+        <link href="https://dev.to/godwin178/i-gave-my-coding-agent-a-tank-squad-269-ranked-sets-later-here-is-what-the-ladder-taught-me-2ndd"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Beyond Removing Nulls: Building a Safer Deep Cleaning Library for JavaScript and TypeScript]]></title>
+        <id>https://dev.to/mohammad_rostami_/beyond-removing-nulls-building-a-safer-deep-cleaning-library-for-javascript-and-typescript-1hoe</id>
+        <link href="https://dev.to/mohammad_rostami_/beyond-removing-nulls-building-a-safer-deep-cleaning-library-for-javascript-and-typescript-1hoe"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hardening JWT Verification in Express Against Algorithm Confusion Attacks]]></title>
+        <id>https://dev.to/commander7x404/hardening-jwt-verification-in-express-against-algorithm-confusion-attacks-cke</id>
+        <link href="https://dev.to/commander7x404/hardening-jwt-verification-in-express-against-algorithm-confusion-attacks-cke"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Check what a list of websites runs on, from Node]]></title>
+        <id>https://dev.to/realdatahq/check-what-a-list-of-websites-runs-on-from-node-3ep7</id>
+        <link href="https://dev.to/realdatahq/check-what-a-list-of-websites-runs-on-from-node-3ep7"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MOQ tooling amortization cash trough: a plain-JS private-brand OEM BEP model]]></title>
+        <id>https://dev.to/dampoostudio/moq-x-tooling-amortization-x-cash-trough-a-plain-js-private-brand-oem-bep-model-1fdb</id>
+        <link href="https://dev.to/dampoostudio/moq-x-tooling-amortization-x-cash-trough-a-plain-js-private-brand-oem-bep-model-1fdb"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JavaScript fetch() and async/await Explained: How to Load JSON Data from an API]]></title>
+        <id>https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f</id>
+        <link href="https://dev.to/mjlynch123/javascript-fetch-and-asyncawait-explained-how-to-load-json-data-from-an-api-1g8f"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Our 3D website took three tries: live physics, a film, then baked 3D]]></title>
+        <id>https://dev.to/dylemofficial/our-3d-website-took-three-tries-live-physics-a-film-then-baked-3d-264o</id>
+        <link href="https://dev.to/dylemofficial/our-3d-website-took-three-tries-live-physics-a-film-then-baked-3d-264o"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Browser Print Dialogs Silently Shrink Multi-Page Posters (And How We Fixed It Client-Side)]]></title>
+        <id>https://dev.to/eric_4178ab304bc7c6df6c97/why-browser-print-dialogs-silently-shrink-multi-page-posters-and-how-we-fixed-it-client-side-4i86</id>
+        <link href="https://dev.to/eric_4178ab304bc7c6df6c97/why-browser-print-dialogs-silently-shrink-multi-page-posters-and-how-we-fixed-it-client-side-4i86"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I let bots play 2048. The corner rule never won, but imagining one random tile did]]></title>
+        <id>https://dev.to/codelong888/i-let-bots-play-2048-the-corner-rule-never-won-but-imagining-one-random-tile-did-1e3j</id>
+        <link href="https://dev.to/codelong888/i-let-bots-play-2048-the-corner-rule-never-won-but-imagining-one-random-tile-did-1e3j"/>
+        <updated>2026-12-23T16:00:00.000Z</updated>
+        <published>2026-12-23T16:00:00.000Z</published>
     </entry>
 </feed>
