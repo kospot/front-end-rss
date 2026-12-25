@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-25T00:01:44.187Z</updated>
+    <updated>2026-12-25T02:01:19.521Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -29,121 +29,37 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
-        <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
+        <title type="html"><![CDATA[Grammarly and Authors Settle Lawsuit over A.I. Tool]]></title>
+        <id>https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html</id>
+        <link href="https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How much time do you spend fixing SEO issues?]]></title>
-        <id>https://strideinnovate.com/</id>
-        <link href="https://strideinnovate.com/"/>
+        <title type="html"><![CDATA[Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly]]></title>
+        <id>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</id>
+        <link href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
-        <id>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</id>
-        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
+        <title type="html"><![CDATA[Turn ideas into physical objects with Claude 3D Builds]]></title>
+        <id>https://claude.com/resources/articles/claude-3d-builds</id>
+        <link href="https://claude.com/resources/articles/claude-3d-builds"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Include the Freedom to Fix Act in the Affordability Agenda]]></title>
-        <id>https://www.fulu.org/actions/freedom-fix-affordability-agenda</id>
-        <link href="https://www.fulu.org/actions/freedom-fix-affordability-agenda"/>
+        <title type="html"><![CDATA[DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds]]></title>
+        <id>https://www.propublica.org/article/american-citizens-ice-detention-update</id>
+        <link href="https://www.propublica.org/article/american-citizens-ice-detention-update"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Elsevier Retracts 16 More Papers, Bringing the Total to 42]]></title>
-        <id>https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers</id>
-        <link href="https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Swb – experimental web browser written in Rust]]></title>
-        <id>https://github.com/senko/swb</id>
-        <link href="https://github.com/senko/swb"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How do your retirement savings compare with other families?]]></title>
-        <id>https://usafacts.org/articles/retirement-savings/</id>
-        <link href="https://usafacts.org/articles/retirement-savings/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: One canvas, take two. This time, you can paint outside of Japan, too]]></title>
-        <id>https://app.canvonce.com/?from=hn</id>
-        <link href="https://app.canvonce.com/?from=hn"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Data Science Weekly – Issue 683]]></title>
-        <id>https://datascienceweekly.substack.com/p/data-science-weekly-issue-683</id>
-        <link href="https://datascienceweekly.substack.com/p/data-science-weekly-issue-683"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Linux Broke Arm's Branch Target Identification (and How 7.5 Fixes It)]]></title>
-        <id>https://sunaabh.com/systems/2026/12/22/arm-bti.html</id>
-        <link href="https://sunaabh.com/systems/2026/12/22/arm-bti.html"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I wanted Git push homelab main. Now I just text my agent]]></title>
-        <id>https://dylanswartz.com/blog/heroku-is-not-the-vibe/</id>
-        <link href="https://dylanswartz.com/blog/heroku-is-not-the-vibe/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Single Bit Santa: getting Scrooge onto the nice list]]></title>
-        <id>https://mrfuture.com/2026/12/single-bit-santa/</id>
-        <link href="https://mrfuture.com/2026/12/single-bit-santa/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What to Do After a Data Breach: Protect Yourself from Identity Theft [video]]]></title>
-        <id>https://www.youtube.com/watch?v=WnO2zuqa6ew</id>
-        <link href="https://www.youtube.com/watch?v=WnO2zuqa6ew"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Llx – one of the fastest coding agents, for any ACP editor, other agents and CI]]></title>
-        <id>https://github.com/localixai/localix-cli</id>
-        <link href="https://github.com/localixai/localix-cli"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Facade: Framework Agnostic Client Application Display Engine]]></title>
-        <id>https://github.com/BillyLyrical/Facade</id>
-        <link href="https://github.com/BillyLyrical/Facade"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Threat from AI to the Infrastructure of Daily Life]]></title>
-        <id>https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</id>
-        <link href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sysco Completes Acquisition of Jetro Restaurant Depot]]></title>
-        <id>https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374</id>
-        <link href="https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"/>
+        <title type="html"><![CDATA[Show HN: Windows as a Time Machine Server]]></title>
+        <id>https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US</id>
+        <link href="https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
@@ -155,9 +71,121 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Windows as a Time Machine Server]]></title>
-        <id>https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US</id>
-        <link href="https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US"/>
+        <title type="html"><![CDATA[Sysco Completes Acquisition of Jetro Restaurant Depot]]></title>
+        <id>https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374</id>
+        <link href="https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Threat from AI to the Infrastructure of Daily Life]]></title>
+        <id>https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</id>
+        <link href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Facade: Framework Agnostic Client Application Display Engine]]></title>
+        <id>https://github.com/BillyLyrical/Facade</id>
+        <link href="https://github.com/BillyLyrical/Facade"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Llx – one of the fastest coding agents, for any ACP editor, other agents and CI]]></title>
+        <id>https://github.com/localixai/localix-cli</id>
+        <link href="https://github.com/localixai/localix-cli"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What to Do After a Data Breach: Protect Yourself from Identity Theft [video]]]></title>
+        <id>https://www.youtube.com/watch?v=WnO2zuqa6ew</id>
+        <link href="https://www.youtube.com/watch?v=WnO2zuqa6ew"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Single Bit Santa: getting Scrooge onto the nice list]]></title>
+        <id>https://mrfuture.com/2026/12/single-bit-santa/</id>
+        <link href="https://mrfuture.com/2026/12/single-bit-santa/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I wanted Git push homelab main. Now I just text my agent]]></title>
+        <id>https://dylanswartz.com/blog/heroku-is-not-the-vibe/</id>
+        <link href="https://dylanswartz.com/blog/heroku-is-not-the-vibe/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Linux Broke Arm's Branch Target Identification (and How 7.5 Fixes It)]]></title>
+        <id>https://sunaabh.com/systems/2026/12/22/arm-bti.html</id>
+        <link href="https://sunaabh.com/systems/2026/12/22/arm-bti.html"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Data Science Weekly – Issue 683]]></title>
+        <id>https://datascienceweekly.substack.com/p/data-science-weekly-issue-683</id>
+        <link href="https://datascienceweekly.substack.com/p/data-science-weekly-issue-683"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: One canvas, take two. This time, you can paint outside of Japan, too]]></title>
+        <id>https://app.canvonce.com/?from=hn</id>
+        <link href="https://app.canvonce.com/?from=hn"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How do your retirement savings compare with other families?]]></title>
+        <id>https://usafacts.org/articles/retirement-savings/</id>
+        <link href="https://usafacts.org/articles/retirement-savings/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Swb – experimental web browser written in Rust]]></title>
+        <id>https://github.com/senko/swb</id>
+        <link href="https://github.com/senko/swb"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elsevier Retracts 16 More Papers, Bringing the Total to 42]]></title>
+        <id>https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers</id>
+        <link href="https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Include the Freedom to Fix Act in the Affordability Agenda]]></title>
+        <id>https://www.fulu.org/actions/freedom-fix-affordability-agenda</id>
+        <link href="https://www.fulu.org/actions/freedom-fix-affordability-agenda"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
+        <id>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</id>
+        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How much time do you spend fixing SEO issues?]]></title>
+        <id>https://strideinnovate.com/</id>
+        <link href="https://strideinnovate.com/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
+        <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
@@ -183,72 +211,72 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[XML to JSON in JavaScript: Why One <item> Becomes an Object, Two Become an Array, and How isArray Fixes It (fast-xml-parser 4)]]></title>
-        <id>https://dev.to/gingertool/xml-to-json-in-javascript-why-one-becomes-an-object-two-become-an-array-and-how-isarray-40ao</id>
-        <link href="https://dev.to/gingertool/xml-to-json-in-javascript-why-one-becomes-an-object-two-become-an-array-and-how-isarray-40ao"/>
+        <title type="html"><![CDATA[The Tech Stack Behind RelationMap.io, and What Broke Nine Months Later]]></title>
+        <id>https://dev.to/relationmap_io/the-tech-stack-behind-relationmapio-and-what-broke-nine-months-later-4i8j</id>
+        <link href="https://dev.to/relationmap_io/the-tech-stack-behind-relationmapio-and-what-broke-nine-months-later-4i8j"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[47 of 50 SaaS pricing links reset in a clean session]]></title>
-        <id>https://dev.to/bulatweb/47-of-50-saas-pricing-links-reset-in-a-clean-session-3cm8</id>
-        <link href="https://dev.to/bulatweb/47-of-50-saas-pricing-links-reset-in-a-clean-session-3cm8"/>
+        <title type="html"><![CDATA[Exact PDF Scale Math (1 in = 20 ft) and Scanline Lot Coverage in Browser JS]]></title>
+        <id>https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl</id>
+        <link href="https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Utilisation x m cost x waste x ladder truck x redo: a plain-JS signage & large-format print P&L model]]></title>
-        <id>https://dev.to/dampoostudio/utilisation-x-m2-cost-x-waste-x-ladder-truck-x-redo-a-plain-js-signage-large-format-print-pl-4g89</id>
-        <link href="https://dev.to/dampoostudio/utilisation-x-m2-cost-x-waste-x-ladder-truck-x-redo-a-plain-js-signage-large-format-print-pl-4g89"/>
+        <title type="html"><![CDATA[Load utilisation x drop density x reefer fuel/power x spoilage rate: a plain-JS cold-chain delivery P&L model]]></title>
+        <id>https://dev.to/dampoostudio/load-utilisation-x-drop-density-x-reefer-fuelpower-x-spoilage-rate-a-plain-js-cold-chain-delivery-o50</id>
+        <link href="https://dev.to/dampoostudio/load-utilisation-x-drop-density-x-reefer-fuelpower-x-spoilage-rate-a-plain-js-cold-chain-delivery-o50"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to run AI-generated HTML without trusting it]]></title>
-        <id>https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l</id>
-        <link href="https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l"/>
+        <title type="html"><![CDATA[Existe API do ZAP Imóveis e do VivaReal? Como baixar anúncios em JSON, CSV ou Excel]]></title>
+        <id>https://dev.to/daemondata/existe-api-do-zap-imoveis-e-do-vivareal-como-baixar-anuncios-em-json-csv-ou-excel-300k</id>
+        <link href="https://dev.to/daemondata/existe-api-do-zap-imoveis-e-do-vivareal-como-baixar-anuncios-em-json-csv-ou-excel-300k"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I copied a loop from MDN and it threw]]></title>
-        <id>https://dev.to/adityareddy_dev/i-copied-a-loop-from-mdn-and-it-threw-kbc</id>
-        <link href="https://dev.to/adityareddy_dev/i-copied-a-loop-from-mdn-and-it-threw-kbc"/>
+        <title type="html"><![CDATA[How I Built 170+ Browser-Only PDF, Image & AI Video Tools with Zero Server Uploads]]></title>
+        <id>https://dev.to/viksa7726/how-i-built-170-browser-only-pdf-image-ai-video-tools-with-zero-server-uploads-1a27</id>
+        <link href="https://dev.to/viksa7726/how-i-built-170-browser-only-pdf-image-ai-video-tools-with-zero-server-uploads-1a27"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Splitting A/B Test Traffic at the Edge on a Static Law Firm Site]]></title>
-        <id>https://dev.to/sbdmarketing/splitting-ab-test-traffic-at-the-edge-on-a-static-law-firm-site-53hj</id>
-        <link href="https://dev.to/sbdmarketing/splitting-ab-test-traffic-at-the-edge-on-a-static-law-firm-site-53hj"/>
+        <title type="html"><![CDATA[Two 10% Rollouts. How Many Users Get Both Updates?]]></title>
+        <id>https://dev.to/ai_superapp/two-10-rollouts-how-many-users-get-both-updates-l29</id>
+        <link href="https://dev.to/ai_superapp/two-10-rollouts-how-many-users-get-both-updates-l29"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why I Built a Zero-Backend Chrome Extension for Repetitive Form Filling (Manifest V3 Notes)]]></title>
-        <id>https://dev.to/toepeople/why-i-built-a-zero-backend-chrome-extension-for-repetitive-form-filling-manifest-v3-notes-4lnc</id>
-        <link href="https://dev.to/toepeople/why-i-built-a-zero-backend-chrome-extension-for-repetitive-form-filling-manifest-v3-notes-4lnc"/>
+        <title type="html"><![CDATA[new Date('2026-12-25') is Christmas Eve in New York: 6 date-parsing traps, measured in Node and Python]]></title>
+        <id>https://dev.to/dealerstealer/new-date2026-12-25-is-christmas-eve-in-new-york-6-date-parsing-traps-measured-in-node-and-300h</id>
+        <link href="https://dev.to/dealerstealer/new-date2026-12-25-is-christmas-eve-in-new-york-6-date-parsing-traps-measured-in-node-and-300h"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why your JSON formatter may be changing your numbers]]></title>
-        <id>https://dev.to/abdullah_abid_5c8f55f43c7/why-your-json-formatter-may-be-changing-your-numbers-and-10-other-small-tools-5f7j</id>
-        <link href="https://dev.to/abdullah_abid_5c8f55f43c7/why-your-json-formatter-may-be-changing-your-numbers-and-10-other-small-tools-5f7j"/>
+        <title type="html"><![CDATA[Building a Hair Extension Quantity Calculator: Assumptions, Code, and Edge Cases]]></title>
+        <id>https://dev.to/onhairshow/building-a-hair-extension-quantity-calculator-assumptions-code-and-edge-cases-3lcd</id>
+        <link href="https://dev.to/onhairshow/building-a-hair-extension-quantity-calculator-assumptions-code-and-edge-cases-3lcd"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker]]></title>
-        <id>https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</id>
-        <link href="https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n"/>
+        <title type="html"><![CDATA[Testing chrome.storage.sync cross-device logic without signing in to anything]]></title>
+        <id>https://dev.to/eric_jobs_05993565ffa0d0b/testing-chromestoragesync-cross-device-logic-without-signing-in-to-anything-3789</id>
+        <link href="https://dev.to/eric_jobs_05993565ffa0d0b/testing-chromestoragesync-cross-device-logic-without-signing-in-to-anything-3789"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[743 technical indicators for JavaScript, from one Rust engine]]></title>
-        <id>https://dev.to/mattbusel/743-technical-indicators-for-javascript-from-one-rust-engine-27c6</id>
-        <link href="https://dev.to/mattbusel/743-technical-indicators-for-javascript-from-one-rust-engine-27c6"/>
+        <title type="html"><![CDATA[Building a Browser-Local 1D Cut List Optimizer in TypeScript (Kerf Math, Offcuts, and Web Workers)]]></title>
+        <id>https://dev.to/leon_2026/building-a-browser-local-1d-cut-list-optimizer-in-typescript-kerf-math-offcuts-and-web-workers-45b3</id>
+        <link href="https://dev.to/leon_2026/building-a-browser-local-1d-cut-list-optimizer-in-typescript-kerf-math-offcuts-and-web-workers-45b3"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
@@ -260,107 +288,79 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[743 technical indicators for JavaScript, from one Rust engine]]></title>
+        <id>https://dev.to/mattbusel/743-technical-indicators-for-javascript-from-one-rust-engine-27c6</id>
+        <link href="https://dev.to/mattbusel/743-technical-indicators-for-javascript-from-one-rust-engine-27c6"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Choosing VIP Tier Colours People Can Tell Apart: A Tiny Luminance-Contrast Checker]]></title>
+        <id>https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n</id>
+        <link href="https://dev.to/allanhall_plasticcard/choosing-vip-tier-colours-people-can-tell-apart-a-tiny-luminance-contrast-checker-487n"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why your JSON formatter may be changing your numbers]]></title>
+        <id>https://dev.to/abdullah_abid_5c8f55f43c7/why-your-json-formatter-may-be-changing-your-numbers-and-10-other-small-tools-5f7j</id>
+        <link href="https://dev.to/abdullah_abid_5c8f55f43c7/why-your-json-formatter-may-be-changing-your-numbers-and-10-other-small-tools-5f7j"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why I Built a Zero-Backend Chrome Extension for Repetitive Form Filling (Manifest V3 Notes)]]></title>
+        <id>https://dev.to/toepeople/why-i-built-a-zero-backend-chrome-extension-for-repetitive-form-filling-manifest-v3-notes-4lnc</id>
+        <link href="https://dev.to/toepeople/why-i-built-a-zero-backend-chrome-extension-for-repetitive-form-filling-manifest-v3-notes-4lnc"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Splitting A/B Test Traffic at the Edge on a Static Law Firm Site]]></title>
+        <id>https://dev.to/sbdmarketing/splitting-ab-test-traffic-at-the-edge-on-a-static-law-firm-site-53hj</id>
+        <link href="https://dev.to/sbdmarketing/splitting-ab-test-traffic-at-the-edge-on-a-static-law-firm-site-53hj"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I copied a loop from MDN and it threw]]></title>
+        <id>https://dev.to/adityareddy_dev/i-copied-a-loop-from-mdn-and-it-threw-kbc</id>
+        <link href="https://dev.to/adityareddy_dev/i-copied-a-loop-from-mdn-and-it-threw-kbc"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to run AI-generated HTML without trusting it]]></title>
+        <id>https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l</id>
+        <link href="https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Utilisation x m cost x waste x ladder truck x redo: a plain-JS signage & large-format print P&L model]]></title>
+        <id>https://dev.to/dampoostudio/utilisation-x-m2-cost-x-waste-x-ladder-truck-x-redo-a-plain-js-signage-large-format-print-pl-4g89</id>
+        <link href="https://dev.to/dampoostudio/utilisation-x-m2-cost-x-waste-x-ladder-truck-x-redo-a-plain-js-signage-large-format-print-pl-4g89"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[47 of 50 SaaS pricing links reset in a clean session]]></title>
+        <id>https://dev.to/bulatweb/47-of-50-saas-pricing-links-reset-in-a-clean-session-3cm8</id>
+        <link href="https://dev.to/bulatweb/47-of-50-saas-pricing-links-reset-in-a-clean-session-3cm8"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[XML to JSON in JavaScript: Why One <item> Becomes an Object, Two Become an Array, and How isArray Fixes It (fast-xml-parser 4)]]></title>
+        <id>https://dev.to/gingertool/xml-to-json-in-javascript-why-one-becomes-an-object-two-become-an-array-and-how-isarray-40ao</id>
+        <link href="https://dev.to/gingertool/xml-to-json-in-javascript-why-one-becomes-an-object-two-become-an-array-and-how-isarray-40ao"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Meta ordered to stop selling smart glasses in the Netherlands]]></title>
         <id>https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands</id>
         <link href="https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The night sky is not your server farm]]></title>
-        <id>https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky</id>
-        <link href="https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic’s AI models could get better at evading oversight, safety researchers warn]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tesla delivers first steering-wheel-less Cybercab to private buyer]]></title>
-        <id>https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet</id>
-        <link href="https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Here are 25 thoughtful digital gifts you can still pick up before Christmas]]></title>
-        <id>https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026</id>
-        <link href="https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta employees knew AI answers might ‘drive traffic away from publishers’]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EcoFlow Titan 5000 Plus Review: Worthwhile Outage Insurance?]]></title>
-        <id>https://www.wired.com/review/ecoflow-titan-5000-plus/</id>
-        <link href="https://www.wired.com/review/ecoflow-titan-5000-plus/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KLH Audio Model Four Speakers Review (2026): Crisp, Clear Sound]]></title>
-        <id>https://www.wired.com/review/klh-audio-model-four/</id>
-        <link href="https://www.wired.com/review/klh-audio-model-four/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pebble Index 01 Review: The Smart Ring for Voice Notes]]></title>
-        <id>https://www.wired.com/review/pebble-index-01/</id>
-        <link href="https://www.wired.com/review/pebble-index-01/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks]]></title>
-        <id>https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/</id>
-        <link href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Inside Anthropic, AI agents run the show and humans try to catch up]]></title>
-        <id>https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/</id>
-        <link href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Roblox to pay $75M to settle Texas child safety lawsuit]]></title>
-        <id>https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/</id>
-        <link href="https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Postermaker – Print big posters on a regular printer]]></title>
-        <id>https://postermaker.savrum.com</id>
-        <link href="https://postermaker.savrum.com"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Browser-local .gitlab-ci.yml X-Ray and DAG visualizer]]></title>
-        <id>https://wakeci.dev/xray</id>
-        <link href="https://wakeci.dev/xray"/>
-        <updated>2026-12-23T16:00:00.000Z</updated>
-        <published>2026-12-23T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Forge Node – Privacy oriented, AI supported, smart home and automation]]></title>
-        <id>https://github.com/AleksandarDamnjanovic/Forge-Node</id>
-        <link href="https://github.com/AleksandarDamnjanovic/Forge-Node"/>
         <updated>2026-12-23T16:00:00.000Z</updated>
         <published>2026-12-23T16:00:00.000Z</published>
     </entry>
