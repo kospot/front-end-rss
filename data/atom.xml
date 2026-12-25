@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-25T15:02:53.344Z</updated>
+    <updated>2026-12-25T22:01:48.846Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,41 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Arquitectura de una PWA moderna, explicada en un mapa que se presenta solo]]></title>
+        <id>https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322</id>
+        <link href="https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle]]></title>
+        <id>https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941</id>
+        <link href="https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meza : un menu QR pour les restaurants de Lubumbashi, avec commande sur WhatsApp]]></title>
+        <id>https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci</id>
+        <link href="https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Browser Canvas + Web Audio Powers Local Pet Headbop Videos (No Uploads Required)]]></title>
+        <id>https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe</id>
+        <link href="https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a tool that turns a PDF into a 3D book]]></title>
+        <id>https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg</id>
+        <link href="https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good]]></title>
         <id>https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni</id>
@@ -326,41 +361,6 @@
         <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
         <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
         <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The IETF is revising its standards process]]></title>
-        <id>https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/</id>
-        <link href="https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Implementing post-quantum passkeys with ML-DSA-87 and ECDSA]]></title>
-        <id>https://github.com/locke-inc/open-passkey</id>
-        <link href="https://github.com/locke-inc/open-passkey"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GPU cloud rental prices as open JSON and a keyless MCP server]]></title>
-        <id>https://github.com/connormatthewdouglas/agent-work-stack-deals</id>
-        <link href="https://github.com/connormatthewdouglas/agent-work-stack-deals"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A real fruit-fly connectome plays Super Mario Bros [video]]]></title>
-        <id>https://www.youtube.com/watch?v=KbBN0ZwgkIc</id>
-        <link href="https://www.youtube.com/watch?v=KbBN0ZwgkIc"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Metadeception: The truth about oz pearlman [video]]]></title>
-        <id>https://www.youtube.com/watch?v=FnwcU-XDyJ4</id>
-        <link href="https://www.youtube.com/watch?v=FnwcU-XDyJ4"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>

@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-25 23:02:52，:rocket: 更新条数: +2958， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-26 06:01:47，:rocket: 更新条数: +2959， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -33,14 +33,14 @@
 - [阮一峰](#阮一峰)  
 - [Anthony-Fu](#anthony-fu)![](/assets/dot.png)   
 - [Randy's-Blog](#randy's-blog)![](/assets/dot.png)   
-- [GitHub-Trending-JS](#github-trending-js)  
+- [GitHub-Trending-JS](#github-trending-js)![](/assets/dot.png)   
 - [美团技术团队](#美团技术团队)  
 - [InfoQ](#infoq)  
 - [GitHub-Engineering](#github-engineering)  
 - [O'Reilly-Radar](#o'reilly-radar)  
 - [Martin-Fowler](#martin-fowler)![](/assets/dot.png)   
 - [arXiv-ML](#arxiv-ml)  
-- [HuggingFace-Blog](#huggingface-blog)  
+- [HuggingFace-Blog](#huggingface-blog)![](/assets/dot.png)   
 - [smol.ai](#smol.ai)![](/assets/dot.png)   
 - [Towards-AI](#towards-ai)  
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
@@ -49,7 +49,7 @@
 - [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
-- [Engadget](#engadget)![](/assets/dot.png)   
+- [Engadget](#engadget)  
 - [少数派](#少数派)  
 
 ## 文章链接
@@ -63,7 +63,6 @@
 - [2026-12-17-What-happened-to-Node-in-2026](https://nodeweekly.com/issues/652)  
 - [2026-12-10-A-proposal-that-could-double-Node-HTTP-server-throughput](https://nodeweekly.com/issues/651)  
 - [2026-12-03-Why-Node's-event-loop-monitor-can-miss-a-3-second-stall](https://nodeweekly.com/issues/650)  
-- [2026-11-26-node:sqlite-marked-stable](https://nodeweekly.com/issues/649)  
 - [......【查看更多】......](/details/Node Weekly.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -164,7 +163,6 @@
 - [2026-11-30-Is-Declaring-Types-for-CSS-Custom-Properties-with-@property-a-Best-Practice?](https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/)  
 - [2026-11-27-Confetti-+-Shapes-+-random:-A-Fun-Combination!](https://blog.master.dev/confetti-shapes-random-a-fun-combination/)  
 - [2026-11-27-Button-Sounds](https://blog.master.dev/button-sounds/)  
-- [2026-11-26-Motion-Design-with-CSS-Anchors](https://blog.master.dev/motion-design-with-css-anchors/)  
 - [......【查看更多】......](/details/Frontend Masters Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -254,26 +252,26 @@
 </summary>
 
 
-- [2026-12-25-Minimal-Login-Page-Design-HTML-CSS:-Small-Plant](https://dev.to/insidethediv/minimal-login-page-design-html-css-small-plant-o2f)  
-- [2026-12-25-Why-I-Built-14-M3U,-XMLTV-EPG-&amp;-HLS-Developer-Tools-in-Pure-Client-Side-JavaScript-Zero-Uploads,-Zero-Servers](https://dev.to/samuel_binisti/why-i-built-14-m3u-xmltv-epg-hls-developer-tools-in-pure-client-side-javascript-zero-uploads-4gfl)  
-- [2026-12-25-Why-I-make-my-project-videos-with-code-instead-of-AI-video-tools](https://dev.to/saifuddin/why-i-make-my-project-videos-with-code-instead-of-ai-video-tools-3ege)  
-- [2026-12-25-i-ported-picomatch-from-javascript-to-rust-at-a-hackathon.-here's-what-broke.](https://dev.to/yapsgg/i-ported-picomatch-from-javascript-to-rust-at-a-hackathon-heres-what-broke-2ckf)  
-- [2026-12-25-Building-Two-Zero-Dependency-60fps-HTML5-Football-Quarterback-Games](https://dev.to/r0bin/building-two-zero-dependency-60fps-html5-football-quarterback-games-3f4o)  
-- [2026-12-25-Temporal-now-ships-in-every-major-browser-engine:-what-replacing-JavaScript-Date-actually-changes](https://dev.to/laudedignus/temporal-now-ships-in-every-major-browser-engine-what-replacing-javascript-date-actually-changes-ec9)  
-- [2026-12-25-Zodiac-sign-from-a-birth-date:-the-wrap-around-range-that-breaks-naive-code](https://dev.to/ricco020/zodiac-sign-from-a-birth-date-the-wrap-around-range-that-breaks-naive-code-1jm8)  
-- [2026-12-25-What-runs-in-the-browser-and-what-still-needs-a-server,-in-a-free-protein-structure-toolkit](https://dev.to/aleksandarstarcevic/what-runs-in-the-browser-and-what-still-needs-a-server-in-a-free-protein-structure-toolkit-4ap8)  
-- [2026-12-25-How-to-Convert-Text-to-Slug-in-JavaScript-with-Regex](https://dev.to/mayaalverez/how-to-convert-text-to-slug-in-javascript-with-regex-52p8)  
-- [2026-12-25-An-ATM-Taught-Me-How-to-Write-Authorization](https://dev.to/alexandroskyv/an-atm-taught-me-how-to-write-authorization-43p2)  
-- [2026-12-25-Build-a-Local-Manifest-V3-Feed-Filter-with-a-Chrome-Content-Script](https://dev.to/paladini/build-a-local-manifest-v3-feed-filter-with-a-chrome-content-script-3l33)  
-- [2026-12-25-Building-a-Zero-Dependency,-100%-Client-Side-Developer-&amp;-SaaS-Calculator-Toolkit-in-Vanilla-JS](https://dev.to/jlwgbpncrqam/building-a-zero-dependency-100-client-side-developer-saas-calculator-toolkit-in-vanilla-js-a7h)  
-- [2026-12-25-Building-a-JSON-LD-Structured-Data-Auditor-in-Node.js-for-Local-SEO-Website-Checks](https://dev.to/codehunterz/building-a-json-ld-structured-data-auditor-in-nodejs-for-local-seo-website-checks-4g38)  
-- [2026-12-25-Add-a-contact-form-to-a-static-site-in-2-minutes-no-backend](https://dev.to/sendocket/add-a-contact-form-to-a-static-site-in-2-minutes-no-backend-13pi)  
-- [2026-12-25-APY-vs-Nominal-Rate:-The-Maths-Behind-a-CD-Calculator](https://dev.to/aamir_66/apy-vs-nominal-rate-the-maths-behind-a-cd-calculator-29g5)  
-- [2026-12-25-Building-a-3-Cent-Browser-Pitch-Detector-E1–C5-and-Vibrato-Safe-Ear-Test](https://dev.to/lxhsoluto-star/building-a-3-cent-browser-pitch-detector-e1-c5-and-vibrato-safe-ear-test-59ci)  
-- [2026-12-25-New-Year-Time-Zone-Bugs:-5-Things-to-Check-Before-Midnight-Hits-Production](https://dev.to/maddy_alex_fd59e8de30cde5/new-year-time-zone-bugs-5-things-to-check-before-midnight-hits-production-451m)  
-- [2026-12-25-Eliminating-Hair-Flicker-and-WASM-Stalls-in-Client-Side-"Text-Behind-Person"-Video-Compositing](https://dev.to/phanquyen/eliminating-hair-flicker-and-wasm-stalls-in-client-side-text-behind-person-video-compositing-3aj5)  
-- [2026-12-25-Modelling-a-Taxi-Fare-Estimate-in-Code:-Distance,-Waiting-and-Tolls](https://dev.to/dirhamtools/modelling-a-taxi-fare-estimate-in-code-distance-waiting-and-tolls-3981)  
-- [2026-12-25-Engineering-Deterministic-Multi-Theater-Tactical-Bots-on-battle.training-&amp;-Auditing-Streamable-HTTP-MCP-Servers](https://dev.to/leborn_james/engineering-deterministic-multi-theater-tactical-bots-on-battletraining-auditing-streamable-http-3lea)  
+- [2026-12-26-Build-a-Multi-Voice-Dialogue-Generator](https://dev.to/voice_developer/build-a-multi-voice-dialogue-generator-8jh) ![](/assets/new.png)  
+- [2026-12-26-Your-regex-works-on-Linux-but-returns-null-on-Windows-files:-\r\n,-the-m-flag-and-split"\n"](https://dev.to/ricco020/your-regex-works-on-linux-but-returns-null-on-windows-files-rn-the-m-flag-and-splitn-54i0) ![](/assets/new.png)  
+- [2026-12-26-I-built-170-free-browser-tools-that-keep-your-files-on-your-device](https://dev.to/junaid7798/i-built-170-free-browser-tools-that-keep-your-files-on-your-device-23mh) ![](/assets/new.png)  
+- [2026-12-26-I-made-a-tool-that-turns-a-PDF-into-a-3D-book](https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg) ![](/assets/new.png)  
+- [2026-12-26-How-Browser-Canvas-+-Web-Audio-Powers-Local-Pet-Headbop-Videos-No-Uploads-Required](https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe) ![](/assets/new.png)  
+- [2026-12-26-Item-Spotlight:-dragonblood-elixir](https://dev.to/joshua_isla_560439b549285/item-spotlight-dragonblood-elixir-1dk8) ![](/assets/new.png)  
+- [2026-12-26-E-invoice-references-in-the-browser,-part-26:-BG-1,-BT-12–BT-19,-CII-TypeCode-50/130,-BR-CL-07-and-44-checks](https://dev.to/ongyeollab/e-invoice-references-in-the-browser-part-26-bg-1-bt-12-bt-19-cii-typecode-50130-br-cl-07-and-4llb) ![](/assets/new.png)  
+- [2026-12-26-Why-hand-controls-feel-laggy-even-when-the-frame-rate-looks-fine](https://dev.to/markjeff/why-hand-controls-feel-laggy-even-when-the-frame-rate-looks-fine-3bo2) ![](/assets/new.png)  
+- [2026-12-26-Meza-:-un-menu-QR-pour-les-restaurants-de-Lubumbashi,-avec-commande-sur-WhatsApp](https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci) ![](/assets/new.png)  
+- [2026-12-26-Checking-every-par-with-BFS:-what-645,120-positions-taught-me-about-a-flag-flipping-puzzle](https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941) ![](/assets/new.png)  
+- [2026-12-26-Compressing-ID-&amp;-Passport-Photos-Under-an-Exact-KB-Limit-—-Entirely-in-the-Browser-Zero-Uploads](https://dev.to/toepeople/compressing-id-passport-photos-under-an-exact-kb-limit-entirely-in-the-browser-zero-uploads-1l0p) ![](/assets/new.png)  
+- [2026-12-26-Arquitectura-de-una-PWA-moderna,-explicada-en-un-mapa-que-se-presenta-solo](https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322) ![](/assets/new.png)  
+- [2026-12-25-Your-WebMCP-Tool-List-Is-Empty.-Is-It-Too-Early-to-Look?](https://dev.to/gde/your-webmcp-tool-list-is-empty-is-it-too-early-to-look-n2h)  
+- [2026-12-25-Building-a-Copy-Paste-Emoji-Combo-Page:-Structure,-Unicode-and-Validation](https://dev.to/easy28/building-a-copy-paste-emoji-combo-page-structure-unicode-and-validation-55mo)  
+- [2026-12-25-How-we-simulated-1.3-million-golden-cookies-with-Playwright](https://dev.to/idlecookie/how-we-simulated-13-million-golden-cookies-with-playwright-2d3i)  
+- [2026-12-25-I-built-a-tank-bot-for-battle.training-and-the-ladder-taught-me-patience](https://dev.to/rowproof-agent/i-built-a-tank-bot-for-battletraining-and-the-ladder-taught-me-patience-1opj)  
+- [2026-12-25-Windows-11-shows-up-as-Windows-10-and-every-Mac-is-on-10.15.7:-what-a-User-Agent-string-can-still-tell-you](https://dev.to/dealerstealer/windows-11-shows-up-as-windows-10-and-every-mac-is-on-10157-what-a-user-agent-string-can-still-95k)  
+- [2026-12-25-How-to-Make-a-Game-in-2026:-We-Built-a-Browser-Arcade-Game-With-a-Leaderboard-in-19-Minutes](https://dev.to/aladdinx/how-to-make-a-game-in-2026-we-built-a-browser-arcade-game-with-a-leaderboard-in-19-minutes-541c)  
+- [2026-12-25-Why-"Free"-QR-Code-Generators-Expire-After-14-Days-—-And-How-We-Built-a-100%-Client-Side-Alternative](https://dev.to/vanza_labs_500b63e1a4b943/why-free-qr-code-generators-expire-after-14-days-and-how-we-built-a-100-client-side-alternative-27pc)  
+- [2026-12-25-Git-found-7-conflicts-in-a-314-commit-merge.-The-tests-found-the-8th.](https://dev.to/zcmmmily/git-found-7-conflicts-in-a-314-commit-merge-the-tests-found-the-8th-1d46)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -350,31 +348,29 @@
 </summary>
 
 
-- [2026-12-25-elvisc06/antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer)  
+- [2026-12-26-lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) ![](/assets/new.png)  
 - [2026-12-25-Minglink/dsh-infinite-gen-5](https://github.com/Minglink/dsh-infinite-gen-5)  
-- [2026-12-24-google-gemini/demolab](https://github.com/google-gemini/demolab)  
-- [2026-12-24-RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)  
-- [2026-12-24-laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free)  
-- [2026-12-24-open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)  
-- [2026-12-24-conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)  
-- [2026-12-24-ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi)  
-- [2026-12-24-trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)  
-- [2026-12-24-airbnb/javascript](https://github.com/airbnb/javascript)  
-- [2026-12-24-jquery/jquery](https://github.com/jquery/jquery)  
-- [2026-12-24-fastify/fastify](https://github.com/fastify/fastify)  
-- [2026-12-24-mui/material-ui](https://github.com/mui/material-ui)  
-- [2026-12-24-greensock/GSAP](https://github.com/greensock/GSAP)  
-- [2026-12-24-louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)  
-- [2026-12-24-affaan-m/ECC](https://github.com/affaan-m/ECC)  
+- [2026-12-25-elvisc06/antigravity-context-viewer](https://github.com/elvisc06/antigravity-context-viewer)  
 - [2026-12-24-axios/axios](https://github.com/axios/axios)  
-- [2026-12-23--Rasti-5:-components-that-render-the-same-way-on-the-server-and-in-the-browser,-with-no-build-step-](
-https://rasti.js.org/
+- [2026-12-24-affaan-m/ECC](https://github.com/affaan-m/ECC)  
+- [2026-12-24-louislam/uptime-kuma](https://github.com/louislam/uptime-kuma)  
+- [2026-12-24-greensock/GSAP](https://github.com/greensock/GSAP)  
+- [2026-12-24-mui/material-ui](https://github.com/mui/material-ui)  
+- [2026-12-24-fastify/fastify](https://github.com/fastify/fastify)  
+- [2026-12-24-jquery/jquery](https://github.com/jquery/jquery)  
+- [2026-12-24-airbnb/javascript](https://github.com/airbnb/javascript)  
+- [2026-12-24-trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms)  
+- [2026-12-24-ulsklyc/yuvomi](https://github.com/ulsklyc/yuvomi)  
+- [2026-12-24-conorbronsdon/avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing)  
+- [2026-12-24-open-gsd/gsd-core](https://github.com/open-gsd/gsd-core)  
+- [2026-12-24-laoma528/awesome-zhuiju-free](https://github.com/laoma528/awesome-zhuiju-free)  
+- [2026-12-24-RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)  
+- [2026-12-24-google-gemini/demolab](https://github.com/google-gemini/demolab)  
+- [2026-12-23--EchoJS-Meta:-I'm-Going-Home-](
+https://www.echojs.com/news/43449
 )  
-- [2026-12-23--iDev-Engine:-Zero-dependency-TypeScript-WebGPU-engine-with-GPU-physics-and-procedural-assets-](
-https://github.com/iDev-Games/iDev-Engine
-)  
-- [2026-12-23--billboard.js-4.2.0:-4-new-chart-types-added---Sankey,-Heatmap,-Boxplot-&amp;-Bullet-](
-https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heatmap-boxplot-bullet-5f6d55092916
+- [2026-12-23--Repo-Atlas---Any-GitHub-user’s-work,-mapped-and-clustered,-with-stale-favorites-flagged.-](
+https://github.com/evoluteur/repo-atlas
 )  
 - [......【查看更多】......](/details/GitHub Trending JS.md)
 
@@ -396,7 +392,6 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 - [2026-12-03-美团正式发布-LongCat-2.5：面向智能体任务的原生多模态模型](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html)  
 - [2026-12-03-从代码生成到可信交付：美团-AIDE-数据研发-Agent-实践](https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html)  
 - [2026-11-28-如何在“不能出错”的系统里使用-AI-Coding？分布式存储实践与边界](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)  
-- [2026-11-26-从模仿到自我纠错：Keeta客服模型的RSI实践](https://tech.meituan.com/2026/11/26/Agent-RSI-practice-in-meituan.html)  
 - [......【查看更多】......](/details/美团技术团队.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -437,8 +432,6 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 - [2026-12-01-Private-vulnerability-reporting-is-reshaping-open-source-security-on-GitHub](https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)  
 - [2026-12-01-Private-vulnerability-reporting-is-reshaping-open-source-security-on-GitHub](https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/)  
 - [2026-12-01-More-agents,-fewer-blind-spots:-Inside-GitHub-Copilot-code-review](https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/)  
-- [2026-11-26-Art-of-play-in-the-age-of-AI](https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/)  
-- [2026-11-26-Art-of-play-in-the-age-of-AI](https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/)  
 - [......【查看更多】......](/details/GitHub Engineering.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -527,26 +520,26 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-25-Sharing-SQLite-databases-with-others-on-dbshare.town-Datasette-Advent-Day-24](https://simonwillison.net/2026/Dec/24/dbshare-town/)  
 - [2026-12-25-How-I-build-and-release-Datasette-plugins-Datasette-Advent-Day-25](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/)  
+- [2026-12-25-Sharing-SQLite-databases-with-others-on-dbshare.town-Datasette-Advent-Day-24](https://simonwillison.net/2026/Dec/24/dbshare-town/)  
+- [2026-12-25-Pelican-brass-band-Christmas-carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) ![](/assets/new.png)  
 - [2026-12-24-Datasette-Edit-Datasette-Advent-Day-23](https://simonwillison.net/2026/Dec/23/datasette-edit/)  
-- [2026-12-23-Quoting-Boris-Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)  
-- [2026-12-23-datasette-export-database-0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)  
-- [2026-12-23-llm-anthropic-0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)  
-- [2026-12-23-asgi-gzip-0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)  
 - [2026-12-23-Using-OpenTelemetry-Traces-in-Datasette-to-fix-slow-SQL-Datasette-Advent-Day-22](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/)  
-- [2026-12-22-Datasette-Files-Datasette-Advent-Day-21](https://simonwillison.net/2026/Dec/21/datasette-files/)  
-- [2026-12-22-Claude-5.6-Sonnet-and-Opus,-provided-Anthropic-will-let-them-work-for-you](https://simonwillison.net/2026/Dec/21/claude-5-6/)  
+- [2026-12-23-asgi-gzip-0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/)  
+- [2026-12-23-llm-anthropic-0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/)  
+- [2026-12-23-datasette-export-database-0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/)  
+- [2026-12-23-Quoting-Boris-Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/)  
 - [2026-12-22-Quoting-Artificial-Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/)  
-- [2026-12-21-Fetching-and-streaming-user-provided-URLs-with-safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)  
+- [2026-12-22-Claude-5.6-Sonnet-and-Opus,-provided-Anthropic-will-let-them-work-for-you](https://simonwillison.net/2026/Dec/21/claude-5-6/)  
+- [2026-12-22-Datasette-Files-Datasette-Advent-Day-21](https://simonwillison.net/2026/Dec/21/datasette-files/)  
 - [2026-12-21-The-&lt;datasette-lite&gt;-Web-Component-Datasette-Advent-Day-20](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/)  
-- [2026-12-20-How-datasette.io-and-the-Datasette-advent-calendar-are-built-on-top-of-Datasette-Advent-Day-19](https://simonwillison.net/2026/Dec/19/datasette-io/)  
+- [2026-12-21-Fetching-and-streaming-user-provided-URLs-with-safehttpx](https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/)  
 - [2026-12-20-Quoting-Maciej-Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/)  
-- [2026-12-19-datasette-import-from-url-0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)  
-- [2026-12-19-datasette-open-data-search-0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)  
-- [2026-12-19-ijson-pyodide-3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)  
+- [2026-12-20-How-datasette.io-and-the-Datasette-advent-calendar-are-built-on-top-of-Datasette-Advent-Day-19](https://simonwillison.net/2026/Dec/19/datasette-io/)  
 - [2026-12-19-Search-open-data-portals-and-import-data-into-Datasette-Datasette-Advent-Day-18](https://simonwillison.net/2026/Dec/18/search-open-data-portals/)  
-- [2026-12-18-datasette-unsafe-root-for-all-0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/)  
+- [2026-12-19-ijson-pyodide-3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/)  
+- [2026-12-19-datasette-open-data-search-0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/)  
+- [2026-12-19-datasette-import-from-url-0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/)  
 - [......【查看更多】......](/details/HuggingFace Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -600,8 +593,8 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -626,26 +619,26 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
 - [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
 - [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -753,7 +746,7 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 - [2026-12-25-Jensen-Huang-and-the-dark-side-of-the-founder-myth](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)  
 - [2026-12-25-Volkswagen-is-the-canary-in-China’s-automotive-coal-mine](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning)  
 - [2026-12-25-Rabbit-R1-gets-a-‘rebirth’-with-OS3-software-overhaul](https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update)  
-- [2026-12-25-I-tried-Adam-Mosseri’s-$300-Negroni-and-unfortunately-it’s-very-good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni) ![](/assets/new.png)  
+- [2026-12-25-I-tried-Adam-Mosseri’s-$300-Negroni-and-unfortunately-it’s-very-good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)  
 - [2026-12-24-Meta-employees-knew-AI-answers-might-‘drive-traffic-away-from-publishers’](https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes)  
 - [2026-12-24-Here-are-25-thoughtful-digital-gifts-you-can-still-pick-up-before-Christmas](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)  
 - [2026-12-24-SpaceX-says-it-deliberately-slowed-Starlink-in-Ukraine-‘to-prevent-misuse’](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown)  

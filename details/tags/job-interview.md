@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-25 23:02:52。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-26 06:01:48。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 招聘面试
 
@@ -18,4 +18,3 @@
 - [2026-12-19-Verizon-Is-Offering-Bundles-on-Our-Favorite-Android-Phones](https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/) 
 - [2026-12-10-Lovehoney-Coupon-Offers:-70%-Off](https://www.wired.com/story/lovehoney-discount-code/) 
 - [2026-12-01-Petlibro-Offers:-30%-Off-in-December-2026](https://www.wired.com/story/petlibro-discount-code/) 
-- [2026-11-26-Nothing-offers-a-full-look-at-its-AI-earbuds-and-charging-case](https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal) 
