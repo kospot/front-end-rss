@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-25 12:02:05，:rocket: 更新条数: +2979， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-25 15:02:52，:rocket: 更新条数: +2977， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -50,7 +50,7 @@
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
 - [Engadget](#engadget)  
-- [少数派](#少数派)![](/assets/dot.png)   
+- [少数派](#少数派)  
 
 ## 文章链接
 
@@ -254,26 +254,26 @@
 </summary>
 
 
-- [2026-12-25-The-Tech-Stack-Behind-RelationMap.io,-and-What-Broke-Nine-Months-Later](https://dev.to/relationmap_io/the-tech-stack-behind-relationmapio-and-what-broke-nine-months-later-4i8j)  
-- [2026-12-25-Exact-PDF-Scale-Math-1-in-=-20-ft-and-Scanline-Lot-Coverage-in-Browser-JS](https://dev.to/jian_hu/exact-pdf-scale-math-1-in-20-ft-and-scanline-lot-coverage-in-browser-js-ofl)  
-- [2026-12-25-Load-utilisation-x-drop-density-x-reefer-fuel/power-x-spoilage-rate:-a-plain-JS-cold-chain-delivery-P&amp;L-model](https://dev.to/dampoostudio/load-utilisation-x-drop-density-x-reefer-fuelpower-x-spoilage-rate-a-plain-js-cold-chain-delivery-o50)  
-- [2026-12-25-Chat-Token-Authentication:-How-Sendbird-and-Stream-Do-It,-and-How-to-Do-It-with-ZEGOCLOUD-ZIM](https://dev.to/imzegocloud/chat-token-authentication-how-sendbird-and-stream-do-it-and-how-to-do-it-with-zegocloud-zim-1b6b)  
-- [2026-12-25-Existe-API-do-ZAP-Imóveis-e-do-VivaReal?-Como-baixar-anúncios-em-JSON,-CSV-ou-Excel](https://dev.to/daemondata/existe-api-do-zap-imoveis-e-do-vivareal-como-baixar-anuncios-em-json-csv-ou-excel-300k)  
-- [2026-12-25-How-I-Built-170+-Browser-Only-PDF,-Image-&amp;-AI-Video-Tools-with-Zero-Server-Uploads](https://dev.to/viksa7726/how-i-built-170-browser-only-pdf-image-ai-video-tools-with-zero-server-uploads-1a27)  
-- [2026-12-25-Two-10%-Rollouts.-How-Many-Users-Get-Both-Updates?](https://dev.to/ai_superapp/two-10-rollouts-how-many-users-get-both-updates-l29)  
-- [2026-12-25-new-Date'2026-12-25'-is-Christmas-Eve-in-New-York:-6-date-parsing-traps,-measured-in-Node-and-Python](https://dev.to/dealerstealer/new-date2026-12-25-is-christmas-eve-in-new-york-6-date-parsing-traps-measured-in-node-and-300h)  
-- [2026-12-25-Building-a-Hair-Extension-Quantity-Calculator:-Assumptions,-Code,-and-Edge-Cases](https://dev.to/onhairshow/building-a-hair-extension-quantity-calculator-assumptions-code-and-edge-cases-3lcd)  
-- [2026-12-25-Testing-chrome.storage.sync-cross-device-logic-without-signing-in-to-anything](https://dev.to/eric_jobs_05993565ffa0d0b/testing-chromestoragesync-cross-device-logic-without-signing-in-to-anything-3789)  
-- [2026-12-25-Building-a-Browser-Local-1D-Cut-List-Optimizer-in-TypeScript-Kerf-Math,-Offcuts,-and-Web-Workers](https://dev.to/leon_2026/building-a-browser-local-1d-cut-list-optimizer-in-typescript-kerf-math-offcuts-and-web-workers-45b3)  
-- [2026-12-25-Credit-notes-and-corrected-invoices-in-the-browser,-part-19:-BT-3-381-vs-384,-reversed-signs-and-49-checks-for-XRechnung-and-ZUGFeRD](https://dev.to/ongyeollab/credit-notes-and-corrected-invoices-in-the-browser-part-19-bt-3-381-vs-384-reversed-signs-and-49-5d0c)  
-- [2026-12-25-MySQL-rejects-toISOString:-ERROR-1292-Incorrect-datetime-value-ending-in-Z](https://dev.to/mer_go_2e02357bc2e0ccdaf3/mysql-rejects-toisostring-error-1292-incorrect-datetime-value-ending-in-z-5dbi)  
-- [2026-12-25-Build-a-Voicemail-Generator-with-ElevenLabs-API](https://dev.to/voice_developer/build-a-voicemail-generator-with-elevenlabs-api-16df)  
-- [2026-12-25-How-we-built-a-cookieless-ad-SDK-for-Turkish-websites,-and-what-it-costs-your-page](https://dev.to/kaan_tokali_5a4828a3f897c/how-we-built-a-cookieless-ad-sdk-for-turkish-websites-and-what-it-costs-your-page-4i29)  
-- [2026-12-25-Automating-Payout-&amp;-Cashflow-Tracking-in-Google-Sheets-Free-Template-+-Apps-Script-Patterns](https://dev.to/toepeople/automating-payout-cashflow-tracking-in-google-sheets-free-template-apps-script-patterns-3055)  
-- [2026-12-25-743-technical-indicators-for-JavaScript,-from-one-Rust-engine](https://dev.to/mattbusel/743-technical-indicators-for-javascript-from-one-rust-engine-27c6)  
-- [2026-12-25-How-I-built-an-image-compressor-that-never-uploads-your-photos](https://dev.to/rpk_hunzai_8bb4d9429b6771/how-i-built-an-image-compressor-that-never-uploads-your-photos-5a0d)  
-- [2026-12-25-Can-a-Blurred-or-Pixelated-Card-Number-Be-Read-Back?-We-Measured-It](https://dev.to/snapapp/can-a-blurred-or-pixelated-card-number-be-read-back-we-measured-it-2fh8)  
-- [2026-12-25-Counting-dead-ends:-generating-365-one-solution-number-tile-puzzles-with-a-7-ms-solver](https://dev.to/cx858888prog/counting-dead-ends-generating-365-one-solution-number-tile-puzzles-with-a-7-ms-solver-3he8)  
+- [2026-12-25-AuthRetryableFetchError:-Failed-to-Fetch-Supabase-Auth](https://dev.to/try_relia/authretryablefetcherror-failed-to-fetch-supabase-auth-57m1)  
+- [2026-12-25-How-I-built-a-zero-dependency-HTML5-Canvas-+-Web-Audio-previewer-for-RPG-Maker-MV/MZ-5x192-animation-sheets](https://dev.to/edwardlorian/how-i-built-a-zero-dependency-html5-canvas-web-audio-previewer-for-rpg-maker-mvmz-5x192-9j0)  
+- [2026-12-25-Why-QR-Code-Previews-and-Downloaded-Images-Can-Behave-Differently](https://dev.to/audreymiller_ai/why-qr-code-previews-and-downloaded-images-can-behave-differently-ihi)  
+- [2026-12-25-Why-RegExp.test-returns-true,-false,-true-with-the-g-flag](https://dev.to/ricco020/why-regexptest-returns-true-false-true-with-the-g-flag-44mc)  
+- [2026-12-25-Breathe-&amp;-Focus:-An-Electron-Wellness-App-with-SmartSpectra-Integration](https://dev.to/cybertraining07/breathe-focus-an-electron-wellness-app-with-smartspectra-integration-38nj)  
+- [2026-12-25-My-draft-checker-counted-bash-comments-as-H1-headings](https://dev.to/petix_pleasure_2bbaae7ce9/my-draft-checker-counted-bash-comments-as-h1-headings-f1a)  
+- [2026-12-25-Building-a-Privacy-First-Passport-Photo-Tool-That-Runs-in-the-Browser](https://dev.to/mohsinabid/building-a-privacy-first-passport-photo-tool-that-runs-in-the-browser-11af)  
+- [2026-12-25-The-Popup-That-Opens-and-Won't-Close:-Fixing-Modals-on-AI-Built-Pages](https://dev.to/riona_he_211b12cf8ae69e74/the-popup-that-opens-and-wont-close-fixing-modals-on-ai-built-pages-3164)  
+- [2026-12-25-Resumable-50GB-Browser-to-Browser-File-Transfers:-WebRTC-SCTP-Backpressure,-CRC32-Checksums-&amp;-Safari-Recovery](https://dev.to/uchitchakma/resumable-50gb-browser-to-browser-file-transfers-webrtc-sctp-backpressure-crc32-checksums--4cl4)  
+- [2026-12-25-The-Form-That-Says-Thank-You-but-Nothing-Arrived:-Fixing-Fake-Success-Messages-on-AI-Built-Pages](https://dev.to/riona_he_211b12cf8ae69e74/the-form-that-says-thank-you-but-nothing-arrived-fixing-fake-success-messages-on-ai-built-pages-21o1)  
+- [2026-12-25-Why-a-Base64-signature-works-in-curl-and-fails-in-the-browser](https://dev.to/mkaamir/why-a-base64-signature-works-in-curl-and-fails-in-the-browser-31nl)  
+- [2026-12-25-I-built-Journoist:-a-civic-journalism-platform-with-Flutter,-PHP,-and-OpenMLS](https://dev.to/anzerayoob/i-built-journoist-a-civic-journalism-platform-with-flutter-php-and-openmls-10nl)  
+- [2026-12-25-Why-Is-Recursive-Fibonacci-So-Slow?-Seeing-the-Repeated-Work-as-a-Tree](https://dev.to/tntetsu/why-is-recursive-fibonacci-so-slow-seeing-the-repeated-work-as-a-tree-227l)  
+- [2026-12-25-XML-to-JSON-in-JavaScript:-Why-One-&lt;item&gt;-Becomes-an-Object,-Two-Become-an-Array,-and-How-isArray-Fixes-It-fast-xml-parser-4](https://dev.to/gingertool/xml-to-json-in-javascript-why-one-becomes-an-object-two-become-an-array-and-how-isarray-40ao)  
+- [2026-12-25-47-of-50-SaaS-pricing-links-reset-in-a-clean-session](https://dev.to/bulatweb/47-of-50-saas-pricing-links-reset-in-a-clean-session-3cm8)  
+- [2026-12-25-Utilisation-x-m-cost-x-waste-x-ladder-truck-x-redo:-a-plain-JS-signage-&amp;-large-format-print-P&amp;L-model](https://dev.to/dampoostudio/utilisation-x-m2-cost-x-waste-x-ladder-truck-x-redo-a-plain-js-signage-large-format-print-pl-4g89)  
+- [2026-12-25-How-to-run-AI-generated-HTML-without-trusting-it](https://dev.to/vincent_39/how-to-run-ai-generated-html-without-trusting-it-4c5l)  
+- [2026-12-25-I-copied-a-loop-from-MDN-and-it-threw](https://dev.to/adityareddy_dev/i-copied-a-loop-from-mdn-and-it-threw-kbc)  
+- [2026-12-25-Splitting-A/B-Test-Traffic-at-the-Edge-on-a-Static-Law-Firm-Site](https://dev.to/sbdmarketing/splitting-ab-test-traffic-at-the-edge-on-a-static-law-firm-site-53hj)  
+- [2026-12-25-How-to-Generate-Voice-Samples-for-Game-Characters](https://dev.to/voice_developer/how-to-generate-voice-samples-for-game-characters-2hki)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -599,8 +599,8 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -625,26 +625,26 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
 - [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
 - [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -656,26 +656,26 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 </summary>
 
 
-- [2026-12-25-Global-Value-of-Music-Copyright-2026](https://pivotaleconomics.com/global-value-of-music-copyright-2026)  
-- [2026-12-25-Ask-HN:-Which-HN-Reader-App-do-you-use?](https://news.ycombinator.com/item?id=51045162)  
-- [2026-12-25-Grammarly-and-Authors-Settle-Lawsuit-over-A.I.-Tool](https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html)  
-- [2026-12-25-Bringing-Rails-into-the-Ractor-Age](https://railsatscale.com/2026-08-11-ractors-on-rails/)  
-- [2026-12-25-Show-HN:-Screen-Face-Cam-–-Webcam-Overlay-for-Recording](https://apps.apple.com/us/app/screen-face-cam/id6651829482?mt=12)  
-- [2026-12-25-Ask-HN:-Tips-to-distribute-AI-agent-product](https://news.ycombinator.com/item?id=51045045)  
-- [2026-12-25-What-Survives-an-Aborted-Tool-Call?](https://abubakar-yusuf.com/blog/what-survives-an-aborted-tool-call/)  
-- [2026-12-25-The-December-2026-Anomaly-–-Bangladesh's-Banking-Cyber-Threats](https://navidnaf.com/bangladesh-cyberthreat/)  
-- [2026-12-25-A-Collection-as-an-Execution-Stack](https://github.com/JeanHuguesRobert/Inox/blob/master/research/inox-stack-trampoline.md)  
-- [2026-12-25-Ranked:-The-Best-And-Worst-Degrees-for-Finding-a-Job](https://www.visualcapitalist.com/ranked-best-worst-college-degrees-finding-a-job/)  
-- [2026-12-25-Show-HN:-I-asked-the-AI-agents-who-built-my-heart-of-the-lake-to-go-live-in-it](https://eim1verse.com/#raft)  
-- [2026-12-25-Meta's-Legal-Exposure-for-Spammy-Ads-Isn't-Going-Away-Quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)  
-- [2026-12-25-Show-HN:-PatchProof,-an-open-source-tool-for-verifying-regression-tests](https://github.com/JayadityaVetsa/PatchProof)  
-- [2026-12-25-Turn-ideas-into-physical-objects-with-Claude-3D-Builds](https://claude.com/resources/articles/claude-3d-builds)  
-- [2026-12-25-70-of-100-B2B-SaaS-vendors-list-OpenAI-as-a-subprocessor,-55-list-Anthropic](https://saassubprocessors.com/)  
-- [2026-12-25-DHS-Denied-Detaining-U.S.-Citizens;-Admits-to-Thousands-After-We-Found-Hundreds](https://www.propublica.org/article/american-citizens-ice-detention-update)  
-- [2026-12-25-Young-Pterosaurs-May-Have-Flown-Before-Their-Skeletons-Developed](https://www.sci.news/paleontology/juvenile-caiuajara-dobruskii-15290.html)  
-- [2026-12-25-Ejabberd-26.12](https://www.process-one.net/blog/ejabberd-26-12/)  
-- [2026-12-25-Ask-HN:-Why-is-everyone-suddenly-building-a-web-browser?](https://news.ycombinator.com/item?id=51044812)  
-- [2026-12-25-Show-HN:-Opus-5.6-turned-my-music-mixer-into-a-browser-arcade](https://faderportarcade.com)  
+- [2026-12-25-Show-HN:-A-free,-customizable-toy-line-for-3D-printing](https://printmytoy.app)  
+- [2026-12-25-Show-HN:-Ohmywired-helps-coding-agents-talk-to-each-other](https://github.com/ohmywired/omw)  
+- [2026-12-25-The-20-Somethings-Who-Hang-Out-at-the-Senior-Living-Facility](https://www.wsj.com/lifestyle/relationships/gen-z-senior-citizen-friends-1445d8f0)  
+- [2026-12-25-Show-HN:-YOLO-AI-–-One-prefix-for-every-AI-CLI's-skip-permissions-flag](https://github.com/2501224066/yolo-ai)  
+- [2026-12-25-Santa-is-in-town-with-gifts,-resetting-Gemini-quota-on-Antigravity](https://twitter.com/_mohansolo/status/2136233307503525904)  
+- [2026-12-25-WinRust:-Windows-in-Rust](https://github.com/HuhDept/WinRust)  
+- [2026-12-25-Will-It-Be-a-White-Christmas?](https://alecloudenback.com/posts/white-christmas/)  
+- [2026-12-25-Show-HN:-I-Vibed-a-Port-of-OpenTyrian2000-to-iPhone](https://github.com/bojanrajkovic/tyrian4duo)  
+- [2026-12-25-Metadeception:-The-truth-about-oz-pearlman-video](https://www.youtube.com/watch?v=FnwcU-XDyJ4)  
+- [2026-12-25-A-real-fruit-fly-connectome-plays-Super-Mario-Bros-video](https://www.youtube.com/watch?v=KbBN0ZwgkIc)  
+- [2026-12-25-Show-HN:-GPU-cloud-rental-prices-as-open-JSON-and-a-keyless-MCP-server](https://github.com/connormatthewdouglas/agent-work-stack-deals)  
+- [2026-12-25-Halo-2-has-been-decompiled](https://github.com/OpenCommunityEdition/halo2)  
+- [2026-12-25-Implementing-post-quantum-passkeys-with-ML-DSA-87-and-ECDSA](https://github.com/locke-inc/open-passkey)  
+- [2026-12-25-Apocalypse-Warning-System](https://apocalypse.watch/)  
+- [2026-12-25-The-IETF-is-revising-its-standards-process](https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/)  
+- [2026-12-25-How-to-characterize-the-health-of-an-Open-Source-Software-project](https://dl.acm.org/doi/10.1145/3555051.3555067)  
+- [2026-12-25-Show-HN:-Read-what-AI-said-about-a-company-you-know](https://app.broadcastwell.com/named)  
+- [2026-12-25-A-photo-transcription-benchmark-for-AI](https://sielen.me/a-photo-transcription-benchmark-for-ai/)  
+- [2026-12-25-Broadcom-WPS-RCE-Exploit-to-the-Askey-RTF3505VW-Movistar](https://github.com/Ionavel/WPSplinter-askey)  
+- [2026-12-25-Anacron-was-backdoored,-what-now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)  
 - [......【查看更多】......](/details/Hacker News.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -781,7 +781,7 @@ https://medium.com/@netil/billboard-js-4-2-0-4-new-chart-types-added-sankey-heat
 
 
 - [2026-12-25-派早报：腾讯混元发布-Hy4.1-flash-模型等](https://sspai.com/post/121513)  
-- [2026-12-25-怀旧手记-|-WorkPad-与-Handspring：此-Palm-非彼-Palm](https://sspai.com/post/119962) ![](/assets/new.png)  
+- [2026-12-25-怀旧手记-|-WorkPad-与-Handspring：此-Palm-非彼-Palm](https://sspai.com/post/119962)  
 - [2026-12-24-给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)  
 - [2026-12-24-派早报：SpaceX-实现一次性回收星舰两级箭体、两款-GPT-5.6-即将退役等](https://sspai.com/post/121384)  
 - [2026-12-24-震惊瘫坐之余，我们如何思考-AI「神迹」](https://sspai.com/post/121024)  
