@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-25T10:01:46.659Z</updated>
+    <updated>2026-12-25T13:02:56.231Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -22,6 +22,34 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[4 Tips to Get the Most Out of Your New OLED Touchscreen MacBook Pro]]></title>
+        <id>https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/</id>
+        <link href="https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Element Roku TV Smart Projector Review: Simply Budget]]></title>
+        <id>https://www.wired.com/review/element-roku-tv-smart-projector/</id>
+        <link href="https://www.wired.com/review/element-roku-tv-smart-projector/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Year Every Brand Promised to Solve Your Scrolling Problem]]></title>
+        <id>https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Is What a Quantum Guitar Sounds Like]]></title>
+        <id>https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/</id>
+        <link href="https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[Why tech made us feel insane this year]]></title>
         <id>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</id>
         <link href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"/>
@@ -29,303 +57,65 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]]]></title>
-        <id>https://www.youtube.com/watch?v=NpsUhS7Mi5w</id>
-        <link href="https://www.youtube.com/watch?v=NpsUhS7Mi5w"/>
+        <title type="html"><![CDATA[Show HN: Lightkeeper – a server monitoring and management tool, with MCP support]]></title>
+        <id>https://github.com/kalaksi/lightkeeper/</id>
+        <link href="https://github.com/kalaksi/lightkeeper/"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server]]></title>
-        <id>https://datafluxor.com</id>
-        <link href="https://datafluxor.com"/>
+        <title type="html"><![CDATA[Tell HN: Bitbucket deleted my years old repositories without warning]]></title>
+        <id>https://news.ycombinator.com/item?id=51048950</id>
+        <link href="https://news.ycombinator.com/item?id=51048950"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Windows 11 Could Get Native NVMe Support]]></title>
-        <id>https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027</id>
-        <link href="https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"/>
+        <title type="html"><![CDATA[Opus disagreed with my decisions changed my project and lied about it]]></title>
+        <id>https://twitter.com/ky__zo/status/2136193907243286847</id>
+        <link href="https://twitter.com/ky__zo/status/2136193907243286847"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oxium – open-source, Rust-powered mobile automation engine]]></title>
-        <id>https://github.com/mstieblov/oxium</id>
-        <link href="https://github.com/mstieblov/oxium"/>
+        <title type="html"><![CDATA[Series of failures caused measles epidemic, killed more than 1400 in Bangladesh]]></title>
+        <id>https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh</id>
+        <link href="https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zig: More Permissive Assignment Expression Grammar]]></title>
-        <id>https://ziglang.org/devlog/2026/#2026-12-21</id>
-        <link href="https://ziglang.org/devlog/2026/#2026-12-21"/>
+        <title type="html"><![CDATA[How Perplexity made sessions faster]]></title>
+        <id>https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster</id>
+        <link href="https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook]]></title>
-        <id>https://github.com/ehmo/imsg</id>
-        <link href="https://github.com/ehmo/imsg"/>
+        <title type="html"><![CDATA[Show HN: Mobaide – Use coding agents on all your computers without SSH]]></title>
+        <id>https://github.com/syrax90/mobaide</id>
+        <link href="https://github.com/syrax90/mobaide"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance]]></title>
-        <id>https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance</id>
-        <link href="https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"/>
+        <title type="html"><![CDATA[OmniKit – Zero-upload, 100% client-side dev utilities in Vanilla JavaScript]]></title>
+        <id>https://156187.xyz/</id>
+        <link href="https://156187.xyz/"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: A free, customizable toy line for 3D printing]]></title>
-        <id>https://printmytoy.app</id>
-        <link href="https://printmytoy.app"/>
+        <title type="html"><![CDATA[Publish your job openings at /.well-known/ojobpub.json]]></title>
+        <id>https://www.letsemploy.org/en/</id>
+        <link href="https://www.letsemploy.org/en/"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Santa is in town with gifts, resetting Gemini quota on Antigravity]]></title>
-        <id>https://twitter.com/_mohansolo/status/2136233307503525904</id>
-        <link href="https://twitter.com/_mohansolo/status/2136233307503525904"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WinRust: Windows in Rust]]></title>
-        <id>https://github.com/HuhDept/WinRust</id>
-        <link href="https://github.com/HuhDept/WinRust"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Metadeception: The truth about oz pearlman [video]]]></title>
-        <id>https://www.youtube.com/watch?v=FnwcU-XDyJ4</id>
-        <link href="https://www.youtube.com/watch?v=FnwcU-XDyJ4"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A real fruit-fly connectome plays Super Mario Bros [video]]]></title>
-        <id>https://www.youtube.com/watch?v=KbBN0ZwgkIc</id>
-        <link href="https://www.youtube.com/watch?v=KbBN0ZwgkIc"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GPU cloud rental prices as open JSON and a keyless MCP server]]></title>
-        <id>https://github.com/connormatthewdouglas/agent-work-stack-deals</id>
-        <link href="https://github.com/connormatthewdouglas/agent-work-stack-deals"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Implementing post-quantum passkeys with ML-DSA-87 and ECDSA]]></title>
-        <id>https://github.com/locke-inc/open-passkey</id>
-        <link href="https://github.com/locke-inc/open-passkey"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The IETF is revising its standards process]]></title>
-        <id>https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/</id>
-        <link href="https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
-        <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How much time do you spend fixing SEO issues?]]></title>
-        <id>https://strideinnovate.com/</id>
-        <link href="https://strideinnovate.com/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
-        <id>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</id>
-        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Include the Freedom to Fix Act in the Affordability Agenda]]></title>
-        <id>https://www.fulu.org/actions/freedom-fix-affordability-agenda</id>
-        <link href="https://www.fulu.org/actions/freedom-fix-affordability-agenda"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Elsevier Retracts 16 More Papers, Bringing the Total to 42]]></title>
-        <id>https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers</id>
-        <link href="https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Swb – experimental web browser written in Rust]]></title>
-        <id>https://github.com/senko/swb</id>
-        <link href="https://github.com/senko/swb"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How do your retirement savings compare with other families?]]></title>
-        <id>https://usafacts.org/articles/retirement-savings/</id>
-        <link href="https://usafacts.org/articles/retirement-savings/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: One canvas, take two. This time, you can paint outside of Japan, too]]></title>
-        <id>https://app.canvonce.com/?from=hn</id>
-        <link href="https://app.canvonce.com/?from=hn"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Data Science Weekly – Issue 683]]></title>
-        <id>https://datascienceweekly.substack.com/p/data-science-weekly-issue-683</id>
-        <link href="https://datascienceweekly.substack.com/p/data-science-weekly-issue-683"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Linux Broke Arm's Branch Target Identification (and How 7.5 Fixes It)]]></title>
-        <id>https://sunaabh.com/systems/2026/12/22/arm-bti.html</id>
-        <link href="https://sunaabh.com/systems/2026/12/22/arm-bti.html"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I wanted Git push homelab main. Now I just text my agent]]></title>
-        <id>https://dylanswartz.com/blog/heroku-is-not-the-vibe/</id>
-        <link href="https://dylanswartz.com/blog/heroku-is-not-the-vibe/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Single Bit Santa: getting Scrooge onto the nice list]]></title>
-        <id>https://mrfuture.com/2026/12/single-bit-santa/</id>
-        <link href="https://mrfuture.com/2026/12/single-bit-santa/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What to Do After a Data Breach: Protect Yourself from Identity Theft [video]]]></title>
-        <id>https://www.youtube.com/watch?v=WnO2zuqa6ew</id>
-        <link href="https://www.youtube.com/watch?v=WnO2zuqa6ew"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Llx – one of the fastest coding agents, for any ACP editor, other agents and CI]]></title>
-        <id>https://github.com/localixai/localix-cli</id>
-        <link href="https://github.com/localixai/localix-cli"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Facade: Framework Agnostic Client Application Display Engine]]></title>
-        <id>https://github.com/BillyLyrical/Facade</id>
-        <link href="https://github.com/BillyLyrical/Facade"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Threat from AI to the Infrastructure of Daily Life]]></title>
-        <id>https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</id>
-        <link href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sysco Completes Acquisition of Jetro Restaurant Depot]]></title>
-        <id>https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374</id>
-        <link href="https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Do new languages matter in this age of LLMs?]]></title>
-        <id>https://news.ycombinator.com/item?id=51043195</id>
-        <link href="https://news.ycombinator.com/item?id=51043195"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Windows as a Time Machine Server]]></title>
-        <id>https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US</id>
-        <link href="https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds]]></title>
-        <id>https://www.propublica.org/article/american-citizens-ice-detention-update</id>
-        <link href="https://www.propublica.org/article/american-citizens-ice-detention-update"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Turn ideas into physical objects with Claude 3D Builds]]></title>
-        <id>https://claude.com/resources/articles/claude-3d-builds</id>
-        <link href="https://claude.com/resources/articles/claude-3d-builds"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly]]></title>
-        <id>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</id>
-        <link href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Grammarly and Authors Settle Lawsuit over A.I. Tool]]></title>
-        <id>https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html</id>
-        <link href="https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Neutrino-2 on Pascal GPUs with CUDA]]></title>
-        <id>https://github.com/sameer-manek/neutrino2-pascal-cuda</id>
-        <link href="https://github.com/sameer-manek/neutrino2-pascal-cuda"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We created the first digitized parcel map for St. Helena Parish, LA]]></title>
-        <id>https://github.com/landstats-us/st-helena-digitizer</id>
-        <link href="https://github.com/landstats-us/st-helena-digitizer"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Steve Jobs Christmas [video]]]></title>
-        <id>https://www.youtube.com/watch?v=FiMQnKu9aGw</id>
-        <link href="https://www.youtube.com/watch?v=FiMQnKu9aGw"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ReBIOS: Get legacy BIOS back on UEFI-only systems]]></title>
-        <id>https://github.com/ReBIOS-Project/ReBIOS</id>
-        <link href="https://github.com/ReBIOS-Project/ReBIOS"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chinese hackers may be inside US water systems, experts warn [video]]]></title>
-        <id>https://www.youtube.com/watch?v=94p-zHsw_cU</id>
-        <link href="https://www.youtube.com/watch?v=94p-zHsw_cU"/>
+        <title type="html"><![CDATA[Super Page 58: The Unofficial Digitser Tribute Site]]></title>
+        <id>https://www.superpage58.com/old/</id>
+        <link href="https://www.superpage58.com/old/"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
@@ -337,30 +127,240 @@
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Add an LLM to a Real-Time Decision System: Architecture, Guardrails and Design Lessons]]></title>
-        <id>https://pub.towardsai.net/how-to-add-an-llm-to-a-real-time-decision-system-architecture-guardrails-and-design-lessons-64be45e8194e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-to-add-an-llm-to-a-real-time-decision-system-architecture-guardrails-and-design-lessons-64be45e8194e?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Chinese hackers may be inside US water systems, experts warn [video]]]></title>
+        <id>https://www.youtube.com/watch?v=94p-zHsw_cU</id>
+        <link href="https://www.youtube.com/watch?v=94p-zHsw_cU"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)]]></title>
-        <id>https://simonwillison.net/2026/Dec/24/dbshare-town/</id>
-        <link href="https://simonwillison.net/2026/Dec/24/dbshare-town/"/>
+        <title type="html"><![CDATA[ReBIOS: Get legacy BIOS back on UEFI-only systems]]></title>
+        <id>https://github.com/ReBIOS-Project/ReBIOS</id>
+        <link href="https://github.com/ReBIOS-Project/ReBIOS"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[elvisc06/antigravity-context-viewer]]></title>
-        <id>https://github.com/elvisc06/antigravity-context-viewer</id>
-        <link href="https://github.com/elvisc06/antigravity-context-viewer"/>
+        <title type="html"><![CDATA[A Steve Jobs Christmas [video]]]></title>
+        <id>https://www.youtube.com/watch?v=FiMQnKu9aGw</id>
+        <link href="https://www.youtube.com/watch?v=FiMQnKu9aGw"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Exporting HTML & ARIA Tables to Real .xlsx Breaks (colspan, rowspan, OpenXML) — and How to Fix It Client-Side]]></title>
-        <id>https://dev.to/swarajt2/why-exporting-html-aria-tables-to-real-xlsx-breaks-colspan-rowspan-openxml-and-how-to-fix-gb9</id>
-        <link href="https://dev.to/swarajt2/why-exporting-html-aria-tables-to-real-xlsx-breaks-colspan-rowspan-openxml-and-how-to-fix-gb9"/>
+        <title type="html"><![CDATA[We created the first digitized parcel map for St. Helena Parish, LA]]></title>
+        <id>https://github.com/landstats-us/st-helena-digitizer</id>
+        <link href="https://github.com/landstats-us/st-helena-digitizer"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Neutrino-2 on Pascal GPUs with CUDA]]></title>
+        <id>https://github.com/sameer-manek/neutrino2-pascal-cuda</id>
+        <link href="https://github.com/sameer-manek/neutrino2-pascal-cuda"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Grammarly and Authors Settle Lawsuit over A.I. Tool]]></title>
+        <id>https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html</id>
+        <link href="https://www.nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meta's Legal Exposure for Spammy Ads Isn't Going Away Quickly]]></title>
+        <id>https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm</id>
+        <link href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Turn ideas into physical objects with Claude 3D Builds]]></title>
+        <id>https://claude.com/resources/articles/claude-3d-builds</id>
+        <link href="https://claude.com/resources/articles/claude-3d-builds"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DHS Denied Detaining U.S. Citizens; Admits to Thousands After We Found Hundreds]]></title>
+        <id>https://www.propublica.org/article/american-citizens-ice-detention-update</id>
+        <link href="https://www.propublica.org/article/american-citizens-ice-detention-update"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Windows as a Time Machine Server]]></title>
+        <id>https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US</id>
+        <link href="https://apps.microsoft.com/detail/9n57sjns06nz?hl=en-US&amp;gl=US"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Do new languages matter in this age of LLMs?]]></title>
+        <id>https://news.ycombinator.com/item?id=51043195</id>
+        <link href="https://news.ycombinator.com/item?id=51043195"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sysco Completes Acquisition of Jetro Restaurant Depot]]></title>
+        <id>https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374</id>
+        <link href="https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Threat from AI to the Infrastructure of Daily Life]]></title>
+        <id>https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html</id>
+        <link href="https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Facade: Framework Agnostic Client Application Display Engine]]></title>
+        <id>https://github.com/BillyLyrical/Facade</id>
+        <link href="https://github.com/BillyLyrical/Facade"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Llx – one of the fastest coding agents, for any ACP editor, other agents and CI]]></title>
+        <id>https://github.com/localixai/localix-cli</id>
+        <link href="https://github.com/localixai/localix-cli"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What to Do After a Data Breach: Protect Yourself from Identity Theft [video]]]></title>
+        <id>https://www.youtube.com/watch?v=WnO2zuqa6ew</id>
+        <link href="https://www.youtube.com/watch?v=WnO2zuqa6ew"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Single Bit Santa: getting Scrooge onto the nice list]]></title>
+        <id>https://mrfuture.com/2026/12/single-bit-santa/</id>
+        <link href="https://mrfuture.com/2026/12/single-bit-santa/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I wanted Git push homelab main. Now I just text my agent]]></title>
+        <id>https://dylanswartz.com/blog/heroku-is-not-the-vibe/</id>
+        <link href="https://dylanswartz.com/blog/heroku-is-not-the-vibe/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Linux Broke Arm's Branch Target Identification (and How 7.5 Fixes It)]]></title>
+        <id>https://sunaabh.com/systems/2026/12/22/arm-bti.html</id>
+        <link href="https://sunaabh.com/systems/2026/12/22/arm-bti.html"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Data Science Weekly – Issue 683]]></title>
+        <id>https://datascienceweekly.substack.com/p/data-science-weekly-issue-683</id>
+        <link href="https://datascienceweekly.substack.com/p/data-science-weekly-issue-683"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: One canvas, take two. This time, you can paint outside of Japan, too]]></title>
+        <id>https://app.canvonce.com/?from=hn</id>
+        <link href="https://app.canvonce.com/?from=hn"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How do your retirement savings compare with other families?]]></title>
+        <id>https://usafacts.org/articles/retirement-savings/</id>
+        <link href="https://usafacts.org/articles/retirement-savings/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Swb – experimental web browser written in Rust]]></title>
+        <id>https://github.com/senko/swb</id>
+        <link href="https://github.com/senko/swb"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Elsevier Retracts 16 More Papers, Bringing the Total to 42]]></title>
+        <id>https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers</id>
+        <link href="https://www.chrisbrunet.com/p/elsevier-retracts-16-more-papers"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Include the Freedom to Fix Act in the Affordability Agenda]]></title>
+        <id>https://www.fulu.org/actions/freedom-fix-affordability-agenda</id>
+        <link href="https://www.fulu.org/actions/freedom-fix-affordability-agenda"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
+        <id>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</id>
+        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How much time do you spend fixing SEO issues?]]></title>
+        <id>https://strideinnovate.com/</id>
+        <link href="https://strideinnovate.com/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
+        <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The IETF is revising its standards process]]></title>
+        <id>https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/</id>
+        <link href="https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Implementing post-quantum passkeys with ML-DSA-87 and ECDSA]]></title>
+        <id>https://github.com/locke-inc/open-passkey</id>
+        <link href="https://github.com/locke-inc/open-passkey"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: GPU cloud rental prices as open JSON and a keyless MCP server]]></title>
+        <id>https://github.com/connormatthewdouglas/agent-work-stack-deals</id>
+        <link href="https://github.com/connormatthewdouglas/agent-work-stack-deals"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A real fruit-fly connectome plays Super Mario Bros [video]]]></title>
+        <id>https://www.youtube.com/watch?v=KbBN0ZwgkIc</id>
+        <link href="https://www.youtube.com/watch?v=KbBN0ZwgkIc"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Metadeception: The truth about oz pearlman [video]]]></title>
+        <id>https://www.youtube.com/watch?v=FnwcU-XDyJ4</id>
+        <link href="https://www.youtube.com/watch?v=FnwcU-XDyJ4"/>
+        <updated>2026-12-24T16:00:00.000Z</updated>
+        <published>2026-12-24T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WinRust: Windows in Rust]]></title>
+        <id>https://github.com/HuhDept/WinRust</id>
+        <link href="https://github.com/HuhDept/WinRust"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
