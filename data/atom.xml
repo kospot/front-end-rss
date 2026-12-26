@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-26T13:03:06.706Z</updated>
+    <updated>2026-12-26T15:02:28.983Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -32,6 +32,13 @@
         <title type="html"><![CDATA[She Helped Reduce Maternal Mortality in Uganda. Then Came Climate Change]]></title>
         <id>https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/</id>
         <link href="https://www.wired.com/story/she-helped-reduce-maternal-mortality-in-uganda-then-came-climate-change/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -295,51 +302,23 @@
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Check Your MCP Servers for the mcp-server-git Flaws with a 100-Line Python Script]]></title>
-        <id>https://pub.towardsai.net/how-to-check-your-mcp-servers-for-the-mcp-server-git-flaws-with-a-100-line-python-script-ecc5012c422e?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-to-check-your-mcp-servers-for-the-mcp-server-git-flaws-with-a-100-line-python-script-ecc5012c422e?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Building a Shared-Memory Claude Code Review Swarm with SenseLab]]></title>
+        <id>https://pub.towardsai.net/building-a-shared-memory-claude-code-review-swarm-with-senselab-86c854a5a6e1?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/building-a-shared-memory-claude-code-review-swarm-with-senselab-86c854a5a6e1?source=rss----98111c9905da---4"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Enterprise Document Agents Need Prompt Injection Defenses]]></title>
-        <id>https://pub.towardsai.net/why-enterprise-document-agents-need-prompt-injection-defenses-bf4f2aa0ed6d?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/why-enterprise-document-agents-need-prompt-injection-defenses-bf4f2aa0ed6d?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[How Model Context Protocol (MCP v1.0) Amplifies Attack Rates by 41%]]></title>
+        <id>https://pub.towardsai.net/how-model-context-protocol-mcp-v1-0-amplifies-attack-rates-by-41-7c0e0a209057?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-model-context-protocol-mcp-v1-0-amplifies-attack-rates-by-41-7c0e0a209057?source=rss----98111c9905da---4"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Context Engineering for AI Agents: What to Keep, Trim and Retrieve in Production]]></title>
-        <id>https://pub.towardsai.net/context-engineering-for-ai-agents-what-to-keep-trim-and-retrieve-in-production-2e2e8d6a37db?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/context-engineering-for-ai-agents-what-to-keep-trim-and-retrieve-in-production-2e2e8d6a37db?source=rss----98111c9905da---4"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Context Sufficiency Detection: Knowing When RAG Has Retrieved Enough Evidence]]></title>
-        <id>https://pub.towardsai.net/context-sufficiency-detection-knowing-when-rag-has-retrieved-enough-evidence-c37e3a9ab2ac?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/context-sufficiency-detection-knowing-when-rag-has-retrieved-enough-evidence-c37e3a9ab2ac?source=rss----98111c9905da---4"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Retrieval-Augmented Generation With SQL Databases]]></title>
-        <id>https://pub.towardsai.net/retrieval-augmented-generation-with-sql-databases-91a81ee7147d?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/retrieval-augmented-generation-with-sql-databases-91a81ee7147d?source=rss----98111c9905da---4"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Local LLMs in 2026: The Year in Review and What to Expect in 2027]]></title>
-        <id>https://pub.towardsai.net/local-llms-in-2026-the-year-in-review-and-what-to-expect-in-2027-a2ab6e213f04?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/local-llms-in-2026-the-year-in-review-and-what-to-expect-in-2027-a2ab6e213f04?source=rss----98111c9905da---4"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The ReAct Pattern: Reasoning Plus Acting in a Loop]]></title>
-        <id>https://pub.towardsai.net/day-6-100-the-react-pattern-reasoning-plus-acting-in-a-loop-1194f4100fc3?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/day-6-100-the-react-pattern-reasoning-plus-acting-in-a-loop-1194f4100fc3?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[What Improves When an AI Agent Gets Better?]]></title>
+        <id>https://pub.towardsai.net/what-improves-when-an-ai-agent-gets-better-fce8dc700509?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-improves-when-an-ai-agent-gets-better-fce8dc700509?source=rss----98111c9905da---4"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -351,16 +330,37 @@
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4]]></title>
-        <id>https://arxiv.org/abs/2612.39772</id>
-        <link href="https://arxiv.org/abs/2612.39772"/>
+        <title type="html"><![CDATA[The ReAct Pattern: Reasoning Plus Acting in a Loop]]></title>
+        <id>https://pub.towardsai.net/day-6-100-the-react-pattern-reasoning-plus-acting-in-a-loop-1194f4100fc3?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/day-6-100-the-react-pattern-reasoning-plus-acting-in-a-loop-1194f4100fc3?source=rss----98111c9905da---4"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data]]></title>
-        <id>https://arxiv.org/abs/2612.39832</id>
-        <link href="https://arxiv.org/abs/2612.39832"/>
+        <title type="html"><![CDATA[Local LLMs in 2026: The Year in Review and What to Expect in 2027]]></title>
+        <id>https://pub.towardsai.net/local-llms-in-2026-the-year-in-review-and-what-to-expect-in-2027-a2ab6e213f04?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/local-llms-in-2026-the-year-in-review-and-what-to-expect-in-2027-a2ab6e213f04?source=rss----98111c9905da---4"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Retrieval-Augmented Generation With SQL Databases]]></title>
+        <id>https://pub.towardsai.net/retrieval-augmented-generation-with-sql-databases-91a81ee7147d?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/retrieval-augmented-generation-with-sql-databases-91a81ee7147d?source=rss----98111c9905da---4"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Context Sufficiency Detection: Knowing When RAG Has Retrieved Enough Evidence]]></title>
+        <id>https://pub.towardsai.net/context-sufficiency-detection-knowing-when-rag-has-retrieved-enough-evidence-c37e3a9ab2ac?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/context-sufficiency-detection-knowing-when-rag-has-retrieved-enough-evidence-c37e3a9ab2ac?source=rss----98111c9905da---4"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Context Engineering for AI Agents: What to Keep, Trim and Retrieve in Production]]></title>
+        <id>https://pub.towardsai.net/context-engineering-for-ai-agents-what-to-keep-trim-and-retrieve-in-production-2e2e8d6a37db?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/context-engineering-for-ai-agents-what-to-keep-trim-and-retrieve-in-production-2e2e8d6a37db?source=rss----98111c9905da---4"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
