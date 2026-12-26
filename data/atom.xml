@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-26T07:04:10.670Z</updated>
+    <updated>2026-12-26T10:02:50.579Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,135 +15,79 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Happy Eyeballs v3 in Firefox]]></title>
-        <id>https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</id>
-        <link href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"/>
+        <title type="html"><![CDATA[Show HN: Asyncopation – Django ORM on native async drivers without sync_to_async]]></title>
+        <id>https://github.com/devgyurak/asyncopation</id>
+        <link href="https://github.com/devgyurak/asyncopation"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Muffly [video]]]></title>
-        <id>https://www.youtube.com/shorts/FLH49uh6BRI</id>
-        <link href="https://www.youtube.com/shorts/FLH49uh6BRI"/>
+        <title type="html"><![CDATA[Show HN: Christmas Movie Town – find movie characters hidden in a small town]]></title>
+        <id>https://christmas.artconnects.club/</id>
+        <link href="https://christmas.artconnects.club/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Windows Programs on Apple Silicon, Faster Than Wine]]></title>
-        <id>https://github.com/metalsharp/mast</id>
-        <link href="https://github.com/metalsharp/mast"/>
+        <title type="html"><![CDATA[Critics – invented customers with limited patience review your product]]></title>
+        <id>https://github.com/IvanGoranov02/critics</id>
+        <link href="https://github.com/IvanGoranov02/critics"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bookworm is a 3D PDF reader]]></title>
-        <id>https://github.com/resarytrew/bookworm</id>
-        <link href="https://github.com/resarytrew/bookworm"/>
+        <title type="html"><![CDATA[Show HN: Visualizing your research life with an interacive publication map]]></title>
+        <id>https://github.com/jcabot/research-visualization</id>
+        <link href="https://github.com/jcabot/research-visualization"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Abandonment of safe medical advice by LLMs under patient resistance]]></title>
-        <id>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</id>
-        <link href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"/>
+        <title type="html"><![CDATA[Show HN: Time Echo – 3D browser stealth puzzle with two recorded echoes]]></title>
+        <id>https://arcadebop.com/game/time-echo/</id>
+        <link href="https://arcadebop.com/game/time-echo/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch]]></title>
-        <id>https://github.com/diobriggs/openapi-typekit</id>
-        <link href="https://github.com/diobriggs/openapi-typekit"/>
+        <title type="html"><![CDATA[Quantum Field Theory]]></title>
+        <id>https://niklasbuschmann.de/qft/</id>
+        <link href="https://niklasbuschmann.de/qft/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Infinite Gadgets]]></title>
-        <id>https://typo.toys/gadget/</id>
-        <link href="https://typo.toys/gadget/"/>
+        <title type="html"><![CDATA[One flipped bit on a 1979 Soviet interface sent a Russian missile into Finland]]></title>
+        <id>https://100toolkit.com/blog/kh101-finland/</id>
+        <link href="https://100toolkit.com/blog/kh101-finland/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What are the disadvantages of LLMs or AI? Why so few people are talking them?]]></title>
-        <id>https://news.ycombinator.com/item?id=51057847</id>
-        <link href="https://news.ycombinator.com/item?id=51057847"/>
+        <title type="html"><![CDATA[2027 US Online Therapy Pricing Insurer Copays and Deductible Dataset (CC by 4.0)]]></title>
+        <id>https://onlinetherapy.me/data/therapy-pricing-insurance-2027</id>
+        <link href="https://onlinetherapy.me/data/therapy-pricing-insurance-2027"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Apple II Music Video – “Jed’s Other Poem (Beautiful Ground)”]]></title>
-        <id>https://bytecellar.com/2005/10/27/apple_ii_music_1/</id>
-        <link href="https://bytecellar.com/2005/10/27/apple_ii_music_1/"/>
+        <title type="html"><![CDATA[Christmas tree in St. Petersburg hacked with the colors of the Ukrainian flag [video]]]></title>
+        <id>https://www.youtube.com/watch?v=KBGdyv_TfWE</id>
+        <link href="https://www.youtube.com/watch?v=KBGdyv_TfWE"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Musk Blasts House Democrat as Traitor to the United States over Starlink Probe]]></title>
-        <id>https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/</id>
-        <link href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"/>
+        <title type="html"><![CDATA[Turners Cube [video]]]></title>
+        <id>https://www.youtube.com/watch?v=K4vSkVKi7fo</id>
+        <link href="https://www.youtube.com/watch?v=K4vSkVKi7fo"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: AI divides technology and society – will that end?]]></title>
-        <id>https://news.ycombinator.com/item?id=51055282</id>
-        <link href="https://news.ycombinator.com/item?id=51055282"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What goes into making an OS to be Unix compliant certified? (2022)]]></title>
-        <id>https://shapeof.com/archives/2022/1/making_macos_x_unix.html</id>
-        <link href="https://shapeof.com/archives/2022/1/making_macos_x_unix.html"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hottest AI safety job pays up to $688,000, field still can't hire fast enough]]></title>
-        <id>https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12</id>
-        <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chess has 65073183621178338658272 positions after 16 ply]]></title>
-        <id>https://disservin.github.io/blog/posts/perft-16-has-fallen/</id>
-        <link href="https://disservin.github.io/blog/posts/perft-16-has-fallen/"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[For probabilities, use Fermi numbers, not words (2023)]]></title>
-        <id>https://longform.asmartbear.com/probability-words/</id>
-        <link href="https://longform.asmartbear.com/probability-words/"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Claude reset burned under 12 hours]]></title>
-        <id>https://news.ycombinator.com/item?id=51055923</id>
-        <link href="https://news.ycombinator.com/item?id=51055923"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rabbit R1 gets a 'rebirth' with OS3 software overhaul]]></title>
-        <id>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</id>
-        <link href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mitnc has 24k GitHub stars and over 80 adopters]]></title>
-        <id>https://cyrusradfar.com/thoughts/open-models-existential-imperative</id>
-        <link href="https://cyrusradfar.com/thoughts/open-models-existential-imperative"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Which non-fiction books or videos have you been enjoying?]]></title>
-        <id>https://news.ycombinator.com/item?id=51056283</id>
-        <link href="https://news.ycombinator.com/item?id=51056283"/>
+        <title type="html"><![CDATA[How to Lose Friends and Influence Nobody [video]]]></title>
+        <id>https://www.youtube.com/watch?v=VjlLMIqUmxg</id>
+        <link href="https://www.youtube.com/watch?v=VjlLMIqUmxg"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -155,9 +99,135 @@
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Lose Friends and Influence Nobody [video]]]></title>
-        <id>https://www.youtube.com/watch?v=VjlLMIqUmxg</id>
-        <link href="https://www.youtube.com/watch?v=VjlLMIqUmxg"/>
+        <title type="html"><![CDATA[Ask HN: Which non-fiction books or videos have you been enjoying?]]></title>
+        <id>https://news.ycombinator.com/item?id=51056283</id>
+        <link href="https://news.ycombinator.com/item?id=51056283"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mitnc has 24k GitHub stars and over 80 adopters]]></title>
+        <id>https://cyrusradfar.com/thoughts/open-models-existential-imperative</id>
+        <link href="https://cyrusradfar.com/thoughts/open-models-existential-imperative"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rabbit R1 gets a 'rebirth' with OS3 software overhaul]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Claude reset burned under 12 hours]]></title>
+        <id>https://news.ycombinator.com/item?id=51055923</id>
+        <link href="https://news.ycombinator.com/item?id=51055923"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[For probabilities, use Fermi numbers, not words (2023)]]></title>
+        <id>https://longform.asmartbear.com/probability-words/</id>
+        <link href="https://longform.asmartbear.com/probability-words/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Chess has 65073183621178338658272 positions after 16 ply]]></title>
+        <id>https://disservin.github.io/blog/posts/perft-16-has-fallen/</id>
+        <link href="https://disservin.github.io/blog/posts/perft-16-has-fallen/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hottest AI safety job pays up to $688,000, field still can't hire fast enough]]></title>
+        <id>https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12</id>
+        <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What goes into making an OS to be Unix compliant certified? (2022)]]></title>
+        <id>https://shapeof.com/archives/2022/1/making_macos_x_unix.html</id>
+        <link href="https://shapeof.com/archives/2022/1/making_macos_x_unix.html"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: AI divides technology and society – will that end?]]></title>
+        <id>https://news.ycombinator.com/item?id=51055282</id>
+        <link href="https://news.ycombinator.com/item?id=51055282"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Musk Blasts House Democrat as Traitor to the United States over Starlink Probe]]></title>
+        <id>https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/</id>
+        <link href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple II Music Video – “Jed’s Other Poem (Beautiful Ground)”]]></title>
+        <id>https://bytecellar.com/2005/10/27/apple_ii_music_1/</id>
+        <link href="https://bytecellar.com/2005/10/27/apple_ii_music_1/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What are the disadvantages of LLMs or AI? Why so few people are talking them?]]></title>
+        <id>https://news.ycombinator.com/item?id=51057847</id>
+        <link href="https://news.ycombinator.com/item?id=51057847"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Infinite Gadgets]]></title>
+        <id>https://typo.toys/gadget/</id>
+        <link href="https://typo.toys/gadget/"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch]]></title>
+        <id>https://github.com/diobriggs/openapi-typekit</id>
+        <link href="https://github.com/diobriggs/openapi-typekit"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Abandonment of safe medical advice by LLMs under patient resistance]]></title>
+        <id>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</id>
+        <link href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bookworm is a 3D PDF reader]]></title>
+        <id>https://github.com/resarytrew/bookworm</id>
+        <link href="https://github.com/resarytrew/bookworm"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows Programs on Apple Silicon, Faster Than Wine]]></title>
+        <id>https://github.com/metalsharp/mast</id>
+        <link href="https://github.com/metalsharp/mast"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Muffly [video]]]></title>
+        <id>https://www.youtube.com/shorts/FLH49uh6BRI</id>
+        <link href="https://www.youtube.com/shorts/FLH49uh6BRI"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Happy Eyeballs v3 in Firefox]]></title>
+        <id>https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00</id>
+        <link href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -291,76 +361,6 @@
         <title type="html"><![CDATA[Learning Optimal Transfer Paths for Gradual Domain Adaptation via Reinforcement Learning]]></title>
         <id>https://arxiv.org/abs/2612.40257</id>
         <link href="https://arxiv.org/abs/2612.40257"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Certified Robustness for Deep Reinforcement Learning: A Survey]]></title>
-        <id>https://arxiv.org/abs/2612.40271</id>
-        <link href="https://arxiv.org/abs/2612.40271"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[SIEVE: Estimate-Aware Clustering in the Query-Induced Space for Sparse Attention]]></title>
-        <id>https://arxiv.org/abs/2612.40324</id>
-        <link href="https://arxiv.org/abs/2612.40324"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Directed Kernel Regression of Gradient Boosted Decision Tree Margins for Spatiotemporal Forecasting]]></title>
-        <id>https://arxiv.org/abs/2612.40352</id>
-        <link href="https://arxiv.org/abs/2612.40352"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Smooth Joint Importance Weight Clipping for Off-Policy Multi-Agent Reinforcement Learning]]></title>
-        <id>https://arxiv.org/abs/2612.40390</id>
-        <link href="https://arxiv.org/abs/2612.40390"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fusing Zero-Shot Foundation Model Forecasts with Arrival Hazards for Serverless Keep-Alive Decisions]]></title>
-        <id>https://arxiv.org/abs/2612.40401</id>
-        <link href="https://arxiv.org/abs/2612.40401"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WithinGRPO: Adaptive Within-View Policy Optimization for Medical Image Segmentation]]></title>
-        <id>https://arxiv.org/abs/2612.40407</id>
-        <link href="https://arxiv.org/abs/2612.40407"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CPformer: A Multi-Scale Cross-Patch Transformer for Time Series Forecasting]]></title>
-        <id>https://arxiv.org/abs/2612.40413</id>
-        <link href="https://arxiv.org/abs/2612.40413"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Do So Few Tokens Suffice for On-Policy Distillation? A Gradient-Based Analysis]]></title>
-        <id>https://arxiv.org/abs/2612.40441</id>
-        <link href="https://arxiv.org/abs/2612.40441"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Efficient Randomized Sampling for Linear Bandits with Optimal Minimax Regret]]></title>
-        <id>https://arxiv.org/abs/2612.40460</id>
-        <link href="https://arxiv.org/abs/2612.40460"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Credit-Risk Screening Under Fixed Review Capacity: An Uncertainty-Aware Comparison of Random Forest and Logistic Regression]]></title>
-        <id>https://arxiv.org/abs/2612.40481</id>
-        <link href="https://arxiv.org/abs/2612.40481"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
