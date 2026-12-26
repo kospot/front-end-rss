@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-26 10:01:34，:rocket: 更新条数: +2978， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-26 12:01:38，:rocket: 更新条数: +2958， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -46,7 +46,7 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
 - [Engadget](#engadget)  
@@ -252,26 +252,26 @@
 </summary>
 
 
-- [2026-12-26-encodeURIComponent-vs-encodeURI:-Why-&amp;-Splits-Your-Query-String,-Why-C++-Arrives-as-Spaces,-and-When-+-Means-a-Space](https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3)  
-- [2026-12-26-Bulk-Auditing-B2B-Domains-for-llms.txt,-GPTBot-Rules,-DMARC-&amp;-Tech-Stack-in-Pure-Node.js-Zero-Browser-+-MCP-Ready](https://dev.to/donnbl/bulk-auditing-b2b-domains-for-llmstxt-gptbot-rules-dmarc-tech-stack-in-pure-nodejs-zero-1m08)  
-- [2026-12-26-Dotted-tracing-letters-in-plain-SVG:-a-single-stroke-font-and-one-dasharray-trick](https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d)  
-- [2026-12-26-Year-End-Contract-Auto-Renewal-Audit:-Catching-Silent-Notice-Window-&amp;-Price-Cap-Edits-Word-vs-PDF-in-Pure-JS](https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno)  
-- [2026-12-26-Floating-Point-Money-Bugs:-Lessons-From-a-Cap-Table-Audit](https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4)  
-- [2026-12-26-E-invoice-identifiers-in-the-browser,-part-27:-BT-23-and-BT-24-—-the-rulebook-registry,-Peppol-R001/R004/R007-and-46-checks](https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7)  
-- [2026-12-26-Cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server,-~60-lines-of-canvas](https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb)  
-- [2026-12-26-Building-a-Frictionless-Clipboard-&amp;-Paste-UX-for-Web-Utilities-Desktop,-iOS-Safari-&amp;-Android-Chrome](https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1)  
-- [2026-12-26-A-URL-shortener-check:-allow-only-http-and-https](https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh)  
-- [2026-12-26-From-6,359-changed-pixels-to-zero:-testing-a-scroll-driven-video-fix](https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8)  
-- [2026-12-26-How-Sentry-Agent-Tracing-Exposed-a-99.5%-Token-Leak-in-My-Dependency-Triage-Agent](https://dev.to/llarkss/how-sentry-agent-tracing-exposed-a-995-token-leak-in-my-dependency-triage-agent-39bk)  
-- [2026-12-26-One-GTM-Container,-Six-Storefronts:-a-70-Line-Tag-Audit-That-Catches-a-Shared-Analytics-Tag-Before-It-Publishes](https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den)  
-- [2026-12-26-Build-a-Multi-Voice-Dialogue-Generator](https://dev.to/voice_developer/build-a-multi-voice-dialogue-generator-8jh)  
-- [2026-12-26-Your-regex-works-on-Linux-but-returns-null-on-Windows-files:-\r\n,-the-m-flag-and-split"\n"](https://dev.to/ricco020/your-regex-works-on-linux-but-returns-null-on-windows-files-rn-the-m-flag-and-splitn-54i0)  
-- [2026-12-26-I-built-170-free-browser-tools-that-keep-your-files-on-your-device](https://dev.to/junaid7798/i-built-170-free-browser-tools-that-keep-your-files-on-your-device-23mh)  
-- [2026-12-26-I-made-a-tool-that-turns-a-PDF-into-a-3D-book](https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg)  
-- [2026-12-26-How-Browser-Canvas-+-Web-Audio-Powers-Local-Pet-Headbop-Videos-No-Uploads-Required](https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe)  
-- [2026-12-26-Item-Spotlight:-dragonblood-elixir](https://dev.to/joshua_isla_560439b549285/item-spotlight-dragonblood-elixir-1dk8)  
-- [2026-12-26-E-invoice-references-in-the-browser,-part-26:-BG-1,-BT-12–BT-19,-CII-TypeCode-50/130,-BR-CL-07-and-44-checks](https://dev.to/ongyeollab/e-invoice-references-in-the-browser-part-26-bg-1-bt-12-bt-19-cii-typecode-50130-br-cl-07-and-4llb)  
+- [2026-12-26-Triage-lot-plan-images-without-treating-the-score-as-a-verdict](https://dev.to/tsukuyomi_jp/triage-lot-plan-images-without-treating-the-score-as-a-verdict-2n70)  
+- [2026-12-26-6-Zero-Upload-Browser-Tools-We-Built-for-Developers-&amp;-QA](https://dev.to/subgo-id/6-zero-upload-browser-tools-we-built-for-developers-qa-59f0)  
+- [2026-12-26-Put-a-Ruler-in-Your-Label-PDF-and-Stop-Guessing-About-Scaling](https://dev.to/fancy39_9841cbc02f99f729c/put-a-ruler-in-your-label-pdf-and-stop-guessing-about-scaling-3eb2)  
+- [2026-12-26-Node's-memory-flag-saved-me-24-MB.-A-small-queue-saved-over-200-🪣](https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6)  
+- [2026-12-26-A-Backup-Script-Printed-0-Failed-With-One-of-Five-Clips-Missing-and-Exited-0:-forEach-Does-Not-Wait-for-async-Functions](https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce)  
+- [2026-12-26-Slug-Generator:-How-to-Turn-German-and-Turkish-Titles-into-Clean-60-Character-URLs-Python-3.11-&amp;-Node-22](https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm)  
+- [2026-12-26-A-tank-battle-arena-where-your-coding-agent-writes-the-bot](https://dev.to/xxlin1022/a-tank-battle-arena-where-your-coding-agent-writes-the-bot-3pdj)  
+- [2026-12-26-Shipping-Three-Zero-Dependency-HTML5-Browser-Games-With-frame-ancestors-Embeds-and-a-Single-File-Offline-Vault](https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl)  
+- [2026-12-26-Adding-Annotations,-Blur-and-Redaction-to-Uppy-Image-Uploads](https://dev.to/snapapp/adding-annotations-blur-and-redaction-to-uppy-image-uploads-380b)  
+- [2026-12-26-Self-Hosted-CKEditor-5-Image-Editing-Without-CKBox](https://dev.to/snapapp/self-hosted-ckeditor-5-image-editing-without-ckbox-5fdc)  
+- [2026-12-26-Free-Zero-Cookie-Interactive-Missed-Call-ROI-Calculator-Widget-for-Trade-Blogs-&amp;-SMB-Sites-MIT](https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329)  
+- [2026-12-26-When-a-friend-sends-a-score-of-5,-whose-score-is-it?](https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck)  
+- [2026-12-26-Arquitectura-de-una-PWA-moderna,-explicada-en-un-mapa-que-se-presenta-solo](https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322)  
+- [2026-12-26-Compressing-ID-&amp;-Passport-Photos-Under-an-Exact-KB-Limit-—-Entirely-in-the-Browser-Zero-Uploads](https://dev.to/toepeople/compressing-id-passport-photos-under-an-exact-kb-limit-entirely-in-the-browser-zero-uploads-1l0p)  
+- [2026-12-26-Checking-every-par-with-BFS:-what-645,120-positions-taught-me-about-a-flag-flipping-puzzle](https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941)  
+- [2026-12-26-Meza-:-un-menu-QR-pour-les-restaurants-de-Lubumbashi,-avec-commande-sur-WhatsApp](https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci)  
 - [2026-12-26-Why-hand-controls-feel-laggy-even-when-the-frame-rate-looks-fine](https://dev.to/markjeff/why-hand-controls-feel-laggy-even-when-the-frame-rate-looks-fine-3bo2)  
+- [2026-12-26-E-invoice-references-in-the-browser,-part-26:-BG-1,-BT-12–BT-19,-CII-TypeCode-50/130,-BR-CL-07-and-44-checks](https://dev.to/ongyeollab/e-invoice-references-in-the-browser-part-26-bg-1-bt-12-bt-19-cii-typecode-50130-br-cl-07-and-4llb)  
+- [2026-12-26-Item-Spotlight:-dragonblood-elixir](https://dev.to/joshua_isla_560439b549285/item-spotlight-dragonblood-elixir-1dk8)  
+- [2026-12-26-How-Browser-Canvas-+-Web-Audio-Powers-Local-Pet-Headbop-Videos-No-Uploads-Required](https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -598,8 +598,8 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
 - [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
+- [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -624,26 +624,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
 - [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
-- [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
 - [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
 - [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
+- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>

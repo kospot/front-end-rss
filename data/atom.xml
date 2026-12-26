@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-26T02:01:35.769Z</updated>
+    <updated>2026-12-26T04:01:39.651Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -138,142 +138,65 @@ https://lightfin.io/
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Node's memory flag saved me 24 MB. A small queue saved over 200 🪣]]></title>
-        <id>https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6</id>
-        <link href="https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6"/>
+        <title type="html"><![CDATA[Your background is part of the controller]]></title>
+        <id>https://dev.to/markjeff/your-background-is-part-of-the-controller-30ba</id>
+        <link href="https://dev.to/markjeff/your-background-is-part-of-the-controller-30ba"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A Backup Script Printed 0 Failed With One of Five Clips Missing and Exited 0: forEach Does Not Wait for async Functions]]></title>
-        <id>https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce</id>
-        <link href="https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce"/>
+        <title type="html"><![CDATA[How to Convert HEX Colors to RGB Using JavaScript]]></title>
+        <id>https://dev.to/toolnestutility/how-to-convert-hex-colors-to-rgb-using-javascript-9fk</id>
+        <link href="https://dev.to/toolnestutility/how-to-convert-hex-colors-to-rgb-using-javascript-9fk"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Slug Generator: How to Turn German and Turkish Titles into Clean 60-Character URLs (Python 3.11 & Node 22)]]></title>
-        <id>https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm</id>
-        <link href="https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm"/>
+        <title type="html"><![CDATA[React Revision Notes: Only the React You Actually Use]]></title>
+        <id>https://dev.to/alamdarpolara/react-revision-notes-only-the-react-you-actually-use-54l1</id>
+        <link href="https://dev.to/alamdarpolara/react-revision-notes-only-the-react-you-actually-use-54l1"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Shipping Three Zero-Dependency HTML5 Browser Games With frame-ancestors Embeds and a Single-File Offline Vault]]></title>
-        <id>https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl</id>
-        <link href="https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl"/>
+        <title type="html"><![CDATA[A Navbar Down the Left Edge That Draws How Far You Have Read: Section Progress in React and Motion]]></title>
+        <id>https://dev.to/deliverwebsite/a-navbar-down-the-left-edge-that-draws-how-far-you-have-read-section-progress-in-react-and-motion-24ho</id>
+        <link href="https://dev.to/deliverwebsite/a-navbar-down-the-left-edge-that-draws-how-far-you-have-read-section-progress-in-react-and-motion-24ho"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Free Zero-Cookie Interactive Missed-Call ROI Calculator Widget for Trade Blogs & SMB Sites (MIT)]]></title>
-        <id>https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329</id>
-        <link href="https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329"/>
+        <title type="html"><![CDATA[How to Encode and Decode URLs in JavaScript Without External Libraries]]></title>
+        <id>https://dev.to/toolnestutility/how-to-encode-and-decode-urls-in-javascript-without-external-libraries-5h58</id>
+        <link href="https://dev.to/toolnestutility/how-to-encode-and-decode-urls-in-javascript-without-external-libraries-5h58"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[When a friend sends a score of 5, whose score is it?]]></title>
-        <id>https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck</id>
-        <link href="https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck"/>
+        <title type="html"><![CDATA[Why Frontier LLMs Miss 2027 Li Chun by 5 Hours — And How to Fix BaZi Four Pillars with a Local Deterministic MCP Server]]></title>
+        <id>https://dev.to/puckmastercaseui/why-frontier-llms-miss-2027-li-chun-by-5-hours-and-how-to-fix-bazi-four-pillars-with-a-local-329k</id>
+        <link href="https://dev.to/puckmastercaseui/why-frontier-llms-miss-2027-li-chun-by-5-hours-and-how-to-fix-bazi-four-pillars-with-a-local-329k"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Arquitectura de una PWA moderna, explicada en un mapa que se presenta solo]]></title>
-        <id>https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322</id>
-        <link href="https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322"/>
+        <title type="html"><![CDATA[Why Blue + Yellow Makes Grey in RGB (and How to Mix Real Subtractive Paint in Vanilla JS)]]></title>
+        <id>https://dev.to/jack_song_638b02c614b3d97/why-blue-yellow-makes-grey-in-rgb-and-how-to-mix-real-subtractive-paint-in-vanilla-js-58oa</id>
+        <link href="https://dev.to/jack_song_638b02c614b3d97/why-blue-yellow-makes-grey-in-rgb-and-how-to-mix-real-subtractive-paint-in-vanilla-js-58oa"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle]]></title>
-        <id>https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941</id>
-        <link href="https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941"/>
+        <title type="html"><![CDATA[Generating Printable PDFs With Zero Dependencies: Text Measurement, Wrapping and Cross-Reference Tables]]></title>
+        <id>https://dev.to/aieras2026/generating-printable-pdfs-with-zero-dependencies-text-measurement-wrapping-and-cross-reference-168e</id>
+        <link href="https://dev.to/aieras2026/generating-printable-pdfs-with-zero-dependencies-text-measurement-wrapping-and-cross-reference-168e"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meza : un menu QR pour les restaurants de Lubumbashi, avec commande sur WhatsApp]]></title>
-        <id>https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci</id>
-        <link href="https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Browser Canvas + Web Audio Powers Local Pet Headbop Videos (No Uploads Required)]]></title>
-        <id>https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe</id>
-        <link href="https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I made a tool that turns a PDF into a 3D book]]></title>
-        <id>https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg</id>
-        <link href="https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One GTM Container, Six Storefronts: a 70-Line Tag Audit That Catches a Shared Analytics Tag Before It Publishes]]></title>
-        <id>https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den</id>
-        <link href="https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From 6,359 changed pixels to zero: testing a scroll-driven video fix]]></title>
-        <id>https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8</id>
-        <link href="https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A URL shortener check: allow only http and https]]></title>
-        <id>https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh</id>
-        <link href="https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Frictionless Clipboard & Paste UX for Web Utilities (Desktop, iOS Safari & Android Chrome)]]></title>
-        <id>https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1</id>
-        <link href="https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cleaning a phone photo of a signature in the browser (no server, ~60 lines of canvas)]]></title>
-        <id>https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb</id>
-        <link href="https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[E-invoice identifiers in the browser, part 27: BT-23 and BT-24 — the rulebook registry, Peppol R001/R004/R007 and 46 checks]]></title>
-        <id>https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7</id>
-        <link href="https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Floating-Point Money Bugs: Lessons From a Cap-Table Audit]]></title>
-        <id>https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4</id>
-        <link href="https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Year-End Contract Auto-Renewal Audit: Catching Silent Notice-Window & Price-Cap Edits (Word vs PDF) in Pure JS]]></title>
-        <id>https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno</id>
-        <link href="https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Dotted tracing letters in plain SVG: a single-stroke font and one dasharray trick]]></title>
-        <id>https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d</id>
-        <link href="https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d"/>
+        <title type="html"><![CDATA[encodeURIComponent vs encodeURI: Why & Splits Your Query String, Why C++ Arrives as Spaces, and When + Means a Space]]></title>
+        <id>https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3</id>
+        <link href="https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -285,9 +208,142 @@ https://lightfin.io/
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[encodeURIComponent vs encodeURI: Why & Splits Your Query String, Why C++ Arrives as Spaces, and When + Means a Space]]></title>
-        <id>https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3</id>
-        <link href="https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3"/>
+        <title type="html"><![CDATA[Dotted tracing letters in plain SVG: a single-stroke font and one dasharray trick]]></title>
+        <id>https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d</id>
+        <link href="https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Year-End Contract Auto-Renewal Audit: Catching Silent Notice-Window & Price-Cap Edits (Word vs PDF) in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno</id>
+        <link href="https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Floating-Point Money Bugs: Lessons From a Cap-Table Audit]]></title>
+        <id>https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4</id>
+        <link href="https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[E-invoice identifiers in the browser, part 27: BT-23 and BT-24 — the rulebook registry, Peppol R001/R004/R007 and 46 checks]]></title>
+        <id>https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7</id>
+        <link href="https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cleaning a phone photo of a signature in the browser (no server, ~60 lines of canvas)]]></title>
+        <id>https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb</id>
+        <link href="https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Frictionless Clipboard & Paste UX for Web Utilities (Desktop, iOS Safari & Android Chrome)]]></title>
+        <id>https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1</id>
+        <link href="https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A URL shortener check: allow only http and https]]></title>
+        <id>https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh</id>
+        <link href="https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From 6,359 changed pixels to zero: testing a scroll-driven video fix]]></title>
+        <id>https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8</id>
+        <link href="https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One GTM Container, Six Storefronts: a 70-Line Tag Audit That Catches a Shared Analytics Tag Before It Publishes]]></title>
+        <id>https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den</id>
+        <link href="https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a tool that turns a PDF into a 3D book]]></title>
+        <id>https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg</id>
+        <link href="https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Browser Canvas + Web Audio Powers Local Pet Headbop Videos (No Uploads Required)]]></title>
+        <id>https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe</id>
+        <link href="https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meza : un menu QR pour les restaurants de Lubumbashi, avec commande sur WhatsApp]]></title>
+        <id>https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci</id>
+        <link href="https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Checking every par with BFS: what 645,120 positions taught me about a flag-flipping puzzle]]></title>
+        <id>https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941</id>
+        <link href="https://dev.to/cx858888prog/checking-every-par-with-bfs-what-645120-positions-taught-me-about-a-flag-flipping-puzzle-3941"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Arquitectura de una PWA moderna, explicada en un mapa que se presenta solo]]></title>
+        <id>https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322</id>
+        <link href="https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When a friend sends a score of 5, whose score is it?]]></title>
+        <id>https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck</id>
+        <link href="https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Free Zero-Cookie Interactive Missed-Call ROI Calculator Widget for Trade Blogs & SMB Sites (MIT)]]></title>
+        <id>https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329</id>
+        <link href="https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shipping Three Zero-Dependency HTML5 Browser Games With frame-ancestors Embeds and a Single-File Offline Vault]]></title>
+        <id>https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl</id>
+        <link href="https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Slug Generator: How to Turn German and Turkish Titles into Clean 60-Character URLs (Python 3.11 & Node 22)]]></title>
+        <id>https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm</id>
+        <link href="https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Backup Script Printed 0 Failed With One of Five Clips Missing and Exited 0: forEach Does Not Wait for async Functions]]></title>
+        <id>https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce</id>
+        <link href="https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Node's memory flag saved me 24 MB. A small queue saved over 200 🪣]]></title>
+        <id>https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6</id>
+        <link href="https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -323,62 +379,6 @@ https://lightfin.io/
         <title type="html"><![CDATA[The Year Every Brand Promised to Solve Your Scrolling Problem]]></title>
         <id>https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/</id>
         <link href="https://www.wired.com/story/expired-tired-wired-anti-doomscrolling-hobbies/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This Is What a Quantum Guitar Sounds Like]]></title>
-        <id>https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/</id>
-        <link href="https://www.wired.com/story/this-is-what-a-quantum-guitar-sounds-like/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why tech made us feel insane this year]]></title>
-        <id>https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/</id>
-        <link href="https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Lightkeeper – a server monitoring and management tool, with MCP support]]></title>
-        <id>https://github.com/kalaksi/lightkeeper/</id>
-        <link href="https://github.com/kalaksi/lightkeeper/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tell HN: Bitbucket deleted my years old repositories without warning]]></title>
-        <id>https://news.ycombinator.com/item?id=51048950</id>
-        <link href="https://news.ycombinator.com/item?id=51048950"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Opus disagreed with my decisions changed my project and lied about it]]></title>
-        <id>https://twitter.com/ky__zo/status/2136193907243286847</id>
-        <link href="https://twitter.com/ky__zo/status/2136193907243286847"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Series of failures caused measles epidemic, killed more than 1400 in Bangladesh]]></title>
-        <id>https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh</id>
-        <link href="https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Perplexity made sessions faster]]></title>
-        <id>https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster</id>
-        <link href="https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Mobaide – Use coding agents on all your computers without SSH]]></title>
-        <id>https://github.com/syrax90/mobaide</id>
-        <link href="https://github.com/syrax90/mobaide"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
