@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-26T00:02:27.118Z</updated>
+    <updated>2026-12-26T02:01:35.769Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,30 +15,51 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Musk Blasts House Democrat as Traitor to the United States over Starlink Probe]]></title>
-        <id>https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/</id>
-        <link href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"/>
+        <title type="html"><![CDATA[How to Lose Friends and Influence Nobody [video]]]></title>
+        <id>https://www.youtube.com/watch?v=VjlLMIqUmxg</id>
+        <link href="https://www.youtube.com/watch?v=VjlLMIqUmxg"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: AI divides technology and society – will that end?]]></title>
-        <id>https://news.ycombinator.com/item?id=51055282</id>
-        <link href="https://news.ycombinator.com/item?id=51055282"/>
+        <title type="html"><![CDATA[In-browser STM32 bare metal Arduino-like IDE]]></title>
+        <id>https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</id>
+        <link href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What goes into making an OS to be Unix compliant certified? (2022)]]></title>
-        <id>https://shapeof.com/archives/2022/1/making_macos_x_unix.html</id>
-        <link href="https://shapeof.com/archives/2022/1/making_macos_x_unix.html"/>
+        <title type="html"><![CDATA[Ask HN: Which non-fiction books or videos have you been enjoying?]]></title>
+        <id>https://news.ycombinator.com/item?id=51056283</id>
+        <link href="https://news.ycombinator.com/item?id=51056283"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hottest AI safety job pays up to $688,000, field still can't hire fast enough]]></title>
-        <id>https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12</id>
-        <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"/>
+        <title type="html"><![CDATA[Mitnc has 24k GitHub stars and over 80 adopters]]></title>
+        <id>https://cyrusradfar.com/thoughts/open-models-existential-imperative</id>
+        <link href="https://cyrusradfar.com/thoughts/open-models-existential-imperative"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Rabbit R1 gets a 'rebirth' with OS3 software overhaul]]></title>
+        <id>https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update</id>
+        <link href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Claude reset burned under 12 hours]]></title>
+        <id>https://news.ycombinator.com/item?id=51055923</id>
+        <link href="https://news.ycombinator.com/item?id=51055923"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[For probabilities, use Fermi numbers, not words (2023)]]></title>
+        <id>https://longform.asmartbear.com/probability-words/</id>
+        <link href="https://longform.asmartbear.com/probability-words/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -50,9 +71,30 @@
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[For probabilities, use Fermi numbers, not words (2023)]]></title>
-        <id>https://longform.asmartbear.com/probability-words/</id>
-        <link href="https://longform.asmartbear.com/probability-words/"/>
+        <title type="html"><![CDATA[Hottest AI safety job pays up to $688,000, field still can't hire fast enough]]></title>
+        <id>https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12</id>
+        <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What goes into making an OS to be Unix compliant certified? (2022)]]></title>
+        <id>https://shapeof.com/archives/2022/1/making_macos_x_unix.html</id>
+        <link href="https://shapeof.com/archives/2022/1/making_macos_x_unix.html"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: AI divides technology and society – will that end?]]></title>
+        <id>https://news.ycombinator.com/item?id=51055282</id>
+        <link href="https://news.ycombinator.com/item?id=51055282"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Musk Blasts House Democrat as Traitor to the United States over Starlink Probe]]></title>
+        <id>https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/</id>
+        <link href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -96,100 +138,51 @@ https://lightfin.io/
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[encodeURIComponent vs encodeURI: Why & Splits Your Query String, Why C++ Arrives as Spaces, and When + Means a Space]]></title>
-        <id>https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3</id>
-        <link href="https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3"/>
+        <title type="html"><![CDATA[Node's memory flag saved me 24 MB. A small queue saved over 200 🪣]]></title>
+        <id>https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6</id>
+        <link href="https://dev.to/timmkal01/nodes-memory-flag-saved-me-24-mb-a-small-queue-saved-over-200-26j6"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bulk-Auditing B2B Domains for llms.txt, GPTBot Rules, DMARC & Tech Stack in Pure Node.js (Zero Browser + MCP Ready)]]></title>
-        <id>https://dev.to/donnbl/bulk-auditing-b2b-domains-for-llmstxt-gptbot-rules-dmarc-tech-stack-in-pure-nodejs-zero-1m08</id>
-        <link href="https://dev.to/donnbl/bulk-auditing-b2b-domains-for-llmstxt-gptbot-rules-dmarc-tech-stack-in-pure-nodejs-zero-1m08"/>
+        <title type="html"><![CDATA[A Backup Script Printed 0 Failed With One of Five Clips Missing and Exited 0: forEach Does Not Wait for async Functions]]></title>
+        <id>https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce</id>
+        <link href="https://dev.to/superfunicular/a-backup-script-printed-0-failed-with-one-of-five-clips-missing-and-exited-0-foreach-does-not-wait-4bce"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dotted tracing letters in plain SVG: a single-stroke font and one dasharray trick]]></title>
-        <id>https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d</id>
-        <link href="https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d"/>
+        <title type="html"><![CDATA[Slug Generator: How to Turn German and Turkish Titles into Clean 60-Character URLs (Python 3.11 & Node 22)]]></title>
+        <id>https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm</id>
+        <link href="https://dev.to/meng_meng_56f17e28e55f140/slug-generator-how-to-turn-german-and-turkish-titles-into-clean-60-character-urls-python-311--42dm"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Year-End Contract Auto-Renewal Audit: Catching Silent Notice-Window & Price-Cap Edits (Word vs PDF) in Pure JS]]></title>
-        <id>https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno</id>
-        <link href="https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno"/>
+        <title type="html"><![CDATA[Shipping Three Zero-Dependency HTML5 Browser Games With frame-ancestors Embeds and a Single-File Offline Vault]]></title>
+        <id>https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl</id>
+        <link href="https://dev.to/riverbuilds/shipping-three-zero-dependency-html5-browser-games-with-frame-ancestors-embeds-and-a-single-file-3nhl"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Floating-Point Money Bugs: Lessons From a Cap-Table Audit]]></title>
-        <id>https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4</id>
-        <link href="https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4"/>
+        <title type="html"><![CDATA[Free Zero-Cookie Interactive Missed-Call ROI Calculator Widget for Trade Blogs & SMB Sites (MIT)]]></title>
+        <id>https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329</id>
+        <link href="https://dev.to/aireceptionists/free-zero-cookie-interactive-missed-call-roi-calculator-widget-for-trade-blogs-smb-sites-mit-2329"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[E-invoice identifiers in the browser, part 27: BT-23 and BT-24 — the rulebook registry, Peppol R001/R004/R007 and 46 checks]]></title>
-        <id>https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7</id>
-        <link href="https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7"/>
+        <title type="html"><![CDATA[When a friend sends a score of 5, whose score is it?]]></title>
+        <id>https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck</id>
+        <link href="https://dev.to/vic_65/when-a-friend-sends-a-score-of-5-whose-score-is-it-2kck"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cleaning a phone photo of a signature in the browser (no server, ~60 lines of canvas)]]></title>
-        <id>https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb</id>
-        <link href="https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Frictionless Clipboard & Paste UX for Web Utilities (Desktop, iOS Safari & Android Chrome)]]></title>
-        <id>https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1</id>
-        <link href="https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A URL shortener check: allow only http and https]]></title>
-        <id>https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh</id>
-        <link href="https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[From 6,359 changed pixels to zero: testing a scroll-driven video fix]]></title>
-        <id>https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8</id>
-        <link href="https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One GTM Container, Six Storefronts: a 70-Line Tag Audit That Catches a Shared Analytics Tag Before It Publishes]]></title>
-        <id>https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den</id>
-        <link href="https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I made a tool that turns a PDF into a 3D book]]></title>
-        <id>https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg</id>
-        <link href="https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Browser Canvas + Web Audio Powers Local Pet Headbop Videos (No Uploads Required)]]></title>
-        <id>https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe</id>
-        <link href="https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meza : un menu QR pour les restaurants de Lubumbashi, avec commande sur WhatsApp]]></title>
-        <id>https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci</id>
-        <link href="https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci"/>
+        <title type="html"><![CDATA[Arquitectura de una PWA moderna, explicada en un mapa que se presenta solo]]></title>
+        <id>https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322</id>
+        <link href="https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -201,9 +194,100 @@ https://lightfin.io/
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Arquitectura de una PWA moderna, explicada en un mapa que se presenta solo]]></title>
-        <id>https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322</id>
-        <link href="https://dev.to/fernando_castro/arquitectura-de-una-pwa-moderna-explicada-en-un-mapa-que-se-presenta-solo-1322"/>
+        <title type="html"><![CDATA[Meza : un menu QR pour les restaurants de Lubumbashi, avec commande sur WhatsApp]]></title>
+        <id>https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci</id>
+        <link href="https://dev.to/mrsizzy/meza-un-menu-qr-pour-les-restaurants-de-lubumbashi-avec-commande-sur-whatsapp-kci"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Browser Canvas + Web Audio Powers Local Pet Headbop Videos (No Uploads Required)]]></title>
+        <id>https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe</id>
+        <link href="https://dev.to/xjtumj/how-browser-canvas-web-audio-powers-local-pet-headbop-videos-no-uploads-required-3cfe"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a tool that turns a PDF into a 3D book]]></title>
+        <id>https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg</id>
+        <link href="https://dev.to/saidmounaim/i-made-a-tool-that-turns-a-pdf-into-a-3d-book-22mg"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One GTM Container, Six Storefronts: a 70-Line Tag Audit That Catches a Shared Analytics Tag Before It Publishes]]></title>
+        <id>https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den</id>
+        <link href="https://dev.to/growthmktg/one-gtm-container-six-storefronts-a-70-line-tag-audit-that-catches-a-shared-analytics-tag-before-den"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From 6,359 changed pixels to zero: testing a scroll-driven video fix]]></title>
+        <id>https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8</id>
+        <link href="https://dev.to/sajadp/from-6359-changed-pixels-to-zero-testing-a-scroll-driven-video-fix-2ii8"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A URL shortener check: allow only http and https]]></title>
+        <id>https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh</id>
+        <link href="https://dev.to/shipstackai/a-url-shortener-check-allow-only-http-and-https-1ekh"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Frictionless Clipboard & Paste UX for Web Utilities (Desktop, iOS Safari & Android Chrome)]]></title>
+        <id>https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1</id>
+        <link href="https://dev.to/md_monir_hossain/building-a-frictionless-clipboard-paste-ux-for-web-utilities-desktop-ios-safari-android-5el1"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cleaning a phone photo of a signature in the browser (no server, ~60 lines of canvas)]]></title>
+        <id>https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb</id>
+        <link href="https://dev.to/torestor24/cleaning-a-phone-photo-of-a-signature-in-the-browser-no-server-60-lines-of-canvas-4djb"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[E-invoice identifiers in the browser, part 27: BT-23 and BT-24 — the rulebook registry, Peppol R001/R004/R007 and 46 checks]]></title>
+        <id>https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7</id>
+        <link href="https://dev.to/ongyeollab/e-invoice-identifiers-in-the-browser-part-27-bt-23-and-bt-24-the-rulebook-registry-peppol-43l7"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Floating-Point Money Bugs: Lessons From a Cap-Table Audit]]></title>
+        <id>https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4</id>
+        <link href="https://dev.to/_2d088e5c30395460d5475/floating-point-money-bugs-lessons-from-a-cap-table-audit-32f4"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Year-End Contract Auto-Renewal Audit: Catching Silent Notice-Window & Price-Cap Edits (Word vs PDF) in Pure JS]]></title>
+        <id>https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno</id>
+        <link href="https://dev.to/mscsupport2026lab/year-end-contract-auto-renewal-audit-catching-silent-notice-window-price-cap-edits-word-vs-pdf-2pno"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dotted tracing letters in plain SVG: a single-stroke font and one dasharray trick]]></title>
+        <id>https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d</id>
+        <link href="https://dev.to/sightwordsworksheets/dotted-tracing-letters-in-plain-svg-a-single-stroke-font-and-one-dasharray-trick-4b5d"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bulk-Auditing B2B Domains for llms.txt, GPTBot Rules, DMARC & Tech Stack in Pure Node.js (Zero Browser + MCP Ready)]]></title>
+        <id>https://dev.to/donnbl/bulk-auditing-b2b-domains-for-llmstxt-gptbot-rules-dmarc-tech-stack-in-pure-nodejs-zero-1m08</id>
+        <link href="https://dev.to/donnbl/bulk-auditing-b2b-domains-for-llmstxt-gptbot-rules-dmarc-tech-stack-in-pure-nodejs-zero-1m08"/>
+        <updated>2026-12-25T16:00:00.000Z</updated>
+        <published>2026-12-25T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[encodeURIComponent vs encodeURI: Why & Splits Your Query String, Why C++ Arrives as Spaces, and When + Means a Space]]></title>
+        <id>https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3</id>
+        <link href="https://dev.to/gingertool/encodeuricomponent-vs-encodeuri-why-splits-your-query-string-why-c-arrives-as-spaces-and-55f3"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
@@ -257,128 +341,44 @@ https://lightfin.io/
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Case for Selling Chips to China, with ASML's Christophe Fouquet [video]]]></title>
-        <id>https://www.youtube.com/watch?v=NpsUhS7Mi5w</id>
-        <link href="https://www.youtube.com/watch?v=NpsUhS7Mi5w"/>
+        <title type="html"><![CDATA[Show HN: Lightkeeper – a server monitoring and management tool, with MCP support]]></title>
+        <id>https://github.com/kalaksi/lightkeeper/</id>
+        <link href="https://github.com/kalaksi/lightkeeper/"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: DataFluxor – SEO, Etsy research and scraping tools with an MCP server]]></title>
-        <id>https://datafluxor.com</id>
-        <link href="https://datafluxor.com"/>
+        <title type="html"><![CDATA[Tell HN: Bitbucket deleted my years old repositories without warning]]></title>
+        <id>https://news.ycombinator.com/item?id=51048950</id>
+        <link href="https://news.ycombinator.com/item?id=51048950"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Windows 11 Could Get Native NVMe Support]]></title>
-        <id>https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027</id>
-        <link href="https://www.techpowerup.com/356102/windows-11-could-get-native-nvme-support-in-early-2027"/>
+        <title type="html"><![CDATA[Opus disagreed with my decisions changed my project and lied about it]]></title>
+        <id>https://twitter.com/ky__zo/status/2136193907243286847</id>
+        <link href="https://twitter.com/ky__zo/status/2136193907243286847"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Oxium – open-source, Rust-powered mobile automation engine]]></title>
-        <id>https://github.com/mstieblov/oxium</id>
-        <link href="https://github.com/mstieblov/oxium"/>
+        <title type="html"><![CDATA[Series of failures caused measles epidemic, killed more than 1400 in Bangladesh]]></title>
+        <id>https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh</id>
+        <link href="https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zig: More Permissive Assignment Expression Grammar]]></title>
-        <id>https://ziglang.org/devlog/2026/#2026-12-21</id>
-        <link href="https://ziglang.org/devlog/2026/#2026-12-21"/>
+        <title type="html"><![CDATA[How Perplexity made sessions faster]]></title>
+        <id>https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster</id>
+        <link href="https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[imsg: Pure-Rust iMessage protocol client, CLI, and protocol cookbook]]></title>
-        <id>https://github.com/ehmo/imsg</id>
-        <link href="https://github.com/ehmo/imsg"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance]]></title>
-        <id>https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance</id>
-        <link href="https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: A free, customizable toy line for 3D printing]]></title>
-        <id>https://printmytoy.app</id>
-        <link href="https://printmytoy.app"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Santa is in town with gifts, resetting Gemini quota on Antigravity]]></title>
-        <id>https://twitter.com/_mohansolo/status/2136233307503525904</id>
-        <link href="https://twitter.com/_mohansolo/status/2136233307503525904"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WinRust: Windows in Rust]]></title>
-        <id>https://github.com/HuhDept/WinRust</id>
-        <link href="https://github.com/HuhDept/WinRust"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Metadeception: The truth about oz pearlman [video]]]></title>
-        <id>https://www.youtube.com/watch?v=FnwcU-XDyJ4</id>
-        <link href="https://www.youtube.com/watch?v=FnwcU-XDyJ4"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A real fruit-fly connectome plays Super Mario Bros [video]]]></title>
-        <id>https://www.youtube.com/watch?v=KbBN0ZwgkIc</id>
-        <link href="https://www.youtube.com/watch?v=KbBN0ZwgkIc"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: GPU cloud rental prices as open JSON and a keyless MCP server]]></title>
-        <id>https://github.com/connormatthewdouglas/agent-work-stack-deals</id>
-        <link href="https://github.com/connormatthewdouglas/agent-work-stack-deals"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Implementing post-quantum passkeys with ML-DSA-87 and ECDSA]]></title>
-        <id>https://github.com/locke-inc/open-passkey</id>
-        <link href="https://github.com/locke-inc/open-passkey"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The IETF is revising its standards process]]></title>
-        <id>https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/</id>
-        <link href="https://datatracker.ietf.org/doc/draft-ietf-procon-2026bis/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Things to Know about ElevenAgents [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Jve84wTiwgg</id>
-        <link href="https://www.youtube.com/watch?v=Jve84wTiwgg"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How much time do you spend fixing SEO issues?]]></title>
-        <id>https://strideinnovate.com/</id>
-        <link href="https://strideinnovate.com/"/>
-        <updated>2026-12-24T16:00:00.000Z</updated>
-        <published>2026-12-24T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Belgian Anti-Piracy Orders Demand Visitor Logs, ID Documents and Call Records]]></title>
-        <id>https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/</id>
-        <link href="https://torrentfreak.com/belgian-anti-piracy-orders-demand-visitor-logs-id-documents-and-call-records/"/>
+        <title type="html"><![CDATA[Show HN: Mobaide – Use coding agents on all your computers without SSH]]></title>
+        <id>https://github.com/syrax90/mobaide</id>
+        <link href="https://github.com/syrax90/mobaide"/>
         <updated>2026-12-24T16:00:00.000Z</updated>
         <published>2026-12-24T16:00:00.000Z</published>
     </entry>
