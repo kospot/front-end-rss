@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-26 23:02:28。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-27 06:02:01。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -34,5 +34,4 @@
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government) 
 - [2026-12-26-What-are-the-disadvantages-of-LLMs-or-AI?-Why-so-few-people-are-talking-them?](https://news.ycombinator.com/item?id=51057847) 
 - [2026-12-23-Ivanti-pulls-its-IT-service-management-cloud-offline-after-AI-powered-attack](https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108) 
-- [2026-11-27-The-AI-labs-are-rumored-to-have-results-relevant-to-crypto](https://twitter.com/secparam/status/2126079107817787693) 
 - [2026-12-16-Vanta-lays-off-16%-of-staff,-CEO-says-company-got-more-sluggish-as-it-grew](https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/) 
