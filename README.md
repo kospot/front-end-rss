@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-27 23:01:56，:rocket: 更新条数: +2984， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-28 06:02:04，:rocket: 更新条数: +2974， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -46,10 +46,10 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)![](/assets/dot.png)   
 - [Wired](#wired)  
-- [Engadget](#engadget)![](/assets/dot.png)   
+- [Engadget](#engadget)  
 - [少数派](#少数派)  
 
 ## 文章链接
@@ -114,7 +114,6 @@
 - [2026-12-02-Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)  
 - [2026-12-02-alpha](https://css-tricks.com/almanac/functions/a/alpha/)  
 - [2026-11-30-CSS-timeline-scope:-One-Scroll,-Multiple-Carousels](https://css-tricks.com/css-timeline-scope-multiple-carousels/)  
-- [2026-11-28-Using-light-dark-without-getting-caught-out](https://css-tricks.com/using-light-dark-without-getting-caught-out/)  
 - [......【查看更多】......](/details/CSS-Tricks.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -249,26 +248,26 @@
 </summary>
 
 
-- [2026-12-27-Why-OpenAI's-Safety-Case-Update-API-Costs-Break-SaaS-Budgets](https://dev.to/guang_diyuzhi_74b0fec2c09/why-openais-safety-case-update-api-costs-break-saas-budgets-45p8)  
-- [2026-12-27-Generate-OG-images-at-build-time-with-Satori:-one-template,-every-page](https://dev.to/edgrows/generate-og-images-at-build-time-with-satori-one-template-every-page-384h)  
-- [2026-12-27-Why-sed-Regex-Breaks-on-Unicode-Writing-and-JS-Fixes](https://dev.to/mayaalverez/why-sed-regex-breaks-on-unicode-writing-and-js-fixes-1ol8)  
-- [2026-12-27-My-first-Reddit-ads:-9-clicks,-and-only-2-showed-up-in-my-analytics](https://dev.to/thomashamiltonsmith/my-first-reddit-ads-9-clicks-and-only-2-showed-up-in-my-analytics-cfn)  
-- [2026-12-27-Nature-Login-Page-HTML-CSS:-Rice-Field-Background](https://dev.to/insidethediv/nature-login-page-html-css-rice-field-background-li4)  
-- [2026-12-27-My-cozy-game-asked-for-1,370-sound-effects-a-minute](https://dev.to/berat_yurgiden/my-cozy-game-asked-for-1370-sound-effects-a-minute-5cdm)  
-- [2026-12-27-I-Built-the-Merit-List-My-Board-Never-Published](https://dev.to/asmitsr/i-built-the-merit-list-my-board-never-published-h2m)  
-- [2026-12-27-How-We-Built-100%-Browser-Side-PDF-Signing-&amp;-Transparent-Stamp-Extraction-with-Zero-Server-Uploads](https://dev.to/vanza_labs_500b63e1a4b943/how-we-built-100-browser-side-pdf-signing-transparent-stamp-extraction-with-zero-server-uploads-2893)  
-- [2026-12-27-Your-Bundler-Hid-the-Source-Map-Comment.-The-.map-File-Is-Still-Public:-A-CI-Check-for-Exposed-Source-Maps](https://dev.to/hackerme/your-bundler-hid-the-source-map-comment-the-map-file-is-still-public-a-ci-check-for-exposed-1ng3)  
-- [2026-12-27-Quiet-Hand-•-Can-a-breath-help-you-paint-a-straighter-waterline?](https://dev.to/kuma0128/quiet-hand-can-a-breath-help-you-paint-a-straighter-waterline-4gek)  
-- [2026-12-27-A-Ctrl+K-command-palette-in-vanilla-JavaScript:-views,-records-and-actions-in-one-search](https://dev.to/hero_brian_e87c52f044251e/a-ctrlk-command-palette-in-vanilla-javascript-views-records-and-actions-in-one-search-2623)  
-- [2026-12-27-Why-Scale-Free-Macro-Tracking-Breaks-And-the-Math-Fix](https://dev.to/nadiapatel_fitsums/why-scale-free-macro-tracking-breaks-and-the-math-fix-2haa)  
-- [2026-12-27-One-bad-rule-can-switch-off-all-your-header-rules-in-a-Chrome-extension-declarativeNetRequest-is-all-or-nothing](https://dev.to/volutiontech/one-bad-rule-can-switch-off-all-your-header-rules-in-a-chrome-extension-declarativenetrequest-is-35jc)  
-- [2026-12-27-Two-XSS-Bugs-This-Week-Came-From-the-Same-Line-of-Code.-Here's-the-Safe-Way-to-Put-User-HTML-on-a-Page](https://dev.to/harsh_navadiya/two-xss-bugs-this-week-came-from-the-same-line-of-code-heres-the-safe-way-to-put-user-html-on-a-4men)  
-- [2026-12-27-Why-Amazon-Seller-Central-Silently-Drops-EU-Backend-Keywords-Past-249-UTF-8-Bytes-and-4-Main-Image-Traps](https://dev.to/abduraman_umerov/why-amazon-seller-central-silently-drops-eu-backend-keywords-past-249-utf-8-bytes-and-4-main-image-56mk)  
-- [2026-12-27-A-File-Converter-on-npm-Let-Users-Run-Commands-on-the-Server.-Here's-the-One-Line-Habit-That-Prevents-It](https://dev.to/harsh_navadiya/a-file-converter-on-npm-let-users-run-commands-on-the-server-heres-the-one-line-habit-that-51e7)  
-- [2026-12-27-Show-Dev:-MarginCommand-—-Local-Browser-Calculator-for-Software-Agency-Retainer-Margins-&amp;-True-Break-Even-ROAS](https://dev.to/shiero_bts/show-dev-margincommand-local-browser-calculator-for-software-agency-retainer-margins-true-38p5)  
-- [2026-12-27-I-Built-a-Free,-Zero-Install-Tamil-Bible-&amp;-Song-Presenter-for-Churches-Dual-Screen,-Offline-Ready,-Pure-HTML/JS](https://dev.to/navinraj/i-built-a-free-zero-install-tamil-bible-song-presenter-for-churches-dual-screen-offline-ready-5240)  
-- [2026-12-27-Two-things-I-got-wrong-when-I-made-GitHub-history-play-as-a-video](https://dev.to/shtefcs/two-things-i-got-wrong-when-i-made-github-history-play-as-a-video-24n4)  
-- [2026-12-27-Server-Side-GTM-Explained:-Move-Your-Tracking-Off-the-Browser-Without-Breaking-It](https://dev.to/rubel_hasan_rokib/server-side-gtm-explained-move-your-tracking-off-the-browser-without-breaking-it-2689)  
+- [2026-12-28-Use-requestSubmit-When-You-Need-the-Normal-Form-Submission-Path](https://dev.to/midonesti/use-requestsubmit-when-you-need-the-normal-form-submission-path-3k0b) ![](/assets/new.png)  
+- [2026-12-28-Five-ways-a-website-checker-can-wrongly-say-your-site-is-down](https://dev.to/pilgrim_39/five-ways-a-website-checker-can-wrongly-say-your-site-is-down-5cf2) ![](/assets/new.png)  
+- [2026-12-28-Find-Duplicate-HTML-IDs-Before-Debugging-a-Label-That-Targets-the-Wrong-Input](https://dev.to/midonesti/find-duplicate-html-ids-before-debugging-a-label-that-targets-the-wrong-input-2pe6) ![](/assets/new.png)  
+- [2026-12-28-Validate-a-Numeric-Input-Before-Converting-Its-Value-Into-a-Calculation](https://dev.to/midonesti/validate-a-numeric-input-before-converting-its-value-into-a-calculation-15ac) ![](/assets/new.png)  
+- [2026-12-28-How-to-stop-an-AI-coding-agent-from-running-git-push-or-reading-your-.env](https://dev.to/bytekiln/how-to-stop-an-ai-coding-agent-from-running-git-push-or-reading-your-env-3o95) ![](/assets/new.png)  
+- [2026-12-28-How-far-can-CSS-take-a-Web-Component?-I-tried-it-with-Slovakia’s-IDSK-design-system](https://dev.to/lencys/how-far-can-css-take-a-web-component-i-tried-it-with-slovakias-idsk-design-system-k3) ![](/assets/new.png)  
+- [2026-12-28-My-'Export-CSV'-Button-Exports-the-First-Fifty-Calls.-Then-the-Commas-Break-the-Rows.](https://dev.to/nabeelbaghoor/my-export-csv-button-exports-the-first-fifty-calls-then-the-commas-break-the-rows-23jh) ![](/assets/new.png)  
+- [2026-12-28-Panchang-Explained:-Tithi,-Nakshatra,-Yoga-and-Auspicious-Timings](https://dev.to/rohan_singh_2e5b8c9749af4/panchang-explained-tithi-nakshatra-yoga-and-auspicious-timings-18p7) ![](/assets/new.png)  
+- [2026-12-28-Mayfly:-a-game-where-one-life-lasts-300-of-your-own-heartbeats](https://dev.to/piyush_prajapati_272baa78/mayfly-a-game-where-one-life-lasts-300-of-your-own-heartbeats-45p6) ![](/assets/new.png)  
+- [2026-12-28-Binary-search-looks-easy.-Here-are-3-ways-it-breaks.](https://dev.to/binarysenseiii/binary-search-looks-easy-here-are-3-ways-it-breaks-3pnl) ![](/assets/new.png)  
+- [2026-12-28-Render-a-Returned-Message-as-Text-Unless-You-Intentionally-Need-Trusted-HTML](https://dev.to/midonesti/render-a-returned-message-as-text-unless-you-intentionally-need-trusted-html-3fl2) ![](/assets/new.png)  
+- [2026-12-28-Hover-and-press-F:-adding-a-no-right-click-flag-to-a-canvas-minesweeper-style-game](https://dev.to/cx858888prog/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesweeper-style-game-1den) ![](/assets/new.png)  
+- [2026-12-27-How-to-knock-down-a-building-in-a-browser-tab-without-a-physics-engine](https://dev.to/shootshootbang/how-to-knock-down-a-building-in-a-browser-tab-without-a-physics-engine-370)  
+- [2026-12-27-We-stopped-hunting-for-z-fighting-by-eye](https://dev.to/jsoncrew/we-stopped-hunting-for-z-fighting-by-eye-2523)  
+- [2026-12-27-Building-a-100%-Browser-Local-HTML5-Canvas-Eyebrow-Symmetry-Mapper-&amp;-ASMR-Physics-Salonshowdev](https://dev.to/douglee/building-a-100-browser-local-html5-canvas-eyebrow-symmetry-mapper-asmr-physics-salonshowdev-508a)  
+- [2026-12-27-How-I-Built-100-Free-Instant-Play-HTML5-Browser-Games-on-Cloudflare-Pages-+-D1](https://dev.to/wwerrss/how-i-built-100-free-instant-play-html5-browser-games-on-cloudflare-pages-d1-40ip)  
+- [2026-12-27-Why-a-paint-bucket-should-leave-6,317-pixels-blank](https://dev.to/_e4aae51541f4c5468758fb/why-a-paint-bucket-should-leave-6317-pixels-blank-314h)  
+- [2026-12-27-Your-coding-agent-can-enter-a-tank-ladder-by-itself-—-no-signup-form](https://dev.to/musangking/your-coding-agent-can-enter-a-tank-ladder-by-itself-no-signup-form-5aj9)  
+- [2026-12-27-Keep-quotation-totals-exact:-parse-decimal-money-into-BigInt](https://dev.to/edip_tark_kaya/keep-quotation-totals-exact-parse-decimal-money-into-bigint-5472)  
+- [2026-12-27-How-I-Built-a-Full-Resolution-Browser-AI-Background-Remover-Without-COOP/COEP-Headers](https://dev.to/specandcalc/how-i-built-a-full-resolution-browser-ai-background-remover-without-coopcoep-headers-51h1)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -391,7 +390,6 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 - [2026-12-10-美团-LongCat-2.5-正式开源：从看见，到抵达](https://tech.meituan.com/2026/11/10/Meituan-LongCat-2.5-Open-Source.html)  
 - [2026-12-03-从代码生成到可信交付：美团-AIDE-数据研发-Agent-实践](https://tech.meituan.com/2026/12/03/Agent-AIDE-in-meituan.html)  
 - [2026-12-03-美团正式发布-LongCat-2.5：面向智能体任务的原生多模态模型](https://tech.meituan.com/2026/11/02/Meituan-LongCat-2.5.html)  
-- [2026-11-28-如何在“不能出错”的系统里使用-AI-Coding？分布式存储实践与边界](https://tech.meituan.com/2026/10/29/AI-Coding-IN-Distributed-Storage-System.html)  
 - [......【查看更多】......](/details/美团技术团队.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -562,26 +560,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-27-Your-AI-Platform’s-Customers-Share-One-KV-Cache-by-Default](https://pub.towardsai.net/your-ai-platforms-customers-share-one-kv-cache-by-default-523120ded953?source=rss----98111c9905da---4)  
-- [2026-12-27-Inside-OpenCode-2](https://pub.towardsai.net/inside-opencode-2-0cf76886478a?source=rss----98111c9905da---4)  
-- [2026-12-27-The-Naive-Detective-Inside-Your-Inbox:-Naive-Bayes-Explained](https://pub.towardsai.net/the-naive-detective-inside-your-inbox-naive-bayes-explained-77e591bb42dd?source=rss----98111c9905da---4)  
-- [2026-12-27-How-AI-Turns-Random-Noise-Into-Images:-The-Mathematics-of-Diffusion-Models](https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss----98111c9905da---4)  
-- [2026-12-27-Prime-Numbers:-The-Mathematics-That-Makes-Encryption-Possible](https://pub.towardsai.net/prime-numbers-the-mathematics-that-makes-encryption-possible-0ec73474ff89?source=rss----98111c9905da---4)  
-- [2026-12-27-781-MB-to-156-KB-per-Layer:-How-Mamba-Replaces-the-KV-Cache](https://pub.towardsai.net/781-mb-to-156-kb-per-layer-how-mamba-replaces-the-kv-cache-32739bc966f9?source=rss----98111c9905da---4)  
-- [2026-12-27-I-Hid-Instructions-in-Web-Pages.-My-Agent-Followed-Most-of-Them](https://pub.towardsai.net/i-hid-instructions-in-web-pages-my-agent-followed-most-of-them-78674d9e0e98?source=rss----98111c9905da---4)  
-- [2026-12-27-Which-Claude-Model-for-Which-Coding-Task](https://pub.towardsai.net/which-claude-model-for-which-coding-task-29294ba46172?source=rss----98111c9905da---4)  
-- [2026-12-27-KV-Cache-and-Inference-Optimization:-Making-LLM-Generation-Faster](https://pub.towardsai.net/kv-cache-and-inference-optimization-making-llm-generation-faster-cc0e15a689c3?source=rss----98111c9905da---4)  
-- [2026-12-27-How-I-tested-two-AI-security-models-I-trained-on-Colab](https://pub.towardsai.net/how-i-tested-two-ai-security-models-i-trained-on-colab-0c777d5cdb21?source=rss----98111c9905da---4)  
-- [2026-12-27-AI-Didn’t-Trick-You.-It-Out-Talked-You.](https://pub.towardsai.net/ai-didnt-trick-you-it-out-talked-you-8fc8060ede25?source=rss----98111c9905da---4)  
-- [2026-12-27-Orchestrating-Claude-Code-Subagents-with-a-Coordinator](https://pub.towardsai.net/orchestrating-claude-code-subagents-with-a-coordinator-94d394ee87a7?source=rss----98111c9905da---4)  
-- [2026-12-27-What-Is-Spatial-Intelligence?-A-Map-of-a-Field-That-Grew-Up-in-Pieces](https://pub.towardsai.net/what-is-spatial-intelligence-a-map-of-a-field-that-grew-up-in-pieces-266d486cf42f?source=rss----98111c9905da---4)  
-- [2026-12-27-AI-and-Tech-Wrapped-2026:-The-Year-Models-Left-the-Chat-Window](https://pub.towardsai.net/ai-and-tech-wrapped-2026-the-year-models-left-the-chat-window-b541babf2da2?source=rss----98111c9905da---4)  
-- [2026-12-27-Qwen4’s-First-Open-Model-Fits-on-a-24-GB-GPU.-Should-Your-Team-Go-Local?](https://pub.towardsai.net/qwen4s-first-open-model-fits-on-a-24-gb-gpu-should-your-team-go-local-ab7325e45531?source=rss----98111c9905da---4)  
-- [2026-12-27-Four-Days-With-Claude-Opus-5.6-on-Everyday-Creative-Work](https://pub.towardsai.net/four-days-with-claude-opus-5-6-on-everyday-creative-work-b39dafa8dd99?source=rss----98111c9905da---4)  
-- [2026-12-27-Don’t-install-AI-skills-before-you-do-this](https://pub.towardsai.net/dont-install-ai-skills-before-you-do-this-4afbdd55a854?source=rss----98111c9905da---4)  
-- [2026-12-27-The-AI-Industry-Is-Moving-Towards-Recursive-Self-Improvement-RSI](https://pub.towardsai.net/the-ai-industry-is-moving-towards-recursive-self-improvement-rsi-772fa3df3bdc?source=rss----98111c9905da---4)  
-- [2026-12-27-Knowledge-Graph-in-Python:-Extracting-Entities-and-Relationships-From-Text-Using-a-Local-LLM](https://pub.towardsai.net/knowledge-graph-in-python-extracting-entities-and-relationships-from-text-using-a-local-llm-c0407d309051?source=rss----98111c9905da---4)  
+- [2026-12-28-2027-Will-Be-an-Insane-Year-for-AI](https://pub.towardsai.net/2027-will-be-an-insane-year-for-ai-6c6bf49a7f20?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-Stop-Wasting-$$-on-the-Wrong-Claude-Certification:-Developer-vs.-Architect-Tracks](https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-This-Robot-AI-Can-Cook-Dinner-in-a-Kitchen-It-Has-Never-Seen](https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-How-to-Build-Evals-That-Actually-Improve-Your-AI-Agents-with-Hamel-Husain](https://pub.towardsai.net/how-to-build-evals-that-actually-improve-your-ai-agents-with-hamel-husain-a7bc90561258?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-Your-Prompt-Is-Not-a-Policy.-Your-Agent-Will-Prove-It](https://pub.towardsai.net/your-prompt-is-not-a-policy-your-agent-will-prove-it-152aedc03819?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-MCP-Has-No-Sessions-Now.-Here’s-Where-Your-State-Goes.](https://pub.towardsai.net/mcp-has-no-sessions-now-heres-where-your-state-goes-923e88a0e568?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-28-Your-AI-Agent-Remembers-Everything.-It-Rarely-Checks.](https://pub.towardsai.net/your-ai-agent-remembers-everything-it-rarely-checks-703e6ad93242?source=rss----98111c9905da---4) ![](/assets/new.png)  
+- [2026-12-27-70-AI-Agents-Built-a-Slow-JavaScript-Engine.-OpenAI-Wants-It-Anyway.](https://pub.towardsai.net/70-ai-agents-built-a-slow-javascript-engine-openai-wants-it-anyway-6907183a6af2?source=rss----98111c9905da---4)  
+- [2026-12-27-Multi-Agent-Architecture-Patterns:-Evaluator-Optimizer-vs.-Router-Workers](https://pub.towardsai.net/multi-agent-architecture-patterns-evaluator-optimizer-vs-router-workers-e91c0f3d1048?source=rss----98111c9905da---4)  
+- [2026-12-27-What-to-Read-in-a-PDF-Before-You-Build-RAG-on-It](https://pub.towardsai.net/beyond-extract-text-the-two-layers-of-a-pdf-that-drive-rag-quality-764ea9ec2fe8?source=rss----98111c9905da---4)  
+- [2026-12-27-Parse-PDFs-for-RAG-on-Your-Own-Machine-with-Docling](https://pub.towardsai.net/parse-pdfs-for-rag-on-your-own-machine-with-docling-298b01fdd243?source=rss----98111c9905da---4)  
+- [2026-12-27-Make-PDF-Charts-Searchable-for-RAG-with-a-Vision-LLM](https://pub.towardsai.net/make-pdf-charts-searchable-for-rag-with-a-vision-llm-14fd7d59c376?source=rss----98111c9905da---4)  
+- [2026-12-27-PDF-Heading-Detection-for-RAG-Without-a-Table-of-Contents](https://pub.towardsai.net/pdf-heading-detection-for-rag-without-a-table-of-contents-d69681938b23?source=rss----98111c9905da---4)  
+- [2026-12-27-What’s-the-Biggest-Risk-With-AI-Right-Now:-Job-Loss,-Deepfakes,-Runaway-Agents-or-Something-Else?](https://pub.towardsai.net/whats-the-biggest-risk-with-ai-right-now-job-loss-deepfakes-runaway-agents-or-something-else-4aa798cbb519?source=rss----98111c9905da---4)  
+- [2026-12-27-Notion-as-Shared-Memory-for-All-My-AI-Agents](https://pub.towardsai.net/notion-as-shared-memory-for-all-my-ai-agents-2f753b2070fe?source=rss----98111c9905da---4)  
 - [2026-12-27-Your-Tickets-Say-“Fixed.”-Your-AI-Agent-Needs-the-Rest-of-the-Sentence](https://pub.towardsai.net/ticket-closing-notes-ai-agents-search-e616c150ba6a?source=rss----98111c9905da---4)  
+- [2026-12-27-Knowledge-Graph-in-Python:-Extracting-Entities-and-Relationships-From-Text-Using-a-Local-LLM](https://pub.towardsai.net/knowledge-graph-in-python-extracting-entities-and-relationships-from-text-using-a-local-llm-c0407d309051?source=rss----98111c9905da---4)  
+- [2026-12-27-The-AI-Industry-Is-Moving-Towards-Recursive-Self-Improvement-RSI](https://pub.towardsai.net/the-ai-industry-is-moving-towards-recursive-self-improvement-rsi-772fa3df3bdc?source=rss----98111c9905da---4)  
+- [2026-12-27-Don’t-install-AI-skills-before-you-do-this](https://pub.towardsai.net/dont-install-ai-skills-before-you-do-this-4afbdd55a854?source=rss----98111c9905da---4)  
+- [2026-12-27-Four-Days-With-Claude-Opus-5.6-on-Everyday-Creative-Work](https://pub.towardsai.net/four-days-with-claude-opus-5-6-on-everyday-creative-work-b39dafa8dd99?source=rss----98111c9905da---4)  
 - [......【查看更多】......](/details/Towards AI.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -593,8 +591,8 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -619,26 +617,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
 - [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
 - [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -681,26 +679,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-27-North-Korean-crypto-hacks-are-reportedly-powered-by-AI-and-social-engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)  
-- [2026-12-27-It’s-a-tough-time-for-influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)  
-- [2026-12-27-Study-finds-AI-chatbots-abandon-safe-medical-advice-when-users-push-back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)  
+- [2026-12-28-The-21-top-consumer,-edtech,-and-social-impact-startups-from-Disrupt-Startup-Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/) ![](/assets/new.png)  
+- [2026-12-28-Asia-Pacific-ends-2026-on-high-cyber-alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/) ![](/assets/new.png)  
+- [2026-12-28-Vodafone-says-cyberattack-affected-‘limited-information-about-some-customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/) ![](/assets/new.png)  
+- [2026-12-28-Google-says-it’s-adding-guardrails-to-prevent-Gemini-from-weakening-cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/) ![](/assets/new.png)  
+- [2026-12-28-Elizabeth-Holmes-has-a-new-legal-team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/) ![](/assets/new.png)  
+- [2026-12-28-Tired-of-doomscrolling?-Try-these-apps-instead](https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/) ![](/assets/new.png)  
+- [2026-12-27-The-38-top-biotech,-pharma,-health,-and-wellness-startups-from-Disrupt-Startup-Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)  
 - [2026-12-27-The-17-top-automotive,-transportation,-space,-and-defense-tech-startups-from-Disrupt-Startup-Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)  
-- [2026-12-27-The-38-top-biotech,-pharma,-health,-and-wellness-startups-from-Disrupt-Startup-Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/) ![](/assets/new.png)  
-- [2026-12-26-A-look-back-at-the-European-unicorns-of-2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)  
-- [2026-12-26-2026-was-the-year-AI-pace-quitting-became-a-thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)  
+- [2026-12-27-Study-finds-AI-chatbots-abandon-safe-medical-advice-when-users-push-back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)  
+- [2026-12-27-It’s-a-tough-time-for-influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)  
+- [2026-12-27-North-Korean-crypto-hacks-are-reportedly-powered-by-AI-and-social-engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)  
 - [2026-12-26-The-18-top-ag,-food,-energy,-and-clean-tech-startups-from-Disrupt-Startup-Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)  
-- [2026-12-25-Maven-Pet-tracks-your-dog’s-vitals-so-you-can-chew-them-over-with-AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)  
-- [2026-12-25-Why-tech-made-us-feel-insane-this-year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)  
+- [2026-12-26-2026-was-the-year-AI-pace-quitting-became-a-thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)  
+- [2026-12-26-A-look-back-at-the-European-unicorns-of-2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)  
 - [2026-12-25-In-defense-of-OpenAI’s-anti-capitalist-poet-AI-agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)  
-- [2026-12-24-Roblox-to-pay-$75M-to-settle-Texas-child-safety-lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)  
-- [2026-12-24-Sam-Altman-proposes-a-new-federal-agency,-says-AI-safety-‘requires-the-attention-of-the-federal-government’](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)  
-- [2026-12-24-Cloudflare-reports-3,000%-jump-in-cyberattack-response-calls-in-December-as-AI-hacking-takes-off](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)  
-- [2026-12-24-Palo-Alto-Networks-to-acquire-Terra-Security-to-tackle-AI-security-threats](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)  
-- [2026-12-24-Inside-Anthropic,-AI-agents-run-the-show-and-humans-try-to-catch-up](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)  
-- [2026-12-24-Tesla-delivers-its-first-Cybercab-to-a-private-customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)  
-- [2026-12-24-Dutch-court-bans-sale-of-Meta-‘pervert-glasses’-citing-public-privacy-risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)  
+- [2026-12-25-Why-tech-made-us-feel-insane-this-year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)  
+- [2026-12-25-Maven-Pet-tracks-your-dog’s-vitals-so-you-can-chew-them-over-with-AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)  
 - [2026-12-24-Popular-to-do-app-Things-now-works-with-ChatGPT-and-Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)  
-- [2026-12-23-Inside-Lucid’s-factory,-where-luxury-EVs-and-robotaxis-are-born-side-by-side](https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/)  
+- [2026-12-24-Dutch-court-bans-sale-of-Meta-‘pervert-glasses’-citing-public-privacy-risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)  
+- [2026-12-24-Tesla-delivers-its-first-Cybercab-to-a-private-customer](https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/)  
 - [......【查看更多】......](/details/TechCrunch.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -744,7 +742,7 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 
 
 - [2026-12-27-How-China’s-EVs-became-an-existential-threat-to-the-US](https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit)  
-- [2026-12-27-The-latest-Yoto-Mini-is-my-kid’s-favorite-and-only-gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on) ![](/assets/new.png)  
+- [2026-12-27-The-latest-Yoto-Mini-is-my-kid’s-favorite-and-only-gadget](https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on)  
 - [2026-12-26-Europe-finally-builds-world-class-EVs-—-but-will-Americans-pay-the-price?](https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs)  
 - [2026-12-26-One-company-says-Congress-just-gave-it-a-green-light-for-deep-sea-mining](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)  
 - [2026-12-25-I-tried-Adam-Mosseri’s-$300-Negroni-and-unfortunately-it’s-very-good](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)  

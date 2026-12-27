@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-27T15:01:58.219Z</updated>
+    <updated>2026-12-27T22:02:06.528Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,76 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Tired of doomscrolling? Try these apps instead]]></title>
+        <id>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</id>
+        <link href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Robot AI Can Cook Dinner in a Kitchen It Has Never Seen]]></title>
+        <id>https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stop Wasting $$ on the Wrong Claude Certification: Developer vs. Architect Tracks]]></title>
+        <id>https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hover and press F: adding a no-right-click flag to a canvas minesweeper-style game]]></title>
+        <id>https://dev.to/cx858888prog/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesweeper-style-game-1den</id>
+        <link href="https://dev.to/cx858888prog/hover-and-press-f-adding-a-no-right-click-flag-to-a-canvas-minesweeper-style-game-1den"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Render a Returned Message as Text Unless You Intentionally Need Trusted HTML]]></title>
+        <id>https://dev.to/midonesti/render-a-returned-message-as-text-unless-you-intentionally-need-trusted-html-3fl2</id>
+        <link href="https://dev.to/midonesti/render-a-returned-message-as-text-unless-you-intentionally-need-trusted-html-3fl2"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mayfly: a game where one life lasts 300 of your own heartbeats]]></title>
+        <id>https://dev.to/piyush_prajapati_272baa78/mayfly-a-game-where-one-life-lasts-300-of-your-own-heartbeats-45p6</id>
+        <link href="https://dev.to/piyush_prajapati_272baa78/mayfly-a-game-where-one-life-lasts-300-of-your-own-heartbeats-45p6"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How far can CSS take a Web Component? I tried it with Slovakia’s IDSK design system]]></title>
+        <id>https://dev.to/lencys/how-far-can-css-take-a-web-component-i-tried-it-with-slovakias-idsk-design-system-k3</id>
+        <link href="https://dev.to/lencys/how-far-can-css-take-a-web-component-i-tried-it-with-slovakias-idsk-design-system-k3"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to stop an AI coding agent from running git push or reading your .env]]></title>
+        <id>https://dev.to/bytekiln/how-to-stop-an-ai-coding-agent-from-running-git-push-or-reading-your-env-3o95</id>
+        <link href="https://dev.to/bytekiln/how-to-stop-an-ai-coding-agent-from-running-git-push-or-reading-your-env-3o95"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Find Duplicate HTML IDs Before Debugging a Label That Targets the Wrong Input]]></title>
+        <id>https://dev.to/midonesti/find-duplicate-html-ids-before-debugging-a-label-that-targets-the-wrong-input-2pe6</id>
+        <link href="https://dev.to/midonesti/find-duplicate-html-ids-before-debugging-a-label-that-targets-the-wrong-input-2pe6"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[The latest Yoto Mini is my kid’s favorite (and only) gadget]]></title>
         <id>https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on</id>
@@ -43,16 +113,16 @@
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield]]></title>
-        <id>https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/</id>
-        <link href="https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"/>
+        <title type="html"><![CDATA[The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield]]></title>
-        <id>https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/</id>
-        <link href="https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"/>
+        <title type="html"><![CDATA[The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
@@ -291,76 +361,6 @@
         <title type="html"><![CDATA[Show HN: Axiomlet – Deterministic policy checks for Git patches]]></title>
         <id>https://github.com/dranzer98/axiomlet</id>
         <link href="https://github.com/dranzer98/axiomlet"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Running a website and NTP server on a Pentium MMX over a 115200 baud serial line]]></title>
-        <id>https://leakypiping.dreamstation.systems/</id>
-        <link href="https://leakypiping.dreamstation.systems/"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why we still use SVG after moving our charts to Canvas]]></title>
-        <id>https://www.groundcover.com/blog/migrating-our-chart-library-from-svg-to-canvas-again</id>
-        <link href="https://www.groundcover.com/blog/migrating-our-chart-library-from-svg-to-canvas-again"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Unto This Last and Other Essays on Political Economy, by John Ruskin]]></title>
-        <id>https://www.gutenberg.org/files/36541/36541-h/36541-h.htm</id>
-        <link href="https://www.gutenberg.org/files/36541/36541-h/36541-h.htm"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Subpostmaster and KC demand proper investigation of decades-old Post Office]]></title>
-        <id>https://www.computerweekly.com/news/366655659/Subpostmaster-and-KC-demand-proper-investigation-of-decades-old-Post-Office-accounting-fault</id>
-        <link href="https://www.computerweekly.com/news/366655659/Subpostmaster-and-KC-demand-proper-investigation-of-decades-old-Post-Office-accounting-fault"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We made 366,469 boundary edges disappear without fixing a single triangle]]></title>
-        <id>https://liamding.cc/mesh-repair-mcp/100-models/</id>
-        <link href="https://liamding.cc/mesh-repair-mcp/100-models/"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Found Object Art]]></title>
-        <id>https://janeperkins.co.uk/plastic-classics/</id>
-        <link href="https://janeperkins.co.uk/plastic-classics/"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Hertz Sync – Offline sample, MIDI and preset manager with VST3 DAW sync]]></title>
-        <id>https://hertzsync.unsetlab.com/</id>
-        <link href="https://hertzsync.unsetlab.com/"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Intel lands up to $22B in Crescent Island AI GPU commitments from Chinese giants]]></title>
-        <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators</id>
-        <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/intel-reportedly-lands-up-to-usd22-billion-in-crescent-island-ai-gpu-commitments-from-chinese-cloud-giants-alibaba-bytedance-and-tencent-said-to-want-over-two-million-accelerators"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I am sorry for Everything I said about Tesla [video]]]></title>
-        <id>https://www.youtube.com/watch?v=ww4C4RSbaC0</id>
-        <link href="https://www.youtube.com/watch?v=ww4C4RSbaC0"/>
-        <updated>2026-12-26T16:00:00.000Z</updated>
-        <published>2026-12-26T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Microsoft.UI.Reactor: a C#-first way to build WinUI apps]]></title>
-        <id>https://devblogs.microsoft.com/ifdef-windows/microsoft-ui-reactor-a-c-first-way-to-build-winui-apps/</id>
-        <link href="https://devblogs.microsoft.com/ifdef-windows/microsoft-ui-reactor-a-c-first-way-to-build-winui-apps/"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
