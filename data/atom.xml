@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-26T22:02:01.829Z</updated>
+    <updated>2026-12-27T00:01:24.181Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -92,9 +92,16 @@
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How AI Turns Random Noise Into Images: The Mathematics of Diffusion Models]]></title>
-        <id>https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Qwen4’s First Open Model Fits on a 24 GB GPU. Should Your Team Go Local?]]></title>
+        <id>https://pub.towardsai.net/qwen4s-first-open-model-fits-on-a-24-gb-gpu-should-your-team-go-local-ab7325e45531?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/qwen4s-first-open-model-fits-on-a-24-gb-gpu-should-your-team-go-local-ab7325e45531?source=rss----98111c9905da---4"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Is Spatial Intelligence? A Map of a Field That Grew Up in Pieces]]></title>
+        <id>https://pub.towardsai.net/what-is-spatial-intelligence-a-map-of-a-field-that-grew-up-in-pieces-266d486cf42f?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-is-spatial-intelligence-a-map-of-a-field-that-grew-up-in-pieces-266d486cf42f?source=rss----98111c9905da---4"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
@@ -106,23 +113,65 @@
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I built a speaker cleaner that runs in the browser (Web Audio API, no app)]]></title>
-        <id>https://dev.to/speakercleanert/how-i-built-a-speaker-cleaner-that-runs-in-the-browser-web-audio-api-no-app-3kpp</id>
-        <link href="https://dev.to/speakercleanert/how-i-built-a-speaker-cleaner-that-runs-in-the-browser-web-audio-api-no-app-3kpp"/>
+        <title type="html"><![CDATA[How AI Turns Random Noise Into Images: The Mathematics of Diffusion Models]]></title>
+        <id>https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/how-ai-turns-random-noise-into-images-the-mathematics-of-diffusion-models-e3764e5b2083?source=rss----98111c9905da---4"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Designing Multilingual, Zero-Login Interactive Web Apps: 4 Practical Lessons]]></title>
-        <id>https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</id>
-        <link href="https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5"/>
+        <title type="html"><![CDATA[btoa() Throws InvalidCharacterError on Emoji: How to Base64-Encode UTF-8 Text in JavaScript and Make It URL-Safe for JWTs]]></title>
+        <id>https://dev.to/gingertool/btoa-throws-invalidcharactererror-on-emoji-how-to-base64-encode-utf-8-text-in-javascript-and-1jod</id>
+        <link href="https://dev.to/gingertool/btoa-throws-invalidcharactererror-on-emoji-how-to-base64-encode-utf-8-text-in-javascript-and-1jod"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Our tests passed on Node 24, then the feature failed on Node 20]]></title>
-        <id>https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</id>
-        <link href="https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477"/>
+        <title type="html"><![CDATA[Fair votes, contract-only submission, and a safety inspector: building a memecoin ranking people can trust]]></title>
+        <id>https://dev.to/hiroshibearhub/fair-votes-contract-only-submission-and-a-safety-inspector-building-a-memecoin-ranking-people-ij4</id>
+        <link href="https://dev.to/hiroshibearhub/fair-votes-contract-only-submission-and-a-safety-inspector-building-a-memecoin-ranking-people-ij4"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TracePeek Inline: seeing Node.js console values beside the code]]></title>
+        <id>https://dev.to/tracepeek_dev/tracepeek-inline-seeing-nodejs-console-values-beside-the-code-263g</id>
+        <link href="https://dev.to/tracepeek_dev/tracepeek-inline-seeing-nodejs-console-values-beside-the-code-263g"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to use the WhatsApp Cloud API without a BSP (a practical setup guide)]]></title>
+        <id>https://dev.to/flown_ware/how-to-use-the-whatsapp-cloud-api-without-a-bsp-a-practical-setup-guide-2b2k</id>
+        <link href="https://dev.to/flown_ware/how-to-use-the-whatsapp-cloud-api-without-a-bsp-a-practical-setup-guide-2b2k"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Live 1024 1024 2.5D Medieval RTS Map in the Browser at 60 FPS (Zero Ads, Zero 2 GB Download)]]></title>
+        <id>https://dev.to/oxchanger_co/building-a-live-1024-1024-25d-medieval-rts-map-in-the-browser-at-60-fps-zero-ads-zero-2-gb-2fpn</id>
+        <link href="https://dev.to/oxchanger_co/building-a-live-1024-1024-25d-medieval-rts-map-in-the-browser-at-60-fps-zero-ads-zero-2-gb-2fpn"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Como implementamos pré-renderização em 52 páginas React na NBWebX]]></title>
+        <id>https://dev.to/nbwebx/como-implementamos-pre-renderizacao-em-52-paginas-react-na-nbwebx-24h4</id>
+        <link href="https://dev.to/nbwebx/como-implementamos-pre-renderizacao-em-52-paginas-react-na-nbwebx-24h4"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[247 tests passed. Pasting the captions still erased five minutes.]]></title>
+        <id>https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759</id>
+        <link href="https://dev.to/sldgtr/247-tests-passed-pasting-the-captions-still-erased-five-minutes-5759"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One line of text, many bodies: splitting and gathering type in a hand-written physics scene]]></title>
+        <id>https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f</id>
+        <link href="https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
@@ -134,9 +183,23 @@
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One line of text, many bodies: splitting and gathering type in a hand-written physics scene]]></title>
-        <id>https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f</id>
-        <link href="https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f"/>
+        <title type="html"><![CDATA[Our tests passed on Node 24, then the feature failed on Node 20]]></title>
+        <id>https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477</id>
+        <link href="https://dev.to/postadoo/our-tests-passed-on-node-24-then-the-feature-failed-on-node-20-3477"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing Multilingual, Zero-Login Interactive Web Apps: 4 Practical Lessons]]></title>
+        <id>https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5</id>
+        <link href="https://dev.to/peter_68/designing-multilingual-zero-login-interactive-web-apps-4-practical-lessons-34n5"/>
+        <updated>2026-12-26T16:00:00.000Z</updated>
+        <published>2026-12-26T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I built a speaker cleaner that runs in the browser (Web Audio API, no app)]]></title>
+        <id>https://dev.to/speakercleanert/how-i-built-a-speaker-cleaner-that-runs-in-the-browser-web-audio-api-no-app-3kpp</id>
+        <link href="https://dev.to/speakercleanert/how-i-built-a-speaker-cleaner-that-runs-in-the-browser-web-audio-api-no-app-3kpp"/>
         <updated>2026-12-26T16:00:00.000Z</updated>
         <published>2026-12-26T16:00:00.000Z</published>
     </entry>
@@ -298,69 +361,6 @@
         <title type="html"><![CDATA[Hottest AI safety job pays up to $688,000, field still can't hire fast enough]]></title>
         <id>https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12</id>
         <link href="https://www.businessinsider.com/metr-apollo-compete-with-openai-anthropic-safety-staff-2026-12"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What goes into making an OS to be Unix compliant certified? (2022)]]></title>
-        <id>https://shapeof.com/archives/2022/1/making_macos_x_unix.html</id>
-        <link href="https://shapeof.com/archives/2022/1/making_macos_x_unix.html"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: AI divides technology and society – will that end?]]></title>
-        <id>https://news.ycombinator.com/item?id=51055282</id>
-        <link href="https://news.ycombinator.com/item?id=51055282"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Musk Blasts House Democrat as Traitor to the United States over Starlink Probe]]></title>
-        <id>https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/</id>
-        <link href="https://thehill.com/policy/defense/6301959-elon-musk-jimmy-panetta-traitor-starlink/"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apple II Music Video – “Jed’s Other Poem (Beautiful Ground)”]]></title>
-        <id>https://bytecellar.com/2005/10/27/apple_ii_music_1/</id>
-        <link href="https://bytecellar.com/2005/10/27/apple_ii_music_1/"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What are the disadvantages of LLMs or AI? Why so few people are talking them?]]></title>
-        <id>https://news.ycombinator.com/item?id=51057847</id>
-        <link href="https://news.ycombinator.com/item?id=51057847"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Infinite Gadgets]]></title>
-        <id>https://typo.toys/gadget/</id>
-        <link href="https://typo.toys/gadget/"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAPI-typekit, a maintained successor to OpenAPI-TypeScript and OpenAPI-fetch]]></title>
-        <id>https://github.com/diobriggs/openapi-typekit</id>
-        <link href="https://github.com/diobriggs/openapi-typekit"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Abandonment of safe medical advice by LLMs under patient resistance]]></title>
-        <id>https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</id>
-        <link href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F"/>
-        <updated>2026-12-25T16:00:00.000Z</updated>
-        <published>2026-12-25T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bookworm is a 3D PDF reader]]></title>
-        <id>https://github.com/resarytrew/bookworm</id>
-        <link href="https://github.com/resarytrew/bookworm"/>
         <updated>2026-12-25T16:00:00.000Z</updated>
         <published>2026-12-25T16:00:00.000Z</published>
     </entry>
