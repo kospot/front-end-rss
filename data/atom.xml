@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-28T13:02:51.987Z</updated>
+    <updated>2026-12-28T15:02:13.274Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -50,9 +50,9 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield]]></title>
-        <id>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</id>
-        <link href="https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"/>
+        <title type="html"><![CDATA[The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -60,6 +60,13 @@
         <title type="html"><![CDATA[Tired of doomscrolling? Try these apps instead]]></title>
         <id>https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/</id>
         <link href="https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -281,37 +288,9 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI Code Review with a Fresh Claude Code Subagent]]></title>
-        <id>https://pub.towardsai.net/ai-code-review-with-a-fresh-claude-code-subagent-a4c543480ac7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/ai-code-review-with-a-fresh-claude-code-subagent-a4c543480ac7?source=rss----98111c9905da---4"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[This Robot AI Can Cook Dinner in a Kitchen It Has Never Seen]]></title>
-        <id>https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Stop Wasting $$ on the Wrong Claude Certification: Developer vs. Architect Tracks]]></title>
-        <id>https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RAG Retrieval Is Filtering, Not Search]]></title>
-        <id>https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Databricks Gets Right About RAG Evaluation]]></title>
-        <id>https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Some Companies Now Use AI 8x More Than Others. Does It Pay Off?]]></title>
+        <id>https://pub.towardsai.net/some-companies-now-use-ai-8x-more-than-others-does-it-pay-off-a2b7573039e7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/some-companies-now-use-ai-8x-more-than-others-does-it-pay-off-a2b7573039e7?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -323,9 +302,51 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[What Databricks Gets Right About RAG Evaluation]]></title>
+        <id>https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RAG Retrieval Is Filtering, Not Search]]></title>
+        <id>https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Stop Wasting $$ on the Wrong Claude Certification: Developer vs. Architect Tracks]]></title>
+        <id>https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[This Robot AI Can Cook Dinner in a Kitchen It Has Never Seen]]></title>
+        <id>https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Code Review with a Fresh Claude Code Subagent]]></title>
+        <id>https://pub.towardsai.net/ai-code-review-with-a-fresh-claude-code-subagent-a4c543480ac7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/ai-code-review-with-a-fresh-claude-code-subagent-a4c543480ac7?source=rss----98111c9905da---4"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[This invisible light could make indoor air safer]]></title>
         <id>https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/</id>
         <link href="https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ArabPixel/WebKitty]]></title>
+        <id>https://github.com/ArabPixel/WebKitty</id>
+        <link href="https://github.com/ArabPixel/WebKitty"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -337,30 +358,9 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Find and Replace Text in PowerPoint via Python]]></title>
-        <id>https://dev.to/mayaalverez/how-to-find-and-replace-text-in-powerpoint-via-python-5ebf</id>
-        <link href="https://dev.to/mayaalverez/how-to-find-and-replace-text-in-powerpoint-via-python-5ebf"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Math.random() Skews a JavaScript Giveaway Picker]]></title>
-        <id>https://dev.to/minacho/why-mathrandom-skews-a-javascript-giveaway-picker-50lk</id>
-        <link href="https://dev.to/minacho/why-mathrandom-skews-a-javascript-giveaway-picker-50lk"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to BMI Calculator: Transparent Math in JavaScript]]></title>
-        <id>https://dev.to/nadiapatel_fitsums/how-to-bmi-calculator-transparent-math-in-javascript-k5m</id>
-        <link href="https://dev.to/nadiapatel_fitsums/how-to-bmi-calculator-transparent-math-in-javascript-k5m"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Payee and tax representative in XRechnung and ZUGFeRD: BG-10, BG-11, BG-12 — 26 checks on BT-59–BT-69 and payeeparty.js]]></title>
-        <id>https://dev.to/ongyeollab/payee-and-tax-representative-in-xrechnung-and-zugferd-bg-10-bg-11-bg-12-26-checks-on-4ae1</id>
-        <link href="https://dev.to/ongyeollab/payee-and-tax-representative-in-xrechnung-and-zugferd-bg-10-bg-11-bg-12-26-checks-on-4ae1"/>
+        <title type="html"><![CDATA[My Node test exited with code 0. Nothing passed.]]></title>
+        <id>https://dev.to/founder_repo_os/my-node-test-exited-with-code-0-nothing-passed-5b6a</id>
+        <link href="https://dev.to/founder_repo_os/my-node-test-exited-with-code-0-nothing-passed-5b6a"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
