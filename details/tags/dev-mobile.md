@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-28 23:02:12。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-29 06:02:03。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 移动开发、Flutter相关
 
@@ -15,6 +15,5 @@
 - [2026-12-09-Keeping-a-long-phone-recording-alive-in-a-PWA:-Screen-Wake-Lock-plus-chunked-uploads](https://dev.to/grixhub/keeping-a-long-phone-recording-alive-in-a-pwa-screen-wake-lock-plus-chunked-uploads-1aj5) 
 - [2026-12-08-Beyond-the-Hype:-Building-Production-Ready-PWAs-Without-the-Footguns](https://dev.to/emongmarcc/beyond-the-hype-building-production-ready-pwas-without-the-footguns-51ne) 
 - [2026-12-01-A-PWA-that-turns-words-into-noise-frequencies,-collides-them-in-a-lattice,-and-drafts-text-from-the-resulting-signature-—-an-experiment-in-frequency-domain-next-token-prediction-as-an-alternative-to-transformer-attention.-https://agentowl.netlify.app/qfm](https://dev.to/webxos/a-pwa-that-turns-words-into-noise-frequencies-collides-them-in-a-lattice-and-drafts-text-from-the-213k) 
-- [2026-11-29-The-PWA-install-API-shipped-in-Chrome-158.](https://dev.to/zainulcain/the-pwa-install-api-shipped-in-chrome-158-here-is-what-actually-works-51hk) 
 - [2026-12-22-DRL-Powered-OpenCAPWAP-for-Self-Healing-SDWN-Coverage](https://arxiv.org/abs/2612.34461) 
 - [2026-12-12-Slopwater-–-a-game-built-by-GPT-6.3-Astra](https://games.tslop.org/slopwater/) 
