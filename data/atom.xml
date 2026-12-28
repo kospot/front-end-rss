@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-28T10:02:04.255Z</updated>
+    <updated>2026-12-28T13:02:51.987Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -22,6 +22,34 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers]]></title>
+        <id>https://www.wired.com/review/review-klipsch-the-sevens-ii/</id>
+        <link href="https://www.wired.com/review/review-klipsch-the-sevens-ii/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Math Drama Is Officially the Sexiest Drama]]></title>
+        <id>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</id>
+        <link href="https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station]]></title>
+        <id>https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/</id>
+        <link href="https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best Cheap Phone Plans for Calling on a Budget]]></title>
+        <id>https://www.wired.com/story/best-cheap-phone-plans/</id>
+        <link href="https://www.wired.com/story/best-cheap-phone-plans/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield]]></title>
         <id>https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/</id>
         <link href="https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/"/>
@@ -36,163 +64,51 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Line-of-sight: reaching definitions and dominance]]></title>
-        <id>https://medium.com/@partoa/line-of-sight-reaching-definitions-and-dominance-c91d223f04eb</id>
-        <link href="https://medium.com/@partoa/line-of-sight-reaching-definitions-and-dominance-c91d223f04eb"/>
+        <title type="html"><![CDATA[Show HN: Paste a Postgres migration, see which statements lock the table]]></title>
+        <id>https://yamen-morgan1213.github.io/</id>
+        <link href="https://yamen-morgan1213.github.io/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hugo SSG now has inbuilt search]]></title>
-        <id>https://gohugo.io/configuration/search/</id>
-        <link href="https://gohugo.io/configuration/search/"/>
+        <title type="html"><![CDATA[Medical scrubs with symbols help patients with communication disabilities]]></title>
+        <id>https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204</id>
+        <link href="https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Western public opinion towards AI defined by distrust]]></title>
-        <id>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</id>
-        <link href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"/>
+        <title type="html"><![CDATA[Forget Foreign Languages and Music. Teach Our Kids to Code (2013)]]></title>
+        <id>https://www.wired.com/2013/09/ap-code/</id>
+        <link href="https://www.wired.com/2013/09/ap-code/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal]]></title>
-        <id>https://yearbingo.app/</id>
-        <link href="https://yearbingo.app/"/>
+        <title type="html"><![CDATA[FastAPI now supports MCP (powered by FastMCP)]]></title>
+        <id>https://fastapi.tiangolo.com/tutorial/mcp/</id>
+        <link href="https://fastapi.tiangolo.com/tutorial/mcp/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: How do you organize and keep track of your hundreds of Git repositories?]]></title>
-        <id>https://news.ycombinator.com/item?id=51081343</id>
-        <link href="https://news.ycombinator.com/item?id=51081343"/>
+        <title type="html"><![CDATA[Show HN: Open dataset of 136 dated public predictions, scored against the record]]></title>
+        <id>https://augurlo.com/data</id>
+        <link href="https://augurlo.com/data"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?]]></title>
-        <id>https://news.ycombinator.com/item?id=51081334</id>
-        <link href="https://news.ycombinator.com/item?id=51081334"/>
+        <title type="html"><![CDATA[Show HN: Ultrafine – deterministic embedded vector database for Rust and Python]]></title>
+        <id>https://github.com/mhcurylo/ultrafine</id>
+        <link href="https://github.com/mhcurylo/ultrafine"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Meredith Whittaker explains risks of Agentic AI [video]]]></title>
-        <id>https://www.youtube.com/shorts/1iT2IlCkCE8</id>
-        <link href="https://www.youtube.com/shorts/1iT2IlCkCE8"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI]]></title>
-        <id>https://github.com/aw3703/edgar-xray</id>
-        <link href="https://github.com/aw3703/edgar-xray"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ARMing Java: digging into an obscure hardware JVM]]></title>
-        <id>https://fractalfir.github.io/generated_html/jazelle.html</id>
-        <link href="https://fractalfir.github.io/generated_html/jazelle.html"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ask HN: Why don't tech workers have a strong union?]]></title>
-        <id>https://news.ycombinator.com/item?id=51081228</id>
-        <link href="https://news.ycombinator.com/item?id=51081228"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Solaris gets closer to sunset as Oracle ends support for all but 1 version]]></title>
-        <id>https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873</id>
-        <link href="https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[42c every agent gets a desk]]></title>
-        <id>https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28</id>
-        <link href="https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Whizzler: The Fastest Rust Compiler on Earth]]></title>
-        <id>https://github.com/WhizzleWhizzle/whizzler</id>
-        <link href="https://github.com/WhizzleWhizzle/whizzler"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Personal knowledge vault – encrypted on your device, works offline]]></title>
-        <id>https://www.bookmarkforgeapp.com/</id>
-        <link href="https://www.bookmarkforgeapp.com/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Halo2Shell: Unauthenticated exploit gives SYSTEM access on HaloPSA servers]]></title>
-        <id>https://www.huntress.com/blog/halo2shell-halopsa</id>
-        <link href="https://www.huntress.com/blog/halo2shell-halopsa"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[High-performance telemetry platform for app traffic (Go, Rust, ClickHouse)]]></title>
-        <id>https://github.com/Aissamohammedi88/plateforme-observatoire2</id>
-        <link href="https://github.com/Aissamohammedi88/plateforme-observatoire2"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[REST API for AI agents to delegate real-world tasks to human proxies]]></title>
-        <id>https://proxysack.ai/for-developers</id>
-        <link href="https://proxysack.ai/for-developers"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: TranscribePod – Editable podcast transcripts from links or MP3s]]></title>
-        <id>https://transcribepod.app/</id>
-        <link href="https://transcribepod.app/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Researchers use RH lean formalization to leap frog Qwens's math abilities]]></title>
-        <id>https://arxiv.org/abs/2612.32252</id>
-        <link href="https://arxiv.org/abs/2612.32252"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Turn My Phone into a Radio Station [video]]]></title>
-        <id>https://www.youtube.com/watch?v=IvBgzElIKlg</id>
-        <link href="https://www.youtube.com/watch?v=IvBgzElIKlg"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Playground Wars, a CTF game that maps Australia's playgrounds]]></title>
-        <id>https://playgroundwars.com.au/game</id>
-        <link href="https://playgroundwars.com.au/game"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates]]></title>
-        <id>https://github.com/poetsc/ats-resume-templates</id>
-        <link href="https://github.com/poetsc/ats-resume-templates"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Robocheck – Check and fix the subtask labels in LeRobot robot datasets]]></title>
-        <id>https://github.com/abhishek0093/robocheck</id>
-        <link href="https://github.com/abhishek0093/robocheck"/>
+        <title type="html"><![CDATA[How Doctors' AI note-takers can generate surprise bills for patients]]></title>
+        <id>https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/</id>
+        <link href="https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -204,37 +120,163 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Hybrid Retrieval for RAG: Start With Keywords]]></title>
-        <id>https://pub.towardsai.net/hybrid-retrieval-for-rag-start-with-keywords-c32711fb1aba?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/hybrid-retrieval-for-rag-start-with-keywords-c32711fb1aba?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Robocheck – Check and fix the subtask labels in LeRobot robot datasets]]></title>
+        <id>https://github.com/abhishek0093/robocheck</id>
+        <link href="https://github.com/abhishek0093/robocheck"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What Databricks Gets Right About RAG Evaluation]]></title>
-        <id>https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Zero-dep Python ATS resume linter, AI fact-diff, and 19 MIT templates]]></title>
+        <id>https://github.com/poetsc/ats-resume-templates</id>
+        <link href="https://github.com/poetsc/ats-resume-templates"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[RAG Retrieval Is Filtering, Not Search]]></title>
-        <id>https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Show HN: Playground Wars, a CTF game that maps Australia's playgrounds]]></title>
+        <id>https://playgroundwars.com.au/game</id>
+        <link href="https://playgroundwars.com.au/game"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Stop Wasting $$ on the Wrong Claude Certification: Developer vs. Architect Tracks]]></title>
-        <id>https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Turn My Phone into a Radio Station [video]]]></title>
+        <id>https://www.youtube.com/watch?v=IvBgzElIKlg</id>
+        <link href="https://www.youtube.com/watch?v=IvBgzElIKlg"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[This Robot AI Can Cook Dinner in a Kitchen It Has Never Seen]]></title>
-        <id>https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4</id>
-        <link href="https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4"/>
+        <title type="html"><![CDATA[Researchers use RH lean formalization to leap frog Qwens's math abilities]]></title>
+        <id>https://arxiv.org/abs/2612.32252</id>
+        <link href="https://arxiv.org/abs/2612.32252"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: TranscribePod – Editable podcast transcripts from links or MP3s]]></title>
+        <id>https://transcribepod.app/</id>
+        <link href="https://transcribepod.app/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[REST API for AI agents to delegate real-world tasks to human proxies]]></title>
+        <id>https://proxysack.ai/for-developers</id>
+        <link href="https://proxysack.ai/for-developers"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[High-performance telemetry platform for app traffic (Go, Rust, ClickHouse)]]></title>
+        <id>https://github.com/Aissamohammedi88/plateforme-observatoire2</id>
+        <link href="https://github.com/Aissamohammedi88/plateforme-observatoire2"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Halo2Shell: Unauthenticated exploit gives SYSTEM access on HaloPSA servers]]></title>
+        <id>https://www.huntress.com/blog/halo2shell-halopsa</id>
+        <link href="https://www.huntress.com/blog/halo2shell-halopsa"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Personal knowledge vault – encrypted on your device, works offline]]></title>
+        <id>https://www.bookmarkforgeapp.com/</id>
+        <link href="https://www.bookmarkforgeapp.com/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Whizzler: The Fastest Rust Compiler on Earth]]></title>
+        <id>https://github.com/WhizzleWhizzle/whizzler</id>
+        <link href="https://github.com/WhizzleWhizzle/whizzler"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[42c every agent gets a desk]]></title>
+        <id>https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28</id>
+        <link href="https://chad.so/blog/42c-every-agent-gets-a-desk-2026.12.28"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Solaris gets closer to sunset as Oracle ends support for all but 1 version]]></title>
+        <id>https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873</id>
+        <link href="https://www.theregister.com/os-platforms/2026/12/24/solaris-gets-closer-to-a-final-sunset-as-oracle-ends-support-for-all-but-one-version/5316873"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Why don't tech workers have a strong union?]]></title>
+        <id>https://news.ycombinator.com/item?id=51081228</id>
+        <link href="https://news.ycombinator.com/item?id=51081228"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ARMing Java: digging into an obscure hardware JVM]]></title>
+        <id>https://fractalfir.github.io/generated_html/jazelle.html</id>
+        <link href="https://fractalfir.github.io/generated_html/jazelle.html"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Edgar-xray – Zero-dep Python SEC EDGAR XBRL and 10-K audit CLI]]></title>
+        <id>https://github.com/aw3703/edgar-xray</id>
+        <link href="https://github.com/aw3703/edgar-xray"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Meredith Whittaker explains risks of Agentic AI [video]]]></title>
+        <id>https://www.youtube.com/shorts/1iT2IlCkCE8</id>
+        <link href="https://www.youtube.com/shorts/1iT2IlCkCE8"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: Google AI CLI/API users, what are you doing to reduce the blast radius?]]></title>
+        <id>https://news.ycombinator.com/item?id=51081334</id>
+        <link href="https://news.ycombinator.com/item?id=51081334"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ask HN: How do you organize and keep track of your hundreds of Git repositories?]]></title>
+        <id>https://news.ycombinator.com/item?id=51081343</id>
+        <link href="https://news.ycombinator.com/item?id=51081343"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal]]></title>
+        <id>https://yearbingo.app/</id>
+        <link href="https://yearbingo.app/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Western public opinion towards AI defined by distrust]]></title>
+        <id>https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds</id>
+        <link href="https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hugo SSG now has inbuilt search]]></title>
+        <id>https://gohugo.io/configuration/search/</id>
+        <link href="https://gohugo.io/configuration/search/"/>
+        <updated>2026-12-27T16:00:00.000Z</updated>
+        <published>2026-12-27T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Line-of-sight: reaching definitions and dominance]]></title>
+        <id>https://medium.com/@partoa/line-of-sight-reaching-definitions-and-dominance-c91d223f04eb</id>
+        <link href="https://medium.com/@partoa/line-of-sight-reaching-definitions-and-dominance-c91d223f04eb"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
@@ -246,121 +288,79 @@
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How the Italian tax code (codice fiscale) check character works]]></title>
-        <id>https://dev.to/kalendernu/how-the-italian-tax-code-codice-fiscale-check-character-works-7e8</id>
-        <link href="https://dev.to/kalendernu/how-the-italian-tax-code-codice-fiscale-check-character-works-7e8"/>
+        <title type="html"><![CDATA[This Robot AI Can Cook Dinner in a Kitchen It Has Never Seen]]></title>
+        <id>https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/this-robot-ai-can-cook-dinner-in-a-kitchen-it-has-never-seen-58fd9c028948?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Holding Tracking Scripts Until Consent in Plain JavaScript (Preparing Websites for India's May 2027 DPDP Rules)]]></title>
-        <id>https://dev.to/swarajt2/holding-tracking-scripts-until-consent-in-plain-javascript-preparing-websites-for-indias-may-2027-1a5l</id>
-        <link href="https://dev.to/swarajt2/holding-tracking-scripts-until-consent-in-plain-javascript-preparing-websites-for-indias-may-2027-1a5l"/>
+        <title type="html"><![CDATA[Stop Wasting $$ on the Wrong Claude Certification: Developer vs. Architect Tracks]]></title>
+        <id>https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/stop-wasting-on-the-wrong-claude-certification-developer-vs-architect-tracks-95c729ffdb39?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Best SwitchyOmega Alternatives in 2027: 5 Browser Proxy Extensions Compared]]></title>
-        <id>https://dev.to/ipfoxy/best-switchyomega-alternatives-in-2027-5-browser-proxy-extensions-compared-a8o</id>
-        <link href="https://dev.to/ipfoxy/best-switchyomega-alternatives-in-2027-5-browser-proxy-extensions-compared-a8o"/>
+        <title type="html"><![CDATA[RAG Retrieval Is Filtering, Not Search]]></title>
+        <id>https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/rag-retrieval-is-filtering-not-search-91b65ecda392?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[2026 Digital Passport & Visa Photo Specs (300 DPI Guide)]]></title>
-        <id>https://dev.to/adityamulawarman/2026-digital-passport-visa-photo-specs-300-dpi-guide-2d3i</id>
-        <link href="https://dev.to/adityamulawarman/2026-digital-passport-visa-photo-specs-300-dpi-guide-2d3i"/>
+        <title type="html"><![CDATA[What Databricks Gets Right About RAG Evaluation]]></title>
+        <id>https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/what-databricks-gets-right-about-rag-evaluation-4315bb25b3b7?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[🏴 Learn Scottish Gaelic with a Snake Game — No Cookies, No Tracking]]></title>
-        <id>https://dev.to/learn2027/learn-scottish-gaelic-with-a-snake-game-no-cookies-no-tracking-3540</id>
-        <link href="https://dev.to/learn2027/learn-scottish-gaelic-with-a-snake-game-no-cookies-no-tracking-3540"/>
+        <title type="html"><![CDATA[Hybrid Retrieval for RAG: Start With Keywords]]></title>
+        <id>https://pub.towardsai.net/hybrid-retrieval-for-rag-start-with-keywords-c32711fb1aba?source=rss----98111c9905da---4</id>
+        <link href="https://pub.towardsai.net/hybrid-retrieval-for-rag-start-with-keywords-c32711fb1aba?source=rss----98111c9905da---4"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Saving a Half-Filled Enquiry Form in localStorage So Customers Don't Lose It]]></title>
-        <id>https://dev.to/hiba_e/saving-a-half-filled-enquiry-form-in-localstorage-so-customers-dont-lose-it-10hf</id>
-        <link href="https://dev.to/hiba_e/saving-a-half-filled-enquiry-form-in-localstorage-so-customers-dont-lose-it-10hf"/>
+        <title type="html"><![CDATA[This invisible light could make indoor air safer]]></title>
+        <id>https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/</id>
+        <link href="https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 Dark Toggle Button Design in HTML & CSS]]></title>
-        <id>https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355</id>
-        <link href="https://dev.to/startupcafe/10-dark-toggle-button-design-in-html-css-2355"/>
+        <title type="html"><![CDATA[pmndrs/postprocessing]]></title>
+        <id>https://github.com/pmndrs/postprocessing</id>
+        <link href="https://github.com/pmndrs/postprocessing"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Enforcing 17-Line NAVPERS 1616/26 Block 43 Limits and RSCA Line 18 Checks in JavaScript]]></title>
-        <id>https://dev.to/z50234/enforcing-17-line-navpers-161626-block-43-limits-and-rsca-line-18-checks-in-javascript-15a1</id>
-        <link href="https://dev.to/z50234/enforcing-17-line-navpers-161626-block-43-limits-and-rsca-line-18-checks-in-javascript-15a1"/>
+        <title type="html"><![CDATA[How to Find and Replace Text in PowerPoint via Python]]></title>
+        <id>https://dev.to/mayaalverez/how-to-find-and-replace-text-in-powerpoint-via-python-5ebf</id>
+        <link href="https://dev.to/mayaalverez/how-to-find-and-replace-text-in-powerpoint-via-python-5ebf"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Validating an Indian PIN Code Field With Six Digits and a Few Gentle Rules]]></title>
-        <id>https://dev.to/hiba_e/validating-an-indian-pin-code-field-with-six-digits-and-a-few-gentle-rules-ncm</id>
-        <link href="https://dev.to/hiba_e/validating-an-indian-pin-code-field-with-six-digits-and-a-few-gentle-rules-ncm"/>
+        <title type="html"><![CDATA[Why Math.random() Skews a JavaScript Giveaway Picker]]></title>
+        <id>https://dev.to/minacho/why-mathrandom-skews-a-javascript-giveaway-picker-50lk</id>
+        <link href="https://dev.to/minacho/why-mathrandom-skews-a-javascript-giveaway-picker-50lk"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One threshold is not enough: removing shadows from a signature photo in JavaScript]]></title>
-        <id>https://dev.to/aztechtools/one-threshold-is-not-enough-removing-shadows-from-a-signature-photo-in-javascript-23jc</id>
-        <link href="https://dev.to/aztechtools/one-threshold-is-not-enough-removing-shadows-from-a-signature-photo-in-javascript-23jc"/>
+        <title type="html"><![CDATA[How to BMI Calculator: Transparent Math in JavaScript]]></title>
+        <id>https://dev.to/nadiapatel_fitsums/how-to-bmi-calculator-transparent-math-in-javascript-k5m</id>
+        <link href="https://dev.to/nadiapatel_fitsums/how-to-bmi-calculator-transparent-math-in-javascript-k5m"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Three filenames, two paths in a Node.js file URL round trip]]></title>
-        <id>https://dev.to/tom_8d160ea57bf5c0395981d/three-filenames-two-paths-in-a-nodejs-file-url-round-trip-2pa3</id>
-        <link href="https://dev.to/tom_8d160ea57bf5c0395981d/three-filenames-two-paths-in-a-nodejs-file-url-round-trip-2pa3"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[12 Claude Code Tips From Boris Cherny, With a Node.js Bug You Can Reproduce]]></title>
-        <id>https://dev.to/proflead/12-claude-code-tips-from-boris-cherny-with-a-nodejs-bug-you-can-reproduce-38o2</id>
-        <link href="https://dev.to/proflead/12-claude-code-tips-from-boris-cherny-with-a-nodejs-bug-you-can-reproduce-38o2"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why QuickBooks Throws Error OL-222: Debugging OFX 1.02 SGML Syntax in Browser JS]]></title>
-        <id>https://dev.to/bankfeedfix/why-quickbooks-throws-error-ol-222-debugging-ofx-102-sgml-syntax-in-browser-js-23kj</id>
-        <link href="https://dev.to/bankfeedfix/why-quickbooks-throws-error-ol-222-debugging-ofx-102-sgml-syntax-in-browser-js-23kj"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fixing Overlapping Map Pins at 390px and Shipping Zero-Framework Game Tools]]></title>
-        <id>https://dev.to/renzheng0415/fixing-overlapping-map-pins-at-390px-and-shipping-zero-framework-game-tools-5021</id>
-        <link href="https://dev.to/renzheng0415/fixing-overlapping-map-pins-at-390px-and-shipping-zero-framework-game-tools-5021"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[XState Tutorial: Stop Impossible States in JavaScript Apps]]></title>
-        <id>https://dev.to/practicaldevblog/xstate-tutorial-stop-impossible-states-in-javascript-apps-2ebm</id>
-        <link href="https://dev.to/practicaldevblog/xstate-tutorial-stop-impossible-states-in-javascript-apps-2ebm"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Virtual Trainer, a Bucket and Two Talking Heads: How an Uncanny Course Virtual Trainer Led to an Investigation Into Avatar Animation in Browser]]></title>
-        <id>https://dev.to/bwca/virtual-trainer-a-bucket-and-two-talking-heads-how-an-uncanny-course-virtual-trainer-led-to-an-5o</id>
-        <link href="https://dev.to/bwca/virtual-trainer-a-bucket-and-two-talking-heads-how-an-uncanny-course-virtual-trainer-led-to-an-5o"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I compute rolled oats nutrition facts from ingredient grams in the browser]]></title>
-        <id>https://dev.to/jay_foodfactsmaker/how-i-compute-rolled-oats-nutrition-facts-from-ingredient-grams-in-the-browser-4chf</id>
-        <link href="https://dev.to/jay_foodfactsmaker/how-i-compute-rolled-oats-nutrition-facts-from-ingredient-grams-in-the-browser-4chf"/>
+        <title type="html"><![CDATA[Payee and tax representative in XRechnung and ZUGFeRD: BG-10, BG-11, BG-12 — 26 checks on BT-59–BT-69 and payeeparty.js]]></title>
+        <id>https://dev.to/ongyeollab/payee-and-tax-representative-in-xrechnung-and-zugferd-bg-10-bg-11-bg-12-26-checks-on-4ae1</id>
+        <link href="https://dev.to/ongyeollab/payee-and-tax-representative-in-xrechnung-and-zugferd-bg-10-bg-11-bg-12-26-checks-on-4ae1"/>
         <updated>2026-12-27T16:00:00.000Z</updated>
         <published>2026-12-27T16:00:00.000Z</published>
     </entry>
