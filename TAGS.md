@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-29 18:02:09。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-29 21:03:20。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -495,8 +495,8 @@
 - [【美团技术团队】《Agent评测白皮书》系列02：商家-AI-助手的评测与优化闭环实践](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html)
 - [【美团技术团队】SLM-生成式高并发推理引擎：延迟约束下的有效吞吐优化](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html)
 - [【arXiv ML】PhaseOT:-Structural-Phase-Hypothesis-Optimal-Transport-for-Multivariate-Time-Series-Forecasting](https://arxiv.org/abs/2612.26795)
-- [【Hacker News】Show-HN:-DataFluxor-–-SEO,-Etsy-research-and-scraping-tools-with-an-MCP-server](https://datafluxor.com)
 - [【Hacker News】How-much-time-do-you-spend-fixing-SEO-issues?](https://strideinnovate.com/)
+- [【Hacker News】Show-HN:-DataFluxor-–-SEO,-Etsy-research-and-scraping-tools-with-an-MCP-server](https://datafluxor.com)
 - [【Hacker News】Everything-Old-in-SEO-Is-New-Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/)
 - [【Hacker News】Show-HN:-Seoulrama-–-Low-poly-Seoul-with-live-trains](https://seoulrama.select1.app)
 - [【Hacker News】Grok-4.8-teaser-hints-at-December-9-release-date](https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/)
@@ -689,8 +689,9 @@
 - [【CSS-Tricks】frame-sizing](https://css-tricks.com/almanac/properties/f/frame-sizing/)
 - [【CSS-Tricks】::highlight](https://css-tricks.com/almanac/pseudo-selectors/h/highlight/)
 - [【CSS-Tricks】Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/)
-- [【CSS-Tricks】alpha](https://css-tricks.com/almanac/functions/a/alpha/)
 - [【CSS-Tricks】Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)
+- [【CSS-Tricks】alpha](https://css-tricks.com/almanac/functions/a/alpha/)
+- [【Smashing Magazine】Manual-Vs.-Automated-Accessibility-Testing:-Where-Each-One-Failed-Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
 - [【Smashing Magazine】Designing-AI-Recommendations-Users-Can-Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
 - [【Smashing Magazine】The-Accessibility-Debt-Of-Vibe-Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/)
 - [【Smashing Magazine】Debugging-Mobile-Applications-On-Real-Devices](https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/)
@@ -705,7 +706,6 @@
 - [【Frontend Masters Blog】Solid-2.0-–-The-Long-Hold](https://blog.master.dev/solid-2-0-the-long-hold/)
 - [【前端之巅】The-undo-fix-shipped.-A-commenter-found-the-race-in-my-first-version.](https://dev.to/tabzipsa/the-undo-fix-shipped-a-commenter-found-the-race-in-my-first-version-5f1c)
 - [【前端之巅】Turning-AI-Sales-Pilots-Into-Measurable-Revenue-Across-Global-Teams](https://dev.to/janakii/turning-ai-sales-pilots-into-measurable-revenue-across-global-teams-957)
-- [【前端之巅】9-things-that-broke-when-we-put-speech-recognition-in-a-web-app](https://dev.to/clewerton_roque/9-things-that-broke-when-we-put-speech-recognition-in-a-web-app-50eh)
 - [......【查看更多】......](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆ &nbsp;返回顶部</a></div>
