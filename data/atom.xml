@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-29T02:01:31.126Z</updated>
+    <updated>2026-12-29T04:02:08.989Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -50,86 +50,30 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cryptographic execution receipts and post-quantum guardrails for AI agents]]></title>
-        <id>https://github.com/cxp-oss/cxp</id>
-        <link href="https://github.com/cxp-oss/cxp"/>
+        <title type="html"><![CDATA[Engineering Review Playbook]]></title>
+        <id>https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md</id>
+        <link href="https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: VinylMIDI – Split audio stems first, then convert to editable MIDI]]></title>
-        <id>https://vinylmidi.com/audio-to-midi</id>
-        <link href="https://vinylmidi.com/audio-to-midi"/>
+        <title type="html"><![CDATA[Show HN: Chorus Review – multimodal review to solve the code review bottleneck]]></title>
+        <id>https://buildwithchorus.com/review</id>
+        <link href="https://buildwithchorus.com/review"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The future of electronics is European: A sovereign factory in Hamburg [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</id>
-        <link href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"/>
+        <title type="html"><![CDATA[Using Apple Vision Pro During Surgery [video]]]></title>
+        <id>https://www.youtube.com/watch?v=_pORUZ9-054</id>
+        <link href="https://www.youtube.com/watch?v=_pORUZ9-054"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[History of the Digital Product Studio]]></title>
-        <id>https://www.fktry.com/sotdn/history-of-the-digital-product-studio/</id>
-        <link href="https://www.fktry.com/sotdn/history-of-the-digital-product-studio/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ReFlex: Verifying Real-World Distributed Systems in Rust Through Refinement]]></title>
-        <id>https://arxiv.org/abs/2612.17672</id>
-        <link href="https://arxiv.org/abs/2612.17672"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Mantle – bare-metal systems programming]]></title>
-        <id>https://mantlelang.com/</id>
-        <link href="https://mantlelang.com/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Domegle – A decentralized, open-source Omegle alternative]]></title>
-        <id>https://news.ycombinator.com/item?id=51095001</id>
-        <link href="https://news.ycombinator.com/item?id=51095001"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NTP Pool: Overserved and underserved countries]]></title>
-        <id>https://news.ntppool.org/2026/12/country-capacity/</id>
-        <link href="https://news.ntppool.org/2026/12/country-capacity/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bare-metal GPS: From Python to FPGA [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga</id>
-        <link href="https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sysco Completes $29B Restaurant Depot Acquisition]]></title>
-        <id>https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff</id>
-        <link href="https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenHawk – PostHog alternative that's easier to self-host, and open source]]></title>
-        <id>https://github.com/every-app/openhawk</id>
-        <link href="https://github.com/every-app/openhawk"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[40C3: The (Esperanto) ET-SoC-1 talk [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk</id>
-        <link href="https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk"/>
+        <title type="html"><![CDATA[Show HN: Exploded 3D model of a Nintendo GameCube]]></title>
+        <id>https://gamecube.guide/explore/</id>
+        <link href="https://gamecube.guide/explore/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -141,9 +85,86 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Exploded 3D model of a Nintendo GameCube]]></title>
-        <id>https://gamecube.guide/explore/</id>
-        <link href="https://gamecube.guide/explore/"/>
+        <title type="html"><![CDATA[40C3: The (Esperanto) ET-SoC-1 talk [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk</id>
+        <link href="https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenHawk – PostHog alternative that's easier to self-host, and open source]]></title>
+        <id>https://github.com/every-app/openhawk</id>
+        <link href="https://github.com/every-app/openhawk"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sysco Completes $29B Restaurant Depot Acquisition]]></title>
+        <id>https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff</id>
+        <link href="https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bare-metal GPS: From Python to FPGA [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga</id>
+        <link href="https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NTP Pool: Overserved and underserved countries]]></title>
+        <id>https://news.ntppool.org/2026/12/country-capacity/</id>
+        <link href="https://news.ntppool.org/2026/12/country-capacity/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Domegle – A decentralized, open-source Omegle alternative]]></title>
+        <id>https://news.ycombinator.com/item?id=51095001</id>
+        <link href="https://news.ycombinator.com/item?id=51095001"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Mantle – bare-metal systems programming]]></title>
+        <id>https://mantlelang.com/</id>
+        <link href="https://mantlelang.com/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ReFlex: Verifying Real-World Distributed Systems in Rust Through Refinement]]></title>
+        <id>https://arxiv.org/abs/2612.17672</id>
+        <link href="https://arxiv.org/abs/2612.17672"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[History of the Digital Product Studio]]></title>
+        <id>https://www.fktry.com/sotdn/history-of-the-digital-product-studio/</id>
+        <link href="https://www.fktry.com/sotdn/history-of-the-digital-product-studio/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The future of electronics is European: A sovereign factory in Hamburg [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</id>
+        <link href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: VinylMIDI – Split audio stems first, then convert to editable MIDI]]></title>
+        <id>https://vinylmidi.com/audio-to-midi</id>
+        <link href="https://vinylmidi.com/audio-to-midi"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptographic execution receipts and post-quantum guardrails for AI agents]]></title>
+        <id>https://github.com/cxp-oss/cxp</id>
+        <link href="https://github.com/cxp-oss/cxp"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -162,156 +183,51 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Cara Validasi dan Format JSON dengan Cepat di Browser]]></title>
-        <id>https://dev.to/subgo-id/cara-validasi-dan-format-json-dengan-cepat-di-browser-27ga</id>
-        <link href="https://dev.to/subgo-id/cara-validasi-dan-format-json-dengan-cepat-di-browser-27ga"/>
+        <title type="html"><![CDATA[Cloudflare Error 1101 (Worker Threw Exception): How to Fix]]></title>
+        <id>https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964</id>
+        <link href="https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One Barcode Source for PNG, SVG and PDF (or Three Different Labels)]]></title>
-        <id>https://dev.to/fancy39_9841cbc02f99f729c/one-barcode-source-for-png-svg-and-pdf-or-three-different-labels-4lei</id>
-        <link href="https://dev.to/fancy39_9841cbc02f99f729c/one-barcode-source-for-png-svg-and-pdf-or-three-different-labels-4lei"/>
+        <title type="html"><![CDATA[Building Multilingual Web Applications Using the JavaScript Internationalization API]]></title>
+        <id>https://dev.to/toolnestutility/building-multilingual-web-applications-using-the-javascript-internationalization-api-4h29</id>
+        <link href="https://dev.to/toolnestutility/building-multilingual-web-applications-using-the-javascript-internationalization-api-4h29"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[1,218,603 bytes of main JS between a photo and a spoken translation: what Photo Read's web bundle contains]]></title>
-        <id>https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab</id>
-        <link href="https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab"/>
+        <title type="html"><![CDATA[Building Offline-Ready Web Applications Using Service Workers]]></title>
+        <id>https://dev.to/toolnestutility/building-offline-ready-web-applications-using-service-workers-1j1g</id>
+        <link href="https://dev.to/toolnestutility/building-offline-ready-web-applications-using-service-workers-1j1g"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Stop Using Math.random() % length: Building an Unbiased Offline Password, Passphrase & PIN Generator with Web Crypto]]></title>
-        <id>https://dev.to/lee_82/stop-using-mathrandom-length-building-an-unbiased-offline-password-passphrase-pin-23bj</id>
-        <link href="https://dev.to/lee_82/stop-using-mathrandom-length-building-an-unbiased-offline-password-passphrase-pin-23bj"/>
+        <title type="html"><![CDATA[Handling Large Files in the Browser Using JavaScript Streams]]></title>
+        <id>https://dev.to/toolnestutility/handling-large-files-in-the-browser-using-javascript-streams-52me</id>
+        <link href="https://dev.to/toolnestutility/handling-large-files-in-the-browser-using-javascript-streams-52me"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I shipped 5 puzzle games in one night — every level solver-verified]]></title>
-        <id>https://dev.to/showayzun/i-shipped-5-puzzle-games-in-one-night-every-level-solver-verified-32ge</id>
-        <link href="https://dev.to/showayzun/i-shipped-5-puzzle-games-in-one-night-every-level-solver-verified-32ge"/>
+        <title type="html"><![CDATA[Modelling an optical shop in plain JS: 3-track lens margin mix, remake loss and key-money payback]]></title>
+        <id>https://dev.to/dampoostudio/modelling-an-optical-shop-in-plain-js-3-track-lens-margin-mix-remake-loss-and-key-money-payback-1f22</id>
+        <link href="https://dev.to/dampoostudio/modelling-an-optical-shop-in-plain-js-3-track-lens-margin-mix-remake-loss-and-key-money-payback-1f22"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Remembering a Visitor's Language Choice With localStorage]]></title>
-        <id>https://dev.to/hiba_e/remembering-a-visitors-language-choice-with-localstorage-13kc</id>
-        <link href="https://dev.to/hiba_e/remembering-a-visitors-language-choice-with-localstorage-13kc"/>
+        <title type="html"><![CDATA[Photo GPS in the Browser: iOS Safari and Android Chrome Fail in Opposite Ways]]></title>
+        <id>https://dev.to/nishiokya/photo-gps-in-the-browser-ios-safari-and-android-chrome-fail-in-opposite-ways-3fkp</id>
+        <link href="https://dev.to/nishiokya/photo-gps-in-the-browser-ios-safari-and-android-chrome-fail-in-opposite-ways-3fkp"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Prefetching the Next Page When a Visitor Hovers a Link]]></title>
-        <id>https://dev.to/hiba_e/prefetching-the-next-page-when-a-visitor-hovers-a-link-4mmm</id>
-        <link href="https://dev.to/hiba_e/prefetching-the-next-page-when-a-visitor-hovers-a-link-4mmm"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Privacy-First Browser Photo Booth: Canvas 2D Strip Engine, Live Reels & E2EE 2+2 Invites]]></title>
-        <id>https://dev.to/museimageai/building-a-privacy-first-browser-photo-booth-canvas-2d-strip-engine-live-reels-e2ee-22-invites-hgm</id>
-        <link href="https://dev.to/museimageai/building-a-privacy-first-browser-photo-booth-canvas-2d-strip-engine-live-reels-e2ee-22-invites-hgm"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4 Polygon & Clearance Geometry Traps in Browser Yard CAD Planners (TypeScript)]]></title>
-        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-polygon-clearance-geometry-traps-in-browser-yard-cad-planners-typescript-3n6h</id>
-        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-polygon-clearance-geometry-traps-in-browser-yard-cad-planners-typescript-3n6h"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Field encryption in Node.js: key changes, copied values and five tests]]></title>
-        <id>https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np</id>
-        <link href="https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My desk was set up for typing. My hand controls wanted it set up for playing.]]></title>
-        <id>https://dev.to/markjeff/my-desk-was-set-up-for-typing-my-hand-controls-wanted-it-set-up-for-playing-g00</id>
-        <link href="https://dev.to/markjeff/my-desk-was-set-up-for-typing-my-hand-controls-wanted-it-set-up-for-playing-g00"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cómo comprobar un archivo GLB con Node.js antes de abrirlo en un visor]]></title>
-        <id>https://dev.to/vetanimbo/como-comprobar-un-archivo-glb-con-nodejs-antes-de-abrirlo-en-un-visor-ahl</id>
-        <link href="https://dev.to/vetanimbo/como-comprobar-un-archivo-glb-con-nodejs-antes-de-abrirlo-en-un-visor-ahl"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Proxy Passwords With @ or # Break curl & Python Requests (Plus a Zero-Upload Code Builder)]]></title>
-        <id>https://dev.to/onebitproxy/why-proxy-passwords-with-or-break-curl-python-requests-plus-a-zero-upload-code-builder-20o4</id>
-        <link href="https://dev.to/onebitproxy/why-proxy-passwords-with-or-break-curl-python-requests-plus-a-zero-upload-code-builder-20o4"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EU VAT IDs on XRechnung and ZUGFeRD invoices: check digits for 27 states + XI — 30 checks and vatcheck.js (part 60)]]></title>
-        <id>https://dev.to/ongyeollab/eu-vat-ids-on-xrechnung-and-zugferd-invoices-check-digits-for-27-states-xi-30-checks-and-3hi1</id>
-        <link href="https://dev.to/ongyeollab/eu-vat-ids-on-xrechnung-and-zugferd-invoices-check-digits-for-27-states-xi-30-checks-and-3hi1"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a Zero-Server-Load 2K Video Downloader with In-Browser FFmpeg & iOS Codec Detection]]></title>
-        <id>https://dev.to/crypto_dinelka/how-i-built-a-zero-server-load-2k-video-downloader-with-in-browser-ffmpeg-ios-codec-detection-2233</id>
-        <link href="https://dev.to/crypto_dinelka/how-i-built-a-zero-server-load-2k-video-downloader-with-in-browser-ffmpeg-ios-codec-detection-2233"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Designing a Privacy-First Manifest V3 Chrome Extension for Media Downloads (Zero Feed Injection)]]></title>
-        <id>https://dev.to/crypto_dinelka/designing-a-privacy-first-manifest-v3-chrome-extension-for-media-downloads-zero-feed-injection-47j9</id>
-        <link href="https://dev.to/crypto_dinelka/designing-a-privacy-first-manifest-v3-chrome-extension-for-media-downloads-zero-feed-injection-47j9"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[useMemo With an Empty Dependency Array: Why sum Stays 3 After setB(10)]]></title>
-        <id>https://dev.to/no_by/usememo-with-an-empty-dependency-array-why-sum-stays-3-after-setb10-5ci3</id>
-        <link href="https://dev.to/no_by/usememo-with-an-empty-dependency-array-why-sum-stays-3-after-setb10-5ci3"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building 386 zero-dependency browser sandboxes and synths on static nginx]]></title>
-        <id>https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb</id>
-        <link href="https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[i18n Routing in Astro: Adding a Spanish Version Without Duplicate Pages]]></title>
-        <id>https://dev.to/directorybuilder/i18n-routing-in-astro-adding-a-spanish-version-without-duplicate-pages-c4</id>
-        <link href="https://dev.to/directorybuilder/i18n-routing-in-astro-adding-a-spanish-version-without-duplicate-pages-c4"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rx dispensing x OTC x health food: a plain-JS pharmacy margin mix, expiry and key-money payback model]]></title>
-        <id>https://dev.to/dampoostudio/rx-dispensing-x-otc-x-health-food-a-plain-js-pharmacy-margin-mix-expiry-and-key-money-payback-79m</id>
-        <link href="https://dev.to/dampoostudio/rx-dispensing-x-otc-x-health-food-a-plain-js-pharmacy-margin-mix-expiry-and-key-money-payback-79m"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native plugin (read from the 1.0.2 APK)]]></title>
-        <id>https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m</id>
-        <link href="https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Canonical URLs and Crawlable Pagination for Directory Listings]]></title>
-        <id>https://dev.to/directorybuilder/canonical-urls-and-crawlable-pagination-for-directory-listings-4344</id>
-        <link href="https://dev.to/directorybuilder/canonical-urls-and-crawlable-pagination-for-directory-listings-4344"/>
+        <title type="html"><![CDATA[You do not need a clean background to steer with your palm]]></title>
+        <id>https://dev.to/markjeff/you-do-not-need-a-clean-background-to-steer-with-your-palm-3lk8</id>
+        <link href="https://dev.to/markjeff/you-do-not-need-a-clean-background-to-steer-with-your-palm-3lk8"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -323,45 +239,129 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[派早报：国补带动销售超 2.4 万亿，将优化实施机制]]></title>
-        <id>https://sspai.com/post/121734</id>
-        <link href="https://sspai.com/post/121734"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Canonical URLs and Crawlable Pagination for Directory Listings]]></title>
+        <id>https://dev.to/directorybuilder/canonical-urls-and-crawlable-pagination-for-directory-listings-4344</id>
+        <link href="https://dev.to/directorybuilder/canonical-urls-and-crawlable-pagination-for-directory-listings-4344"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Best Cheap Phone Plans for Calling on a Budget]]></title>
-        <id>https://www.wired.com/story/best-cheap-phone-plans/</id>
-        <link href="https://www.wired.com/story/best-cheap-phone-plans/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A 957,968-byte JS bundle that compresses photos: what Photo Size Reducer sends to its native plugin (read from the 1.0.2 APK)]]></title>
+        <id>https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m</id>
+        <link href="https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Adorable Self-Driving Trash Cans Have Been Unleashed In Japan’s Busiest Train Station]]></title>
-        <id>https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/</id>
-        <link href="https://www.wired.com/story/why-adorable-self-driving-trash-cans-have-been-unleashed-in-japans-busiest-train-station/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Rx dispensing x OTC x health food: a plain-JS pharmacy margin mix, expiry and key-money payback model]]></title>
+        <id>https://dev.to/dampoostudio/rx-dispensing-x-otc-x-health-food-a-plain-js-pharmacy-margin-mix-expiry-and-key-money-payback-79m</id>
+        <link href="https://dev.to/dampoostudio/rx-dispensing-x-otc-x-health-food-a-plain-js-pharmacy-margin-mix-expiry-and-key-money-payback-79m"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Math Drama Is Officially the Sexiest Drama]]></title>
-        <id>https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[i18n Routing in Astro: Adding a Spanish Version Without Duplicate Pages]]></title>
+        <id>https://dev.to/directorybuilder/i18n-routing-in-astro-adding-a-spanish-version-without-duplicate-pages-c4</id>
+        <link href="https://dev.to/directorybuilder/i18n-routing-in-astro-adding-a-spanish-version-without-duplicate-pages-c4"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Klipsch the Sevens II Review (2026): The Goldilocks of Home Speakers]]></title>
-        <id>https://www.wired.com/review/review-klipsch-the-sevens-ii/</id>
-        <link href="https://www.wired.com/review/review-klipsch-the-sevens-ii/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Building 386 zero-dependency browser sandboxes and synths on static nginx]]></title>
+        <id>https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb</id>
+        <link href="https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield]]></title>
-        <id>https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/</id>
-        <link href="https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/"/>
-        <updated>2026-12-27T16:00:00.000Z</updated>
-        <published>2026-12-27T16:00:00.000Z</published>
+        <title type="html"><![CDATA[useMemo With an Empty Dependency Array: Why sum Stays 3 After setB(10)]]></title>
+        <id>https://dev.to/no_by/usememo-with-an-empty-dependency-array-why-sum-stays-3-after-setb10-5ci3</id>
+        <link href="https://dev.to/no_by/usememo-with-an-empty-dependency-array-why-sum-stays-3-after-setb10-5ci3"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing a Privacy-First Manifest V3 Chrome Extension for Media Downloads (Zero Feed Injection)]]></title>
+        <id>https://dev.to/crypto_dinelka/designing-a-privacy-first-manifest-v3-chrome-extension-for-media-downloads-zero-feed-injection-47j9</id>
+        <link href="https://dev.to/crypto_dinelka/designing-a-privacy-first-manifest-v3-chrome-extension-for-media-downloads-zero-feed-injection-47j9"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a Zero-Server-Load 2K Video Downloader with In-Browser FFmpeg & iOS Codec Detection]]></title>
+        <id>https://dev.to/crypto_dinelka/how-i-built-a-zero-server-load-2k-video-downloader-with-in-browser-ffmpeg-ios-codec-detection-2233</id>
+        <link href="https://dev.to/crypto_dinelka/how-i-built-a-zero-server-load-2k-video-downloader-with-in-browser-ffmpeg-ios-codec-detection-2233"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EU VAT IDs on XRechnung and ZUGFeRD invoices: check digits for 27 states + XI — 30 checks and vatcheck.js (part 60)]]></title>
+        <id>https://dev.to/ongyeollab/eu-vat-ids-on-xrechnung-and-zugferd-invoices-check-digits-for-27-states-xi-30-checks-and-3hi1</id>
+        <link href="https://dev.to/ongyeollab/eu-vat-ids-on-xrechnung-and-zugferd-invoices-check-digits-for-27-states-xi-30-checks-and-3hi1"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Proxy Passwords With @ or # Break curl & Python Requests (Plus a Zero-Upload Code Builder)]]></title>
+        <id>https://dev.to/onebitproxy/why-proxy-passwords-with-or-break-curl-python-requests-plus-a-zero-upload-code-builder-20o4</id>
+        <link href="https://dev.to/onebitproxy/why-proxy-passwords-with-or-break-curl-python-requests-plus-a-zero-upload-code-builder-20o4"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cómo comprobar un archivo GLB con Node.js antes de abrirlo en un visor]]></title>
+        <id>https://dev.to/vetanimbo/como-comprobar-un-archivo-glb-con-nodejs-antes-de-abrirlo-en-un-visor-ahl</id>
+        <link href="https://dev.to/vetanimbo/como-comprobar-un-archivo-glb-con-nodejs-antes-de-abrirlo-en-un-visor-ahl"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My desk was set up for typing. My hand controls wanted it set up for playing.]]></title>
+        <id>https://dev.to/markjeff/my-desk-was-set-up-for-typing-my-hand-controls-wanted-it-set-up-for-playing-g00</id>
+        <link href="https://dev.to/markjeff/my-desk-was-set-up-for-typing-my-hand-controls-wanted-it-set-up-for-playing-g00"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Field encryption in Node.js: key changes, copied values and five tests]]></title>
+        <id>https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np</id>
+        <link href="https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4 Polygon & Clearance Geometry Traps in Browser Yard CAD Planners (TypeScript)]]></title>
+        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-polygon-clearance-geometry-traps-in-browser-yard-cad-planners-typescript-3n6h</id>
+        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-polygon-clearance-geometry-traps-in-browser-yard-cad-planners-typescript-3n6h"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a Privacy-First Browser Photo Booth: Canvas 2D Strip Engine, Live Reels & E2EE 2+2 Invites]]></title>
+        <id>https://dev.to/museimageai/building-a-privacy-first-browser-photo-booth-canvas-2d-strip-engine-live-reels-e2ee-22-invites-hgm</id>
+        <link href="https://dev.to/museimageai/building-a-privacy-first-browser-photo-booth-canvas-2d-strip-engine-live-reels-e2ee-22-invites-hgm"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Prefetching the Next Page When a Visitor Hovers a Link]]></title>
+        <id>https://dev.to/hiba_e/prefetching-the-next-page-when-a-visitor-hovers-a-link-4mmm</id>
+        <link href="https://dev.to/hiba_e/prefetching-the-next-page-when-a-visitor-hovers-a-link-4mmm"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Remembering a Visitor's Language Choice With localStorage]]></title>
+        <id>https://dev.to/hiba_e/remembering-a-visitors-language-choice-with-localstorage-13kc</id>
+        <link href="https://dev.to/hiba_e/remembering-a-visitors-language-choice-with-localstorage-13kc"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I shipped 5 puzzle games in one night — every level solver-verified]]></title>
+        <id>https://dev.to/showayzun/i-shipped-5-puzzle-games-in-one-night-every-level-solver-verified-32ge</id>
+        <link href="https://dev.to/showayzun/i-shipped-5-puzzle-games-in-one-night-every-level-solver-verified-32ge"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
     </entry>
 </feed>
