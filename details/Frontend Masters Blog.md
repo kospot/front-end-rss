@@ -1,16 +1,17 @@
-:alarm_clock: 更新时间: 2026-12-28 23:02:13。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-29 23:02:44。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Frontend Masters Blog
 
 
 
 
+- [2026-12-29-The-little-detail-that-makes-your-website-feel-like-an-app](https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/) 
 - [2026-12-28-Why-Rex-is-Useful-&amp;-Popular](https://blog.master.dev/why-rex-is-useful-popular/) 
-- [2026-12-24-Random-Mosaic-Grid](https://blog.master.dev/random-mosaic-grid/) 
 - [2026-12-24-The-dd-element](https://blog.master.dev/the-dd-element/) 
+- [2026-12-24-Random-Mosaic-Grid](https://blog.master.dev/random-mosaic-grid/) 
 - [2026-12-22-WebMCP:-Make-Agents-Cheaper,-Faster,-and-More-Accurate](https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/) 
-- [2026-12-18-Safari-27.3](https://blog.master.dev/safari-27-3/) 
 - [2026-12-18-Versioning-SQLite-Schemas-in-Cloudflare-Durable-Objects](https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/) 
+- [2026-12-18-Safari-27.3](https://blog.master.dev/safari-27-3/) 
 - [2026-12-17-Overshooting-1.0-in-linear-for-Fun-and-Profit](https://blog.master.dev/overshooting-linear/) 
 - [2026-12-14-Key-Value-Storage-in-Cloudflare-Workers](https://blog.master.dev/key-value-storage-in-cloudflare-workers/) 
 - [2026-12-11-Swipeable-Cards,-Step-by-Step](https://blog.master.dev/swipeable-cards-step-by-step/) 

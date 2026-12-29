@@ -1,6 +1,6 @@
 > 提示：只是根据文章标题简单匹配分类
 
-:alarm_clock: 更新时间: 2026-12-29 21:03:20。[文章来源](/README.md)
+:alarm_clock: 更新时间: 2026-12-29 23:02:43。[文章来源](/README.md)
 
 ## 文章分类
 
@@ -283,8 +283,8 @@
 - [【前端之巅】One-keyboard,-two-cameras.-Building-a-split-screen-ski-race-in-Three.js](https://dev.to/mia_b266f3da8278efe1d1cb1/one-keyboard-two-cameras-building-a-split-screen-ski-race-in-threejs-3m65)
 - [【前端之巅】Building-an-Interactive-3D-Whisky-Bar-in-Three.js-with-a-70-Shader-Budget](https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255)
 - [【前端之巅】Building-Little-Kingdom-Chess-with-Three.js-and-Meshy:-From-Assets-to-a-Playable-Browser-Game](https://dev.to/meshyai/building-little-kingdom-chess-with-threejs-and-meshy-from-assets-to-a-playable-browser-game-gjm)
+- [【GitHub Trending JS】liabru/matter-js](https://github.com/liabru/matter-js)
 - [【GitHub Trending JS】mrdoob/three.js](https://github.com/mrdoob/three.js)
-- [【Hacker News】Threejseval](https://threejseval.com/)
 - [......【查看更多】......](/details/tags/dev-game.md)
 
 <div align="right"><a href="#文章分类">⬆ &nbsp;返回顶部</a></div>
@@ -495,8 +495,8 @@
 - [【美团技术团队】《Agent评测白皮书》系列02：商家-AI-助手的评测与优化闭环实践](https://tech.meituan.com/2026/11/17/Agent-Evaluation-White-Paper-02.html)
 - [【美团技术团队】SLM-生成式高并发推理引擎：延迟约束下的有效吞吐优化](https://tech.meituan.com/2026/10/15/Small-Language-Model-in-meituan.html)
 - [【arXiv ML】PhaseOT:-Structural-Phase-Hypothesis-Optimal-Transport-for-Multivariate-Time-Series-Forecasting](https://arxiv.org/abs/2612.26795)
-- [【Hacker News】How-much-time-do-you-spend-fixing-SEO-issues?](https://strideinnovate.com/)
 - [【Hacker News】Show-HN:-DataFluxor-–-SEO,-Etsy-research-and-scraping-tools-with-an-MCP-server](https://datafluxor.com)
+- [【Hacker News】How-much-time-do-you-spend-fixing-SEO-issues?](https://strideinnovate.com/)
 - [【Hacker News】Everything-Old-in-SEO-Is-New-Again](https://ahrefs.com/blog/everything-old-in-seo-is-new-again/)
 - [【Hacker News】Show-HN:-Seoulrama-–-Low-poly-Seoul-with-live-trains](https://seoulrama.select1.app)
 - [【Hacker News】Grok-4.8-teaser-hints-at-December-9-release-date](https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/)
@@ -689,8 +689,8 @@
 - [【CSS-Tricks】frame-sizing](https://css-tricks.com/almanac/properties/f/frame-sizing/)
 - [【CSS-Tricks】::highlight](https://css-tricks.com/almanac/pseudo-selectors/h/highlight/)
 - [【CSS-Tricks】Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/)
-- [【CSS-Tricks】Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)
 - [【CSS-Tricks】alpha](https://css-tricks.com/almanac/functions/a/alpha/)
+- [【CSS-Tricks】Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)
 - [【Smashing Magazine】Manual-Vs.-Automated-Accessibility-Testing:-Where-Each-One-Failed-Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
 - [【Smashing Magazine】Designing-AI-Recommendations-Users-Can-Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/)
 - [【Smashing Magazine】The-Accessibility-Debt-Of-Vibe-Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/)
@@ -698,6 +698,7 @@
 - [【Smashing Magazine】Meet-Maturing-Design-Systems,-A-Brand-New-Smashing-Book](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/)
 - [【Smashing Magazine】Building-A-Personal-Cross-Browser-Testing-Checklist-From-Hard-Won-Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/)
 - [【Smashing Magazine】A-Little-Magic-In-December’s-Hustle-2026-Wallpapers-Edition](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/)
+- [【Frontend Masters Blog】The-little-detail-that-makes-your-website-feel-like-an-app](https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/)
 - [【Frontend Masters Blog】Why-Rex-is-Useful-&amp;-Popular](https://blog.master.dev/why-rex-is-useful-popular/)
 - [【Frontend Masters Blog】The-dd-element](https://blog.master.dev/the-dd-element/)
 - [【Frontend Masters Blog】Overshooting-1.0-in-linear-for-Fun-and-Profit](https://blog.master.dev/overshooting-linear/)
@@ -705,7 +706,6 @@
 - [【Frontend Masters Blog】An-Angled-Tag,-Five-Ways](https://blog.master.dev/an-angled-tag-five-ways/)
 - [【Frontend Masters Blog】Solid-2.0-–-The-Long-Hold](https://blog.master.dev/solid-2-0-the-long-hold/)
 - [【前端之巅】The-undo-fix-shipped.-A-commenter-found-the-race-in-my-first-version.](https://dev.to/tabzipsa/the-undo-fix-shipped-a-commenter-found-the-race-in-my-first-version-5f1c)
-- [【前端之巅】Turning-AI-Sales-Pilots-Into-Measurable-Revenue-Across-Global-Teams](https://dev.to/janakii/turning-ai-sales-pilots-into-measurable-revenue-across-global-teams-957)
 - [......【查看更多】......](/details/tags/other.md)
 
 <div align="right"><a href="#文章分类">⬆ &nbsp;返回顶部</a></div>

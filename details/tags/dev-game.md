@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-29 21:03:20。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-29 23:02:43。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 游戏开发
 
@@ -25,6 +25,7 @@
 - [2026-12-03-One-keyboard,-two-cameras.-Building-a-split-screen-ski-race-in-Three.js](https://dev.to/mia_b266f3da8278efe1d1cb1/one-keyboard-two-cameras-building-a-split-screen-ski-race-in-threejs-3m65) 
 - [2026-12-02-Building-an-Interactive-3D-Whisky-Bar-in-Three.js-with-a-70-Shader-Budget](https://dev.to/meridian15/building-an-interactive-3d-whisky-bar-in-threejs-with-a-70-shader-budget-5255) 
 - [2026-12-02-Building-Little-Kingdom-Chess-with-Three.js-and-Meshy:-From-Assets-to-a-Playable-Browser-Game](https://dev.to/meshyai/building-little-kingdom-chess-with-threejs-and-meshy-from-assets-to-a-playable-browser-game-gjm) 
+- [2026-12-29-liabru/matter-js](https://github.com/liabru/matter-js) 
 - [2026-12-22-mrdoob/three.js](https://github.com/mrdoob/three.js) 
 - [2026-12-12-Threejseval](https://threejseval.com/) 
 - [2026-12-03-Show-HN:-Chengdu-Roam-–-Hand-painted-3D-open-world-Chengdu-in-Three.js](https://studio.nodebudget.dev/games/chengdu-roam/) 

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-29T13:03:20.940Z</updated>
+    <updated>2026-12-29T15:02:44.366Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,9 +15,16 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[The movies we couldn’t stop talking about in 2026]]></title>
-        <id>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</id>
-        <link href="https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"/>
+        <title type="html"><![CDATA[A new app tries to redefine your relationship with phone calls]]></title>
+        <id>https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks</id>
+        <link href="https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A guide to Congress’ big plans for Big Tech]]></title>
+        <id>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</id>
+        <link href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -25,6 +32,13 @@
         <title type="html"><![CDATA[The Apple Watch Series 12 is back to its best price ahead of the new year]]></title>
         <id>https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale</id>
         <link href="https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The movies we couldn’t stop talking about in 2026]]></title>
+        <id>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</id>
+        <link href="https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -57,23 +71,9 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AI’s gift to workers in 2027 could be more security holes to patch]]></title>
-        <id>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</id>
-        <link href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield]]></title>
-        <id>https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/</id>
-        <link href="https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Talk softly and carry a smart ring? Six dictation gadgets for the new year]]></title>
-        <id>https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/</id>
-        <link href="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"/>
+        <title type="html"><![CDATA[The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -85,212 +85,58 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We use Mistral to detect proxy builds on shared containers]]></title>
-        <id>https://eurobase.dev/blog/detect-proxy-builds-with-mistral</id>
-        <link href="https://eurobase.dev/blog/detect-proxy-builds-with-mistral"/>
+        <title type="html"><![CDATA[Talk softly and carry a smart ring? Six dictation gadgets for the new year]]></title>
+        <id>https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/</id>
+        <link href="https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The spotted lanternfly's waste disposal system needs a catapult]]></title>
-        <id>https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult</id>
-        <link href="https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"/>
+        <title type="html"><![CDATA[The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield]]></title>
+        <id>https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/</id>
+        <link href="https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[PostgreSQL in the AI era: how is it adapting?]]></title>
-        <id>https://www.percona.com/blog/postgresql-in-the-ai-era-how-is-it-adapting/</id>
-        <link href="https://www.percona.com/blog/postgresql-in-the-ai-era-how-is-it-adapting/"/>
+        <title type="html"><![CDATA[AI’s gift to workers in 2027 could be more security holes to patch]]></title>
+        <id>https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/</id>
+        <link href="https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Benchmarking WebAssembly for Embedded Systems]]></title>
-        <id>https://dl.acm.org/doi/10.1145/3736169#2</id>
-        <link href="https://dl.acm.org/doi/10.1145/3736169#2"/>
+        <title type="html"><![CDATA[Stamina Is a Silent Advantage]]></title>
+        <id>https://kupajo.com/stamina-is-a-quiet-advantage/</id>
+        <link href="https://kupajo.com/stamina-is-a-quiet-advantage/"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pg_search: One Postgres Index for Text, Filters, and Now Vectors]]></title>
-        <id>https://www.paradedb.com/blog/filter-aware-vector-search</id>
-        <link href="https://www.paradedb.com/blog/filter-aware-vector-search"/>
+        <title type="html"><![CDATA[Show HN: Use Firefox's extension APIs without building an extension]]></title>
+        <id>https://github.com/h43z/extensionless</id>
+        <link href="https://github.com/h43z/extensionless"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: Axia – Web UI and REST API for Active Directory and OpenLDAP]]></title>
-        <id>https://github.com/Nelsar/Axia</id>
-        <link href="https://github.com/Nelsar/Axia"/>
+        <title type="html"><![CDATA[Mechanism of biological and health effect of anthropogenic ELF and wireless EMFs]]></title>
+        <id>https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1585441/full</id>
+        <link href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1585441/full"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Eliminating Dead Code: Strategies and Risks]]></title>
-        <id>https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/</id>
-        <link href="https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/"/>
+        <title type="html"><![CDATA[A lightweight and fast UDP to TCP obfuscator in Rust]]></title>
+        <id>https://github.com/dndx/phantun</id>
+        <link href="https://github.com/dndx/phantun"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Show HN: SkyCanvasPro – Figma-compatible canvas for AI agents]]></title>
-        <id>https://skycanvaspro.vercel.app</id>
-        <link href="https://skycanvaspro.vercel.app"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Engineering Review Playbook]]></title>
-        <id>https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md</id>
-        <link href="https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Chorus Review – multimodal review to solve the code review bottleneck]]></title>
-        <id>https://buildwithchorus.com/review</id>
-        <link href="https://buildwithchorus.com/review"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Using Apple Vision Pro During Surgery [video]]]></title>
-        <id>https://www.youtube.com/watch?v=_pORUZ9-054</id>
-        <link href="https://www.youtube.com/watch?v=_pORUZ9-054"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Exploded 3D model of a Nintendo GameCube]]></title>
-        <id>https://gamecube.guide/explore/</id>
-        <link href="https://gamecube.guide/explore/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[American companies must protect 'open-weight' AI from regulatory capture]]></title>
-        <id>https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/</id>
-        <link href="https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[40C3: The (Esperanto) ET-SoC-1 talk [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk</id>
-        <link href="https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenHawk – PostHog alternative that's easier to self-host, and open source]]></title>
-        <id>https://github.com/every-app/openhawk</id>
-        <link href="https://github.com/every-app/openhawk"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sysco Completes $29B Restaurant Depot Acquisition]]></title>
-        <id>https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff</id>
-        <link href="https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bare-metal GPS: From Python to FPGA [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga</id>
-        <link href="https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NTP Pool: Overserved and underserved countries]]></title>
-        <id>https://news.ntppool.org/2026/12/country-capacity/</id>
-        <link href="https://news.ntppool.org/2026/12/country-capacity/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Domegle – A decentralized, open-source Omegle alternative]]></title>
-        <id>https://news.ycombinator.com/item?id=51095001</id>
-        <link href="https://news.ycombinator.com/item?id=51095001"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Mantle – bare-metal systems programming]]></title>
-        <id>https://mantlelang.com/</id>
-        <link href="https://mantlelang.com/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ReFlex: Verifying Real-World Distributed Systems in Rust Through Refinement]]></title>
-        <id>https://arxiv.org/abs/2612.17672</id>
-        <link href="https://arxiv.org/abs/2612.17672"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[History of the Digital Product Studio]]></title>
-        <id>https://www.fktry.com/sotdn/history-of-the-digital-product-studio/</id>
-        <link href="https://www.fktry.com/sotdn/history-of-the-digital-product-studio/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The future of electronics is European: A sovereign factory in Hamburg [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</id>
-        <link href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: VinylMIDI – Split audio stems first, then convert to editable MIDI]]></title>
-        <id>https://vinylmidi.com/audio-to-midi</id>
-        <link href="https://vinylmidi.com/audio-to-midi"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cryptographic execution receipts and post-quantum guardrails for AI agents]]></title>
-        <id>https://github.com/cxp-oss/cxp</id>
-        <link href="https://github.com/cxp-oss/cxp"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reylo for Rust: A better sqlx:query]]></title>
-        <id>https://reylo.dev/blog/reylo-for-rust</id>
-        <link href="https://reylo.dev/blog/reylo-for-rust"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: LullaDesk – Web Audio ambient desk with a playable Excel/VS Code mode]]></title>
-        <id>https://lulladesk.com/?lang=en&amp;utm_source=hn</id>
-        <link href="https://lulladesk.com/?lang=en&amp;utm_source=hn"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ancient threads of energy may have once permitted time travel]]></title>
-        <id>https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel/</id>
-        <link href="https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Filekept, localStorage that is saved inside the HTML file itself]]></title>
-        <id>https://github.com/mattpilleul/filekept</id>
-        <link href="https://github.com/mattpilleul/filekept"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[When engineers are responsible for what their companies ship]]></title>
-        <id>https://carette.xyz/posts/one_project_all_responsible/</id>
-        <link href="https://carette.xyz/posts/one_project_all_responsible/"/>
+        <title type="html"><![CDATA[Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps]]></title>
+        <id>https://github.com/MorganDavid/describe-browser</id>
+        <link href="https://github.com/MorganDavid/describe-browser"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
@@ -302,65 +148,219 @@
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
     <entry>
+        <title type="html"><![CDATA[When engineers are responsible for what their companies ship]]></title>
+        <id>https://carette.xyz/posts/one_project_all_responsible/</id>
+        <link href="https://carette.xyz/posts/one_project_all_responsible/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Filekept, localStorage that is saved inside the HTML file itself]]></title>
+        <id>https://github.com/mattpilleul/filekept</id>
+        <link href="https://github.com/mattpilleul/filekept"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ancient threads of energy may have once permitted time travel]]></title>
+        <id>https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel/</id>
+        <link href="https://newatlas.com/physics/ancient-energy-may-have-permitted-time-travel/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: LullaDesk – Web Audio ambient desk with a playable Excel/VS Code mode]]></title>
+        <id>https://lulladesk.com/?lang=en&amp;utm_source=hn</id>
+        <link href="https://lulladesk.com/?lang=en&amp;utm_source=hn"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reylo for Rust: A better sqlx:query]]></title>
+        <id>https://reylo.dev/blog/reylo-for-rust</id>
+        <link href="https://reylo.dev/blog/reylo-for-rust"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cryptographic execution receipts and post-quantum guardrails for AI agents]]></title>
+        <id>https://github.com/cxp-oss/cxp</id>
+        <link href="https://github.com/cxp-oss/cxp"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: VinylMIDI – Split audio stems first, then convert to editable MIDI]]></title>
+        <id>https://vinylmidi.com/audio-to-midi</id>
+        <link href="https://vinylmidi.com/audio-to-midi"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The future of electronics is European: A sovereign factory in Hamburg [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</id>
+        <link href="https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[History of the Digital Product Studio]]></title>
+        <id>https://www.fktry.com/sotdn/history-of-the-digital-product-studio/</id>
+        <link href="https://www.fktry.com/sotdn/history-of-the-digital-product-studio/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ReFlex: Verifying Real-World Distributed Systems in Rust Through Refinement]]></title>
+        <id>https://arxiv.org/abs/2612.17672</id>
+        <link href="https://arxiv.org/abs/2612.17672"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Mantle – bare-metal systems programming]]></title>
+        <id>https://mantlelang.com/</id>
+        <link href="https://mantlelang.com/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Domegle – A decentralized, open-source Omegle alternative]]></title>
+        <id>https://news.ycombinator.com/item?id=51095001</id>
+        <link href="https://news.ycombinator.com/item?id=51095001"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NTP Pool: Overserved and underserved countries]]></title>
+        <id>https://news.ntppool.org/2026/12/country-capacity/</id>
+        <link href="https://news.ntppool.org/2026/12/country-capacity/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bare-metal GPS: From Python to FPGA [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga</id>
+        <link href="https://media.ccc.de/v/40c3-3162-bare-metal-gps-hello-satellite-learning-signal-processing-in-python-all-the-way-down-to-the-fpga"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sysco Completes $29B Restaurant Depot Acquisition]]></title>
+        <id>https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff</id>
+        <link href="https://www.fb101.com/sysco-completes-29b-restaurant-depot-acquisition-b1216c91ff"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenHawk – PostHog alternative that's easier to self-host, and open source]]></title>
+        <id>https://github.com/every-app/openhawk</id>
+        <link href="https://github.com/every-app/openhawk"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[40C3: The (Esperanto) ET-SoC-1 talk [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk</id>
+        <link href="https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[American companies must protect 'open-weight' AI from regulatory capture]]></title>
+        <id>https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/</id>
+        <link href="https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Exploded 3D model of a Nintendo GameCube]]></title>
+        <id>https://gamecube.guide/explore/</id>
+        <link href="https://gamecube.guide/explore/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Using Apple Vision Pro During Surgery [video]]]></title>
+        <id>https://www.youtube.com/watch?v=_pORUZ9-054</id>
+        <link href="https://www.youtube.com/watch?v=_pORUZ9-054"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Chorus Review – multimodal review to solve the code review bottleneck]]></title>
+        <id>https://buildwithchorus.com/review</id>
+        <link href="https://buildwithchorus.com/review"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Engineering Review Playbook]]></title>
+        <id>https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md</id>
+        <link href="https://github.com/lsgrep/engineering-playbooks/blob/main/playbooks/engineering-review-lenses.md"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: SkyCanvasPro – Figma-compatible canvas for AI agents]]></title>
+        <id>https://skycanvaspro.vercel.app</id>
+        <link href="https://skycanvaspro.vercel.app"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Eliminating Dead Code: Strategies and Risks]]></title>
+        <id>https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/</id>
+        <link href="https://www.sei.cmu.edu/blog/eliminating-dead-code-strategies-and-risks/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Axia – Web UI and REST API for Active Directory and OpenLDAP]]></title>
+        <id>https://github.com/Nelsar/Axia</id>
+        <link href="https://github.com/Nelsar/Axia"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Pg_search: One Postgres Index for Text, Filters, and Now Vectors]]></title>
+        <id>https://www.paradedb.com/blog/filter-aware-vector-search</id>
+        <link href="https://www.paradedb.com/blog/filter-aware-vector-search"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Benchmarking WebAssembly for Embedded Systems]]></title>
+        <id>https://dl.acm.org/doi/10.1145/3736169#2</id>
+        <link href="https://dl.acm.org/doi/10.1145/3736169#2"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PostgreSQL in the AI era: how is it adapting?]]></title>
+        <id>https://www.percona.com/blog/postgresql-in-the-ai-era-how-is-it-adapting/</id>
+        <link href="https://www.percona.com/blog/postgresql-in-the-ai-era-how-is-it-adapting/"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The spotted lanternfly's waste disposal system needs a catapult]]></title>
+        <id>https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult</id>
+        <link href="https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[We use Mistral to detect proxy builds on shared containers]]></title>
+        <id>https://eurobase.dev/blog/detect-proxy-builds-with-mistral</id>
+        <link href="https://eurobase.dev/blog/detect-proxy-builds-with-mistral"/>
+        <updated>2026-12-28T16:00:00.000Z</updated>
+        <published>2026-12-28T16:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[A Day Between Patch and Exploit: NemesIIS, AI-Found Vulnerabilities and .NET Teams]]></title>
         <id>https://pub.towardsai.net/a-day-between-patch-and-exploit-nemesiis-ai-found-vulnerabilities-and-net-teams-453cdc8720bd?source=rss----98111c9905da---4</id>
         <link href="https://pub.towardsai.net/a-day-between-patch-and-exploit-nemesiis-ai-found-vulnerabilities-and-net-teams-453cdc8720bd?source=rss----98111c9905da---4"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Re-architecting GitHub’s DNS: Building a simpler, more resilient stack]]></title>
-        <id>https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/</id>
-        <link href="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Egypt ACID, Saudi SABER, USA ISF 10+2: Building 36 Zero-Signup Country Export Checklists with Static HTML & localStorage]]></title>
-        <id>https://dev.to/distributorplaybook/egypt-acid-saudi-saber-usa-isf-102-building-36-zero-signup-country-export-checklists-with-2agb</id>
-        <link href="https://dev.to/distributorplaybook/egypt-acid-saudi-saber-usa-isf-102-building-36-zero-signup-country-export-checklists-with-2agb"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built 25 Zero-Signup Client-Side B2B Export Tools + a Multi-Tenant Node 22/SQLite SaaS at $0/mo]]></title>
-        <id>https://dev.to/distributorplaybook/how-i-built-25-zero-signup-client-side-b2b-export-tools-a-multi-tenant-node-22sqlite-saas-at-4k12</id>
-        <link href="https://dev.to/distributorplaybook/how-i-built-25-zero-signup-client-side-b2b-export-tools-a-multi-tenant-node-22sqlite-saas-at-4k12"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a 6-Language Interactive Quiz Hub with Pure SVG Radar Charts and Mobile Share Posters]]></title>
-        <id>https://dev.to/alwaysaladdin/building-a-6-language-interactive-quiz-hub-with-pure-svg-radar-charts-and-mobile-share-posters-4o7b</id>
-        <link href="https://dev.to/alwaysaladdin/building-a-6-language-interactive-quiz-hub-with-pure-svg-radar-charts-and-mobile-share-posters-4o7b"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Drawing a whole year as one drop of liquid (plain WebGL2, no library)]]></title>
-        <id>https://dev.to/yearinreview/drawing-a-whole-year-as-one-drop-of-liquid-plain-webgl2-no-library-i21</id>
-        <link href="https://dev.to/yearinreview/drawing-a-whole-year-as-one-drop-of-liquid-plain-webgl2-no-library-i21"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How We Built and Launched 26 HTML5 Games in 2026: The Tech Stack, Optimization & Syndication Reality]]></title>
-        <id>https://dev.to/almirgames/how-we-built-and-launched-26-html5-games-in-2026-the-tech-stack-optimization-syndication-reality-13gf</id>
-        <link href="https://dev.to/almirgames/how-we-built-and-launched-26-html5-games-in-2026-the-tech-stack-optimization-syndication-reality-13gf"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cloudflare Error 1101 (Worker Threw Exception): How to Fix]]></title>
-        <id>https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964</id>
-        <link href="https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building Multilingual Web Applications Using the JavaScript Internationalization API]]></title>
-        <id>https://dev.to/toolnestutility/building-multilingual-web-applications-using-the-javascript-internationalization-api-4h29</id>
-        <link href="https://dev.to/toolnestutility/building-multilingual-web-applications-using-the-javascript-internationalization-api-4h29"/>
         <updated>2026-12-28T16:00:00.000Z</updated>
         <published>2026-12-28T16:00:00.000Z</published>
     </entry>
