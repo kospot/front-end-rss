@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-29 23:02:44。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-30 06:01:24。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Smashing Magazine
 
@@ -13,4 +13,3 @@
 - [2026-12-09-Meet-Maturing-Design-Systems,-A-Brand-New-Smashing-Book](https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/) 
 - [2026-12-08-How-To-Make-Your-Design-System-Documentation-AI-Ready](https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/) 
 - [2026-12-01-Building-A-Personal-Cross-Browser-Testing-Checklist-From-Hard-Won-Mistakes](https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/) 
-- [2026-11-30-A-Little-Magic-In-December’s-Hustle-2026-Wallpapers-Edition](https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/) 
