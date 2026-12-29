@@ -10,13 +10,13 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-29 12:02:07，:rocket: 更新条数: +2982， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-29 15:02:40，:rocket: 更新条数: +2890， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
 - [Node-Weekly](#node-weekly)![](/assets/dot.png)   
 - [JavaScript-Weekly](#javascript-weekly)  
-- [MDN-Blog](#mdn-blog)![](/assets/dot.png)   
+- [MDN-Blog](#mdn-blog)  
 - [CSS-Tricks](#css-tricks)![](/assets/dot.png)   
 - [Smashing-Magazine](#smashing-magazine)![](/assets/dot.png)   
 - [Frontend-Masters-Blog](#frontend-masters-blog)  
@@ -46,11 +46,11 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
 - [Engadget](#engadget)  
-- [少数派](#少数派)![](/assets/dot.png)   
+- [少数派](#少数派)  
 
 ## 文章链接
 
@@ -109,10 +109,10 @@
 - [2026-12-09-7-CSS-Features-I-Use-For-Writing-Concise-Code](https://css-tricks.com/7-css-features-for-concise-code/)  
 - [2026-12-08-What’s-!important-Newsletter-#23](https://css-tricks.com/newsletter/whats-important-23/)  
 - [2026-12-07-Let’s-Create-random-CSS-Shapes](https://css-tricks.com/random-css-shapes/)  
-- [2026-12-04-translate3d](https://css-tricks.com/almanac/functions/t/translate3d/)  
 - [2026-12-04-Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/)  
-- [2026-12-02-alpha](https://css-tricks.com/almanac/functions/a/alpha/)  
+- [2026-12-04-translate3d](https://css-tricks.com/almanac/functions/t/translate3d/)  
 - [2026-12-02-Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)  
+- [2026-12-02-alpha](https://css-tricks.com/almanac/functions/a/alpha/)  
 - [2026-11-30-CSS-timeline-scope:-One-Scroll,-Multiple-Carousels](https://css-tricks.com/css-timeline-scope-multiple-carousels/)  
 - [......【查看更多】......](/details/CSS-Tricks.md)
 
@@ -250,26 +250,26 @@
 </summary>
 
 
-- [2026-12-29-Cara-Validasi-dan-Format-JSON-dengan-Cepat-di-Browser](https://dev.to/subgo-id/cara-validasi-dan-format-json-dengan-cepat-di-browser-27ga)  
-- [2026-12-29-One-Barcode-Source-for-PNG,-SVG-and-PDF-or-Three-Different-Labels](https://dev.to/fancy39_9841cbc02f99f729c/one-barcode-source-for-png-svg-and-pdf-or-three-different-labels-4lei)  
-- [2026-12-29-1,218,603-bytes-of-main-JS-between-a-photo-and-a-spoken-translation:-what-Photo-Read's-web-bundle-contains](https://dev.to/chobonggi3/1218603-bytes-of-main-js-between-a-photo-and-a-spoken-translation-what-photo-reads-web-bundle-40ab)  
-- [2026-12-29-9-things-that-broke-when-we-put-speech-recognition-in-a-web-app](https://dev.to/clewerton_roque/9-things-that-broke-when-we-put-speech-recognition-in-a-web-app-50eh)  
-- [2026-12-29-Building-a-Zero-Signup-Browser-Voice-Translator-&amp;-Ephemeral-Multi-Device-Chat-Rooms-Web-Speech-+-SHA-256-Room-Locks](https://dev.to/bigben_qin_53328bc8e6cc0e/building-a-zero-signup-browser-voice-translator-ephemeral-multi-device-chat-rooms-web-speech--4cbp)  
-- [2026-12-29-Why-two-passport-photos-leave-no-room-for-a-gutter-on-a-4-6-print](https://dev.to/dlecentral/why-two-passport-photos-leave-no-room-for-a-gutter-on-a-4x6-print-3j3e)  
-- [2026-12-29-Stop-Using-Math.random-%-length:-Building-an-Unbiased-Offline-Password,-Passphrase-&amp;-PIN-Generator-with-Web-Crypto](https://dev.to/lee_82/stop-using-mathrandom-length-building-an-unbiased-offline-password-passphrase-pin-23bj)  
-- [2026-12-29-I-shipped-5-puzzle-games-in-one-night-—-every-level-solver-verified](https://dev.to/showayzun/i-shipped-5-puzzle-games-in-one-night-every-level-solver-verified-32ge)  
-- [2026-12-29-A-Simple-Image-Zoom-on-Hover-and-Focus](https://dev.to/hiba_e/a-simple-image-zoom-on-hover-and-focus-kmf)  
-- [2026-12-29-Remembering-a-Visitor's-Language-Choice-With-localStorage](https://dev.to/hiba_e/remembering-a-visitors-language-choice-with-localstorage-13kc)  
-- [2026-12-29-A-Progress-Bar-for-a-Multi-Step-Form](https://dev.to/hiba_e/a-progress-bar-for-a-multi-step-form-3faa)  
-- [2026-12-29-Prefetching-the-Next-Page-When-a-Visitor-Hovers-a-Link](https://dev.to/hiba_e/prefetching-the-next-page-when-a-visitor-hovers-a-link-4mmm)  
-- [2026-12-29-Building-a-Privacy-First-Browser-Photo-Booth:-Canvas-2D-Strip-Engine,-Live-Reels-&amp;-E2EE-2+2-Invites](https://dev.to/museimageai/building-a-privacy-first-browser-photo-booth-canvas-2d-strip-engine-live-reels-e2ee-22-invites-hgm)  
-- [2026-12-29-The-age-of-AI-didn't-kill-coding-practice](https://dev.to/paulinhoprado/the-age-of-ai-didnt-kill-coding-practice-39c)  
-- [2026-12-29-720-placements,-240-daily-puzzles:-building-a-one-answer-number-puzzle-by-enumerating-every-board](https://dev.to/cx858888prog/720-placements-240-daily-puzzles-building-a-one-answer-number-puzzle-by-enumerating-every-board-400c)  
-- [2026-12-29-4-Polygon-&amp;-Clearance-Geometry-Traps-in-Browser-Yard-CAD-Planners-TypeScript](https://dev.to/lucas_jr_87480f1c9840280c/4-polygon-clearance-geometry-traps-in-browser-yard-cad-planners-typescript-3n6h)  
-- [2026-12-29-Removing-the-white-box-around-a-signature-in-a-PDF,-in-the-browser](https://dev.to/onepdfplace/removing-the-white-box-around-a-signature-in-a-pdf-in-the-browser-44g7)  
-- [2026-12-29-Arabic-number-grammar-is-a-state-machine:-spelling-money-amounts-correctly](https://dev.to/mahmoud_angelovi/arabic-number-grammar-is-a-state-machine-spelling-money-amounts-correctly-2c23)  
-- [2026-12-29-Field-encryption-in-Node.js:-key-changes,-copied-values-and-five-tests](https://dev.to/informityx_ai/field-encryption-in-nodejs-key-changes-copied-values-and-five-tests-59np)  
-- [2026-12-29-My-desk-was-set-up-for-typing.-My-hand-controls-wanted-it-set-up-for-playing.](https://dev.to/markjeff/my-desk-was-set-up-for-typing-my-hand-controls-wanted-it-set-up-for-playing-g00)  
+- [2026-12-29-Cloudflare-Error-1101-Worker-Threw-Exception:-How-to-Fix](https://dev.to/try_relia/cloudflare-error-1101-worker-threw-exception-how-to-fix-3964)  
+- [2026-12-29-Building-Multilingual-Web-Applications-Using-the-JavaScript-Internationalization-API](https://dev.to/toolnestutility/building-multilingual-web-applications-using-the-javascript-internationalization-api-4h29)  
+- [2026-12-29-Building-Offline-Ready-Web-Applications-Using-Service-Workers](https://dev.to/toolnestutility/building-offline-ready-web-applications-using-service-workers-1j1g)  
+- [2026-12-29-Handling-Large-Files-in-the-Browser-Using-JavaScript-Streams](https://dev.to/toolnestutility/handling-large-files-in-the-browser-using-javascript-streams-52me)  
+- [2026-12-29-Modelling-an-optical-shop-in-plain-JS:-3-track-lens-margin-mix,-remake-loss-and-key-money-payback](https://dev.to/dampoostudio/modelling-an-optical-shop-in-plain-js-3-track-lens-margin-mix-remake-loss-and-key-money-payback-1f22)  
+- [2026-12-29-Photo-GPS-in-the-Browser:-iOS-Safari-and-Android-Chrome-Fail-in-Opposite-Ways](https://dev.to/nishiokya/photo-gps-in-the-browser-ios-safari-and-android-chrome-fail-in-opposite-ways-3fkp)  
+- [2026-12-29-USPS-CMRA-Flags-Push-a-$1,759-Wyoming-LLC-to-$27,159-Over-Three-Years](https://dev.to/llcziphq/usps-cmra-flags-push-a-1759-wyoming-llc-to-27159-over-three-years-2b91)  
+- [2026-12-29-Writing-a-PDF-by-hand-for-an-image-to-PDF-tool-no-library,-JPEGs-go-in-byte-for-byte](https://dev.to/freecompressjpg/writing-a-pdf-by-hand-for-an-image-to-pdf-tool-no-library-jpegs-go-in-byte-for-byte-4b80)  
+- [2026-12-29-You-do-not-need-a-clean-background-to-steer-with-your-palm](https://dev.to/markjeff/you-do-not-need-a-clean-background-to-steer-with-your-palm-3lk8)  
+- [2026-12-29-How-FoodFactsMaker-turns-100-g-of-almonds-into-four-nutrition-labels:-the-pipeline-behind-"almonds-nutrition-facts"](https://dev.to/jay_foodfactsmaker/how-foodfactsmaker-turns-100-g-of-almonds-into-four-nutrition-labels-the-pipeline-behind-almonds-39o6)  
+- [2026-12-29-How-I-compute-pecans-nutrition-facts-in-the-browser:-from-grams-to-four-label-formats](https://dev.to/jay_foodfactsmaker/how-i-compute-pecans-nutrition-facts-in-the-browser-from-grams-to-four-label-formats-ef)  
+- [2026-12-29-Building-a-Teleprompter-for-Presentations-That-Follows-Your-Voice-in-English-and-Chinese](https://dev.to/jay_promptercue/building-a-teleprompter-for-presentations-that-follows-your-voice-in-english-and-chinese-4p1a)  
+- [2026-12-29-How-to-format-money-in-React:-currency,-signs-and-tabular-figures](https://dev.to/kseniya_savitsyna/how-to-format-money-in-reactcurrency-signs-and-tabular-figures-360h)  
+- [2026-12-29-Canonical-URLs-and-Crawlable-Pagination-for-Directory-Listings](https://dev.to/directorybuilder/canonical-urls-and-crawlable-pagination-for-directory-listings-4344)  
+- [2026-12-29-A-957,968-byte-JS-bundle-that-compresses-photos:-what-Photo-Size-Reducer-sends-to-its-native-plugin-read-from-the-1.0.2-APK](https://dev.to/chobonggi3/a-957968-byte-js-bundle-that-compresses-photos-what-photo-size-reducer-sends-to-its-native-plugin-503m)  
+- [2026-12-29-Notes-from-a-week-of-steering-browser-games-with-my-palm](https://dev.to/markjeff/notes-from-a-week-of-steering-browser-games-with-my-palm-15ca)  
+- [2026-12-29-Rx-dispensing-x-OTC-x-health-food:-a-plain-JS-pharmacy-margin-mix,-expiry-and-key-money-payback-model](https://dev.to/dampoostudio/rx-dispensing-x-otc-x-health-food-a-plain-js-pharmacy-margin-mix-expiry-and-key-money-payback-79m)  
+- [2026-12-29-i18n-Routing-in-Astro:-Adding-a-Spanish-Version-Without-Duplicate-Pages](https://dev.to/directorybuilder/i18n-routing-in-astro-adding-a-spanish-version-without-duplicate-pages-c4)  
+- [2026-12-29-Tracking-Law-Firm-Form-Submissions-in-GA4-Without-Personal-Data](https://dev.to/sbdmarketing/tracking-law-firm-form-submissions-in-ga4-without-personal-data-4lj5)  
+- [2026-12-29-Building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx](https://dev.to/noribench/building-386-zero-dependency-browser-sandboxes-and-synths-on-static-nginx-2jpb)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -596,8 +596,8 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -622,26 +622,26 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 </summary>
 
 
-- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
 - [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
 - [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -778,7 +778,7 @@ https://reactdevelopment.substack.com/p/react-transitions-usedeferredvalue
 
 
 - [2026-12-29-派早报：Anthropic-被发现在-Claude-客户端中内置设备扫描模组等](https://sspai.com/post/121835)  
-- [2026-12-29-App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982) ![](/assets/new.png)  
+- [2026-12-29-App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)  
 - [2026-12-28-教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)  
 - [2026-12-28-派早报：国补带动销售超-2.4-万亿，将优化实施机制](https://sspai.com/post/121734)  
 - [2026-12-28-一日一技-|-用-BetterTouchTool-让双-Mac-跨屏共享触控板手势](https://sspai.com/post/121230)  
