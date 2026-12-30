@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-30T04:01:28.266Z</updated>
+    <updated>2026-12-30T07:01:43.102Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -225,128 +225,107 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How I built a capital cities quiz generator with Wikipedia-checked answers]]></title>
-        <id>https://dev.to/jay_pubquizlab/how-i-built-a-capital-cities-quiz-generator-with-wikipedia-checked-answers-43a6</id>
-        <link href="https://dev.to/jay_pubquizlab/how-i-built-a-capital-cities-quiz-generator-with-wikipedia-checked-answers-43a6"/>
+        <title type="html"><![CDATA[Why Reset Clears the Color Input but Leaves a Blue Canvas (And How to Sync Both States)]]></title>
+        <id>https://dev.to/jojo_willnn_/why-reset-clears-the-color-input-but-leaves-a-blue-canvas-and-how-to-sync-both-states-47ci</id>
+        <link href="https://dev.to/jojo_willnn_/why-reset-clears-the-color-input-but-leaves-a-blue-canvas-and-how-to-sync-both-states-47ci"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Types of JavaScript]]></title>
-        <id>https://dev.to/guru_moorthi_3/types-of-javascript-7p8</id>
-        <link href="https://dev.to/guru_moorthi_3/types-of-javascript-7p8"/>
+        <title type="html"><![CDATA[Build a marketplace profit and break-even calculator in plain JavaScript]]></title>
+        <id>https://dev.to/goat_vijay_00745122bdfb31/build-a-marketplace-profit-and-break-even-calculator-in-plain-javascript-3g7c</id>
+        <link href="https://dev.to/goat_vijay_00745122bdfb31/build-a-marketplace-profit-and-break-even-calculator-in-plain-javascript-3g7c"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Modelling an environmental testing agency in plain JS: 3 tracks, technician utilisation, re-measurement loss]]></title>
-        <id>https://dev.to/dampoostudio/modelling-an-environmental-testing-agency-in-plain-js-3-tracks-technician-utilisation-19ho</id>
-        <link href="https://dev.to/dampoostudio/modelling-an-environmental-testing-agency-in-plain-js-3-tracks-technician-utilisation-19ho"/>
+        <title type="html"><![CDATA[CNC & injection job-shop economics in plain JS: 3 tracks, machine hours, scrap and rework in a 24-month model]]></title>
+        <id>https://dev.to/dampoostudio/cnc-injection-job-shop-economics-in-plain-js-3-tracks-machine-hours-scrap-and-rework-in-a-4772</id>
+        <link href="https://dev.to/dampoostudio/cnc-injection-job-shop-economics-in-plain-js-3-tracks-machine-hours-scrap-and-rework-in-a-4772"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Turning a List of Video Timestamps Into a Posting-Gap Report in JavaScript]]></title>
-        <id>https://dev.to/tiktokviewer/turning-a-list-of-video-timestamps-into-a-posting-gap-report-in-javascript-2ihj</id>
-        <link href="https://dev.to/tiktokviewer/turning-a-list-of-video-timestamps-into-a-posting-gap-report-in-javascript-2ihj"/>
+        <title type="html"><![CDATA[Preserving Transparency When Converting PNG to WebP with Canvas]]></title>
+        <id>https://dev.to/muhammad_abdullah_0ef132f/preserving-transparency-when-converting-png-to-webp-with-canvas-5a3c</id>
+        <link href="https://dev.to/muhammad_abdullah_0ef132f/preserving-transparency-when-converting-png-to-webp-with-canvas-5a3c"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[JWT Time Claims Explained: exp, iat, nbf, Clock Skew and Early Expiry]]></title>
-        <id>https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn</id>
-        <link href="https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn"/>
+        <title type="html"><![CDATA[One regex ate the first half of every sentence that mentioned Node.js in my job summaries]]></title>
+        <id>https://dev.to/matt_cheegyuu/one-regex-ate-the-first-half-of-every-sentence-that-mentioned-nodejs-in-my-job-summaries-2hg5</id>
+        <link href="https://dev.to/matt_cheegyuu/one-regex-ate-the-first-half-of-every-sentence-that-mentioned-nodejs-in-my-job-summaries-2hg5"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Drawing Block Circles in JavaScript: From the Distance Test to a Clean Outline]]></title>
-        <id>https://dev.to/seed_map_0edb4c28effd76e5/drawing-block-circles-in-javascript-from-the-distance-test-to-a-clean-outline-50j9</id>
-        <link href="https://dev.to/seed_map_0edb4c28effd76e5/drawing-block-circles-in-javascript-from-the-distance-test-to-a-clean-outline-50j9"/>
+        <title type="html"><![CDATA[Paginating TikTok Video Comments for Brand Sentiment and Lead Intent in Node.js]]></title>
+        <id>https://dev.to/derjjve/paginating-tiktok-video-comments-for-brand-sentiment-and-lead-intent-in-nodejs-4gkn</id>
+        <link href="https://dev.to/derjjve/paginating-tiktok-video-comments-for-brand-sentiment-and-lead-intent-in-nodejs-4gkn"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Pure-Python Vector Printable PDFs, MedicalWebPage Schema & Nginx X-Robots-Tag Indexing for Static Guides]]></title>
-        <id>https://dev.to/ricardo_decastro_0ccd6b8/pure-python-vector-printable-pdfs-medicalwebpage-schema-nginx-x-robots-tag-indexing-for-static-5589</id>
-        <link href="https://dev.to/ricardo_decastro_0ccd6b8/pure-python-vector-printable-pdfs-medicalwebpage-schema-nginx-x-robots-tag-indexing-for-static-5589"/>
+        <title type="html"><![CDATA[I Built a Savage 2027 AI Roast & 5x5 Bingo Card Generator for New Year's Eve (Free to Try)]]></title>
+        <id>https://dev.to/lu_gao/i-built-a-savage-2027-ai-roast-5x5-bingo-card-generator-for-new-years-eve-free-to-try-3co7</id>
+        <link href="https://dev.to/lu_gao/i-built-a-savage-2027-ai-roast-5x5-bingo-card-generator-for-new-years-eve-free-to-try-3co7"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My AI Was 90% Sure This Kitten Was a Dog]]></title>
-        <id>https://dev.to/vikrantsingh/my-ai-was-90-sure-this-kitten-was-a-dog-40pe</id>
-        <link href="https://dev.to/vikrantsingh/my-ai-was-90-sure-this-kitten-was-a-dog-40pe"/>
+        <title type="html"><![CDATA[Implementing 34 Country Passport Photo Presets as Data: One Schema for Sizes, DPI and Head Ratios]]></title>
+        <id>https://dev.to/mohsinabid/implementing-34-country-passport-photo-presets-as-data-one-schema-for-sizes-dpi-and-head-ratios-2cc3</id>
+        <link href="https://dev.to/mohsinabid/implementing-34-country-passport-photo-presets-as-data-one-schema-for-sizes-dpi-and-head-ratios-2cc3"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Seu PWA não é instalável? Criei um CLI que audita manifest, service worker e ícones]]></title>
-        <id>https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb</id>
-        <link href="https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb"/>
+        <title type="html"><![CDATA[Detecting Mouse Micro-Switch Double-Click Bounce in the Browser (and Where JS Stops)]]></title>
+        <id>https://dev.to/_40a4cbaa0496166bf58827/detecting-mouse-micro-switch-double-click-bounce-in-the-browser-and-where-js-stops-hd6</id>
+        <link href="https://dev.to/_40a4cbaa0496166bf58827/detecting-mouse-micro-switch-double-click-bounce-in-the-browser-and-where-js-stops-hd6"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Our Calculator Shows a Range, Not a Promise]]></title>
-        <id>https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil</id>
-        <link href="https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil"/>
+        <title type="html"><![CDATA[Gating Google AdSense Behind Quebec Law 25 Consent in 40 Lines of Vanilla JS]]></title>
+        <id>https://dev.to/sabbbchwq/gating-google-adsense-behind-quebec-law-25-consent-in-40-lines-of-vanilla-js-1ig9</id>
+        <link href="https://dev.to/sabbbchwq/gating-google-adsense-behind-quebec-law-25-consent-in-40-lines-of-vanilla-js-1ig9"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why a hotel login page can pass a Node.js connectivity check]]></title>
-        <id>https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52</id>
-        <link href="https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52"/>
+        <title type="html"><![CDATA[The Two Pointers Technique in JavaScript]]></title>
+        <id>https://dev.to/codingbootcampguides/the-two-pointers-technique-in-javascript-1oli</id>
+        <link href="https://dev.to/codingbootcampguides/the-two-pointers-technique-in-javascript-1oli"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building an Average Grade Calculator in JavaScript With Dropped Scores and Weighted Categories]]></title>
-        <id>https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70</id>
-        <link href="https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70"/>
+        <title type="html"><![CDATA[How to Build World Model Training Samples Without Crossing Episode Boundaries]]></title>
+        <id>https://dev.to/thordatahq/how-to-build-world-model-training-samples-without-crossing-episode-boundaries-4hli</id>
+        <link href="https://dev.to/thordatahq/how-to-build-world-model-training-samples-without-crossing-episode-boundaries-4hli"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Claude in Chrome fails in Dia with "Tab not found for session ID": cause and a local workaround]]></title>
-        <id>https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5</id>
-        <link href="https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5"/>
+        <title type="html"><![CDATA[Comparing LLM Token & API Costs Across 8 Models in One Static JS Tool]]></title>
+        <id>https://dev.to/sabbbchwq/comparing-llm-token-api-costs-across-8-models-in-one-static-js-tool-4441</id>
+        <link href="https://dev.to/sabbbchwq/comparing-llm-token-api-costs-across-8-models-in-one-static-js-tool-4441"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Modelling a waste collection & recycling contractor in plain JS: 3 tracks, route utilisation, penalty]]></title>
-        <id>https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko</id>
-        <link href="https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko"/>
+        <title type="html"><![CDATA[I Built 19 Browser-Native Quebec & Canadian Finance/LLM Micro-Tools in Vanilla JS (Open Source)]]></title>
+        <id>https://dev.to/sabbbchwq/i-built-19-browser-native-quebec-canadian-financellm-micro-tools-in-vanilla-js-open-source-e3</id>
+        <link href="https://dev.to/sabbbchwq/i-built-19-browser-native-quebec-canadian-financellm-micro-tools-in-vanilla-js-open-source-e3"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Checking EUDR GeoJSON plots for EU TRACES NT in pure JavaScript: 4-hectare rule, spherical area, and bowtie detection]]></title>
-        <id>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</id>
-        <link href="https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A map without a map library: Web Mercator tiles as a WebGL texture, with pins that bodies can leave]]></title>
-        <id>https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5</id>
-        <link href="https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a 29KB Shadow DOM Website Feedback & Client Sign-Off Widget (No $79/mo Tax)]]></title>
-        <id>https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep</id>
-        <link href="https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Finding Bing vs. Google Keyword Gaps Offline in Vanilla JS (Without 1,000-Row Export Traps)]]></title>
-        <id>https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj</id>
-        <link href="https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj"/>
+        <title type="html"><![CDATA[Modelling a tax and accounting office in plain JS: 3 tracks, clients per staff, churn]]></title>
+        <id>https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal</id>
+        <link href="https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
@@ -358,9 +337,30 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Modelling a tax and accounting office in plain JS: 3 tracks, clients per staff, churn]]></title>
-        <id>https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal</id>
-        <link href="https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal"/>
+        <title type="html"><![CDATA[Finding Bing vs. Google Keyword Gaps Offline in Vanilla JS (Without 1,000-Row Export Traps)]]></title>
+        <id>https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj</id>
+        <link href="https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a 29KB Shadow DOM Website Feedback & Client Sign-Off Widget (No $79/mo Tax)]]></title>
+        <id>https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep</id>
+        <link href="https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A map without a map library: Web Mercator tiles as a WebGL texture, with pins that bodies can leave]]></title>
+        <id>https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5</id>
+        <link href="https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Checking EUDR GeoJSON plots for EU TRACES NT in pure JavaScript: 4-hectare rule, spherical area, and bowtie detection]]></title>
+        <id>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</id>
+        <link href="https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
