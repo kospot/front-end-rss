@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-30 23:03:16。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-31 06:00:52。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Vue
 
@@ -29,7 +29,6 @@
 - [2026-12-10-On-a-joint-simultaneous-learning-of-relevant-feature-subsets-and-subspaces-in-regression-like-problems](https://arxiv.org/abs/2607.28080) 
 - [2026-12-07-Assessing-Quantum-Advantage-for-Gaussian-Process-Regression](https://arxiv.org/abs/2505.22502) 
 - [2026-12-03-A-Federated,-Segmentation-First-Pipeline-for-Predicting-Response-to-Neoadjuvant-Chemotherapy-in-Breast-Cancer-Across-Spanish-Hospitals](https://arxiv.org/abs/2612.04033) 
-- [2026-12-01-5-Claude-Tricks-That-Give-You-an-Unfair-Advantage-Most-People-Still-Use-the-Old-Way](https://pub.towardsai.net/5-claude-tricks-that-give-you-an-unfair-advantage-most-people-still-use-the-old-way-ac03ad2657ea?source=rss----98111c9905da---4) 
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted) 
 - [2026-12-05-Expanding-AI-access-for-California’s-public-servants](https://openai.com/index/expanding-ai-access-california-government) 
 - [2026-12-29-Stamina-Is-a-Silent-Advantage](https://kupajo.com/stamina-is-a-quiet-advantage/) 

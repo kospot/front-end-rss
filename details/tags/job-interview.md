@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2026-12-30 23:03:16。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-31 06:00:52。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## 招聘面试
 
@@ -14,7 +14,5 @@
 - [2026-12-18-Grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings,-lawsuit-says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/) 
 - [2026-12-16-Apple-expands-the-App-Store’s-business-model-by-letting-devs-offer-group-subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/) 
 - [2026-12-15-OpenAI’s-Skydive-offers-high-speed-voice-controlled-computer-use](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/) 
-- [2026-12-01-Eight-Sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices](https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/) 
 - [2026-12-19-Verizon-Is-Offering-Bundles-on-Our-Favorite-Android-Phones](https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/) 
 - [2026-12-10-Lovehoney-Coupon-Offers:-70%-Off](https://www.wired.com/story/lovehoney-discount-code/) 
-- [2026-12-01-Petlibro-Offers:-30%-Off-in-December-2026](https://www.wired.com/story/petlibro-discount-code/) 
