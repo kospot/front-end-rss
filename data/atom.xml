@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-30T02:01:23.960Z</updated>
+    <updated>2026-12-30T04:01:28.266Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,13 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标]]></title>
+        <id>https://sspai.com/post/121562</id>
+        <link href="https://sspai.com/post/121562"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work]]></title>
         <id>https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording</id>
@@ -43,107 +50,51 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AnchorMap]]></title>
-        <id>https://jacobgil.github.io/anchormap/</id>
-        <link href="https://jacobgil.github.io/anchormap/"/>
+        <title type="html"><![CDATA[China's Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory]]></title>
+        <id>https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory</id>
+        <link href="https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Johnson&Johnson moves ahead with $5.5B talc settlement]]></title>
-        <id>https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/</id>
-        <link href="https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/"/>
+        <title type="html"><![CDATA[Metal Slug 2 EX (recompiled with new features)]]></title>
+        <id>https://github.com/Andreas711/MS2EX</id>
+        <link href="https://github.com/Andreas711/MS2EX"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The great purge has begun [video]]]></title>
-        <id>https://www.youtube.com/watch?v=BFrYeX4fY7E</id>
-        <link href="https://www.youtube.com/watch?v=BFrYeX4fY7E"/>
+        <title type="html"><![CDATA[A C++26 kernel with one job: run Python and quit]]></title>
+        <id>https://utilitar.io/blog/</id>
+        <link href="https://utilitar.io/blog/"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Streets in the Netherlands Are Made of Bricks [video]]]></title>
-        <id>https://www.youtube.com/watch?v=Cq1kV6V_jvI</id>
-        <link href="https://www.youtube.com/watch?v=Cq1kV6V_jvI"/>
+        <title type="html"><![CDATA[Auditing AI-Written SQL Is Hard. Try This No-Registration Website]]></title>
+        <id>https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md</id>
+        <link href="https://github.com/SPLWare/SQLazy/blob/346e6f7d3ad981b6972791d872a94345aa3d167a/Auditing%20AI%20SQL%20Is%20Hard.%20Try%20This%20No-Login%20Site.md"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA['The Last of Us' zombie-ant fungus corpses do last]]></title>
-        <id>https://www.eurekalert.org/news-releases/1157176</id>
-        <link href="https://www.eurekalert.org/news-releases/1157176"/>
+        <title type="html"><![CDATA[TasteShift: AI Recipe and Chef]]></title>
+        <id>https://tasteshift.applaunchpage.com</id>
+        <link href="https://tasteshift.applaunchpage.com"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Most Languages Get DLL Imports Wrong]]></title>
-        <id>https://marler8997.github.io/blog/most-get-dll-imports-wrong/</id>
-        <link href="https://marler8997.github.io/blog/most-get-dll-imports-wrong/"/>
+        <title type="html"><![CDATA[The Tales of Istanbul: Opening a Hackerspace That Couldn't Exist [40c3] [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-3793-the-tales-of-istanbul-opening-a-hackerspace-that-couldn-t-exist</id>
+        <link href="https://media.ccc.de/v/40c3-3793-the-tales-of-istanbul-opening-a-hackerspace-that-couldn-t-exist"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Post-Mortem, Reverse Engineering: Tomzn TOQ7-125/2P Automatic Transfer Switch]]></title>
-        <id>https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/</id>
-        <link href="https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Delhi is at last getting serious about cleaning up its air]]></title>
-        <id>https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air</id>
-        <link href="https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Pinin – Photo restoration, colorization and repair]]></title>
-        <id>https://pinin.ai/</id>
-        <link href="https://pinin.ai/"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[30.000 barrels *will* beat you in Connect4 [video]]]></title>
-        <id>https://www.youtube.com/watch?v=9HAJLJ1xVI8</id>
-        <link href="https://www.youtube.com/watch?v=9HAJLJ1xVI8"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Fewest Edge Counters for Exact Profiles: Settling the Ball-Larus Conjecture]]></title>
-        <id>https://arxiv.org/abs/2612.33260</id>
-        <link href="https://arxiv.org/abs/2612.33260"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Brief History of Human Condition]]></title>
-        <id>https://matklad.github.io/2026/12/30/history-of-human-condition.html</id>
-        <link href="https://matklad.github.io/2026/12/30/history-of-human-condition.html"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second]]></title>
-        <id>https://www.gizmoweek.com/gpu-c-compiler/</id>
-        <link href="https://www.gizmoweek.com/gpu-c-compiler/"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Content-aware image resizing in JavaScript (2021)]]></title>
-        <id>https://trekhleb.dev/blog/2021/content-aware-image-resizing-in-javascript/</id>
-        <link href="https://trekhleb.dev/blog/2021/content-aware-image-resizing-in-javascript/"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A JavaScript engine: V8, rewritten in Blood]]></title>
-        <id>https://github.com/yvescomputer/v8-blood</id>
-        <link href="https://github.com/yvescomputer/v8-blood"/>
+        <title type="html"><![CDATA[Should we believe what language models say they want?]]></title>
+        <id>https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want</id>
+        <link href="https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
@@ -155,9 +106,107 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Should we believe what language models say they want?]]></title>
-        <id>https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want</id>
-        <link href="https://www.lesswrong.com/posts/kH4uZhCFbwrFvgnQg/should-we-believe-what-language-models-say-they-want"/>
+        <title type="html"><![CDATA[A JavaScript engine: V8, rewritten in Blood]]></title>
+        <id>https://github.com/yvescomputer/v8-blood</id>
+        <link href="https://github.com/yvescomputer/v8-blood"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Content-aware image resizing in JavaScript (2021)]]></title>
+        <id>https://trekhleb.dev/blog/2021/content-aware-image-resizing-in-javascript/</id>
+        <link href="https://trekhleb.dev/blog/2021/content-aware-image-resizing-in-javascript/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second]]></title>
+        <id>https://www.gizmoweek.com/gpu-c-compiler/</id>
+        <link href="https://www.gizmoweek.com/gpu-c-compiler/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Brief History of Human Condition]]></title>
+        <id>https://matklad.github.io/2026/12/30/history-of-human-condition.html</id>
+        <link href="https://matklad.github.io/2026/12/30/history-of-human-condition.html"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fewest Edge Counters for Exact Profiles: Settling the Ball-Larus Conjecture]]></title>
+        <id>https://arxiv.org/abs/2612.33260</id>
+        <link href="https://arxiv.org/abs/2612.33260"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[30.000 barrels *will* beat you in Connect4 [video]]]></title>
+        <id>https://www.youtube.com/watch?v=9HAJLJ1xVI8</id>
+        <link href="https://www.youtube.com/watch?v=9HAJLJ1xVI8"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Pinin – Photo restoration, colorization and repair]]></title>
+        <id>https://pinin.ai/</id>
+        <link href="https://pinin.ai/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Delhi is at last getting serious about cleaning up its air]]></title>
+        <id>https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air</id>
+        <link href="https://www.economist.com/asia/2026/12/27/delhi-is-at-last-getting-serious-about-cleaning-up-its-air"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Post-Mortem, Reverse Engineering: Tomzn TOQ7-125/2P Automatic Transfer Switch]]></title>
+        <id>https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/</id>
+        <link href="https://goughlui.com/2026/09/20/post-mortem-reverse-engineering-tomzn-toq7-125-2p-automatic-transfer-switch-more/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Most Languages Get DLL Imports Wrong]]></title>
+        <id>https://marler8997.github.io/blog/most-get-dll-imports-wrong/</id>
+        <link href="https://marler8997.github.io/blog/most-get-dll-imports-wrong/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA['The Last of Us' zombie-ant fungus corpses do last]]></title>
+        <id>https://www.eurekalert.org/news-releases/1157176</id>
+        <link href="https://www.eurekalert.org/news-releases/1157176"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Streets in the Netherlands Are Made of Bricks [video]]]></title>
+        <id>https://www.youtube.com/watch?v=Cq1kV6V_jvI</id>
+        <link href="https://www.youtube.com/watch?v=Cq1kV6V_jvI"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The great purge has begun [video]]]></title>
+        <id>https://www.youtube.com/watch?v=BFrYeX4fY7E</id>
+        <link href="https://www.youtube.com/watch?v=BFrYeX4fY7E"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Johnson&Johnson moves ahead with $5.5B talc settlement]]></title>
+        <id>https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/</id>
+        <link href="https://www.reuters.com/business/healthcare-pharmaceuticals/jj-moves-ahead-with-55-billion-talc-settlement-2026-12-29/"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AnchorMap]]></title>
+        <id>https://jacobgil.github.io/anchormap/</id>
+        <link href="https://jacobgil.github.io/anchormap/"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
@@ -176,121 +225,51 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Gating Google AdSense Behind Quebec Law 25 Consent in 40 Lines of Vanilla JS]]></title>
-        <id>https://dev.to/sabbbchwq/gating-google-adsense-behind-quebec-law-25-consent-in-40-lines-of-vanilla-js-1ig9</id>
-        <link href="https://dev.to/sabbbchwq/gating-google-adsense-behind-quebec-law-25-consent-in-40-lines-of-vanilla-js-1ig9"/>
+        <title type="html"><![CDATA[How I built a capital cities quiz generator with Wikipedia-checked answers]]></title>
+        <id>https://dev.to/jay_pubquizlab/how-i-built-a-capital-cities-quiz-generator-with-wikipedia-checked-answers-43a6</id>
+        <link href="https://dev.to/jay_pubquizlab/how-i-built-a-capital-cities-quiz-generator-with-wikipedia-checked-answers-43a6"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Two Pointers Technique in JavaScript]]></title>
-        <id>https://dev.to/codingbootcampguides/the-two-pointers-technique-in-javascript-1oli</id>
-        <link href="https://dev.to/codingbootcampguides/the-two-pointers-technique-in-javascript-1oli"/>
+        <title type="html"><![CDATA[Types of JavaScript]]></title>
+        <id>https://dev.to/guru_moorthi_3/types-of-javascript-7p8</id>
+        <link href="https://dev.to/guru_moorthi_3/types-of-javascript-7p8"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build World Model Training Samples Without Crossing Episode Boundaries]]></title>
-        <id>https://dev.to/thordatahq/how-to-build-world-model-training-samples-without-crossing-episode-boundaries-4hli</id>
-        <link href="https://dev.to/thordatahq/how-to-build-world-model-training-samples-without-crossing-episode-boundaries-4hli"/>
+        <title type="html"><![CDATA[Modelling an environmental testing agency in plain JS: 3 tracks, technician utilisation, re-measurement loss]]></title>
+        <id>https://dev.to/dampoostudio/modelling-an-environmental-testing-agency-in-plain-js-3-tracks-technician-utilisation-19ho</id>
+        <link href="https://dev.to/dampoostudio/modelling-an-environmental-testing-agency-in-plain-js-3-tracks-technician-utilisation-19ho"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Comparing LLM Token & API Costs Across 8 Models in One Static JS Tool]]></title>
-        <id>https://dev.to/sabbbchwq/comparing-llm-token-api-costs-across-8-models-in-one-static-js-tool-4441</id>
-        <link href="https://dev.to/sabbbchwq/comparing-llm-token-api-costs-across-8-models-in-one-static-js-tool-4441"/>
+        <title type="html"><![CDATA[Turning a List of Video Timestamps Into a Posting-Gap Report in JavaScript]]></title>
+        <id>https://dev.to/tiktokviewer/turning-a-list-of-video-timestamps-into-a-posting-gap-report-in-javascript-2ihj</id>
+        <link href="https://dev.to/tiktokviewer/turning-a-list-of-video-timestamps-into-a-posting-gap-report-in-javascript-2ihj"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I Built 19 Browser-Native Quebec & Canadian Finance/LLM Micro-Tools in Vanilla JS (Open Source)]]></title>
-        <id>https://dev.to/sabbbchwq/i-built-19-browser-native-quebec-canadian-financellm-micro-tools-in-vanilla-js-open-source-e3</id>
-        <link href="https://dev.to/sabbbchwq/i-built-19-browser-native-quebec-canadian-financellm-micro-tools-in-vanilla-js-open-source-e3"/>
+        <title type="html"><![CDATA[JWT Time Claims Explained: exp, iat, nbf, Clock Skew and Early Expiry]]></title>
+        <id>https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn</id>
+        <link href="https://dev.to/pulkitgovrani/jwt-time-claims-explained-exp-iat-nbf-clock-skew-and-early-expiry-9cn"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Modelling a tax and accounting office in plain JS: 3 tracks, clients per staff, churn]]></title>
-        <id>https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal</id>
-        <link href="https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal"/>
+        <title type="html"><![CDATA[Drawing Block Circles in JavaScript: From the Distance Test to a Clean Outline]]></title>
+        <id>https://dev.to/seed_map_0edb4c28effd76e5/drawing-block-circles-in-javascript-from-the-distance-test-to-a-clean-outline-50j9</id>
+        <link href="https://dev.to/seed_map_0edb4c28effd76e5/drawing-block-circles-in-javascript-from-the-distance-test-to-a-clean-outline-50j9"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why Browser 144Hz/240Hz Refresh Rate Tests Lie (and How We Measure Real rAF Cadence Locally)]]></title>
-        <id>https://dev.to/wanghao_sunsky/why-browser-144hz240hz-refresh-rate-tests-lie-and-how-we-measure-real-raf-cadence-locally-3fd4</id>
-        <link href="https://dev.to/wanghao_sunsky/why-browser-144hz240hz-refresh-rate-tests-lie-and-how-we-measure-real-raf-cadence-locally-3fd4"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Finding Bing vs. Google Keyword Gaps Offline in Vanilla JS (Without 1,000-Row Export Traps)]]></title>
-        <id>https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj</id>
-        <link href="https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a 29KB Shadow DOM Website Feedback & Client Sign-Off Widget (No $79/mo Tax)]]></title>
-        <id>https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep</id>
-        <link href="https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A map without a map library: Web Mercator tiles as a WebGL texture, with pins that bodies can leave]]></title>
-        <id>https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5</id>
-        <link href="https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Checking EUDR GeoJSON plots for EU TRACES NT in pure JavaScript: 4-hectare rule, spherical area, and bowtie detection]]></title>
-        <id>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</id>
-        <link href="https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Modelling a waste collection & recycling contractor in plain JS: 3 tracks, route utilisation, penalty]]></title>
-        <id>https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko</id>
-        <link href="https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Claude in Chrome fails in Dia with "Tab not found for session ID": cause and a local workaround]]></title>
-        <id>https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5</id>
-        <link href="https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building an Average Grade Calculator in JavaScript With Dropped Scores and Weighted Categories]]></title>
-        <id>https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70</id>
-        <link href="https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why a hotel login page can pass a Node.js connectivity check]]></title>
-        <id>https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52</id>
-        <link href="https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Our Calculator Shows a Range, Not a Promise]]></title>
-        <id>https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil</id>
-        <link href="https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seu PWA não é instalável? Criei um CLI que audita manifest, service worker e ícones]]></title>
-        <id>https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb</id>
-        <link href="https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb"/>
+        <title type="html"><![CDATA[Pure-Python Vector Printable PDFs, MedicalWebPage Schema & Nginx X-Robots-Tag Indexing for Static Guides]]></title>
+        <id>https://dev.to/ricardo_decastro_0ccd6b8/pure-python-vector-printable-pdfs-medicalwebpage-schema-nginx-x-robots-tag-indexing-for-static-5589</id>
+        <link href="https://dev.to/ricardo_decastro_0ccd6b8/pure-python-vector-printable-pdfs-medicalwebpage-schema-nginx-x-robots-tag-indexing-for-static-5589"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
@@ -302,66 +281,87 @@
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My Thoughts on AI, Part 3: Experiences, Evolution, and More Opinions]]></title>
-        <id>https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions/</id>
-        <link href="https://blog.isquaredsoftware.com/2026/12/ai-thoughts-part-3-more-opinions/"/>
+        <title type="html"><![CDATA[Seu PWA não é instalável? Criei um CLI que audita manifest, service worker e ícones]]></title>
+        <id>https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb</id>
+        <link href="https://dev.to/gabrielleandrosilva/seu-pwa-nao-e-instalavel-criei-um-cli-que-audita-manifest-service-worker-e-icones-mmb"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A new app tries to redefine your relationship with phone calls]]></title>
-        <id>https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks</id>
-        <link href="https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why Our Calculator Shows a Range, Not a Promise]]></title>
+        <id>https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil</id>
+        <link href="https://dev.to/suman_pandit/why-our-calculator-shows-a-range-not-a-promise-2kil"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A guide to Congress’ big plans for Big Tech]]></title>
-        <id>https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers</id>
-        <link href="https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why a hotel login page can pass a Node.js connectivity check]]></title>
+        <id>https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52</id>
+        <link href="https://dev.to/rumbapp/why-a-hotel-login-page-can-pass-a-nodejs-connectivity-check-1l52"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Apple Watch Series 12 is back to its best price ahead of the new year]]></title>
-        <id>https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale</id>
-        <link href="https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Building an Average Grade Calculator in JavaScript With Dropped Scores and Weighted Categories]]></title>
+        <id>https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70</id>
+        <link href="https://dev.to/totalgrader/building-an-average-grade-calculator-in-javascript-with-dropped-scores-and-weighted-categories-4g70"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The movies we couldn’t stop talking about in 2026]]></title>
-        <id>https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important</id>
-        <link href="https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Claude in Chrome fails in Dia with "Tab not found for session ID": cause and a local workaround]]></title>
+        <id>https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5</id>
+        <link href="https://dev.to/mtarek95/claude-in-chrome-fails-in-dia-with-tab-not-found-for-session-id-cause-and-a-local-workaround-3ee5"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks]]></title>
-        <id>https://www.wired.com/story/chromebooks-vs-windows-laptops/</id>
-        <link href="https://www.wired.com/story/chromebooks-vs-windows-laptops/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Modelling a waste collection & recycling contractor in plain JS: 3 tracks, route utilisation, penalty]]></title>
+        <id>https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko</id>
+        <link href="https://dev.to/dampoostudio/modelling-a-waste-collection-recycling-contractor-in-plain-js-3-tracks-route-utilisation-5hko"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Getting Government Contracts Is the New Government Efficiency]]></title>
-        <id>https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Checking EUDR GeoJSON plots for EU TRACES NT in pure JavaScript: 4-hectare rule, spherical area, and bowtie detection]]></title>
+        <id>https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3</id>
+        <link href="https://dev.to/perys_dev/checking-eudr-geojson-plots-for-eu-traces-nt-in-pure-javascript-4-hectare-rule-spherical-area-27j3"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Get Ready for AI in Your Brain]]></title>
-        <id>https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/</id>
-        <link href="https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[A map without a map library: Web Mercator tiles as a WebGL texture, with pins that bodies can leave]]></title>
+        <id>https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5</id>
+        <link href="https://dev.to/biyikgokhan/a-map-without-a-map-library-web-mercator-tiles-as-a-webgl-texture-with-pins-that-bodies-can-leave-dl5"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[AT&T Review: Reliable Service, No Frills]]></title>
-        <id>https://www.wired.com/review/att-wireless/</id>
-        <link href="https://www.wired.com/review/att-wireless/"/>
-        <updated>2026-12-28T16:00:00.000Z</updated>
-        <published>2026-12-28T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How I Built a 29KB Shadow DOM Website Feedback & Client Sign-Off Widget (No $79/mo Tax)]]></title>
+        <id>https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep</id>
+        <link href="https://dev.to/jmt2948284840cloud/how-i-built-a-29kb-shadow-dom-website-feedback-client-sign-off-widget-no-79mo-tax-33ep"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Finding Bing vs. Google Keyword Gaps Offline in Vanilla JS (Without 1,000-Row Export Traps)]]></title>
+        <id>https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj</id>
+        <link href="https://dev.to/studioxdevbase/finding-bing-vs-google-keyword-gaps-offline-in-vanilla-js-without-1000-row-export-traps-5hj"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Browser 144Hz/240Hz Refresh Rate Tests Lie (and How We Measure Real rAF Cadence Locally)]]></title>
+        <id>https://dev.to/wanghao_sunsky/why-browser-144hz240hz-refresh-rate-tests-lie-and-how-we-measure-real-raf-cadence-locally-3fd4</id>
+        <link href="https://dev.to/wanghao_sunsky/why-browser-144hz240hz-refresh-rate-tests-lie-and-how-we-measure-real-raf-cadence-locally-3fd4"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Modelling a tax and accounting office in plain JS: 3 tracks, clients per staff, churn]]></title>
+        <id>https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal</id>
+        <link href="https://dev.to/dampoostudio/modelling-a-tax-and-accounting-office-in-plain-js-3-tracks-clients-per-staff-churn-5fal"/>
+        <updated>2026-12-29T16:00:00.000Z</updated>
+        <published>2026-12-29T16:00:00.000Z</published>
     </entry>
 </feed>
