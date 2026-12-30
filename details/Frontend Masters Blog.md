@@ -1,17 +1,18 @@
-:alarm_clock: 更新时间: 2026-12-29 23:02:44。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-30 23:03:17。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Frontend Masters Blog
 
 
 
 
+- [2026-12-30-Creating-Realistic-Shadows-When-Elements-Overlap](https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/) 
 - [2026-12-29-The-little-detail-that-makes-your-website-feel-like-an-app](https://blog.master.dev/the-little-detail-that-makes-your-website-feel-like-an-app/) 
 - [2026-12-28-Why-Rex-is-Useful-&amp;-Popular](https://blog.master.dev/why-rex-is-useful-popular/) 
-- [2026-12-24-The-dd-element](https://blog.master.dev/the-dd-element/) 
 - [2026-12-24-Random-Mosaic-Grid](https://blog.master.dev/random-mosaic-grid/) 
+- [2026-12-24-The-dd-element](https://blog.master.dev/the-dd-element/) 
 - [2026-12-22-WebMCP:-Make-Agents-Cheaper,-Faster,-and-More-Accurate](https://blog.master.dev/webmcp-make-agents-cheaper-faster-and-more-accurate/) 
-- [2026-12-18-Versioning-SQLite-Schemas-in-Cloudflare-Durable-Objects](https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/) 
 - [2026-12-18-Safari-27.3](https://blog.master.dev/safari-27-3/) 
+- [2026-12-18-Versioning-SQLite-Schemas-in-Cloudflare-Durable-Objects](https://blog.master.dev/versioning-sqlite-schemas-in-cloudflare-durable-objects/) 
 - [2026-12-17-Overshooting-1.0-in-linear-for-Fun-and-Profit](https://blog.master.dev/overshooting-linear/) 
 - [2026-12-14-Key-Value-Storage-in-Cloudflare-Workers](https://blog.master.dev/key-value-storage-in-cloudflare-workers/) 
 - [2026-12-11-Swipeable-Cards,-Step-by-Step](https://blog.master.dev/swipeable-cards-step-by-step/) 
@@ -22,4 +23,3 @@
 - [2026-12-04-A-first-look-at-native-swipe-menus-with-overscroll-area-in-HTML](https://blog.master.dev/a-first-look-at-native-swipe-menus-with-overscroll-area-in-html/) 
 - [2026-12-03-Elastic/Stretching-UI-With-CSS-Anchors](https://blog.master.dev/elastic-stretching-ui-with-css-anchors/) 
 - [2026-12-02-Solid-2.0-–-The-Long-Hold](https://blog.master.dev/solid-2-0-the-long-hold/) 
-- [2026-11-30-Is-Declaring-Types-for-CSS-Custom-Properties-with-@property-a-Best-Practice?](https://blog.master.dev/is-declaring-types-for-css-custom-properties-with-property-a-best-practice/) 
