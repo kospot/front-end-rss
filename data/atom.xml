@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-31T10:01:49.956Z</updated>
+    <updated>2026-12-31T13:01:41.400Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -14,6 +14,62 @@
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2026 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas]]></title>
+        <id>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</id>
+        <link href="https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[6 App Settings I Changed for a Better New Year]]></title>
+        <id>https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/</id>
+        <link href="https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Razer Basilisk V4 Pro Review: Excellent for Work and Play]]></title>
+        <id>https://www.wired.com/review/razer-basilisk-v4-pro/</id>
+        <link href="https://www.wired.com/review/razer-basilisk-v4-pro/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Best Air Purifier of 2027: Tested Picks for Every Room]]></title>
+        <id>https://www.wired.com/story/best-air-purifiers/</id>
+        <link href="https://www.wired.com/story/best-air-purifiers/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sennheiser Momentum True Wireless 5 Review: Fit and Finish]]></title>
+        <id>https://www.wired.com/review/sennheiser-momentum-true-wireless-5/</id>
+        <link href="https://www.wired.com/review/sennheiser-momentum-true-wireless-5/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes]]></title>
+        <id>https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</id>
+        <link href="https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[10 Best Travel Cameras (2026), Tested and Reviewed]]></title>
+        <id>https://www.wired.com/gallery/best-travel-cameras/</id>
+        <link href="https://www.wired.com/gallery/best-travel-cameras/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More]]></title>
+        <id>https://www.wired.com/gallery/best-mobile-phone-carrier/</id>
+        <link href="https://www.wired.com/gallery/best-mobile-phone-carrier/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Geothermal promises to start reshaping the grid in 2027]]></title>
         <id>https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/</id>
@@ -134,219 +190,100 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Conditional Statements in JavaScript]]></title>
-        <id>https://dev.to/guru_moorthi_3/conditional-statements-in-javascript-27l5</id>
-        <link href="https://dev.to/guru_moorthi_3/conditional-statements-in-javascript-27l5"/>
+        <title type="html"><![CDATA[How I got a GSAP-heavy React portfolio back to 60fps]]></title>
+        <id>https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2</id>
+        <link href="https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Telecom base station & 5G fiber O&M unit economics in JS: outage SLA-LD, fiber/power/FX shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/telecom-base-station-5g-fiber-om-unit-economics-in-js-outage-sla-ld-fiberpowerfx-shock-dscr-32nj</id>
-        <link href="https://dev.to/dampoostudio/telecom-base-station-5g-fiber-om-unit-economics-in-js-outage-sla-ld-fiberpowerfx-shock-dscr-32nj"/>
+        <title type="html"><![CDATA[npm ci passed on my machine and failed in CI. The cause was one line in ~/.npmrc]]></title>
+        <id>https://dev.to/abhishekjaiswals/npm-ci-passed-on-my-machine-and-failed-in-ci-the-cause-was-one-line-in-npmrc-539g</id>
+        <link href="https://dev.to/abhishekjaiswals/npm-ci-passed-on-my-machine-and-failed-in-ci-the-cause-was-one-line-in-npmrc-539g"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Types of Operators in JavaScript]]></title>
-        <id>https://dev.to/guru_moorthi_3/types-of-operators-in-javascript-49j6</id>
-        <link href="https://dev.to/guru_moorthi_3/types-of-operators-in-javascript-49j6"/>
+        <title type="html"><![CDATA[Waste incineration & pyrolysis O&M unit economics in JS: emission/shutdown SLA-LD, chemicals/FX shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/waste-incineration-pyrolysis-om-unit-economics-in-js-emissionshutdown-sla-ld-chemicalsfx-27f9</id>
+        <link href="https://dev.to/dampoostudio/waste-incineration-pyrolysis-om-unit-economics-in-js-emissionshutdown-sla-ld-chemicalsfx-27f9"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We Playtested 564 Single-File AI HTML5 Games — The 5 Bugs Every LLM Keeps Making]]></title>
-        <id>https://dev.to/duomika/we-playtested-564-single-file-ai-html5-games-the-5-bugs-every-llm-keeps-making-i24</id>
-        <link href="https://dev.to/duomika/we-playtested-564-single-file-ai-html5-games-the-5-bugs-every-llm-keeps-making-i24"/>
+        <title type="html"><![CDATA[Why JavaScript Corrupts Epoch Milliseconds to UTC Date]]></title>
+        <id>https://dev.to/tomaszkowalski/why-javascript-corrupts-epoch-milliseconds-to-utc-date-1h8h</id>
+        <link href="https://dev.to/tomaszkowalski/why-javascript-corrupts-epoch-milliseconds-to-utc-date-1h8h"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building an npm package to test CSS functions]]></title>
-        <id>https://dev.to/albyianna/building-an-npm-package-to-test-css-functions-57hb</id>
-        <link href="https://dev.to/albyianna/building-an-npm-package-to-test-css-functions-57hb"/>
+        <title type="html"><![CDATA[Stop Cracking Slabs: Concrete Calculator Flexural Math]]></title>
+        <id>https://dev.to/marcusholloway/stop-cracking-slabs-concrete-calculator-flexural-math-5beb</id>
+        <link href="https://dev.to/marcusholloway/stop-cracking-slabs-concrete-calculator-flexural-math-5beb"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Shipping 16 <2 MB Native Windows Tools & Zero-Dependency HTML5 Logic Games with Rust, Tauri v2, and Automated Puzzle Solvers]]></title>
-        <id>https://dev.to/bangtri/shipping-16-2-mb-native-windows-tools-zero-dependency-html5-logic-games-with-rust-tauri-v2-and-4haa</id>
-        <link href="https://dev.to/bangtri/shipping-16-2-mb-native-windows-tools-zero-dependency-html5-logic-games-with-rust-tauri-v2-and-4haa"/>
+        <title type="html"><![CDATA[Why MP3 Key Detection Fails in JavaScript WebAudio]]></title>
+        <id>https://dev.to/devonreyes/why-mp3-key-detection-fails-in-javascript-webaudio-bi7</id>
+        <link href="https://dev.to/devonreyes/why-mp3-key-detection-fails-in-javascript-webaudio-bi7"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Next.js Images Broken in Production but Fine Locally: Fix]]></title>
-        <id>https://dev.to/try_relia/nextjs-images-broken-in-production-but-fine-locally-fix-8me</id>
-        <link href="https://dev.to/try_relia/nextjs-images-broken-in-production-but-fine-locally-fix-8me"/>
+        <title type="html"><![CDATA[Building a Daily Number Memory Game in Vanilla JS: Shared LCG Seeds, Decoy Digits, Reverse Recall, and Dual Input]]></title>
+        <id>https://dev.to/placidomakes/building-a-daily-number-memory-game-in-vanilla-js-shared-lcg-seeds-decoy-digits-reverse-recall-o8l</id>
+        <link href="https://dev.to/placidomakes/building-a-daily-number-memory-game-in-vanilla-js-shared-lcg-seeds-decoy-digits-reverse-recall-o8l"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Compare a Webpage PDF Export with Its Linked Original PDF]]></title>
-        <id>https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</id>
-        <link href="https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea"/>
+        <title type="html"><![CDATA[How to Share Search Filters in a URL Without Losing Empty Fields]]></title>
+        <id>https://dev.to/kaomojiya/how-to-share-search-filters-in-a-url-without-losing-empty-fields-14d5</id>
+        <link href="https://dev.to/kaomojiya/how-to-share-search-filters-in-a-url-without-losing-empty-fields-14d5"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Two birth charts, one URL: a 2-person compatibility deep link with no backend]]></title>
-        <id>https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a</id>
-        <link href="https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a"/>
+        <title type="html"><![CDATA[Discord <t:UNIX:F> Timestamps: The 9 Formats, the 13-Digit Millisecond Trap, and DST Bugs]]></title>
+        <id>https://dev.to/li_jiajun/discord-timestamps-the-9-formats-the-13-digit-millisecond-trap-and-dst-bugs-3eg3</id>
+        <link href="https://dev.to/li_jiajun/discord-timestamps-the-9-formats-the-13-digit-millisecond-trap-and-dst-bugs-3eg3"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Zero-Install Browser Minesweeper with Vanilla JS and CSS Grid]]></title>
-        <id>https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-install-browser-minesweeper-with-vanilla-js-and-css-grid-13of</id>
-        <link href="https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-install-browser-minesweeper-with-vanilla-js-and-css-grid-13of"/>
+        <title type="html"><![CDATA[Computing Age on a Target Date in JavaScript (Not Just Today)]]></title>
+        <id>https://dev.to/ihsabumrak/computing-age-on-a-target-date-in-javascript-not-just-today-4i1b</id>
+        <link href="https://dev.to/ihsabumrak/computing-age-on-a-target-date-in-javascript-not-just-today-4i1b"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My HTML escaper handles three characters and leaves quotes alone]]></title>
-        <id>https://dev.to/petix_pleasure_2bbaae7ce9/my-html-escaper-handles-three-characters-and-leaves-quotes-alone-4olb</id>
-        <link href="https://dev.to/petix_pleasure_2bbaae7ce9/my-html-escaper-handles-three-characters-and-leaves-quotes-alone-4olb"/>
+        <title type="html"><![CDATA[JavaScript Interview Questions and Answers (2027): Closures, Event Loop, this, Promises and Polyfills]]></title>
+        <id>https://dev.to/bytegenie/javascript-interview-questions-and-answers-2027-closures-event-loop-this-promises-and-28h1</id>
+        <link href="https://dev.to/bytegenie/javascript-interview-questions-and-answers-2027-closures-event-loop-this-promises-and-28h1"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why a Five-Tap Reaction Timer Should Keep the Raw Times]]></title>
-        <id>https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld</id>
-        <link href="https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld"/>
+        <title type="html"><![CDATA[Node.js Hosting in 2026: PaaS vs VPS Cost Crossover & Production PM2 Setup]]></title>
+        <id>https://dev.to/boostoncp/nodejs-hosting-in-2026-paas-vs-vps-cost-crossover-production-pm2-setup-1kf1</id>
+        <link href="https://dev.to/boostoncp/nodejs-hosting-in-2026-paas-vs-vps-cost-crossover-production-pm2-setup-1kf1"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Smart farm & vertical farm EPC/O&M unit economics in JS: yield-shortfall SLA-LD, DSCR and churn d-star]]></title>
-        <id>https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55</id>
-        <link href="https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55"/>
+        <title type="html"><![CDATA[Zero-Upload Browser MIDI Architecture: Syncing a 60fps Piano Roll, VexFlow 5 Grand Staff, and 128 GM Web Audio]]></title>
+        <id>https://dev.to/lihong397/zero-upload-browser-midi-architecture-syncing-a-60fps-piano-roll-vexflow-5-grand-staff-and-128-4355</id>
+        <link href="https://dev.to/lihong397/zero-upload-browser-midi-architecture-syncing-a-60fps-piano-roll-vexflow-5-grand-staff-and-128-4355"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Build Your Own Local AI Assistant with Ollama, Node.js and n8n]]></title>
-        <id>https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j</id>
-        <link href="https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[4 Binary Parsing Traps When Stripping EXIF & Metadata Client-Side (TypeScript)]]></title>
-        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci</id>
-        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We put three AI models in the browser, with no server. Here is what broke]]></title>
-        <id>https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44</id>
-        <link href="https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Auditing npm & Python Dependencies Inside Claude/Cursor via MCP (Without Blowing Your Context Window)]]></title>
-        <id>https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o</id>
-        <link href="https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[B2B MRO portfolio economics in JS: 60-month cash, CAPEX/DSCR, LD and churn d-star]]></title>
-        <id>https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3</id>
-        <link href="https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Technical SEO for Next.js App Router: sitemaps, canonicals, JSON-LD and crawl budget]]></title>
-        <id>https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok</id>
-        <link href="https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Floating-Point Arithmetic Produces Unexpected Results in JavaScript]]></title>
-        <id>https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g</id>
-        <link href="https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to monitor new job postings from Workday, Greenhouse and Lever career sites (without scraping LinkedIn)]]></title>
-        <id>https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b</id>
-        <link href="https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to compare more than 5 keywords in Google Trends on one scale]]></title>
-        <id>https://dev.to/anton_campen/how-to-compare-more-than-5-keywords-in-google-trends-on-one-scale-1jn</id>
-        <link href="https://dev.to/anton_campen/how-to-compare-more-than-5-keywords-in-google-trends-on-one-scale-1jn"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[GPU occlusion culling in three.js, using an ID buffer and the sun]]></title>
-        <id>https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh</id>
-        <link href="https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How I Built a Browser-Only URL-to-Ads Studio With Zero AI API Keys]]></title>
-        <id>https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117</id>
-        <link href="https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every new browser game gets my 30-second hand test]]></title>
-        <id>https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh</id>
-        <link href="https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I got tired of uploading private files to random free sites, so I built zero-upload browser tools]]></title>
-        <id>https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b</id>
-        <link href="https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building 120 Hz WebGPU Car Soccer and 1-Click Goal Links in a Browser Tab]]></title>
-        <id>https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21</id>
-        <link href="https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cierre Anual 2026: concilia tus XML CFDI 4.0 y revisa proveedores SAT 69-B sin subir nada a la nube]]></title>
-        <id>https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b</id>
-        <link href="https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Updating spend_cap Without a 100x Mistake: Read vs. Write Units in the Meta Marketing API]]></title>
-        <id>https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm</id>
-        <link href="https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EV charging infrastructure & CPO unit economics in JS: SLA-LD, DSCR and d-star]]></title>
-        <id>https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p</id>
-        <link href="https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Prove Any "No-Upload" Web Tool Never Touches a Server (30-Second DevTools Test)]]></title>
-        <id>https://dev.to/akshar_miyani_0569680e9e6/how-to-prove-any-no-upload-web-tool-never-touches-a-server-30-second-devtools-test-2m96</id>
-        <link href="https://dev.to/akshar_miyani_0569680e9e6/how-to-prove-any-no-upload-web-tool-never-touches-a-server-30-second-devtools-test-2m96"/>
+        <title type="html"><![CDATA[Building a Security Headers Checker in Node.js for Client Websites]]></title>
+        <id>https://dev.to/codehunterz/building-a-security-headers-checker-in-nodejs-for-client-websites-3p66</id>
+        <link href="https://dev.to/codehunterz/building-a-security-headers-checker-in-nodejs-for-client-websites-3p66"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
@@ -358,9 +295,72 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a Security Headers Checker in Node.js for Client Websites]]></title>
-        <id>https://dev.to/codehunterz/building-a-security-headers-checker-in-nodejs-for-client-websites-3p66</id>
-        <link href="https://dev.to/codehunterz/building-a-security-headers-checker-in-nodejs-for-client-websites-3p66"/>
+        <title type="html"><![CDATA[How to Prove Any "No-Upload" Web Tool Never Touches a Server (30-Second DevTools Test)]]></title>
+        <id>https://dev.to/akshar_miyani_0569680e9e6/how-to-prove-any-no-upload-web-tool-never-touches-a-server-30-second-devtools-test-2m96</id>
+        <link href="https://dev.to/akshar_miyani_0569680e9e6/how-to-prove-any-no-upload-web-tool-never-touches-a-server-30-second-devtools-test-2m96"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EV charging infrastructure & CPO unit economics in JS: SLA-LD, DSCR and d-star]]></title>
+        <id>https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p</id>
+        <link href="https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Updating spend_cap Without a 100x Mistake: Read vs. Write Units in the Meta Marketing API]]></title>
+        <id>https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm</id>
+        <link href="https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cierre Anual 2026: concilia tus XML CFDI 4.0 y revisa proveedores SAT 69-B sin subir nada a la nube]]></title>
+        <id>https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b</id>
+        <link href="https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building 120 Hz WebGPU Car Soccer and 1-Click Goal Links in a Browser Tab]]></title>
+        <id>https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21</id>
+        <link href="https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I got tired of uploading private files to random free sites, so I built zero-upload browser tools]]></title>
+        <id>https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b</id>
+        <link href="https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Every new browser game gets my 30-second hand test]]></title>
+        <id>https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh</id>
+        <link href="https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How I Built a Browser-Only URL-to-Ads Studio With Zero AI API Keys]]></title>
+        <id>https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117</id>
+        <link href="https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GPU occlusion culling in three.js, using an ID buffer and the sun]]></title>
+        <id>https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh</id>
+        <link href="https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to compare more than 5 keywords in Google Trends on one scale]]></title>
+        <id>https://dev.to/anton_campen/how-to-compare-more-than-5-keywords-in-google-trends-on-one-scale-1jn</id>
+        <link href="https://dev.to/anton_campen/how-to-compare-more-than-5-keywords-in-google-trends-on-one-scale-1jn"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
