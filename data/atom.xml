@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-31T00:01:05.816Z</updated>
+    <updated>2026-12-31T02:01:10.227Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -134,72 +134,58 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why a Five-Tap Reaction Timer Should Keep the Raw Times]]></title>
-        <id>https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld</id>
-        <link href="https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld"/>
+        <title type="html"><![CDATA[EV charging infrastructure & CPO unit economics in JS: SLA-LD, DSCR and d-star]]></title>
+        <id>https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p</id>
+        <link href="https://dev.to/dampoostudio/ev-charging-infrastructure-cpo-unit-economics-in-js-sla-ld-dscr-and-d-star-50p"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Smart farm & vertical farm EPC/O&M unit economics in JS: yield-shortfall SLA-LD, DSCR and churn d-star]]></title>
-        <id>https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55</id>
-        <link href="https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55"/>
+        <title type="html"><![CDATA[Updating spend_cap Without a 100x Mistake: Read vs. Write Units in the Meta Marketing API]]></title>
+        <id>https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm</id>
+        <link href="https://dev.to/jian_thomas_3306d5266f6f5/updating-spendcap-without-a-100x-mistake-read-vs-write-units-in-the-meta-marketing-api-3fjm"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Build Your Own Local AI Assistant with Ollama, Node.js and n8n]]></title>
-        <id>https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j</id>
-        <link href="https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j"/>
+        <title type="html"><![CDATA[Cierre Anual 2026: concilia tus XML CFDI 4.0 y revisa proveedores SAT 69-B sin subir nada a la nube]]></title>
+        <id>https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b</id>
+        <link href="https://dev.to/tlonaiagentmaker/cierre-anual-2026-concilia-tus-xml-cfdi-40-y-revisa-proveedores-sat-69-b-sin-subir-nada-a-la-nube-4f9b"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[4 Binary Parsing Traps When Stripping EXIF & Metadata Client-Side (TypeScript)]]></title>
-        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci</id>
-        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci"/>
+        <title type="html"><![CDATA[Building 120 Hz WebGPU Car Soccer and 1-Click Goal Links in a Browser Tab]]></title>
+        <id>https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21</id>
+        <link href="https://dev.to/geoffreyknobloch/building-120-hz-webgpu-car-soccer-and-1-click-goal-links-in-a-browser-tab-2j21"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[We put three AI models in the browser, with no server. Here is what broke]]></title>
-        <id>https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44</id>
-        <link href="https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44"/>
+        <title type="html"><![CDATA[I got tired of uploading private files to random free sites, so I built zero-upload browser tools]]></title>
+        <id>https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b</id>
+        <link href="https://dev.to/byungkyu_kim/i-got-tired-of-uploading-private-files-to-random-free-sites-so-i-built-zero-upload-browser-tools-127b"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Auditing npm & Python Dependencies Inside Claude/Cursor via MCP (Without Blowing Your Context Window)]]></title>
-        <id>https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o</id>
-        <link href="https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o"/>
+        <title type="html"><![CDATA[Every new browser game gets my 30-second hand test]]></title>
+        <id>https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh</id>
+        <link href="https://dev.to/markjeff/every-new-browser-game-gets-my-30-second-hand-test-25gh"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[B2B MRO portfolio economics in JS: 60-month cash, CAPEX/DSCR, LD and churn d-star]]></title>
-        <id>https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3</id>
-        <link href="https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3"/>
+        <title type="html"><![CDATA[How I Built a Browser-Only URL-to-Ads Studio With Zero AI API Keys]]></title>
+        <id>https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117</id>
+        <link href="https://dev.to/faton_avdiu/how-i-built-a-browser-only-url-to-ads-studio-with-zero-ai-api-keys-3117"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Technical SEO for Next.js App Router: sitemaps, canonicals, JSON-LD and crawl budget]]></title>
-        <id>https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok</id>
-        <link href="https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why Floating-Point Arithmetic Produces Unexpected Results in JavaScript]]></title>
-        <id>https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g</id>
-        <link href="https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to monitor new job postings from Workday, Greenhouse and Lever career sites (without scraping LinkedIn)]]></title>
-        <id>https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b</id>
-        <link href="https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b"/>
+        <title type="html"><![CDATA[GPU occlusion culling in three.js, using an ID buffer and the sun]]></title>
+        <id>https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh</id>
+        <link href="https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
@@ -211,9 +197,72 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[GPU occlusion culling in three.js, using an ID buffer and the sun]]></title>
-        <id>https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh</id>
-        <link href="https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh"/>
+        <title type="html"><![CDATA[How to monitor new job postings from Workday, Greenhouse and Lever career sites (without scraping LinkedIn)]]></title>
+        <id>https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b</id>
+        <link href="https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why Floating-Point Arithmetic Produces Unexpected Results in JavaScript]]></title>
+        <id>https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g</id>
+        <link href="https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Technical SEO for Next.js App Router: sitemaps, canonicals, JSON-LD and crawl budget]]></title>
+        <id>https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok</id>
+        <link href="https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[B2B MRO portfolio economics in JS: 60-month cash, CAPEX/DSCR, LD and churn d-star]]></title>
+        <id>https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3</id>
+        <link href="https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Auditing npm & Python Dependencies Inside Claude/Cursor via MCP (Without Blowing Your Context Window)]]></title>
+        <id>https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o</id>
+        <link href="https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[We put three AI models in the browser, with no server. Here is what broke]]></title>
+        <id>https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44</id>
+        <link href="https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[4 Binary Parsing Traps When Stripping EXIF & Metadata Client-Side (TypeScript)]]></title>
+        <id>https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci</id>
+        <link href="https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build Your Own Local AI Assistant with Ollama, Node.js and n8n]]></title>
+        <id>https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j</id>
+        <link href="https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Smart farm & vertical farm EPC/O&M unit economics in JS: yield-shortfall SLA-LD, DSCR and churn d-star]]></title>
+        <id>https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55</id>
+        <link href="https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why a Five-Tap Reaction Timer Should Keep the Raw Times]]></title>
+        <id>https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld</id>
+        <link href="https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
@@ -312,55 +361,6 @@
         <title type="html"><![CDATA[From Finding Bugs to Shipping Fixes: Scaling Firefox Security in the Age of LLMs [video]]]></title>
         <id>https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms</id>
         <link href="https://media.ccc.de/v/40c3-3109-from-finding-bugs-to-shipping-fixes-scaling-firefox-security-in-the-age-of-llms"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Telepane – Mix local and remote tmux panes without nested tmux]]></title>
-        <id>https://github.com/danhper/telepane</id>
-        <link href="https://github.com/danhper/telepane"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: I collected 2027 predictions from 977 public posts]]></title>
-        <id>https://predictionsfor.com/2027/all</id>
-        <link href="https://predictionsfor.com/2027/all"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Anthropic hacks Millions of Claude users [video]]]></title>
-        <id>https://www.youtube.com/watch?v=sp4F6ydX6oc</id>
-        <link href="https://www.youtube.com/watch?v=sp4F6ydX6oc"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Umber, a 100x better Supabase-compatible backend written in Rust]]></title>
-        <id>https://github.com/thisismydesign/umber</id>
-        <link href="https://github.com/thisismydesign/umber"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[China's Moore Threads Announces MTT S180 Gaming GPU with 96 GB of Video Memory]]></title>
-        <id>https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory</id>
-        <link href="https://www.techpowerup.com/356217/moore-threads-announces-mtt-s180-gaming-gpu-with-96-gb-of-video-memory"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Metal Slug 2 EX (recompiled with new features)]]></title>
-        <id>https://github.com/Andreas711/MS2EX</id>
-        <link href="https://github.com/Andreas711/MS2EX"/>
-        <updated>2026-12-29T16:00:00.000Z</updated>
-        <published>2026-12-29T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A C++26 kernel with one job: run Python and quit]]></title>
-        <id>https://utilitar.io/blog/</id>
-        <link href="https://utilitar.io/blog/"/>
         <updated>2026-12-29T16:00:00.000Z</updated>
         <published>2026-12-29T16:00:00.000Z</published>
     </entry>

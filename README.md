@@ -10,7 +10,7 @@
 
 ##
 
-:alarm_clock: 更新时间: 2026-12-31 08:01:04，:rocket: 更新条数: +2987， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2026-12-31 10:01:09，:rocket: 更新条数: +2967， ![](/assets/dot.png) 表示有更新，[文章分类](/TAGS.md)
 
 ## 文章来源
 
@@ -46,11 +46,11 @@
 - [Sebastian-Raschka](#sebastian-raschka)![](/assets/dot.png)   
 - [我爱自然语言处理](#我爱自然语言处理)  
 - [OpenAI-Blog](#openai-blog)![](/assets/dot.png)   
-- [Hacker-News](#hacker-news)![](/assets/dot.png)   
+- [Hacker-News](#hacker-news)  
 - [TechCrunch](#techcrunch)  
 - [Wired](#wired)  
-- [Engadget](#engadget)![](/assets/dot.png)   
-- [少数派](#少数派)  
+- [Engadget](#engadget)  
+- [少数派](#少数派)![](/assets/dot.png)   
 
 ## 文章链接
 
@@ -108,10 +108,10 @@
 - [2026-12-09-7-CSS-Features-I-Use-For-Writing-Concise-Code](https://css-tricks.com/7-css-features-for-concise-code/)  
 - [2026-12-08-What’s-!important-Newsletter-#23](https://css-tricks.com/newsletter/whats-important-23/)  
 - [2026-12-07-Let’s-Create-random-CSS-Shapes](https://css-tricks.com/random-css-shapes/)  
-- [2026-12-04-translate3d](https://css-tricks.com/almanac/functions/t/translate3d/)  
 - [2026-12-04-Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/)  
-- [2026-12-02-alpha](https://css-tricks.com/almanac/functions/a/alpha/)  
+- [2026-12-04-translate3d](https://css-tricks.com/almanac/functions/t/translate3d/)  
 - [2026-12-02-Expanded-Font-Fallbacks](https://css-tricks.com/expanded-font-fallbacks/)  
+- [2026-12-02-alpha](https://css-tricks.com/almanac/functions/a/alpha/)  
 - [......【查看更多】......](/details/CSS-Tricks.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -249,26 +249,26 @@
 </summary>
 
 
-- [2026-12-31-What-do-you-really-keep-per-sale?-A-free-margin,-break-even-&amp;-ROAS-calculator](https://dev.to/backpronote/what-do-you-really-keep-per-sale-a-free-margin-break-even-roas-calculator-j2i)  
-- [2026-12-31-GPU-occlusion-culling-in-three.js,-using-an-ID-buffer-and-the-sun](https://dev.to/gabrielmircea/gpu-occlusion-culling-in-threejs-using-an-id-buffer-and-the-sun-20mh)  
-- [2026-12-31-How-to-compare-more-than-5-keywords-in-Google-Trends-on-one-scale](https://dev.to/anton_campen/how-to-compare-more-than-5-keywords-in-google-trends-on-one-scale-1jn)  
-- [2026-12-31-How-to-monitor-new-job-postings-from-Workday,-Greenhouse-and-Lever-career-sites-without-scraping-LinkedIn](https://dev.to/anton_campen/how-to-monitor-new-job-postings-from-workday-greenhouse-and-lever-career-sites-without-scraping-2m1b)  
-- [2026-12-31-Why-Floating-Point-Arithmetic-Produces-Unexpected-Results-in-JavaScript](https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g)  
-- [2026-12-31-How-I-built-a-bank-statement-converter-that-runs-in-your-browser](https://dev.to/sskninja/how-i-built-a-bank-statement-converter-that-runs-in-your-browser-ipk)  
-- [2026-12-31-Technical-SEO-for-Next.js-App-Router:-sitemaps,-canonicals,-JSON-LD-and-crawl-budget](https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok)  
-- [2026-12-31-B2B-MRO-portfolio-economics-in-JS:-60-month-cash,-CAPEX/DSCR,-LD-and-churn-d-star](https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3)  
-- [2026-12-31-Auditing-npm-&amp;-Python-Dependencies-Inside-Claude/Cursor-via-MCP-Without-Blowing-Your-Context-Window](https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o)  
-- [2026-12-31-How-to-add-a-contact-form-to-a-Bolt.new-site](https://dev.to/harsimran_jeetsingh_83e2/how-to-add-a-contact-form-to-a-boltnew-site-1cn5)  
-- [2026-12-31-How-to-Model-Self-Pay-Imaging-Prices-Without-Misleading-Users](https://dev.to/alex_ehc/how-to-model-self-pay-imaging-prices-without-misleading-users-2h80)  
+- [2026-12-31-Why-a-Five-Tap-Reaction-Timer-Should-Keep-the-Raw-Times](https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld)  
+- [2026-12-31-Turning-a-Goodreads-or-StoryGraph-CSV-into-a-year-in-books-image,-entirely-in-the-browser](https://dev.to/yeogreenji/turning-a-goodreads-or-storygraph-csv-into-a-year-in-books-image-entirely-in-the-browser-1an2)  
+- [2026-12-31-Your-Dry-Run-Is-Out-of-Date-by-the-Time-You-Click.-Fix-It-With-a-Hash,-Not-a-Lock](https://dev.to/bytechef/your-dry-run-is-out-of-date-by-the-time-you-click-fix-it-with-a-hash-not-a-lock-cha)  
+- [2026-12-31-Smart-farm-&amp;-vertical-farm-EPC/O&amp;M-unit-economics-in-JS:-yield-shortfall-SLA-LD,-DSCR-and-churn-d-star](https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55)  
+- [2026-12-31-RAG-Pipeline-Utils-v4.7.0:-Swapped-Amounts-and-Hidden-Scans](https://dev.to/devildev/rag-pipeline-utils-v470-swapped-amounts-and-hidden-scans-5cpp)  
+- [2026-12-31-I-Audited-8-Translation-Extensions-&amp;-Mac-Apps:-23.57-MB-Shared-WASM,-Legacy-jQuery-&amp;-Minimal-MV3](https://dev.to/szp2005/i-audited-8-translation-extensions-mac-apps-2357-mb-shared-wasm-legacy-jquery-minimal-mv3-g2p)  
+- [2026-12-31-2026-Playback,-a-mixtape-of-six-decisions-I-made-while-building](https://dev.to/neerajmaurya/2026-playback-a-mixtape-of-six-decisions-i-made-while-building-496d)  
+- [2026-12-31-Build-Your-Own-Local-AI-Assistant-with-Ollama,-Node.js-and-n8n](https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j)  
+- [2026-12-31-A-Toggle-Only-Model-Edit:-What-the-Editor-Loads-and-What-Saves](https://dev.to/aiio_8140/a-toggle-only-model-edit-what-the-editor-loads-and-what-saves-25da)  
+- [2026-12-31-4-Binary-Parsing-Traps-When-Stripping-EXIF-&amp;-Metadata-Client-Side-TypeScript](https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci)  
+- [2026-12-31-How-Canadian-Fixed-Mortgages-Compound-Differently-Plus-a-Free-Bilingual-Calculator](https://dev.to/sabbbchwq/how-canadian-fixed-mortgages-compound-differently-plus-a-free-bilingual-calculator-ce5)  
+- [2026-12-31-We-put-three-AI-models-in-the-browser,-with-no-server.-Here-is-what-broke](https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44)  
 - [2026-12-31-What-I-learned-bringing-80-old-games-back-to-the-browser](https://dev.to/umberto_bresciani/what-i-learned-bringing-80-old-games-back-to-the-browser-3g12)  
-- [2026-12-31-We-put-three-AI-models-in-the-browser,-with-no-server.-Here-is-what-broke](https://dev.to/muthasif_khan_76c5a316563/we-put-three-ai-models-in-the-browser-with-no-server-here-is-what-broke-4p44) ![](/assets/new.png)  
-- [2026-12-31-How-Canadian-Fixed-Mortgages-Compound-Differently-Plus-a-Free-Bilingual-Calculator](https://dev.to/sabbbchwq/how-canadian-fixed-mortgages-compound-differently-plus-a-free-bilingual-calculator-ce5) ![](/assets/new.png)  
-- [2026-12-31-4-Binary-Parsing-Traps-When-Stripping-EXIF-&amp;-Metadata-Client-Side-TypeScript](https://dev.to/lucas_jr_87480f1c9840280c/4-binary-parsing-traps-when-stripping-exif-metadata-client-side-typescript-1eci) ![](/assets/new.png)  
-- [2026-12-31-A-Toggle-Only-Model-Edit:-What-the-Editor-Loads-and-What-Saves](https://dev.to/aiio_8140/a-toggle-only-model-edit-what-the-editor-loads-and-what-saves-25da) ![](/assets/new.png)  
-- [2026-12-31-Build-Your-Own-Local-AI-Assistant-with-Ollama,-Node.js-and-n8n](https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j) ![](/assets/new.png)  
-- [2026-12-31-2026-Playback,-a-mixtape-of-six-decisions-I-made-while-building](https://dev.to/neerajmaurya/2026-playback-a-mixtape-of-six-decisions-i-made-while-building-496d) ![](/assets/new.png)  
-- [2026-12-31-I-Audited-8-Translation-Extensions-&amp;-Mac-Apps:-23.57-MB-Shared-WASM,-Legacy-jQuery-&amp;-Minimal-MV3](https://dev.to/szp2005/i-audited-8-translation-extensions-mac-apps-2357-mb-shared-wasm-legacy-jquery-minimal-mv3-g2p) ![](/assets/new.png)  
-- [2026-12-31-RAG-Pipeline-Utils-v4.7.0:-Swapped-Amounts-and-Hidden-Scans](https://dev.to/devildev/rag-pipeline-utils-v470-swapped-amounts-and-hidden-scans-5cpp) ![](/assets/new.png)  
+- [2026-12-31-How-to-Model-Self-Pay-Imaging-Prices-Without-Misleading-Users](https://dev.to/alex_ehc/how-to-model-self-pay-imaging-prices-without-misleading-users-2h80)  
+- [2026-12-31-How-to-add-a-contact-form-to-a-Bolt.new-site](https://dev.to/harsimran_jeetsingh_83e2/how-to-add-a-contact-form-to-a-boltnew-site-1cn5)  
+- [2026-12-31-Auditing-npm-&amp;-Python-Dependencies-Inside-Claude/Cursor-via-MCP-Without-Blowing-Your-Context-Window](https://dev.to/iberiatools/auditing-npm-python-dependencies-inside-claudecursor-via-mcp-without-blowing-your-context-261o)  
+- [2026-12-31-B2B-MRO-portfolio-economics-in-JS:-60-month-cash,-CAPEX/DSCR,-LD-and-churn-d-star](https://dev.to/dampoostudio/b2b-mro-portfolio-economics-in-js-60-month-cash-capexdscr-ld-and-churn-d-star-14i3)  
+- [2026-12-31-Technical-SEO-for-Next.js-App-Router:-sitemaps,-canonicals,-JSON-LD-and-crawl-budget](https://dev.to/rankstack/technical-seo-for-nextjs-app-router-sitemaps-canonicals-json-ld-and-crawl-budget-45ok)  
+- [2026-12-31-How-I-built-a-bank-statement-converter-that-runs-in-your-browser](https://dev.to/sskninja/how-i-built-a-bank-statement-converter-that-runs-in-your-browser-ipk)  
+- [2026-12-31-Why-Floating-Point-Arithmetic-Produces-Unexpected-Results-in-JavaScript](https://dev.to/toolnestutility/why-floating-point-arithmetic-produces-unexpected-results-in-javascript-338g)  
 - [......【查看更多】......](/details/前端之巅.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -586,8 +586,8 @@
 </summary>
 
 
-- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-22-Is-It-Still-Worth-Learning-to-Code-in-the-Age-of-AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42)  
+- [2026-12-22-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3)  
 - [2026-12-19-Looped-Transformers,-Qwen4-on-the-DGX-Spark,-and-the-Open-Weight-Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4)  
 - [2026-12-12-How-US-and-Chinese-LLMs-Build-on-Each-Other](https://magazine.sebastianraschka.com/p/how-us-and-chinese-llms-build-on)  
 - [......【查看更多】......](/details/Sebastian Raschka.md)
@@ -612,26 +612,26 @@
 </summary>
 
 
-- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
-- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
 - [2026-12-23-A-Sonnet-for-Another-Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)  
-- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
+- [2026-12-23-The-new-ChatGPT-for-Financial-Services-gets-smarter-with-GPT-6.3-Astra](https://openai.com/index/chatgpt-financial-services-updates)  
+- [2026-12-23-Animating-worlds](https://openai.com/index/animating-worlds)  
 - [2026-12-22-Opening-an-OpenAI-Office-in-Canada](https://openai.com/index/opening-an-openai-office-in-canada)  
-- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
-- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
-- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
-- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-22-An-update-on-OpenAI’s-approach-to-safety-cases](https://openai.com/index/openai-safety-cases-update)  
 - [2026-12-21-Introducing-OpenAI-Voyager](https://openai.com/index/voyager)  
-- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
-- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
-- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
-- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
-- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
-- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
-- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-21-GPT-Ada-helps-physicists-make-progress-on-decades-old-problems](https://openai.com/index/gpt-ada-physics)  
+- [2026-12-21-The-next-generation-of-game-development](https://openai.com/index/next-generation-game-development)  
+- [2026-12-21-Introducing-GPT‑6.2-Cyber-and-cyber-critical-models-in-Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)  
+- [2026-12-21-Hebbia-gets-the-right-answer-in-40%-fewer-steps-with-GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)  
 - [2026-12-18-From-better-models-to-faster-inference-with-Etched](https://openai.com/index/faster-inference-with-etched)  
+- [2026-12-18-Qodo-reviews-code-1.5x-as-fast-with-50%-fewer-tokens](https://openai.com/business/customer-stories/qodo)  
+- [2026-12-18-Global-post-election-report](https://openai.com/index/global-post-election-report)  
+- [2026-12-18-Market-beyond-your-means](https://openai.com/index/market-beyond-your-means)  
+- [2026-12-18-Introducing-GPT-Live-1.2-with-full-duplex-video](https://openai.com/index/introducing-gpt-live-1-2)  
+- [2026-12-18-How-we-built-Intelligent-UI-in-ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)  
+- [2026-12-18-Staying-in-the-loop:-Measuring-human-oversight-of-agent-mediated-AI-research](https://openai.com/index/human-oversight-of-ai-research)  
+- [2026-12-18-How-a-small-wealth-firm-puts-ChatGPT,-Codex,-and-dots-to-work](https://openai.com/business/customer-stories/abundance-wealth-counselors)  
 - [2026-12-17-PerfectTed-is-making-AI-everyone’s-advantage](https://openai.com/business/customer-stories/perfectted)  
-- [2026-12-16-How-Brex-is-testing-Daybreak-to-speed-up-security-reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)  
+- [2026-12-16-Dynamic-Weird-Machine-Programming](https://openai.com/index/dynamic-weird-machine-programming)  
 - [......【查看更多】......](/details/OpenAI Blog.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
@@ -737,7 +737,7 @@
 
 
 - [2026-12-31-Trump-signs-ban-on-prediction-market-gambling-involving-war-and-death](https://www.theverge.com/news/1063637/death-bets-prediction-market-law)  
-- [2026-12-31-The-EPA-won’t-pull-the-plug-on-its-online-archive-just-yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay) ![](/assets/new.png)  
+- [2026-12-31-The-EPA-won’t-pull-the-plug-on-its-online-archive-just-yet](https://www.theverge.com/policy/1063798/epa-web-archive-delay)  
 - [2026-12-30-Snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-of-child-safety-settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)  
 - [2026-12-30-The-year-AI-hacked-it-all](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic)  
 - [2026-12-30-Google-pulls-yet-another-Pixel-AI-feature-that-it-hyped-at-launch](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature)  
@@ -767,26 +767,26 @@
 </summary>
 
 
-- [2026-12-30-《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)  
-- [2026-12-30-派早报：摩尔线程发布-MTT-S180-显卡等多款新品、2027-年两新政策公布等](https://sspai.com/post/121914)  
-- [2026-12-30-App+1-|-TypingVE：用-Vim-或-Emacs-的方式全局移动光标](https://sspai.com/post/121562)  
-- [2026-12-30-看什么·特别篇-|-为你的-2026-年度最佳颁个奖](https://sspai.com/post/121770)  
+- [2026-12-31-派早报：阿里巴巴推出-Qwen-系列新款模型等](https://sspai.com/post/121983) ![](/assets/new.png)  
 - [2026-12-30-抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)  
-- [2026-12-29-对话-INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)  
-- [2026-12-29-派早报：Anthropic-被发现在-Claude-客户端中内置设备扫描模组等](https://sspai.com/post/121835)  
-- [2026-12-29-App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)  
+- [2026-12-30-看什么·特别篇-|-为你的-2026-年度最佳颁个奖](https://sspai.com/post/121770)  
+- [2026-12-30-App+1-|-TypingVE：用-Vim-或-Emacs-的方式全局移动光标](https://sspai.com/post/121562)  
+- [2026-12-30-派早报：摩尔线程发布-MTT-S180-显卡等多款新品、2027-年两新政策公布等](https://sspai.com/post/121914)  
+- [2026-12-30-《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)  
 - [2026-12-29-社区速递-172｜徕卡-Q2-Monochrom、国行-Apple-智能与派友-AI-账单](https://sspai.com/post/121846)  
-- [2026-12-28-教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)  
-- [2026-12-28-派早报：国补带动销售超-2.4-万亿，将优化实施机制](https://sspai.com/post/121734)  
-- [2026-12-28-一日一技-|-用-BetterTouchTool-让双-Mac-跨屏共享触控板手势](https://sspai.com/post/121230)  
+- [2026-12-29-App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)  
+- [2026-12-29-派早报：Anthropic-被发现在-Claude-客户端中内置设备扫描模组等](https://sspai.com/post/121835)  
+- [2026-12-29-对话-INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)  
 - [2026-12-28-派评-|-近期值得关注的-App](https://sspai.com/post/121804)  
+- [2026-12-28-一日一技-|-用-BetterTouchTool-让双-Mac-跨屏共享触控板手势](https://sspai.com/post/121230)  
+- [2026-12-28-派早报：国补带动销售超-2.4-万亿，将优化实施机制](https://sspai.com/post/121734)  
+- [2026-12-28-教育的新目标，绝不是换套题来做](https://sspai.com/post/121710)  
 - [2026-12-27-都在劝你「睡大觉」等更强的-AI，年轻人真能躺平吗？](https://sspai.com/post/121442)  
 - [2026-12-26-99-元，给新的一年留一点惊喜](https://sspai.com/post/121563)  
-- [2026-12-25-城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)  
-- [2026-12-25-派早报：腾讯混元发布-Hy4.1-flash-模型等](https://sspai.com/post/121513)  
-- [2026-12-25-怀旧手记-|-WorkPad-与-Handspring：此-Palm-非彼-Palm](https://sspai.com/post/119962)  
 - [2026-12-25-本周看什么-|-最近值得一看的-10-部作品](https://sspai.com/post/121577)  
-- [2026-12-24-给普通影迷的发行商入门：一部电影为什么有五个蓝光版本？](https://sspai.com/post/121329)  
+- [2026-12-25-怀旧手记-|-WorkPad-与-Handspring：此-Palm-非彼-Palm](https://sspai.com/post/119962)  
+- [2026-12-25-派早报：腾讯混元发布-Hy4.1-flash-模型等](https://sspai.com/post/121513)  
+- [2026-12-25-城市漫步指南：如果在神户悠闲地「生活」一天](https://sspai.com/post/121353)  
 - [......【查看更多】......](/details/少数派.md)
 
 <div align="right"><a href="#文章来源">⬆ &nbsp;返回顶部</a></div>
