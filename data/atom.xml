@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2026-12-31T15:02:25.681Z</updated>
+    <updated>2026-12-31T22:00:51.609Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -13,7 +13,119 @@
     <link rel="self" href="https://fed.chanceyu.com/atom.xml"/>
     <subtitle>订阅最新热门前端技术文章</subtitle>
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
-    <rights>All rights reserved 2026 by ChaneYu</rights>
+    <rights>All rights reserved 2027 by ChaneYu</rights>
+    <entry>
+        <title type="html"><![CDATA[What made California storms bad enough to postpone the Rose Parade]]></title>
+        <id>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</id>
+        <link href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The next wave of fusion power startups promises to do it cheaper and faster]]></title>
+        <id>https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/</id>
+        <link href="https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Last Interface You'll Ever Design]]></title>
+        <id>https://www.youtube.com/watch?v=ROKzRMYDmoY</id>
+        <link href="https://www.youtube.com/watch?v=ROKzRMYDmoY"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extreme pelican on bicycle (GPT 6.3 Astra, 10 min)]]></title>
+        <id>https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b</id>
+        <link href="https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reversing INTROjr: Less is more]]></title>
+        <id>https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/</id>
+        <link href="https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Friends, IT Professionals, Countrymen – Lend Each GPUs]]></title>
+        <id>https://news.ycombinator.com/item?id=51138993</id>
+        <link href="https://news.ycombinator.com/item?id=51138993"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a tiny browser game for my novel. No build step, no audio files]]></title>
+        <id>https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian</id>
+        <link href="https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build a Tiny BR-DE-15 and BR-CO-15 Fixture Set for Local XRechnung Pre-Checks]]></title>
+        <id>https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1</id>
+        <link href="https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing a daily map-guessing game: the clue system behind Hunnydle]]></title>
+        <id>https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll</id>
+        <link href="https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One MCP server, two app directories: what the reviews made us change]]></title>
+        <id>https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9</id>
+        <link href="https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How we built a Chrome extension that fills job applications on 4 different job sites]]></title>
+        <id>https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio</id>
+        <link href="https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I turned 4,849 Git commits into a mountain range]]></title>
+        <id>https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf</id>
+        <link href="https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ADAS & autonomous fleet O&M in JS: sensor malfunction SLA-LD, chip/cloud/FX shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9</id>
+        <link href="https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why String.split(',') Fails on Real CSVs (and a Clean RFC-4180 Parser in TypeScript)]]></title>
+        <id>https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g</id>
+        <link href="https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Draw the Moon for Any Date in JavaScript]]></title>
+        <id>https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9</id>
+        <link href="https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I started by redesigning import-map-overrides and ended up building a microfrontend development tool]]></title>
+        <id>https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en</id>
+        <link href="https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas]]></title>
         <id>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</id>
@@ -78,114 +190,9 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[CommSec clients have passport and ID details stolen in third-party cyber attack]]></title>
-        <id>https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</id>
-        <link href="https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Pam Desktop – Native desktop apps in PHP with a C host, no web view]]></title>
-        <id>https://github.com/push-in/pam-desktop</id>
-        <link href="https://github.com/push-in/pam-desktop"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE]]></title>
-        <id>https://github.com/stevius10/Proxmox-GitOps</id>
-        <link href="https://github.com/stevius10/Proxmox-GitOps"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I built a search engine to make large-scale web analysis cheap]]></title>
-        <id>https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like</id>
-        <link href="https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A theorem prover in the style of Lean, in 2k lines of Python]]></title>
-        <id>https://github.com/BitPusher16/lean-min</id>
-        <link href="https://github.com/BitPusher16/lean-min"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Happiest Countries for 2026]]></title>
-        <id>https://www.bbc.com/travel/article/20260317-the-worlds-happiest-countries-for-2026</id>
-        <link href="https://www.bbc.com/travel/article/20260317-the-worlds-happiest-countries-for-2026"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.]]></title>
-        <id>https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html</id>
-        <link href="https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[A Metaverse for the Rest of Us]]></title>
-        <id>https://www.gilesthomas.com/2026/12/the-world-wide-wad</id>
-        <link href="https://www.gilesthomas.com/2026/12/the-world-wide-wad"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Loccomp – a nuanced way to compare job offers across countries]]></title>
-        <id>https://loccomp.com/</id>
-        <link href="https://loccomp.com/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WhatsApp's Metadata Collection Undermines End-to-End Encryption]]></title>
-        <id>https://symbolic.software/blog/2026-12-30-whatsapp/</id>
-        <link href="https://symbolic.software/blog/2026-12-30-whatsapp/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mileposts: Vibecoded Roadtrip Planner]]></title>
-        <id>https://mileposts.app/</id>
-        <link href="https://mileposts.app/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two wires, 27 volts, no manual: reverse engineering the BTicino MyHOME bus [video]]]></title>
-        <id>https://media.ccc.de/v/40c3-2899-two-wires-27-volts-no-manual-reverse-engineering-the-bticino-myhome-bus</id>
-        <link href="https://media.ccc.de/v/40c3-2899-two-wires-27-volts-no-manual-reverse-engineering-the-bticino-myhome-bus"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Benchmarking Frontier LLMs over Time Using Logic Games]]></title>
-        <id>https://wordspies.com/research.html</id>
-        <link href="https://wordspies.com/research.html"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Trusting the NSA (2022)]]></title>
-        <id>https://trustisascalingsolution.com/trusting-the-nsa</id>
-        <link href="https://trustisascalingsolution.com/trusting-the-nsa"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: WatchLog – Detect and replay server break-ins]]></title>
-        <id>https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7</id>
-        <link href="https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Harry Potter and the Home Computer That Wouldn't Die]]></title>
-        <id>https://www.datagubbe.se/hpamiga/</id>
-        <link href="https://www.datagubbe.se/hpamiga/"/>
+        <title type="html"><![CDATA[What Are Humans Worth in a Post-AI World?]]></title>
+        <id>https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai</id>
+        <link href="https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
@@ -197,9 +204,114 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[What Are Humans Worth in a Post-AI World?]]></title>
-        <id>https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai</id>
-        <link href="https://www.geopolitechs.org/p/what-are-humans-worth-in-a-post-ai"/>
+        <title type="html"><![CDATA[Harry Potter and the Home Computer That Wouldn't Die]]></title>
+        <id>https://www.datagubbe.se/hpamiga/</id>
+        <link href="https://www.datagubbe.se/hpamiga/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: WatchLog – Detect and replay server break-ins]]></title>
+        <id>https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7</id>
+        <link href="https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Trusting the NSA (2022)]]></title>
+        <id>https://trustisascalingsolution.com/trusting-the-nsa</id>
+        <link href="https://trustisascalingsolution.com/trusting-the-nsa"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Benchmarking Frontier LLMs over Time Using Logic Games]]></title>
+        <id>https://wordspies.com/research.html</id>
+        <link href="https://wordspies.com/research.html"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two wires, 27 volts, no manual: reverse engineering the BTicino MyHOME bus [video]]]></title>
+        <id>https://media.ccc.de/v/40c3-2899-two-wires-27-volts-no-manual-reverse-engineering-the-bticino-myhome-bus</id>
+        <link href="https://media.ccc.de/v/40c3-2899-two-wires-27-volts-no-manual-reverse-engineering-the-bticino-myhome-bus"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mileposts: Vibecoded Roadtrip Planner]]></title>
+        <id>https://mileposts.app/</id>
+        <link href="https://mileposts.app/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WhatsApp's Metadata Collection Undermines End-to-End Encryption]]></title>
+        <id>https://symbolic.software/blog/2026-12-30-whatsapp/</id>
+        <link href="https://symbolic.software/blog/2026-12-30-whatsapp/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Loccomp – a nuanced way to compare job offers across countries]]></title>
+        <id>https://loccomp.com/</id>
+        <link href="https://loccomp.com/"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Metaverse for the Rest of Us]]></title>
+        <id>https://www.gilesthomas.com/2026/12/the-world-wide-wad</id>
+        <link href="https://www.gilesthomas.com/2026/12/the-world-wide-wad"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Tech Layoffs 2026: Losses in Spotify, Qualcomm, Amazon, Intel, Apple, Meta etc.]]></title>
+        <id>https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html</id>
+        <link href="https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-qualcomm-amazon-intel-apple-meta-and-others-131118644.html"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Happiest Countries for 2026]]></title>
+        <id>https://www.bbc.com/travel/article/20260317-the-worlds-happiest-countries-for-2026</id>
+        <link href="https://www.bbc.com/travel/article/20260317-the-worlds-happiest-countries-for-2026"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A theorem prover in the style of Lean, in 2k lines of Python]]></title>
+        <id>https://github.com/BitPusher16/lean-min</id>
+        <link href="https://github.com/BitPusher16/lean-min"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I built a search engine to make large-scale web analysis cheap]]></title>
+        <id>https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like</id>
+        <link href="https://kamathhrishi.substack.com/p/what-if-you-could-query-the-web-like"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE]]></title>
+        <id>https://github.com/stevius10/Proxmox-GitOps</id>
+        <link href="https://github.com/stevius10/Proxmox-GitOps"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Pam Desktop – Native desktop apps in PHP with a C host, no web view]]></title>
+        <id>https://github.com/push-in/pam-desktop</id>
+        <link href="https://github.com/push-in/pam-desktop"/>
+        <updated>2026-12-30T16:00:00.000Z</updated>
+        <published>2026-12-30T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CommSec clients have passport and ID details stolen in third-party cyber attack]]></title>
+        <id>https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210</id>
+        <link href="https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
@@ -211,156 +323,44 @@
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[5 JSON Mistakes That Break Your API Responses (And How to Fix Them)]]></title>
-        <id>https://dev.to/muhammad_abbas/5-json-mistakes-that-break-your-api-responses-and-how-to-fix-them-36ik</id>
-        <link href="https://dev.to/muhammad_abbas/5-json-mistakes-that-break-your-api-responses-and-how-to-fix-them-36ik"/>
+        <title type="html"><![CDATA[How I got a GSAP-heavy React portfolio back to 60fps]]></title>
+        <id>https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2</id>
+        <link href="https://dev.to/rakshit_sharma/how-i-got-a-gsap-heavy-react-portfolio-back-to-60fps-2lo2"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Open-Source Chrome Extension: Instant 3D Print Cost & Profit Overlay for MakerWorld & Printables]]></title>
-        <id>https://dev.to/carman_corm/open-source-chrome-extension-instant-3d-print-cost-profit-overlay-for-makerworld-printables-10om</id>
-        <link href="https://dev.to/carman_corm/open-source-chrome-extension-instant-3d-print-cost-profit-overlay-for-makerworld-printables-10om"/>
+        <title type="html"><![CDATA[npm ci passed on my machine and failed in CI. The cause was one line in ~/.npmrc]]></title>
+        <id>https://dev.to/abhishekjaiswals/npm-ci-passed-on-my-machine-and-failed-in-ci-the-cause-was-one-line-in-npmrc-539g</id>
+        <link href="https://dev.to/abhishekjaiswals/npm-ci-passed-on-my-machine-and-failed-in-ci-the-cause-was-one-line-in-npmrc-539g"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Five API bugs that pass code review, and how to catch them in the pull request published]]></title>
-        <id>https://dev.to/codenrust/five-api-bugs-that-pass-code-review-and-how-to-catch-them-in-the-pull-request-published-374a</id>
-        <link href="https://dev.to/codenrust/five-api-bugs-that-pass-code-review-and-how-to-catch-them-in-the-pull-request-published-374a"/>
+        <title type="html"><![CDATA[Waste incineration & pyrolysis O&M unit economics in JS: emission/shutdown SLA-LD, chemicals/FX shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/waste-incineration-pyrolysis-om-unit-economics-in-js-emissionshutdown-sla-ld-chemicalsfx-27f9</id>
+        <link href="https://dev.to/dampoostudio/waste-incineration-pyrolysis-om-unit-economics-in-js-emissionshutdown-sla-ld-chemicalsfx-27f9"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[git-jukebox: Turn Your GitHub Commits into a Cozy Little Song]]></title>
-        <id>https://dev.to/arhan_khan/git-jukebox-turn-your-github-commits-into-a-cozy-little-song-fgf</id>
-        <link href="https://dev.to/arhan_khan/git-jukebox-turn-your-github-commits-into-a-cozy-little-song-fgf"/>
+        <title type="html"><![CDATA[Why JavaScript Corrupts Epoch Milliseconds to UTC Date]]></title>
+        <id>https://dev.to/tomaszkowalski/why-javascript-corrupts-epoch-milliseconds-to-utc-date-1h8h</id>
+        <link href="https://dev.to/tomaszkowalski/why-javascript-corrupts-epoch-milliseconds-to-utc-date-1h8h"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Bloodmotion: Open-Source HTML to Video, Without a Browser]]></title>
-        <id>https://dev.to/arhan_khan/bloodmotion-open-source-html-to-video-without-a-browser-4kd2</id>
-        <link href="https://dev.to/arhan_khan/bloodmotion-open-source-html-to-video-without-a-browser-4kd2"/>
+        <title type="html"><![CDATA[Stop Cracking Slabs: Concrete Calculator Flexural Math]]></title>
+        <id>https://dev.to/marcusholloway/stop-cracking-slabs-concrete-calculator-flexural-math-5beb</id>
+        <link href="https://dev.to/marcusholloway/stop-cracking-slabs-concrete-calculator-flexural-math-5beb"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[A five-row JavaScript test for an OCR mistake that preserves every number]]></title>
-        <id>https://dev.to/_e4aae51541f4c5468758fb/a-five-row-javascript-test-for-an-ocr-mistake-that-preserves-every-number-44g5</id>
-        <link href="https://dev.to/_e4aae51541f4c5468758fb/a-five-row-javascript-test-for-an-ocr-mistake-that-preserves-every-number-44g5"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seamless patterns by construction: one vector op-list, two renderers, zero servers]]></title>
-        <id>https://dev.to/masterkeydigital/seamless-patterns-by-construction-one-vector-op-list-two-renderers-zero-servers-46i8</id>
-        <link href="https://dev.to/masterkeydigital/seamless-patterns-by-construction-one-vector-op-list-two-renderers-zero-servers-46i8"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Industrial boiler · HRSG · steam turbine O&M unit economics in JS: steam-outage SLA-LD, fuel/refractory/FX shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/industrial-boiler-hrsg-steam-turbine-om-unit-economics-in-js-steam-outage-sla-ld-4132</id>
-        <link href="https://dev.to/dampoostudio/industrial-boiler-hrsg-steam-turbine-om-unit-economics-in-js-steam-outage-sla-ld-4132"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Conditional Statements in JavaScript]]></title>
-        <id>https://dev.to/guru_moorthi_3/conditional-statements-in-javascript-27l5</id>
-        <link href="https://dev.to/guru_moorthi_3/conditional-statements-in-javascript-27l5"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Telecom base station & 5G fiber O&M unit economics in JS: outage SLA-LD, fiber/power/FX shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/telecom-base-station-5g-fiber-om-unit-economics-in-js-outage-sla-ld-fiberpowerfx-shock-dscr-32nj</id>
-        <link href="https://dev.to/dampoostudio/telecom-base-station-5g-fiber-om-unit-economics-in-js-outage-sla-ld-fiberpowerfx-shock-dscr-32nj"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Types of Operators in JavaScript]]></title>
-        <id>https://dev.to/guru_moorthi_3/types-of-operators-in-javascript-49j6</id>
-        <link href="https://dev.to/guru_moorthi_3/types-of-operators-in-javascript-49j6"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[We Playtested 564 Single-File AI HTML5 Games — The 5 Bugs Every LLM Keeps Making]]></title>
-        <id>https://dev.to/duomika/we-playtested-564-single-file-ai-html5-games-the-5-bugs-every-llm-keeps-making-i24</id>
-        <link href="https://dev.to/duomika/we-playtested-564-single-file-ai-html5-games-the-5-bugs-every-llm-keeps-making-i24"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building an npm package to test CSS functions]]></title>
-        <id>https://dev.to/albyianna/building-an-npm-package-to-test-css-functions-57hb</id>
-        <link href="https://dev.to/albyianna/building-an-npm-package-to-test-css-functions-57hb"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Shipping 16 <2 MB Native Windows Tools & Zero-Dependency HTML5 Logic Games with Rust, Tauri v2, and Automated Puzzle Solvers]]></title>
-        <id>https://dev.to/bangtri/shipping-16-2-mb-native-windows-tools-zero-dependency-html5-logic-games-with-rust-tauri-v2-and-4haa</id>
-        <link href="https://dev.to/bangtri/shipping-16-2-mb-native-windows-tools-zero-dependency-html5-logic-games-with-rust-tauri-v2-and-4haa"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Next.js Images Broken in Production but Fine Locally: Fix]]></title>
-        <id>https://dev.to/try_relia/nextjs-images-broken-in-production-but-fine-locally-fix-8me</id>
-        <link href="https://dev.to/try_relia/nextjs-images-broken-in-production-but-fine-locally-fix-8me"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Compare a Webpage PDF Export with Its Linked Original PDF]]></title>
-        <id>https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea</id>
-        <link href="https://dev.to/neuralbyte/compare-a-webpage-pdf-export-with-its-linked-original-pdf-5cea"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Two birth charts, one URL: a 2-person compatibility deep link with no backend]]></title>
-        <id>https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a</id>
-        <link href="https://dev.to/ksaju_lab/two-birth-charts-one-url-a-2-person-compatibility-deep-link-with-no-backend-574a"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Building a Zero-Install Browser Minesweeper with Vanilla JS and CSS Grid]]></title>
-        <id>https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-install-browser-minesweeper-with-vanilla-js-and-css-grid-13of</id>
-        <link href="https://dev.to/axevora_0414a92c2b8f10a94/building-a-zero-install-browser-minesweeper-with-vanilla-js-and-css-grid-13of"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[My HTML escaper handles three characters and leaves quotes alone]]></title>
-        <id>https://dev.to/petix_pleasure_2bbaae7ce9/my-html-escaper-handles-three-characters-and-leaves-quotes-alone-4olb</id>
-        <link href="https://dev.to/petix_pleasure_2bbaae7ce9/my-html-escaper-handles-three-characters-and-leaves-quotes-alone-4olb"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why a Five-Tap Reaction Timer Should Keep the Raw Times]]></title>
-        <id>https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld</id>
-        <link href="https://dev.to/graycreate/why-a-five-tap-reaction-timer-should-keep-the-raw-times-18ld"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Smart farm & vertical farm EPC/O&M unit economics in JS: yield-shortfall SLA-LD, DSCR and churn d-star]]></title>
-        <id>https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55</id>
-        <link href="https://dev.to/dampoostudio/smart-farm-vertical-farm-epcom-unit-economics-in-js-yield-shortfall-sla-ld-dscr-and-churn-e55"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build Your Own Local AI Assistant with Ollama, Node.js and n8n]]></title>
-        <id>https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j</id>
-        <link href="https://dev.to/ahmed_hamza/build-your-own-local-ai-assistant-with-ollama-nodejs-and-n8n-369j"/>
+        <title type="html"><![CDATA[Why MP3 Key Detection Fails in JavaScript WebAudio]]></title>
+        <id>https://dev.to/devonreyes/why-mp3-key-detection-fails-in-javascript-webaudio-bi7</id>
+        <link href="https://dev.to/devonreyes/why-mp3-key-detection-fails-in-javascript-webaudio-bi7"/>
         <updated>2026-12-30T16:00:00.000Z</updated>
         <published>2026-12-30T16:00:00.000Z</published>
     </entry>
