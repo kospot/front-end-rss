@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2027-01-01T02:02:39.045Z</updated>
+    <updated>2027-01-01T04:02:34.721Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -181,135 +181,58 @@ https://dev.to/subito/we-migrated-10144-tests-from-jest-to-vitest-in-3-weeks-the
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[My palm brakes earlier than my fingers ever did]]></title>
-        <id>https://dev.to/markjeff/my-palm-brakes-earlier-than-my-fingers-ever-did-3j4j</id>
-        <link href="https://dev.to/markjeff/my-palm-brakes-earlier-than-my-fingers-ever-did-3j4j"/>
+        <title type="html"><![CDATA[ResizeObserver Loop Completed With Undelivered Notifications]]></title>
+        <id>https://dev.to/try_relia/resizeobserver-loop-completed-with-undelivered-notifications-3dea</id>
+        <link href="https://dev.to/try_relia/resizeobserver-loop-completed-with-undelivered-notifications-3dea"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[SMR, fusion & accelerator research facility O&M in JS: beam/test outage SLA-LD, alloy/power shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/smr-fusion-accelerator-research-facility-om-in-js-beamtest-outage-sla-ld-alloypower-shock-5f8e</id>
-        <link href="https://dev.to/dampoostudio/smr-fusion-accelerator-research-facility-om-in-js-beamtest-outage-sla-ld-alloypower-shock-5f8e"/>
+        <title type="html"><![CDATA[Synthetic biology, biofoundry & cell culture plant O&M in JS: batch-contamination SLA-LD, media/reagent shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/synthetic-biology-biofoundry-cell-culture-plant-om-in-js-batch-contamination-sla-ld-k03</id>
+        <link href="https://dev.to/dampoostudio/synthetic-biology-biofoundry-cell-culture-plant-om-in-js-batch-contamination-sla-ld-k03"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I pasted 12 official cross-border IDs 4 ways: full-width and zero-width text failed 24/24, BOM and NBSP failed 0/24]]></title>
-        <id>https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n</id>
-        <link href="https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n"/>
+        <title type="html"><![CDATA[Parsing Multi-Page & Scanned PDF Bank Statements 100% Client-Side with PDF.js + WebAssembly OCR]]></title>
+        <id>https://dev.to/maptosheet/parsing-multi-page-scanned-pdf-bank-statements-100-client-side-with-pdfjs-webassembly-ocr-2a9a</id>
+        <link href="https://dev.to/maptosheet/parsing-multi-page-scanned-pdf-bank-statements-100-client-side-with-pdfjs-webassembly-ocr-2a9a"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Checking an Image Set in the Browser Without Uploading It]]></title>
-        <id>https://dev.to/safaktepecik/checking-an-image-set-in-the-browser-without-uploading-it-7la</id>
-        <link href="https://dev.to/safaktepecik/checking-an-image-set-in-the-browser-without-uploading-it-7la"/>
+        <title type="html"><![CDATA[How Google Maps' DOM Actually Works in 2027 (Building a 100% Browser-Local Side Panel Exporter Without Proxies)]]></title>
+        <id>https://dev.to/maptosheet/how-google-maps-dom-actually-works-in-2027-building-a-100-browser-local-side-panel-exporter-5d9p</id>
+        <link href="https://dev.to/maptosheet/how-google-maps-dom-actually-works-in-2027-building-a-100-browser-local-side-panel-exporter-5d9p"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Find Every Noindex, Redirect and 404 Hiding in Your Sitemap]]></title>
-        <id>https://dev.to/hobster6615/how-to-find-every-noindex-redirect-and-404-hiding-in-your-sitemap-3km2</id>
-        <link href="https://dev.to/hobster6615/how-to-find-every-noindex-redirect-and-404-hiding-in-your-sitemap-3km2"/>
+        <title type="html"><![CDATA[Format, Validate, and Minify JSON and XML in Your Browser — Without Uploading Your Data]]></title>
+        <id>https://dev.to/muhammad_abbas/format-validate-and-minify-json-and-xml-in-your-browser-without-uploading-your-data-3ah5</id>
+        <link href="https://dev.to/muhammad_abbas/format-validate-and-minify-json-and-xml-in-your-browser-without-uploading-your-data-3ah5"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to take a TikTok search from the web to the right video in the app]]></title>
-        <id>https://dev.to/lusorai/how-to-take-a-tiktok-search-from-the-web-to-the-right-video-in-the-app-13b7</id>
-        <link href="https://dev.to/lusorai/how-to-take-a-tiktok-search-from-the-web-to-the-right-video-in-the-app-13b7"/>
+        <title type="html"><![CDATA[Zero-Flash HTML/CSS/JS Live Preview in Browser Code Runners: Debounced srcdoc, Scroll Preservation & 16ms Frame Budgets]]></title>
+        <id>https://dev.to/uchitchakma/zero-flash-htmlcssjs-live-preview-in-browser-code-runners-debounced-srcdoc-scroll-preservation-5eh9</id>
+        <link href="https://dev.to/uchitchakma/zero-flash-htmlcssjs-live-preview-in-browser-code-runners-debounced-srcdoc-scroll-preservation-5eh9"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why 500 * (0.7 / 100) Rounds to 3 in JavaScript: Exact BigInt Funnel Math in Node.js]]></title>
-        <id>https://dev.to/adopsdbhq/why-500-07-100-rounds-to-3-in-javascript-exact-bigint-funnel-math-in-nodejs-h72</id>
-        <link href="https://dev.to/adopsdbhq/why-500-07-100-rounds-to-3-in-javascript-exact-bigint-funnel-math-in-nodejs-h72"/>
+        <title type="html"><![CDATA[How to Build a Color Shade Scale (50 to 950) Like Design Systems Do]]></title>
+        <id>https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g</id>
+        <link href="https://dev.to/pulkitgovrani/how-to-build-a-color-shade-scale-50-to-950-like-design-systems-do-4o2g"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I made a tiny browser game for my novel. No build step, no audio files]]></title>
-        <id>https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian</id>
-        <link href="https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Build a Tiny BR-DE-15 and BR-CO-15 Fixture Set for Local XRechnung Pre-Checks]]></title>
-        <id>https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1</id>
-        <link href="https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Designing a daily map-guessing game: the clue system behind Hunnydle]]></title>
-        <id>https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll</id>
-        <link href="https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[One MCP server, two app directories: what the reviews made us change]]></title>
-        <id>https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9</id>
-        <link href="https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How we built a Chrome extension that fills job applications on 4 different job sites]]></title>
-        <id>https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio</id>
-        <link href="https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I turned 4,849 Git commits into a mountain range]]></title>
-        <id>https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf</id>
-        <link href="https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ADAS & autonomous fleet O&M in JS: sensor malfunction SLA-LD, chip/cloud/FX shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9</id>
-        <link href="https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Why String.split(',') Fails on Real CSVs (and a Clean RFC-4180 Parser in TypeScript)]]></title>
-        <id>https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g</id>
-        <link href="https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Draw the Moon for Any Date in JavaScript]]></title>
-        <id>https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9</id>
-        <link href="https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I started by redesigning import-map-overrides and ended up building a microfrontend development tool]]></title>
-        <id>https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en</id>
-        <link href="https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[LEO satellite & GSaaS ground-station O&M in JS: comms-loss SLA-LD, RF-chip/FX shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/leo-satellite-gsaas-ground-station-om-in-js-comms-loss-sla-ld-rf-chipfx-shock-dscr-49pg</id>
-        <link href="https://dev.to/dampoostudio/leo-satellite-gsaas-ground-station-om-in-js-comms-loss-sla-ld-rf-chipfx-shock-dscr-49pg"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Defense MRO & UGV/USV depot O&M in JS: delivery-delay SLA-LD, alloy/chip/fuel shock, DSCR]]></title>
-        <id>https://dev.to/dampoostudio/defense-mro-ugvusv-depot-om-in-js-delivery-delay-sla-ld-alloychipfuel-shock-dscr-17fi</id>
-        <link href="https://dev.to/dampoostudio/defense-mro-ugvusv-depot-om-in-js-delivery-delay-sla-ld-alloychipfuel-shock-dscr-17fi"/>
+        <title type="html"><![CDATA[Three Shopify App Review Errors, One Root Cause: Fixing shop_not_installed in Two Hours]]></title>
+        <id>https://dev.to/npi-data-lab/three-shopify-app-review-errors-one-root-cause-fixing-shopnotinstalled-in-two-hours-2hhh</id>
+        <link href="https://dev.to/npi-data-lab/three-shopify-app-review-errors-one-root-cause-fixing-shopnotinstalled-in-two-hours-2hhh"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
@@ -321,59 +244,136 @@ https://dev.to/subito/we-migrated-10144-tests-from-jest-to-vitest-in-3-weeks-the
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas]]></title>
-        <id>https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas</id>
-        <link href="https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Defense MRO & UGV/USV depot O&M in JS: delivery-delay SLA-LD, alloy/chip/fuel shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/defense-mro-ugvusv-depot-om-in-js-delivery-delay-sla-ld-alloychipfuel-shock-dscr-17fi</id>
+        <link href="https://dev.to/dampoostudio/defense-mro-ugvusv-depot-om-in-js-delivery-delay-sla-ld-alloychipfuel-shock-dscr-17fi"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[6 App Settings I Changed for a Better New Year]]></title>
-        <id>https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/</id>
-        <link href="https://www.wired.com/story/6-app-settings-i-changed-for-a-better-new-year/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[LEO satellite & GSaaS ground-station O&M in JS: comms-loss SLA-LD, RF-chip/FX shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/leo-satellite-gsaas-ground-station-om-in-js-comms-loss-sla-ld-rf-chipfx-shock-dscr-49pg</id>
+        <link href="https://dev.to/dampoostudio/leo-satellite-gsaas-ground-station-om-in-js-comms-loss-sla-ld-rf-chipfx-shock-dscr-49pg"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Razer Basilisk V4 Pro Review: Excellent for Work and Play]]></title>
-        <id>https://www.wired.com/review/razer-basilisk-v4-pro/</id>
-        <link href="https://www.wired.com/review/razer-basilisk-v4-pro/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I started by redesigning import-map-overrides and ended up building a microfrontend development tool]]></title>
+        <id>https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en</id>
+        <link href="https://dev.to/lencys/i-started-by-redesigning-import-map-overrides-and-ended-up-building-a-microfrontend-development-tool-30en"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Best Air Purifier of 2027: Tested Picks for Every Room]]></title>
-        <id>https://www.wired.com/story/best-air-purifiers/</id>
-        <link href="https://www.wired.com/story/best-air-purifiers/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How to Draw the Moon for Any Date in JavaScript]]></title>
+        <id>https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9</id>
+        <link href="https://dev.to/logicencoder/how-to-draw-the-moon-for-any-date-in-javascript-24e9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Sennheiser Momentum True Wireless 5 Review: Fit and Finish]]></title>
-        <id>https://www.wired.com/review/sennheiser-momentum-true-wireless-5/</id>
-        <link href="https://www.wired.com/review/sennheiser-momentum-true-wireless-5/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Why String.split(',') Fails on Real CSVs (and a Clean RFC-4180 Parser in TypeScript)]]></title>
+        <id>https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g</id>
+        <link href="https://dev.to/nb_plus/why-stringsplit-fails-on-real-csvs-and-a-clean-rfc-4180-parser-in-typescript-1m4g"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes]]></title>
-        <id>https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/</id>
-        <link href="https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[ADAS & autonomous fleet O&M in JS: sensor malfunction SLA-LD, chip/cloud/FX shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9</id>
+        <link href="https://dev.to/dampoostudio/adas-autonomous-fleet-om-in-js-sensor-malfunction-sla-ld-chipcloudfx-shock-dscr-43h9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[10 Best Travel Cameras (2026), Tested and Reviewed]]></title>
-        <id>https://www.wired.com/gallery/best-travel-cameras/</id>
-        <link href="https://www.wired.com/gallery/best-travel-cameras/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[I turned 4,849 Git commits into a mountain range]]></title>
+        <id>https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf</id>
+        <link href="https://dev.to/aylin/i-turned-4849-git-commits-into-a-mountain-range-lgf"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More]]></title>
-        <id>https://www.wired.com/gallery/best-mobile-phone-carrier/</id>
-        <link href="https://www.wired.com/gallery/best-mobile-phone-carrier/"/>
-        <updated>2026-12-30T16:00:00.000Z</updated>
-        <published>2026-12-30T16:00:00.000Z</published>
+        <title type="html"><![CDATA[How we built a Chrome extension that fills job applications on 4 different job sites]]></title>
+        <id>https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio</id>
+        <link href="https://dev.to/praveen_gupta/how-we-built-a-chrome-extension-that-fills-job-applications-on-4-different-job-sites-3lio"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One MCP server, two app directories: what the reviews made us change]]></title>
+        <id>https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9</id>
+        <link href="https://dev.to/furkan_demirturk/one-mcp-server-two-app-directories-what-the-reviews-made-us-change-57c9"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing a daily map-guessing game: the clue system behind Hunnydle]]></title>
+        <id>https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll</id>
+        <link href="https://dev.to/hunnydle/designing-a-daily-map-guessing-game-the-clue-system-behind-hunnydle-1gll"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build a Tiny BR-DE-15 and BR-CO-15 Fixture Set for Local XRechnung Pre-Checks]]></title>
+        <id>https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1</id>
+        <link href="https://dev.to/tommybuilds/build-a-tiny-br-de-15-and-br-co-15-fixture-set-for-local-xrechnung-pre-checks-41d1"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I made a tiny browser game for my novel. No build step, no audio files]]></title>
+        <id>https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian</id>
+        <link href="https://dev.to/lexdtuk/i-made-a-tiny-browser-game-for-my-novel-no-build-step-no-audio-files-4ian"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why 500 * (0.7 / 100) Rounds to 3 in JavaScript: Exact BigInt Funnel Math in Node.js]]></title>
+        <id>https://dev.to/adopsdbhq/why-500-07-100-rounds-to-3-in-javascript-exact-bigint-funnel-math-in-nodejs-h72</id>
+        <link href="https://dev.to/adopsdbhq/why-500-07-100-rounds-to-3-in-javascript-exact-bigint-funnel-math-in-nodejs-h72"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to take a TikTok search from the web to the right video in the app]]></title>
+        <id>https://dev.to/lusorai/how-to-take-a-tiktok-search-from-the-web-to-the-right-video-in-the-app-13b7</id>
+        <link href="https://dev.to/lusorai/how-to-take-a-tiktok-search-from-the-web-to-the-right-video-in-the-app-13b7"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Find Every Noindex, Redirect and 404 Hiding in Your Sitemap]]></title>
+        <id>https://dev.to/hobster6615/how-to-find-every-noindex-redirect-and-404-hiding-in-your-sitemap-3km2</id>
+        <link href="https://dev.to/hobster6615/how-to-find-every-noindex-redirect-and-404-hiding-in-your-sitemap-3km2"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Checking an Image Set in the Browser Without Uploading It]]></title>
+        <id>https://dev.to/safaktepecik/checking-an-image-set-in-the-browser-without-uploading-it-7la</id>
+        <link href="https://dev.to/safaktepecik/checking-an-image-set-in-the-browser-without-uploading-it-7la"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[I pasted 12 official cross-border IDs 4 ways: full-width and zero-width text failed 24/24, BOM and NBSP failed 0/24]]></title>
+        <id>https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n</id>
+        <link href="https://dev.to/ai-era/i-pasted-12-official-cross-border-ids-4-ways-full-width-and-zero-width-text-failed-2424-bom-and-d1n"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SMR, fusion & accelerator research facility O&M in JS: beam/test outage SLA-LD, alloy/power shock, DSCR]]></title>
+        <id>https://dev.to/dampoostudio/smr-fusion-accelerator-research-facility-om-in-js-beamtest-outage-sla-ld-alloypower-shock-5f8e</id>
+        <link href="https://dev.to/dampoostudio/smr-fusion-accelerator-research-facility-om-in-js-beamtest-outage-sla-ld-alloypower-shock-5f8e"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My palm brakes earlier than my fingers ever did]]></title>
+        <id>https://dev.to/markjeff/my-palm-brakes-earlier-than-my-fingers-ever-did-3j4j</id>
+        <link href="https://dev.to/markjeff/my-palm-brakes-earlier-than-my-fingers-ever-did-3j4j"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
     </entry>
 </feed>
