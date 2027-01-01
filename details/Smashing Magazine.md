@@ -1,10 +1,11 @@
-:alarm_clock: 更新时间: 2027-01-01 23:02:17。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2027-01-02 06:01:54。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## Smashing Magazine
 
 
 
 
+- [2026-12-31-New-Year,-New-Horizons-January-2027-Wallpapers-Edition](https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/) 
 - [2026-12-29-Manual-Vs.-Automated-Accessibility-Testing:-Where-Each-One-Failed-Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/) 
 - [2026-12-22-Designing-AI-Recommendations-Users-Can-Own](https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/) 
 - [2026-12-17-The-Accessibility-Debt-Of-Vibe-Coding](https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/) 

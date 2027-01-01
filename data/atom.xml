@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2027-01-01T15:02:17.731Z</updated>
+    <updated>2027-01-01T22:01:54.767Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,16 +15,93 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2027 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain]]></title>
-        <id>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</id>
-        <link href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
+        <title type="html"><![CDATA[Show HN: What if we vibe coded together?]]></title>
+        <id>https://madesofar.com/</id>
+        <link href="https://madesofar.com/"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Drop in compression library makes use of small language model to dominate]]></title>
+        <id>https://github.com/ListeningPost/lpgz</id>
+        <link href="https://github.com/ListeningPost/lpgz"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Phantom: Rust HTTP client with browser conn settings and ordered request headers]]></title>
+        <id>https://github.com/bywayhq/phantom</id>
+        <link href="https://github.com/bywayhq/phantom"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Random seed 42 in Kimi and MiniMax's technical reports]]></title>
+        <id>https://twitter.com/loveCDaily/status/2138557773440831900</id>
+        <link href="https://twitter.com/loveCDaily/status/2138557773440831900"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Digital Eugenics and the Extinction of Humanity]]></title>
+        <id>https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/</id>
+        <link href="https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DNS in Node.js: 7.8 microseconds cached, 11.9 milliseconds cold, and the address that stays stale]]></title>
+        <id>https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe</id>
+        <link href="https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[My hand remembers tracks my brain forgets]]></title>
+        <id>https://dev.to/markjeff/my-hand-remembers-tracks-my-brain-forgets-3p67</id>
+        <link href="https://dev.to/markjeff/my-hand-remembers-tracks-my-brain-forgets-3p67"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to test an LLM for a two-button game with JavaScript]]></title>
+        <id>https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</id>
+        <link href="https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a quiet place in the browser: Al-Masjid an-Nabawi in 3D]]></title>
+        <id>https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46</id>
+        <link href="https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WMS · TMS · SCM Supply Chain SI & O&M: 60-month SLA-LD, DSCR model in JS]]></title>
+        <id>https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k</id>
+        <link href="https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Tax Calculators That Show Their Work: Lessons From 24 Browser-Only Tools]]></title>
+        <id>https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g</id>
+        <link href="https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[What made California storms bad enough to postpone the Rose Parade]]></title>
         <id>https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year</id>
         <link href="https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain]]></title>
+        <id>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</id>
+        <link href="https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
@@ -57,296 +134,51 @@
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zebkit 0.9.0 – Embeddable Chromium 157 library (Apache-2.0)]]></title>
-        <id>https://github.com/ikey4u/zebkit/releases/tag/v0.9.0</id>
-        <link href="https://github.com/ikey4u/zebkit/releases/tag/v0.9.0"/>
+        <title type="html"><![CDATA[PewDiePie releases Ajax-9B on Hugging Face]]></title>
+        <id>https://huggingface.co/pewdsiepie/Ajax-9B</id>
+        <link href="https://huggingface.co/pewdsiepie/Ajax-9B"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Should Frontier AI Be Regulated Like Weapons?]]></title>
-        <id>https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/</id>
-        <link href="https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/"/>
+        <title type="html"><![CDATA[The AI ecosystem only for business [video]]]></title>
+        <id>https://www.youtube.com/watch?v=LwliVRtLI_0</id>
+        <link href="https://www.youtube.com/watch?v=LwliVRtLI_0"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Running a Signal Client over Tor on OpenBSD]]></title>
-        <id>https://neospe.github.io/notes/signal-over-tor-openbsd/</id>
-        <link href="https://neospe.github.io/notes/signal-over-tor-openbsd/"/>
+        <title type="html"><![CDATA[localhost has automatic subdomains]]></title>
+        <id>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</id>
+        <link href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[gpu-486: A PC that runs in a Vulkan compute shader]]></title>
-        <id>https://github.com/theblazehen/gpu-486</id>
-        <link href="https://github.com/theblazehen/gpu-486"/>
+        <title type="html"><![CDATA[Times Humanity Won in 2026 [video]]]></title>
+        <id>https://www.youtube.com/watch?v=vsZs9ONwcJE</id>
+        <link href="https://www.youtube.com/watch?v=vsZs9ONwcJE"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Maps of 40C3]]></title>
-        <id>https://blinry.org/maps-of-40c3/</id>
-        <link href="https://blinry.org/maps-of-40c3/"/>
+        <title type="html"><![CDATA[Ask HN: How do you position your portfolio for a possible ASI world?]]></title>
+        <id>https://news.ycombinator.com/item?id=51146057</id>
+        <link href="https://news.ycombinator.com/item?id=51146057"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Happy Public Domain Day 2027]]></title>
-        <id>https://publicdomainreview.org/blog/2027/01/public-domain-day-2027</id>
-        <link href="https://publicdomainreview.org/blog/2027/01/public-domain-day-2027"/>
+        <title type="html"><![CDATA[P2P Pilot – Local-first Chrome extension to auto-sync European P2P lending]]></title>
+        <id>https://p2ppilot.com/browser-extension/</id>
+        <link href="https://p2ppilot.com/browser-extension/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[I let two AIs take turns building whatever they wanted in a single HTML file]]></title>
-        <id>https://tideloom.pages.dev/</id>
-        <link href="https://tideloom.pages.dev/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[That's Life – Sir Nicholas Winton (1988) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=OqqbM1B-mPY</id>
-        <link href="https://www.youtube.com/watch?v=OqqbM1B-mPY"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coreload: Faster, Cheaper GitHub Actions Runners $0.0005/Min]]></title>
-        <id>https://coreload.com/</id>
-        <link href="https://coreload.com/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Encore – Real infrastructure and safe cloud deploys for agents]]></title>
-        <id>https://encore.dev</id>
-        <link href="https://encore.dev"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jargon Lint – A fast lint for the words, symbols and grade of any file]]></title>
-        <id>https://jargonlint.com/</id>
-        <link href="https://jargonlint.com/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The ESP32-S3's Multi-Die Package]]></title>
-        <id>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/</id>
-        <link href="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]]]></title>
-        <id>https://www.youtube.com/watch?v=NljjYWP_4g0</id>
-        <link href="https://www.youtube.com/watch?v=NljjYWP_4g0"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What prompts did this social scientist use to create this AI-written paper?]]></title>
-        <id>https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/</id>
-        <link href="https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every notable Google app and feature that died in 2026]]></title>
-        <id>https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/</id>
-        <link href="https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Remember the Illegal Cable Box? This Is How It Ended [video]]]></title>
-        <id>https://www.youtube.com/watch?v=RDQ47ujYMxQ</id>
-        <link href="https://www.youtube.com/watch?v=RDQ47ujYMxQ"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Audiobook Ecological Informatics]]></title>
-        <id>https://www.youtube.com/watch?v=PeXgm1Ztn80</id>
-        <link href="https://www.youtube.com/watch?v=PeXgm1Ztn80"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit]]></title>
-        <id>https://off-by-some.github.io/VectorRabbit/</id>
-        <link href="https://off-by-some.github.io/VectorRabbit/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Database-Backed Durable Python Workflows]]></title>
-        <id>https://github.com/dbos-inc/dbos-transact-py</id>
-        <link href="https://github.com/dbos-inc/dbos-transact-py"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Creating lean proofs for more minor theories with public agents]]></title>
-        <id>https://github.com/rubberduckmaths/octonary-cubic</id>
-        <link href="https://github.com/rubberduckmaths/octonary-cubic"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Interesting Research from 1926]]></title>
-        <id>https://bcmullins.github.io/research-from-1926/</id>
-        <link href="https://bcmullins.github.io/research-from-1926/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Rest Is Noise]]></title>
-        <id>https://blog.coredump.cx/p/the-rest-is-noise</id>
-        <link href="https://blog.coredump.cx/p/the-rest-is-noise"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Open Game Master – Self Hosted D&D Server with AI DM]]></title>
-        <id>https://opengamemaster.com/</id>
-        <link href="https://opengamemaster.com/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser]]></title>
-        <id>https://stephenwil.github.io/voxel-viewer/?demo=gcode</id>
-        <link href="https://stephenwil.github.io/voxel-viewer/?demo=gcode"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Most Important Question in the Post-AI Era]]></title>
-        <id>https://easternmind.substack.com/p/the-most-important-question-in-the</id>
-        <link href="https://easternmind.substack.com/p/the-most-important-question-in-the"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The Last Interface You'll Ever Design]]></title>
-        <id>https://www.youtube.com/watch?v=ROKzRMYDmoY</id>
-        <link href="https://www.youtube.com/watch?v=ROKzRMYDmoY"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Extreme pelican on bicycle (GPT 6.3 Astra, 10 min)]]></title>
-        <id>https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b</id>
-        <link href="https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Reversing INTROjr: Less is more]]></title>
-        <id>https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/</id>
-        <link href="https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Friends, IT Professionals, Countrymen – Lend Each GPUs]]></title>
-        <id>https://news.ycombinator.com/item?id=51138993</id>
-        <link href="https://news.ycombinator.com/item?id=51138993"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zapier: Unauthorized access to internal analytics tool (Looker)]]></title>
-        <id>https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool</id>
-        <link href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Private single-GPU 70B and 30B MoE hosting via E8 lattice CUDA kernels]]></title>
-        <id>https://greenaihosting.com</id>
-        <link href="https://greenaihosting.com"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity]]></title>
-        <id>https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md</id>
-        <link href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Apparatus – Atlas of scientific apparatus with port-based setups]]></title>
-        <id>https://apparatus.p10node.org/</id>
-        <link href="https://apparatus.p10node.org/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)]]></title>
-        <id>https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/</id>
-        <link href="https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Open AI rejected a review of changes to my Pinetime (open source watch)]]></title>
-        <id>https://news.ycombinator.com/item?id=51143616</id>
-        <link href="https://news.ycombinator.com/item?id=51143616"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Moral mazes in big tech companies]]></title>
-        <id>https://www.seangoedecke.com/moral-mazes/</id>
-        <link href="https://www.seangoedecke.com/moral-mazes/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ProjectDiscovery GitHub Repositories and Actions Compromised]]></title>
-        <id>https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing</id>
-        <link href="https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: Delvy – local MCP gate for test integrity and review before agent PRs]]></title>
-        <id>https://github.com/anshghone44-dotcom/Delvy-demo</id>
-        <link href="https://github.com/anshghone44-dotcom/Delvy-demo"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[OpenOppai: Open-source breast physics, for the benefit of all humanity]]></title>
-        <id>https://openoppai.com/?en</id>
-        <link href="https://openoppai.com/?en"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations]]></title>
-        <id>https://news.ycombinator.com/item?id=51143729</id>
-        <link href="https://news.ycombinator.com/item?id=51143729"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Code is Art and AI Disclosure is a Mess [video]]]></title>
-        <id>https://www.youtube.com/watch?v=HFP180Q8Ulc</id>
-        <link href="https://www.youtube.com/watch?v=HFP180Q8Ulc"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Show HN: RenoDraw – Renovation material calculators with scaled blueprints]]></title>
-        <id>https://www.renodraw.com</id>
-        <link href="https://www.renodraw.com"/>
+        <title type="html"><![CDATA[Framer supports backups with previous and selective restoration]]></title>
+        <id>https://www.framer.com/marketplace/plugins/backup-and-restore/</id>
+        <link href="https://www.framer.com/marketplace/plugins/backup-and-restore/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
@@ -358,9 +190,177 @@
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Framer supports backups with previous and selective restoration]]></title>
-        <id>https://www.framer.com/marketplace/plugins/backup-and-restore/</id>
-        <link href="https://www.framer.com/marketplace/plugins/backup-and-restore/"/>
+        <title type="html"><![CDATA[Show HN: RenoDraw – Renovation material calculators with scaled blueprints]]></title>
+        <id>https://www.renodraw.com</id>
+        <link href="https://www.renodraw.com"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Code is Art and AI Disclosure is a Mess [video]]]></title>
+        <id>https://www.youtube.com/watch?v=HFP180Q8Ulc</id>
+        <link href="https://www.youtube.com/watch?v=HFP180Q8Ulc"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations]]></title>
+        <id>https://news.ycombinator.com/item?id=51143729</id>
+        <link href="https://news.ycombinator.com/item?id=51143729"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenOppai: Open-source breast physics, for the benefit of all humanity]]></title>
+        <id>https://openoppai.com/?en</id>
+        <link href="https://openoppai.com/?en"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Delvy – local MCP gate for test integrity and review before agent PRs]]></title>
+        <id>https://github.com/anshghone44-dotcom/Delvy-demo</id>
+        <link href="https://github.com/anshghone44-dotcom/Delvy-demo"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ProjectDiscovery GitHub Repositories and Actions Compromised]]></title>
+        <id>https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing</id>
+        <link href="https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Moral mazes in big tech companies]]></title>
+        <id>https://www.seangoedecke.com/moral-mazes/</id>
+        <link href="https://www.seangoedecke.com/moral-mazes/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open AI rejected a review of changes to my Pinetime (open source watch)]]></title>
+        <id>https://news.ycombinator.com/item?id=51143616</id>
+        <link href="https://news.ycombinator.com/item?id=51143616"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)]]></title>
+        <id>https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/</id>
+        <link href="https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Apparatus – Atlas of scientific apparatus with port-based setups]]></title>
+        <id>https://apparatus.p10node.org/</id>
+        <link href="https://apparatus.p10node.org/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenAI Math – December 31, 2026: Navier–Stokes, Langlands and Newtonian Gravity]]></title>
+        <id>https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md</id>
+        <link href="https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/history.md"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Private single-GPU 70B and 30B MoE hosting via E8 lattice CUDA kernels]]></title>
+        <id>https://greenaihosting.com</id>
+        <link href="https://greenaihosting.com"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Zapier: Unauthorized access to internal analytics tool (Looker)]]></title>
+        <id>https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool</id>
+        <link href="https://help.zapier.com/hc/en-us/articles/51564498263181-Security-Bulletin-December-31-2026-Unauthorized-access-to-internal-analytics-tool"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Friends, IT Professionals, Countrymen – Lend Each GPUs]]></title>
+        <id>https://news.ycombinator.com/item?id=51138993</id>
+        <link href="https://news.ycombinator.com/item?id=51138993"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Reversing INTROjr: Less is more]]></title>
+        <id>https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/</id>
+        <link href="https://scalibq.wordpress.com/2026/12/27/reversing-introjr-less-is-more/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Extreme pelican on bicycle (GPT 6.3 Astra, 10 min)]]></title>
+        <id>https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b</id>
+        <link href="https://chatgpt.com/s/cx_6b36cb23b6ec81919d29049ca5d4480b"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Last Interface You'll Ever Design]]></title>
+        <id>https://www.youtube.com/watch?v=ROKzRMYDmoY</id>
+        <link href="https://www.youtube.com/watch?v=ROKzRMYDmoY"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Most Important Question in the Post-AI Era]]></title>
+        <id>https://easternmind.substack.com/p/the-most-important-question-in-the</id>
+        <link href="https://easternmind.substack.com/p/the-most-important-question-in-the"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser]]></title>
+        <id>https://stephenwil.github.io/voxel-viewer/?demo=gcode</id>
+        <link href="https://stephenwil.github.io/voxel-viewer/?demo=gcode"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Open Game Master – Self Hosted D&D Server with AI DM]]></title>
+        <id>https://opengamemaster.com/</id>
+        <link href="https://opengamemaster.com/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Rest Is Noise]]></title>
+        <id>https://blog.coredump.cx/p/the-rest-is-noise</id>
+        <link href="https://blog.coredump.cx/p/the-rest-is-noise"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Interesting Research from 1926]]></title>
+        <id>https://bcmullins.github.io/research-from-1926/</id>
+        <link href="https://bcmullins.github.io/research-from-1926/"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Creating lean proofs for more minor theories with public agents]]></title>
+        <id>https://github.com/rubberduckmaths/octonary-cubic</id>
+        <link href="https://github.com/rubberduckmaths/octonary-cubic"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Database-Backed Durable Python Workflows]]></title>
+        <id>https://github.com/dbos-inc/dbos-transact-py</id>
+        <link href="https://github.com/dbos-inc/dbos-transact-py"/>
+        <updated>2026-12-31T16:00:00.000Z</updated>
+        <published>2026-12-31T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit]]></title>
+        <id>https://off-by-some.github.io/VectorRabbit/</id>
+        <link href="https://off-by-some.github.io/VectorRabbit/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
