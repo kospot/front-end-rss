@@ -1,4 +1,4 @@
-:alarm_clock: 更新时间: 2027-01-02 15:02:35。[文章来源](/README.md)、[文章分类](/TAGS.md)
+:alarm_clock: 更新时间: 2027-01-02 18:02:09。[文章来源](/README.md)、[文章分类](/TAGS.md)
 
 ## CSS-Tricks
 
@@ -14,5 +14,5 @@
 - [2026-12-09-7-CSS-Features-I-Use-For-Writing-Concise-Code](https://css-tricks.com/7-css-features-for-concise-code/) 
 - [2026-12-08-What’s-!important-Newsletter-#23](https://css-tricks.com/newsletter/whats-important-23/) 
 - [2026-12-07-Let’s-Create-random-CSS-Shapes](https://css-tricks.com/random-css-shapes/) 
-- [2026-12-04-Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/) 
 - [2026-12-04-translate3d](https://css-tricks.com/almanac/functions/t/translate3d/) 
+- [2026-12-04-Strings-in-text-overflow:-A-Win-for-Truncated-Text](https://css-tricks.com/css-text-overflow-strings/) 
