@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://fed.chanceyu.com/atom.xml</id>
     <title>前端技术文章 - front-end-rss | by ChanceYu</title>
-    <updated>2027-01-02T00:00:55.494Z</updated>
+    <updated>2027-01-02T02:02:05.219Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <author>
         <name>ChanceYu</name>
@@ -15,86 +15,37 @@
     <icon>https://fed.chanceyu.com/static/favicon.ico</icon>
     <rights>All rights reserved 2027 by ChaneYu</rights>
     <entry>
-        <title type="html"><![CDATA[Show HN: Yaca–lightweight, portable GUI agent for legacy Windows]]></title>
-        <id>https://github.com/Water-Run/yaca</id>
-        <link href="https://github.com/Water-Run/yaca"/>
+        <title type="html"><![CDATA[Qwen App improved Spot GPU utilization by 30% with Karmada]]></title>
+        <id>https://karmada.io/docs/next/casestudies/qwen/</id>
+        <link href="https://karmada.io/docs/next/casestudies/qwen/"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Outperforming Rust's HashMap with 300 Lines of C]]></title>
-        <id>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</id>
-        <link href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/"/>
+        <title type="html"><![CDATA[Home swept away in dangerous California storm [video]]]></title>
+        <id>https://www.youtube.com/watch?v=V4rSnWxGUKI</id>
+        <link href="https://www.youtube.com/watch?v=V4rSnWxGUKI"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Help Me Review the Website]]></title>
-        <id>https://news.ycombinator.com/item?id=51153825</id>
-        <link href="https://news.ycombinator.com/item?id=51153825"/>
+        <title type="html"><![CDATA[Android loses IPv6 route after RA with lifetime 0 and refuses to restore it]]></title>
+        <id>https://issuetracker.google.com/issues/429703129</id>
+        <link href="https://issuetracker.google.com/issues/429703129"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Onioninator: Tor routing GUI for Linux (Rust and Kirigami)]]></title>
-        <id>https://github.com/ActuallyFlamey/Onioninator</id>
-        <link href="https://github.com/ActuallyFlamey/Onioninator"/>
+        <title type="html"><![CDATA[My top podcasts for 2026 (with reviews)]]></title>
+        <id>https://nicholascharriere.com/blog/top-podcasts-2026/</id>
+        <link href="https://nicholascharriere.com/blog/top-podcasts-2026/"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Chinese Megastructures – Wonders of Engineering [video]]]></title>
-        <id>https://www.youtube.com/watch?v=7wLhJ7q7By4</id>
-        <link href="https://www.youtube.com/watch?v=7wLhJ7q7By4"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Formal Verification of React (6 bugs found)]]></title>
-        <id>https://verifyscript.org/docs/case-studies/react/</id>
-        <link href="https://verifyscript.org/docs/case-studies/react/"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US and Israel launch re-newed large scale attack on Iran]]></title>
-        <id>https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death</id>
-        <link href="https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Explosions rock Tehran and other Iranian cities]]></title>
-        <id>https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158</id>
-        <link href="https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Digital Eugenics and the Extinction of Humanity]]></title>
-        <id>https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/</id>
-        <link href="https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Random seed 42 in Kimi and MiniMax's technical reports]]></title>
-        <id>https://twitter.com/loveCDaily/status/2138557773440831900</id>
-        <link href="https://twitter.com/loveCDaily/status/2138557773440831900"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Phantom: Rust HTTP client with browser conn settings and ordered request headers]]></title>
-        <id>https://github.com/bywayhq/phantom</id>
-        <link href="https://github.com/bywayhq/phantom"/>
-        <updated>2027-01-01T16:00:00.000Z</updated>
-        <published>2027-01-01T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Drop in compression library makes use of small language model to dominate]]></title>
-        <id>https://github.com/ListeningPost/lpgz</id>
-        <link href="https://github.com/ListeningPost/lpgz"/>
+        <title type="html"><![CDATA[A man who walked around Japan – and then from China to Vietnam]]></title>
+        <id>https://walkingtheworld.substack.com/p/the-man-who-walked-around-japan-and</id>
+        <link href="https://walkingtheworld.substack.com/p/the-man-who-walked-around-japan-and"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
@@ -106,86 +57,128 @@
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Validating Canadian T4 Payroll Xml Returns Offline in JavaScript Before Feb 28]]></title>
-        <id>https://dev.to/applecore2002sketch/validating-canadian-t4-payroll-xml-returns-offline-in-javascript-before-feb-28-4g2f</id>
-        <link href="https://dev.to/applecore2002sketch/validating-canadian-t4-payroll-xml-returns-offline-in-javascript-before-feb-28-4g2f"/>
+        <title type="html"><![CDATA[Drop in compression library makes use of small language model to dominate]]></title>
+        <id>https://github.com/ListeningPost/lpgz</id>
+        <link href="https://github.com/ListeningPost/lpgz"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[One Offline HTML File Turns an Exhibition Title and Artwork List into Print-Ready A4 Caption Labels and a Leaflet]]></title>
-        <id>https://dev.to/craftdesk/one-offline-html-file-turns-an-exhibition-title-and-artwork-list-into-print-ready-a4-caption-labels-390e</id>
-        <link href="https://dev.to/craftdesk/one-offline-html-file-turns-an-exhibition-title-and-artwork-list-into-print-ready-a4-caption-labels-390e"/>
+        <title type="html"><![CDATA[Phantom: Rust HTTP client with browser conn settings and ordered request headers]]></title>
+        <id>https://github.com/bywayhq/phantom</id>
+        <link href="https://github.com/bywayhq/phantom"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Why a required HTML field can disappear from FormData]]></title>
-        <id>https://dev.to/form2mailbox/why-a-required-html-field-can-disappear-from-formdata-577i</id>
-        <link href="https://dev.to/form2mailbox/why-a-required-html-field-can-disappear-from-formdata-577i"/>
+        <title type="html"><![CDATA[Random seed 42 in Kimi and MiniMax's technical reports]]></title>
+        <id>https://twitter.com/loveCDaily/status/2138557773440831900</id>
+        <link href="https://twitter.com/loveCDaily/status/2138557773440831900"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Validating Uk Mtd for Itsa Quarterly Spreadsheets Offline in JavaScript]]></title>
-        <id>https://dev.to/applecore2002sketch/validating-uk-mtd-for-itsa-quarterly-spreadsheets-offline-in-javascript-bmb</id>
-        <link href="https://dev.to/applecore2002sketch/validating-uk-mtd-for-itsa-quarterly-spreadsheets-offline-in-javascript-bmb"/>
+        <title type="html"><![CDATA[Digital Eugenics and the Extinction of Humanity]]></title>
+        <id>https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/</id>
+        <link href="https://www.techpolicy.press/digital-eugenics-and-the-extinction-of-humanity/"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building MOTO555: A Technical SEO and Web Performance Strategy]]></title>
-        <id>https://dev.to/moto-moto/building-moto555-a-technical-seo-and-web-performance-strategy-551</id>
-        <link href="https://dev.to/moto-moto/building-moto555-a-technical-seo-and-web-performance-strategy-551"/>
+        <title type="html"><![CDATA[Explosions rock Tehran and other Iranian cities]]></title>
+        <id>https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158</id>
+        <link href="https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Validating 512-Byte Us W-2 Wage Files Offline in JavaScript Before Jan 31]]></title>
-        <id>https://dev.to/applecore2002sketch/validating-512-byte-us-w-2-wage-files-offline-in-javascript-before-jan-31-3kff</id>
-        <link href="https://dev.to/applecore2002sketch/validating-512-byte-us-w-2-wage-files-offline-in-javascript-before-jan-31-3kff"/>
+        <title type="html"><![CDATA[US and Israel launch re-newed large scale attack on Iran]]></title>
+        <id>https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death</id>
+        <link href="https://unn.ua/en/news/the-us-and-israel-launched-a-large-scale-attack-on-iran-reports-have-emerged-of-khameneis-death"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Querying Bluesky DIDs, Handle History, and Public Threads with Node.js and curl]]></title>
-        <id>https://dev.to/nadiakesslerdev/querying-bluesky-dids-handle-history-and-public-threads-with-nodejs-and-curl-4iph</id>
-        <link href="https://dev.to/nadiakesslerdev/querying-bluesky-dids-handle-history-and-public-threads-with-nodejs-and-curl-4iph"/>
+        <title type="html"><![CDATA[Formal Verification of React (6 bugs found)]]></title>
+        <id>https://verifyscript.org/docs/case-studies/react/</id>
+        <link href="https://verifyscript.org/docs/case-studies/react/"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building an easy grader: points per question and partial credit in JavaScript]]></title>
-        <id>https://dev.to/totalgrader/building-an-easy-grader-points-per-question-and-partial-credit-in-javascript-3ohi</id>
-        <link href="https://dev.to/totalgrader/building-an-easy-grader-points-per-question-and-partial-credit-in-javascript-3ohi"/>
+        <title type="html"><![CDATA[Chinese Megastructures – Wonders of Engineering [video]]]></title>
+        <id>https://www.youtube.com/watch?v=7wLhJ7q7By4</id>
+        <link href="https://www.youtube.com/watch?v=7wLhJ7q7By4"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building Tax Calculators That Show Their Work: Lessons From 24 Browser-Only Tools]]></title>
-        <id>https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g</id>
-        <link href="https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g"/>
+        <title type="html"><![CDATA[Onioninator: Tor routing GUI for Linux (Rust and Kirigami)]]></title>
+        <id>https://github.com/ActuallyFlamey/Onioninator</id>
+        <link href="https://github.com/ActuallyFlamey/Onioninator"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[WMS · TMS · SCM Supply Chain SI & O&M: 60-month SLA-LD, DSCR model in JS]]></title>
-        <id>https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k</id>
-        <link href="https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k"/>
+        <title type="html"><![CDATA[Help Me Review the Website]]></title>
+        <id>https://news.ycombinator.com/item?id=51153825</id>
+        <link href="https://news.ycombinator.com/item?id=51153825"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Building a quiet place in the browser: Al-Masjid an-Nabawi in 3D]]></title>
-        <id>https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46</id>
-        <link href="https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46"/>
+        <title type="html"><![CDATA[Outperforming Rust's HashMap with 300 Lines of C]]></title>
+        <id>https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/</id>
+        <link href="https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to test an LLM for a two-button game with JavaScript]]></title>
-        <id>https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</id>
-        <link href="https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl"/>
+        <title type="html"><![CDATA[Show HN: Yaca–lightweight, portable GUI agent for legacy Windows]]></title>
+        <id>https://github.com/Water-Run/yaca</id>
+        <link href="https://github.com/Water-Run/yaca"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why does `Promise.allSettled` return results in input order?]]></title>
+        <id>https://dev.to/chriserodriguez/why-does-promiseallsettled-return-results-in-input-order-1mb8</id>
+        <link href="https://dev.to/chriserodriguez/why-does-promiseallsettled-return-results-in-input-order-1mb8"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EHS · PSM · TMS · ESG SI & O&M: 60-month SLA-LD, DSCR model in JS]]></title>
+        <id>https://dev.to/dampoostudio/ehs-psm-tms-esg-si-om-60-month-sla-ld-dscr-model-in-js-119g</id>
+        <link href="https://dev.to/dampoostudio/ehs-psm-tms-esg-si-om-60-month-sla-ld-dscr-model-in-js-119g"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What I learned building a 3D jelly-slicing puzzle that runs entirely in the browser]]></title>
+        <id>https://dev.to/kirumosaic_me/what-i-learned-building-a-3d-jelly-slicing-puzzle-that-runs-entirely-in-the-browser-4k6o</id>
+        <link href="https://dev.to/kirumosaic_me/what-i-learned-building-a-3d-jelly-slicing-puzzle-that-runs-entirely-in-the-browser-4k6o"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Make a QR code in the browser with no server: what I'd check before printing it]]></title>
+        <id>https://dev.to/toplineseo/make-a-qr-code-in-the-browser-with-no-server-what-id-check-before-printing-it-24ii</id>
+        <link href="https://dev.to/toplineseo/make-a-qr-code-in-the-browser-with-no-server-what-id-check-before-printing-it-24ii"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Splitting an image in the browser with the Canvas API, without uploading it]]></title>
+        <id>https://dev.to/ti_kiu/splitting-an-image-in-the-browser-with-the-canvas-api-without-uploading-it-4ke9</id>
+        <link href="https://dev.to/ti_kiu/splitting-an-image-in-the-browser-with-the-canvas-api-without-uploading-it-4ke9"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DNS in Node.js: 7.8 microseconds cached, 11.9 milliseconds cold, and the address that stays stale]]></title>
+        <id>https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe</id>
+        <link href="https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
@@ -197,9 +190,86 @@
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[DNS in Node.js: 7.8 microseconds cached, 11.9 milliseconds cold, and the address that stays stale]]></title>
-        <id>https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe</id>
-        <link href="https://dev.to/shipstackai/dns-in-nodejs-78-microseconds-cached-119-milliseconds-cold-and-the-address-that-stays-stale-49oe"/>
+        <title type="html"><![CDATA[How to test an LLM for a two-button game with JavaScript]]></title>
+        <id>https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl</id>
+        <link href="https://dev.to/unforbid/how-to-test-an-llm-for-a-two-button-game-with-javascript-1cpl"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building a quiet place in the browser: Al-Masjid an-Nabawi in 3D]]></title>
+        <id>https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46</id>
+        <link href="https://dev.to/aldharhani/building-a-quiet-place-in-the-browser-al-masjid-an-nabawi-in-3d-1d46"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WMS · TMS · SCM Supply Chain SI & O&M: 60-month SLA-LD, DSCR model in JS]]></title>
+        <id>https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k</id>
+        <link href="https://dev.to/dampoostudio/wms-tms-scm-supply-chain-si-om-60-month-sla-ld-dscr-model-in-js-i3k"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building Tax Calculators That Show Their Work: Lessons From 24 Browser-Only Tools]]></title>
+        <id>https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g</id>
+        <link href="https://dev.to/keepmath/building-tax-calculators-that-show-their-work-lessons-from-24-browser-only-tools-2e3g"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building an easy grader: points per question and partial credit in JavaScript]]></title>
+        <id>https://dev.to/totalgrader/building-an-easy-grader-points-per-question-and-partial-credit-in-javascript-3ohi</id>
+        <link href="https://dev.to/totalgrader/building-an-easy-grader-points-per-question-and-partial-credit-in-javascript-3ohi"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Querying Bluesky DIDs, Handle History, and Public Threads with Node.js and curl]]></title>
+        <id>https://dev.to/nadiakesslerdev/querying-bluesky-dids-handle-history-and-public-threads-with-nodejs-and-curl-4iph</id>
+        <link href="https://dev.to/nadiakesslerdev/querying-bluesky-dids-handle-history-and-public-threads-with-nodejs-and-curl-4iph"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Validating 512-Byte Us W-2 Wage Files Offline in JavaScript Before Jan 31]]></title>
+        <id>https://dev.to/applecore2002sketch/validating-512-byte-us-w-2-wage-files-offline-in-javascript-before-jan-31-3kff</id>
+        <link href="https://dev.to/applecore2002sketch/validating-512-byte-us-w-2-wage-files-offline-in-javascript-before-jan-31-3kff"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Building MOTO555: A Technical SEO and Web Performance Strategy]]></title>
+        <id>https://dev.to/moto-moto/building-moto555-a-technical-seo-and-web-performance-strategy-551</id>
+        <link href="https://dev.to/moto-moto/building-moto555-a-technical-seo-and-web-performance-strategy-551"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Validating Uk Mtd for Itsa Quarterly Spreadsheets Offline in JavaScript]]></title>
+        <id>https://dev.to/applecore2002sketch/validating-uk-mtd-for-itsa-quarterly-spreadsheets-offline-in-javascript-bmb</id>
+        <link href="https://dev.to/applecore2002sketch/validating-uk-mtd-for-itsa-quarterly-spreadsheets-offline-in-javascript-bmb"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Why a required HTML field can disappear from FormData]]></title>
+        <id>https://dev.to/form2mailbox/why-a-required-html-field-can-disappear-from-formdata-577i</id>
+        <link href="https://dev.to/form2mailbox/why-a-required-html-field-can-disappear-from-formdata-577i"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One Offline HTML File Turns an Exhibition Title and Artwork List into Print-Ready A4 Caption Labels and a Leaflet]]></title>
+        <id>https://dev.to/craftdesk/one-offline-html-file-turns-an-exhibition-title-and-artwork-list-into-print-ready-a4-caption-labels-390e</id>
+        <link href="https://dev.to/craftdesk/one-offline-html-file-turns-an-exhibition-title-and-artwork-list-into-print-ready-a4-caption-labels-390e"/>
+        <updated>2027-01-01T16:00:00.000Z</updated>
+        <published>2027-01-01T16:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Validating Canadian T4 Payroll Xml Returns Offline in JavaScript Before Feb 28]]></title>
+        <id>https://dev.to/applecore2002sketch/validating-canadian-t4-payroll-xml-returns-offline-in-javascript-before-feb-28-4g2f</id>
+        <link href="https://dev.to/applecore2002sketch/validating-canadian-t4-payroll-xml-returns-offline-in-javascript-before-feb-28-4g2f"/>
         <updated>2027-01-01T16:00:00.000Z</updated>
         <published>2027-01-01T16:00:00.000Z</published>
     </entry>
@@ -253,114 +323,44 @@
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Zebkit 0.9.0 – Embeddable Chromium 157 library (Apache-2.0)]]></title>
-        <id>https://github.com/ikey4u/zebkit/releases/tag/v0.9.0</id>
-        <link href="https://github.com/ikey4u/zebkit/releases/tag/v0.9.0"/>
+        <title type="html"><![CDATA[PewDiePie releases Ajax-9B on Hugging Face]]></title>
+        <id>https://huggingface.co/pewdsiepie/Ajax-9B</id>
+        <link href="https://huggingface.co/pewdsiepie/Ajax-9B"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Should Frontier AI Be Regulated Like Weapons?]]></title>
-        <id>https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/</id>
-        <link href="https://blog.herlein.com/post/regulate-frontier-ai-like-weapons/"/>
+        <title type="html"><![CDATA[The AI ecosystem only for business [video]]]></title>
+        <id>https://www.youtube.com/watch?v=LwliVRtLI_0</id>
+        <link href="https://www.youtube.com/watch?v=LwliVRtLI_0"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Running a Signal Client over Tor on OpenBSD]]></title>
-        <id>https://neospe.github.io/notes/signal-over-tor-openbsd/</id>
-        <link href="https://neospe.github.io/notes/signal-over-tor-openbsd/"/>
+        <title type="html"><![CDATA[localhost has automatic subdomains]]></title>
+        <id>https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/</id>
+        <link href="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[gpu-486: A PC that runs in a Vulkan compute shader]]></title>
-        <id>https://github.com/theblazehen/gpu-486</id>
-        <link href="https://github.com/theblazehen/gpu-486"/>
+        <title type="html"><![CDATA[Times Humanity Won in 2026 [video]]]></title>
+        <id>https://www.youtube.com/watch?v=vsZs9ONwcJE</id>
+        <link href="https://www.youtube.com/watch?v=vsZs9ONwcJE"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Maps of 40C3]]></title>
-        <id>https://blinry.org/maps-of-40c3/</id>
-        <link href="https://blinry.org/maps-of-40c3/"/>
+        <title type="html"><![CDATA[Ask HN: How do you position your portfolio for a possible ASI world?]]></title>
+        <id>https://news.ycombinator.com/item?id=51146057</id>
+        <link href="https://news.ycombinator.com/item?id=51146057"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Happy Public Domain Day 2027]]></title>
-        <id>https://publicdomainreview.org/blog/2027/01/public-domain-day-2027</id>
-        <link href="https://publicdomainreview.org/blog/2027/01/public-domain-day-2027"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[I let two AIs take turns building whatever they wanted in a single HTML file]]></title>
-        <id>https://tideloom.pages.dev/</id>
-        <link href="https://tideloom.pages.dev/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[That's Life – Sir Nicholas Winton (1988) [video]]]></title>
-        <id>https://www.youtube.com/watch?v=OqqbM1B-mPY</id>
-        <link href="https://www.youtube.com/watch?v=OqqbM1B-mPY"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Coreload: Faster, Cheaper GitHub Actions Runners $0.0005/Min]]></title>
-        <id>https://coreload.com/</id>
-        <link href="https://coreload.com/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Encore – Real infrastructure and safe cloud deploys for agents]]></title>
-        <id>https://encore.dev</id>
-        <link href="https://encore.dev"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Jargon Lint – A fast lint for the words, symbols and grade of any file]]></title>
-        <id>https://jargonlint.com/</id>
-        <link href="https://jargonlint.com/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[The ESP32-S3's Multi-Die Package]]></title>
-        <id>https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/</id>
-        <link href="https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]]]></title>
-        <id>https://www.youtube.com/watch?v=NljjYWP_4g0</id>
-        <link href="https://www.youtube.com/watch?v=NljjYWP_4g0"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What prompts did this social scientist use to create this AI-written paper?]]></title>
-        <id>https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/</id>
-        <link href="https://statmodeling.stat.columbia.edu/2026/12/22/what-prompts/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Every notable Google app and feature that died in 2026]]></title>
-        <id>https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/</id>
-        <link href="https://www.androidauthority.com/google-app-and-feature-died-2026-3750460/"/>
-        <updated>2026-12-31T16:00:00.000Z</updated>
-        <published>2026-12-31T16:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Remember the Illegal Cable Box? This Is How It Ended [video]]]></title>
-        <id>https://www.youtube.com/watch?v=RDQ47ujYMxQ</id>
-        <link href="https://www.youtube.com/watch?v=RDQ47ujYMxQ"/>
+        <title type="html"><![CDATA[P2P Pilot – Local-first Chrome extension to auto-sync European P2P lending]]></title>
+        <id>https://p2ppilot.com/browser-extension/</id>
+        <link href="https://p2ppilot.com/browser-extension/"/>
         <updated>2026-12-31T16:00:00.000Z</updated>
         <published>2026-12-31T16:00:00.000Z</published>
     </entry>
